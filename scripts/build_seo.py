@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""
+Static SEO Page, Sitemap, Robots & RSS Feed Generator for MWN.
+Generates:
+- articles/<slug>.html (pure static HTML with NewsArticle JSON-LD, Open Graph, Twitter Cards)
+- sitemap.xml
+- robots.txt
+- feed.xml (site's own RSS feed for automated social posting to your own Fanpages)
+"""
+import html
+import json
+import re
+import shutil
+from datetime import datetime, timezone
+from pathlib import Path
+
+BASE_URL = "https://kenhcatai-jpg.github.io"
+
+
+def slugify(text: str, idx: int) -> str:
+    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    s = re.sub(r"-+", "-", s)[:68].strip("-")
+    return f"{s or 'story'}-{idx}"
+
+
+def esc(s: str) -> str:
+    return html.escape(s or "", quote=True)
+
+
+def build_related_card(r: dict, rslug: str) -> str:
+    img = ""
+    if r.get("image"):
+        img = (
+            f'<div class="card-img-wrap"><a href="{esc(rslug)}.html">'
+            f'<img src="{esc(r["image"])}" alt="{esc(r["title"])}" loading="lazy" />'
+            f"</a></div>"
+        )
+    return (
+        f'<article class="card">{img}'
+        f'<h3><a href="{esc(rslug)}.html">{esc(r["title"])}</a></h3>'
+        f'<div class="meta-row"><span class="meta-cat">{esc(r["category"])}</span></div>'
+        f"</article>"
+    )
+
+
+def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple[dict, str]]) -> str:
+    url = f"{BASE_URL}/articles/{slug}.html"
+    byline = rep["byline"] if rep else "MWN News Desk"
+    read_time = rep["read_time"] if rep else "1 min briefing"
+    paragraphs = rep["paragraphs"] if (rep and rep.get("paragraphs")) else [
+        a.get("summary") or a["title"],
+        f"This developing story is tracked by the MWN {a['category']} Desk. Full original reporting is available via {a['source']} below, and readers can share analysis in the commentary section.",
+    ]
+    body_html = "\n".join(
+        f'<p class="{"lead-p" if i == 0 else ""}">{esc(p)}</p>'
+        for i, p in enumerate(paragraphs)
+    )
+    fig_html = ""
+    if a.get("image"):
+        fig_html = (
+            f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(a["title"])}" />'
+            f'<figcaption>Photo via {esc(a["source"])} RSS wire</figcaption></figure>'
+        )
+    rel_html = "\n".join(build_related_card(r, rslug) for r, rslug in related)
+    og_img = f'<meta property="og:image" content="{esc(a["image"])}" />' if a.get("image") else ""
+    tw_img = f'<meta name="twitter:image" content="{esc(a["image"])}" />' if a.get("image") else ""
+    orig_badge = '<span class="orig-tag">MWN REPORT</span>' if rep else ""
+
+    ld_json = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": a["title"][:110],
+        "description": a.get("summary") or a["title"],
+        "image": [a["image"]] if a.get("image") else [],
+        "datePublished": a["published_at"],
+        "dateModified": a["published_at"],
+        "author": {"@type": "Organization", "name": byline},
+        "publisher": {"@type": "Organization", "name": "Meridian World News (MWN)"},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+    }, ensure_ascii=False)
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{esc(a["title"])} — MWN</title>
+  <meta name="description" content="{esc(a.get("summary") or a["title"])}" />
+  <link rel="canonical" href="{esc(url)}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Meridian World News (MWN)" />
+  <meta property="og:title" content="{esc(a["title"])}" />
+  <meta property="og:description" content="{esc(a.get("summary") or a["title"])}" />
+  <meta property="og:url" content="{esc(url)}" />
+  {og_img}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{esc(a["title"])}" />
+  <meta name="twitter:description" content="{esc(a.get("summary") or a["title"])}" />
+  {tw_img}
+  <script type="application/ld+json">{ld_json}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="bbc-header">
+    <div class="container header-top">
+      <div class="header-left"><a href="../" class="back-btn">← Front Page</a></div>
+      <a href="../" class="monogram" aria-label="MWN Home"><span>M</span><span>W</span><span>N</span></a>
+      <div class="header-right"><span class="sync-pill">{esc(a["category"].upper())}</span></div>
+    </div>
+  </header>
+
+  <main class="container article-page">
+    <div class="article-layout">
+      <article class="article-main">
+        {orig_badge}
+        <h1>{esc(a["title"])}</h1>
+        <div class="art-meta"><strong>{esc(byline)}</strong> · <span>{esc(a["published_at"][:10])}</span> · <span>{esc(read_time)}</span></div>
+        {fig_html}
+        <div class="art-body">{body_html}</div>
+
+        <div class="source-attribution-box">
+          <span>Source attribution: {esc(a["source"])}</span>
+          <a href="{esc(a["url"])}" target="_blank" rel="noopener noreferrer">Read original report at {esc(a["source"])} ↗</a>
+        </div>
+
+        <section class="article-comments">
+          <h3>Reader Commentary &amp; Debate</h3>
+          <p class="comments-sub">Share your take on this story below.</p>
+          <form id="c-form" class="comment-form">
+            <input id="c-name" type="text" placeholder="Your name (optional)" maxlength="40" class="name-input" />
+            <div class="comment-row">
+              <input id="c-text" type="text" placeholder="Write your comment…" maxlength="400" required />
+              <button type="submit">Post Comment</button>
+            </div>
+          </form>
+          <ul id="c-list" class="comment-list"></ul>
+        </section>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="strip-head"><h2>Related Stories</h2></div>
+        <div class="related-stack">{rel_html}</div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="bbc-footer">
+    <div class="container">
+      <div class="footer-brand-row">
+        <a href="../" class="monogram monogram-sm"><span>M</span><span>W</span><span>N</span></a>
+        <div class="footer-nav"><a href="../">Home</a><a href="../feed.xml">RSS Feed</a><a href="../sitemap.xml">Sitemap</a></div>
+      </div>
+      <p class="footer-legal"><strong>Meridian World News (MWN)</strong> — Original newsroom briefings and curated global news with direct publisher attribution.</p>
+    </div>
+  </footer>
+
+  <script>
+    const KEY = "mwn_static_{esc(slug)}";
+    const escH = s => (s||"").replace(/[&<>"']/g, m => ({{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}}[m]));
+    function renderC() {{
+      const list = JSON.parse(localStorage.getItem(KEY) || "[]");
+      document.getElementById("c-list").innerHTML = list.length
+        ? list.map(c => `<li><div class="c-head"><strong>${{escH(c.n)}}</strong> · ${{escH(c.t)}}</div><div>${{escH(c.m)}}</div></li>`).join("")
+        : '<li style="color:#777;">No comments yet. Be the first to comment.</li>';
+    }}
+    document.getElementById("c-form").addEventListener("submit", e => {{
+      e.preventDefault();
+      const m = document.getElementById("c-text").value.trim();
+      if (!m) return;
+      const list = JSON.parse(localStorage.getItem(KEY) || "[]");
+      list.unshift({{ n: document.getElementById("c-name").value.trim() || "Reader", m, t: new Date().toLocaleTimeString("en-US", {{hour:"2-digit",minute:"2-digit"}}) }});
+      localStorage.setItem(KEY, JSON.stringify(list.slice(0, 30)));
+      document.getElementById("c-text").value = "";
+      renderC();
+    }});
+    renderC();
+  </script>
+</body>
+</html>
+"""
+
+
+def main():
+    news = json.loads(Path("data/news.json").read_text(encoding="utf-8"))
+    art_path = Path("data/articles.json")
+    reports = json.loads(art_path.read_text(encoding="utf-8")) if art_path.exists() else {}
+    articles = news.get("articles", [])
+
+    out_dir = Path("articles")
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    slug_map = {}
+    selected = []
+    for idx, a in enumerate(articles):
+        if idx < 30 or a["url"] in reports:
+            slug = slugify(a["title"], idx)
+            slug_map[a["url"]] = f"articles/{slug}.html"
+            selected.append((a, slug))
+
+    for a, slug in selected:
+        related = [(ra, rslug) for ra, rslug in selected if rslug != slug and ra["category"] == a["category"]][:4]
+        if len(related) < 4:
+            related += [(ra, rslug) for ra, rslug in selected if rslug != slug and (ra, rslug) not in related][: 4 - len(related)]
+        (out_dir / f"{slug}.html").write_text(build_article_html(a, slug, reports.get(a["url"]), related), encoding="utf-8")
+
+    Path("data/slugs.json").write_text(json.dumps(slug_map, indent=2), encoding="utf-8")
+
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    urls_xml = [f"  <url><loc>{BASE_URL}/</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>"]
+    for a, slug in selected:
+        lastmod = (a.get("published_at") or now_iso)[:10]
+        prio = "0.9" if a["url"] in reports else "0.7"
+        urls_xml.append(f"  <url><loc>{BASE_URL}/articles/{slug}.html</loc><lastmod>{lastmod}</lastmod><changefreq>daily</changefreq><priority>{prio}</priority></url>")
+    sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls_xml) + "\n</urlset>\n"
+    Path("sitemap.xml").write_text(sitemap, encoding="utf-8")
+    Path("robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n", encoding="utf-8")
+
+    rss_items = []
+    for a, slug in selected[:20]:
+        link = f"{BASE_URL}/articles/{slug}.html"
+        rss_items.append(
+            f"    <item>\n"
+            f"      <title>{esc(a['title'])}</title>\n"
+            f"      <link>{esc(link)}</link>\n"
+            f"      <guid>{esc(link)}</guid>\n"
+            f"      <category>{esc(a['category'])}</category>\n"
+            f"      <description>{esc(a.get('summary') or a['title'])}</description>\n"
+            f"    </item>"
+        )
+    feed_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n  <channel>\n'
+        f'    <title>Meridian World News (MWN)</title>\n'
+        f'    <link>{BASE_URL}/</link>\n'
+        f'    <description>Latest U.S. &amp; World news briefings from MWN</description>\n'
+        + "\n".join(rss_items) + "\n  </channel>\n</rss>\n"
+    )
+    Path("feed.xml").write_text(feed_xml, encoding="utf-8")
+    print(f"Built {len(selected)} static SEO HTML pages, sitemap.xml, robots.txt, and feed.xml.")
+
+
+if __name__ == "__main__":
+    main()

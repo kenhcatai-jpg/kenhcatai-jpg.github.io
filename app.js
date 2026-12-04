@@ -1,5 +1,6 @@
 let allArticles = [];
 let fullReports = {};
+let slugMap = {};
 let activeCategory = "Home";
 let currentStoryIdx = -1;
 
@@ -26,15 +27,16 @@ function getComments(key) {
 
 function cardHtml(a, idx, showSummary = true) {
   const hasFull = Boolean(fullReports[a.url]);
-  const href = `?story=${idx}`;
+  const staticPath = slugMap[a.url];
+  const href = staticPath || `?story=${idx}`;
   const imgBlock = a.image
-    ? `<div class="card-img-wrap"><a href="${href}" onclick="openStory(event, ${idx})"><img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" onerror="this.parentElement.parentElement.style.display='none'" /></a></div>`
+    ? `<div class="card-img-wrap"><a href="${href}" ${staticPath ? "" : `onclick="openStory(event, ${idx})"`}><img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" onerror="this.parentElement.parentElement.style.display='none'" /></a></div>`
     : "";
   return `
     <article class="card">
       ${imgBlock}
       ${hasFull ? `<span class="orig-tag">MWN REPORT</span>` : ""}
-      <h3><a href="${href}" onclick="openStory(event, ${idx})">${esc(a.title)}</a></h3>
+      <h3><a href="${href}" ${staticPath ? "" : `onclick="openStory(event, ${idx})"`}>${esc(a.title)}</a></h3>
       ${showSummary && a.summary ? `<p>${esc(a.summary)}</p>` : ""}
       <div class="meta-row">
         <span>${timeAgo(a.published_at)}</span>
@@ -262,14 +264,18 @@ async function init() {
   document.getElementById("search-input").addEventListener("input", () => selectCategory(activeCategory));
 
   const v = Date.now();
-  const [newsRes, artRes] = await Promise.all([
+  const [newsRes, artRes, slugRes] = await Promise.all([
     fetch("data/news.json?v=" + v),
     fetch("data/articles.json?v=" + v).catch(() => null),
+    fetch("data/slugs.json?v=" + v).catch(() => null),
   ]);
   const data = await newsRes.json();
   allArticles = data.articles || [];
   if (artRes && artRes.ok) {
     fullReports = await artRes.json();
+  }
+  if (slugRes && slugRes.ok) {
+    slugMap = await slugRes.json();
   }
   document.getElementById("sync-status").textContent = "LIVE · " + new Date(data.updated_at).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" });
   renderHome();
