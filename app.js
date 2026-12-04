@@ -1,6 +1,7 @@
 let allArticles = [];
+let fullReports = {};
 let activeCategory = "Home";
-let currentDiscussKey = "";
+let currentStoryIdx = -1;
 
 function esc(s) {
   return (s || "").replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
@@ -14,62 +15,129 @@ function timeAgo(iso) {
   return `${Math.floor(hrs / 24)} days ago`;
 }
 
+function storyKey(a) {
+  return btoa(unescape(encodeURIComponent(a.url))).replace(/[^a-zA-Z0-9]/g, "").slice(0, 28);
+}
+
 function getComments(key) {
   try { return JSON.parse(localStorage.getItem("mwn_c_" + key) || "[]"); }
   catch { return []; }
 }
 
-function openDiscuss(idx) {
-  const a = allArticles[idx];
-  if (!a) return;
-  currentDiscussKey = btoa(unescape(encodeURIComponent(a.url))).slice(0, 32);
-  document.getElementById("d-source").textContent = `${a.category} · ${a.source}`;
-  document.getElementById("d-title").textContent = a.title;
-  document.getElementById("d-summary").textContent = a.summary || "";
-  document.getElementById("d-link").href = a.url;
-  renderDiscussList();
-  document.getElementById("discuss-dialog").showModal();
-}
-
-function renderDiscussList() {
-  const list = getComments(currentDiscussKey);
-  const ul = document.getElementById("d-list");
-  ul.innerHTML = list.length
-    ? list.map((c) => `<li><strong>Reader</strong> (${esc(c.at)}): ${esc(c.text)}</li>`).join("")
-    : `<li style="color:#777;">No comments yet. Start the discussion on this story.</li>`;
-}
-
-document.getElementById("d-form").addEventListener("submit", (e) => {
-  e.preventDefault();
-  const inp = document.getElementById("d-input");
-  const text = inp.value.trim();
-  if (!text) return;
-  const list = getComments(currentDiscussKey);
-  list.unshift({ text, at: new Date().toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" }) });
-  localStorage.setItem("mwn_c_" + currentDiscussKey, JSON.stringify(list.slice(0, 20)));
-  inp.value = "";
-  renderDiscussList();
-});
-
 function cardHtml(a, idx, showSummary = true) {
+  const hasFull = Boolean(fullReports[a.url]);
+  const href = `?story=${idx}`;
   const imgBlock = a.image
-    ? `<div class="card-img-wrap"><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer"><img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" onerror="this.parentElement.parentElement.style.display='none'" /></a></div>`
+    ? `<div class="card-img-wrap"><a href="${href}" onclick="openStory(event, ${idx})"><img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" onerror="this.parentElement.parentElement.style.display='none'" /></a></div>`
     : "";
   return `
     <article class="card">
       ${imgBlock}
-      <h3><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
+      ${hasFull ? `<span class="orig-tag">MWN REPORT</span>` : ""}
+      <h3><a href="${href}" onclick="openStory(event, ${idx})">${esc(a.title)}</a></h3>
       ${showSummary && a.summary ? `<p>${esc(a.summary)}</p>` : ""}
       <div class="meta-row">
         <span>${timeAgo(a.published_at)}</span>
         <span class="meta-sep">|</span>
         <span class="meta-cat">${esc(a.category)}</span>
-        <span class="meta-sep">|</span>
-        <span>${esc(a.source)}</span>
-        <button class="discuss-btn" onclick="openDiscuss(${idx})">Discuss</button>
       </div>
     </article>
   `;
+}
+
+function openStory(e, idx, pushState = true) {
+  if (e) e.preventDefault();
+  const a = allArticles[idx];
+  if (!a) return;
+  currentStoryIdx = idx;
+
+  if (pushState) {
+    history.pushState({ story: idx }, "", `?story=${idx}`);
+  }
+
+  document.getElementById("home-view").style.display = "none";
+  document.getElementById("category-view").style.display = "none";
+  document.getElementById("article-view").style.display = "block";
+  document.title = `${a.title} — MWN`;
+
+  document.getElementById("art-cat-crumb").textContent = a.category;
+  document.getElementById("art-title").textContent = a.title;
+
+  const rep = fullReports[a.url];
+  const byline = rep ? rep.byline : "MWN News Desk";
+  const readTime = rep ? rep.read_time : "1 min briefing";
+  const pubDate = new Date(a.published_at).toLocaleString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  document.getElementById("art-meta").innerHTML = `<strong>${esc(byline)}</strong> <span>·</span> <span>${esc(pubDate)}</span> <span>·</span> <span>${esc(readTime)}</span>`;
+
+  const fig = document.getElementById("art-figure");
+  if (a.image) {
+    fig.style.display = "block";
+    fig.innerHTML = `<img src="${esc(a.image)}" alt="${esc(a.title)}" /><figcaption>Photo via ${esc(a.source)} RSS wire</figcaption>`;
+  } else {
+    fig.style.display = "none";
+  }
+
+  const bodyEl = document.getElementById("art-body");
+  if (rep && rep.paragraphs && rep.paragraphs.length) {
+    bodyEl.innerHTML = rep.paragraphs.map((p, i) => `<p class="${i === 0 ? "lead-p" : ""}">${esc(p)}</p>`).join("");
+  } else {
+    bodyEl.innerHTML = `
+      <p class="lead-p">${esc(a.summary || a.title)}</p>
+      <p>This developing story is being tracked by the MWN ${esc(a.category)} Desk. Full reporting is available via ${esc(a.source)} using the attribution link below, and readers can share analysis or debate the impact in the commentary thread.</p>
+    `;
+  }
+
+  document.getElementById("art-source-note").textContent = `Source attribution: ${a.source}`;
+  const slink = document.getElementById("art-source-link");
+  slink.href = a.url;
+  slink.textContent = `Read original report at ${a.source} ↗`;
+
+  renderArticleComments(a);
+
+  // Related stories in same category (keep readers on site!)
+  const related = allArticles
+    .map((item, i) => ({ item, i }))
+    .filter((x) => x.i !== idx && x.item.category === a.category && x.item.image)
+    .slice(0, 4);
+  document.getElementById("art-related").innerHTML = related.map((x) => cardHtml(x.item, x.i, false)).join("");
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderArticleComments(a) {
+  const key = storyKey(a);
+  const list = getComments(key);
+  const ul = document.getElementById("art-comment-list");
+  ul.innerHTML = list.length
+    ? list.map((c) => `<li><div class="c-head"><strong>${esc(c.name || "Reader")}</strong> · ${esc(c.at)}</div><div>${esc(c.text)}</div></li>`).join("")
+    : `<li style="color:#777;">No comments yet. Be the first to weigh in on this story.</li>`;
+}
+
+document.getElementById("art-comment-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  if (currentStoryIdx < 0) return;
+  const a = allArticles[currentStoryIdx];
+  const nameInp = document.getElementById("art-comment-name");
+  const txtInp = document.getElementById("art-comment-input");
+  const text = txtInp.value.trim();
+  if (!text) return;
+  const key = storyKey(a);
+  const list = getComments(key);
+  list.unshift({
+    name: nameInp.value.trim() || "Reader",
+    text,
+    at: new Date().toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" }),
+  });
+  localStorage.setItem("mwn_c_" + key, JSON.stringify(list.slice(0, 30)));
+  txtInp.value = "";
+  renderArticleComments(a);
+});
+
+function goHome(e) {
+  if (e) e.preventDefault();
+  history.pushState({}, "", "./");
+  document.title = "MWN — Breaking News, US, World, Business, Innovation, Culture & Sport";
+  selectCategory("Home");
 }
 
 function renderHome() {
@@ -87,34 +155,31 @@ function renderHome() {
     </div>
     <div class="hero-center">
       ${lead ? `
-        <a href="${esc(lead.a.url)}" target="_blank" rel="noopener noreferrer">
+        <a href="?story=${lead.i}" onclick="openStory(event, ${lead.i})">
           <img class="lead-img" src="${esc(lead.a.image)}" alt="${esc(lead.a.title)}" />
         </a>
-        <h1><a href="${esc(lead.a.url)}" target="_blank" rel="noopener noreferrer">${esc(lead.a.title)}</a></h1>
+        ${fullReports[lead.a.url] ? `<span class="orig-tag">MWN REPORT</span>` : ""}
+        <h1><a href="?story=${lead.i}" onclick="openStory(event, ${lead.i})">${esc(lead.a.title)}</a></h1>
         <p class="lead-desc">${esc(lead.a.summary)}</p>
         <div class="meta-row">
           <span>${timeAgo(lead.a.published_at)}</span>
           <span class="meta-sep">|</span>
           <span class="meta-cat">${esc(lead.a.category)}</span>
-          <span class="meta-sep">|</span>
-          <span>${esc(lead.a.source)}</span>
-          <button class="discuss-btn" onclick="openDiscuss(${lead.i})">Discuss</button>
         </div>
         <ul class="related-bullets">
-          ${bullets.map((b) => `<li><a href="${esc(b.a.url)}" target="_blank" rel="noopener noreferrer">${esc(b.a.title)}</a></li>`).join("")}
+          ${bullets.map((b) => `<li><a href="?story=${b.i}" onclick="openStory(event, ${b.i})">${esc(b.a.title)}</a></li>`).join("")}
         </ul>
       ` : ""}
     </div>
     <div class="hero-right">
       ${rightFour.map((x) => `
         <article class="text-story">
-          <h3><a href="${esc(x.a.url)}" target="_blank" rel="noopener noreferrer">${esc(x.a.title)}</a></h3>
+          <h3><a href="?story=${x.i}" onclick="openStory(event, ${x.i})">${esc(x.a.title)}</a></h3>
           <p>${esc(x.a.summary)}</p>
           <div class="meta-row">
             <span>${timeAgo(x.a.published_at)}</span>
             <span class="meta-sep">|</span>
             <span class="meta-cat">${esc(x.a.category)}</span>
-            <button class="discuss-btn" onclick="openDiscuss(${x.i})">Discuss</button>
           </div>
         </article>
       `).join("")}
@@ -148,13 +213,14 @@ function renderHome() {
   document.getElementById("most-read-grid").innerHTML = withIdx.slice(0, 10).map((x, n) => `
     <li class="most-read-item">
       <span class="mr-num">${n + 1}</span>
-      <a class="mr-title" href="${esc(x.a.url)}" target="_blank" rel="noopener noreferrer">${esc(x.a.title)}</a>
+      <a class="mr-title" href="?story=${x.i}" onclick="openStory(event, ${x.i})">${esc(x.a.title)}</a>
     </li>
   `).join("");
 }
 
 function selectCategory(cat) {
   activeCategory = cat;
+  document.getElementById("article-view").style.display = "none";
   document.querySelectorAll("#category-tabs .nav-link").forEach((b) => b.classList.toggle("active", b.dataset.cat === cat));
   const q = document.getElementById("search-input").value.trim().toLowerCase();
   if (cat === "Home" && !q) {
@@ -176,16 +242,42 @@ function selectCategory(cat) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+window.addEventListener("popstate", () => {
+  const params = new URLSearchParams(location.search);
+  const s = params.get("story");
+  if (s !== null && allArticles[Number(s)]) {
+    openStory(null, Number(s), false);
+  } else {
+    selectCategory("Home");
+  }
+});
+
 async function init() {
   document.querySelectorAll("#category-tabs .nav-link").forEach((b) => {
-    b.addEventListener("click", () => selectCategory(b.dataset.cat));
+    b.addEventListener("click", () => {
+      history.pushState({}, "", "./");
+      selectCategory(b.dataset.cat);
+    });
   });
   document.getElementById("search-input").addEventListener("input", () => selectCategory(activeCategory));
 
-  const res = await fetch("data/news.json?v=" + Date.now());
-  const data = await res.json();
+  const v = Date.now();
+  const [newsRes, artRes] = await Promise.all([
+    fetch("data/news.json?v=" + v),
+    fetch("data/articles.json?v=" + v).catch(() => null),
+  ]);
+  const data = await newsRes.json();
   allArticles = data.articles || [];
+  if (artRes && artRes.ok) {
+    fullReports = await artRes.json();
+  }
   document.getElementById("sync-status").textContent = "LIVE · " + new Date(data.updated_at).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" });
   renderHome();
+
+  const params = new URLSearchParams(location.search);
+  const s = params.get("story");
+  if (s !== null && allArticles[Number(s)]) {
+    openStory(null, Number(s), false);
+  }
 }
 init();
