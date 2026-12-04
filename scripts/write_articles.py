@@ -12,7 +12,7 @@ from pathlib import Path
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 API_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "8"))
 
 SYSTEM_PROMPT = """You are a senior wire editor at an American broadsheet newsroom.
