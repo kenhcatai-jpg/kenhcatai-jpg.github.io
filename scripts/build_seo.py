@@ -197,7 +197,7 @@ def main():
     slug_map = {}
     selected = []
     for idx, a in enumerate(articles):
-        if idx < 30 or a["url"] in reports:
+        if a["url"] in reports:
             slug = slugify(a["title"], idx)
             slug_map[a["url"]] = f"articles/{slug}.html"
             selected.append((a, slug))

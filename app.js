@@ -270,13 +270,17 @@ async function init() {
     fetch("data/slugs.json?v=" + v).catch(() => null),
   ]);
   const data = await newsRes.json();
-  allArticles = data.articles || [];
   if (artRes && artRes.ok) {
     fullReports = await artRes.json();
   }
   if (slugRes && slugRes.ok) {
     slugMap = await slugRes.json();
   }
+  // Display ONLY articles that have a full written report (zero 2-line stubs)
+  const rawArticles = data.articles || [];
+  allArticles = rawArticles.filter((a) => Boolean(fullReports[a.url]));
+  if (!allArticles.length) allArticles = rawArticles;
+
   document.getElementById("sync-status").textContent = "LIVE · " + new Date(data.updated_at).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" });
   renderHome();
 
