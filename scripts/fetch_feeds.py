@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Legal RSS News Aggregator with Official Publisher Thumbnails.
-Extracts ONLY public RSS metadata (headline, short excerpt <= 165 chars,
-official RSS media thumbnail, date, source, and direct link to original publisher).
+Multi-desk Official RSS Wire Aggregator (BBC-style dense newsroom layout).
+Fetches ONLY public RSS metadata (headline, brief excerpt <= 155 chars,
+official RSS photojournalism thumbnail, timestamp, source, direct link).
 """
 import json, html, re, urllib.request
 import xml.etree.ElementTree as ET
@@ -13,20 +13,23 @@ from pathlib import Path
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
 FEEDS = [
-    {"category": "U.S. & Politics", "source": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"},
-    {"category": "U.S. & Politics", "source": "CBS News", "url": "https://www.cbsnews.com/latest/rss/main"},
-    {"category": "U.S. & Politics", "source": "NPR National", "url": "https://feeds.npr.org/1003/rss.xml"},
-    {"category": "World & Security", "source": "The Guardian", "url": "https://www.theguardian.com/world/rss"},
-    {"category": "World & Security", "source": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-    {"category": "Economy", "source": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
-    {"category": "Economy", "source": "NYT Business", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"},
-    {"category": "Tech & AI", "source": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
-    {"category": "Tech & AI", "source": "NYT Technology", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"},
-    {"category": "Science & Weather", "source": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
-    {"category": "Science & Weather", "source": "NPR Science", "url": "https://feeds.npr.org/1007/rss.xml"},
+    {"category": "US & Canada", "source": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"},
+    {"category": "US & Canada", "source": "CBS News", "url": "https://www.cbsnews.com/latest/rss/us"},
+    {"category": "US & Canada", "source": "NPR National", "url": "https://feeds.npr.org/1003/rss.xml"},
+    {"category": "World", "source": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+    {"category": "World", "source": "The Guardian", "url": "https://www.theguardian.com/world/rss"},
+    {"category": "Business", "source": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
+    {"category": "Business", "source": "NYT Business", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"},
+    {"category": "Innovation", "source": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
+    {"category": "Innovation", "source": "NYT Tech", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"},
+    {"category": "Earth", "source": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
+    {"category": "Earth", "source": "NPR Science", "url": "https://feeds.npr.org/1007/rss.xml"},
+    {"category": "Culture", "source": "BBC Entertainment", "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"},
+    {"category": "Culture", "source": "The Guardian Culture", "url": "https://www.theguardian.com/culture/rss"},
+    {"category": "Sport", "source": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml"},
 ]
 
-def clean_text(raw: str, max_len: int = 165) -> str:
+def clean_text(raw: str, max_len: int = 155) -> str:
     if not raw:
         return ""
     text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
@@ -46,7 +49,7 @@ def parse_date(raw: str) -> str:
         except Exception:
             return datetime.now(timezone.utc).isoformat()
 
-def upgrade_image_url(url: str) -> str:
+def upgrade_img(url: str) -> str:
     if not url:
         return ""
     url = html.unescape(url.strip())
@@ -54,34 +57,32 @@ def upgrade_image_url(url: str) -> str:
     return url
 
 def extract_image(el) -> str:
-    best = ""
-    best_w = 0
+    best, best_w = "", 0
     for child in el.iter():
         tag = child.tag.lower()
         if tag.endswith("content") or tag.endswith("thumbnail") or tag.endswith("enclosure"):
             u = child.attrib.get("url") or child.attrib.get("href") or ""
             if u.startswith("http"):
-                w = int(child.attrib.get("width", "0") or 0) if str(child.attrib.get("width", "")).isdigit() else 0
+                w_raw = str(child.attrib.get("width", "0") or "0")
+                w = int(w_raw) if w_raw.isdigit() else 0
                 if not best or w > best_w:
-                    best = u
-                    best_w = w
+                    best, best_w = u, w
     if not best:
         raw = ET.tostring(el, encoding="unicode")
         m = re.search(r'https?://[^\s"\'<>]+?\.(?:jpg|jpeg|png|webp)(?:\?[^\s"\'<>]*)?', raw, re.I)
         if m:
             best = m.group(0)
-    return upgrade_image_url(best)
+    return upgrade_img(best)
 
 def fetch_feed(feed: dict) -> list[dict]:
     req = urllib.request.Request(feed["url"], headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=15) as resp:
-        xml_bytes = resp.read()
-    root = ET.fromstring(xml_bytes)
+        root = ET.fromstring(resp.read())
     items = []
     for item in root.findall(".//item")[:10]:
-        title = clean_text(item.findtext("title") or "", 140)
+        title = clean_text(item.findtext("title") or "", 135)
         link = (item.findtext("link") or "").strip()
-        desc = clean_text(item.findtext("description") or "", 165)
+        desc = clean_text(item.findtext("description") or "", 155)
         pub = parse_date(item.findtext("pubDate") or "")
         img = extract_image(item)
         if title and link.startswith("http"):
@@ -92,10 +93,10 @@ def fetch_feed(feed: dict) -> list[dict]:
     if not items:
         ns = {"atom": "http://www.w3.org/2005/Atom"}
         for entry in root.findall(".//atom:entry", ns)[:10]:
-            title = clean_text(entry.findtext("atom:title", "", ns), 140)
+            title = clean_text(entry.findtext("atom:title", "", ns), 135)
             link_el = entry.find("atom:link[@rel='alternate']", ns) or entry.find("atom:link", ns)
             link = (link_el.attrib.get("href", "") if link_el is not None else "").strip()
-            desc = clean_text(entry.findtext("atom:summary", "", ns) or entry.findtext("atom:content", "", ns), 165)
+            desc = clean_text(entry.findtext("atom:summary", "", ns) or entry.findtext("atom:content", "", ns), 155)
             pub = parse_date(entry.findtext("atom:published", "", ns) or entry.findtext("atom:updated", "", ns))
             img = extract_image(entry)
             if title and link.startswith("http"):
@@ -110,8 +111,8 @@ def main():
     for feed in FEEDS:
         try:
             fetched = fetch_feed(feed)
-            with_img = sum(1 for x in fetched if x["image"])
-            print(f"[OK] {feed['source']}: {len(fetched)} items ({with_img} with images)")
+            ok = sum(1 for x in fetched if x["image"])
+            print(f"[OK] {feed['source']:22s} | {len(fetched):2d} items ({ok:2d} imgs)")
             for it in fetched:
                 if it["url"] not in seen:
                     seen.add(it["url"])
@@ -122,12 +123,12 @@ def main():
     out = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "total": len(all_items),
-        "articles": all_items[:80],
+        "articles": all_items[:120],
     }
     p = Path("data/news.json")
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Saved {len(out['articles'])} articles ({sum(1 for a in out['articles'] if a['image'])} with images).")
+    print(f"Saved {len(out['articles'])} articles ({sum(1 for a in out['articles'] if a['image'])} with real photos).")
 
 if __name__ == "__main__":
     main()

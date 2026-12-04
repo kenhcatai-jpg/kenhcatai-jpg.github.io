@@ -3,126 +3,122 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Meridian Wire — U.S. Breaking News, Commentary &amp; Preparedness Gear</title>
-  <meta name="description" content="Visual U.S. & global news magazine covering Politics, World, Economy, Tech & Weather — with original hot-topic commentary and field-tested survival gear." />
+  <title>MWN — Breaking News, US, World, Business, Innovation, Culture &amp; Sport</title>
+  <meta name="description" content="Breaking news, US & Canada, World, Business, Innovation, Earth, Culture, and Sport — curated live from major global newsrooms." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="breaking-bar">
-    <div class="container breaking-inner">
-      <span class="breaking-badge">LIVE WIRE</span>
-      <div class="ticker-wrap"><div id="breaking-ticker" class="ticker-track">Loading live U.S. &amp; global headlines…</div></div>
+  <header class="bbc-header">
+    <div class="container header-top">
+      <div class="header-left">
+        <button class="icon-btn" id="search-toggle" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <input id="search-input" class="header-search" type="search" placeholder="Search MWN news…" />
+      </div>
+      <a href="#" class="monogram" onclick="selectCategory('Home'); return false;" aria-label="MWN Home">
+        <span>M</span><span>W</span><span>N</span>
+      </a>
+      <div class="header-right">
+        <span id="sync-status" class="sync-pill">LIVE</span>
+      </div>
     </div>
-  </div>
 
-  <header class="masthead">
-    <div class="container">
-      <div class="topbar">
-        <span id="today-date">Loading date…</span>
-        <span class="edition-pill">U.S. NATIONAL EDITION · AUTO-SYNCED EVERY 2H</span>
-        <span id="last-updated">Syncing…</span>
-      </div>
-      <div class="brand-row">
-        <h1 class="brand-title">THE MERIDIAN WIRE</h1>
-        <p class="brand-tagline">BREAKING U.S. &amp; WORLD NEWS · EDITORIAL COMMENTARY · PREPAREDNESS &amp; UTILITY GEAR</p>
-      </div>
-    </div>
-    <nav class="nav-shell" aria-label="News sections">
-      <div class="container nav-bar">
-        <div class="nav-tabs" id="category-tabs">
-          <button class="tab active" data-cat="All">Front Page</button>
-          <button class="tab" data-cat="U.S. &amp; Politics">U.S. &amp; Politics</button>
-          <button class="tab" data-cat="World &amp; Security">World</button>
-          <button class="tab" data-cat="Economy">Economy</button>
-          <button class="tab" data-cat="Tech &amp; AI">Tech &amp; AI</button>
-          <button class="tab" data-cat="Science &amp; Weather">Science &amp; Weather</button>
-          <button class="tab tab-gear" data-cat="Gear">★ Survival &amp; Gear</button>
-        </div>
-        <div class="search-wrap">
-          <input id="search-input" type="search" placeholder="Search stories…" aria-label="Search stories" />
-        </div>
+    <nav class="bbc-nav" aria-label="Primary sections">
+      <div class="container nav-scroll" id="category-tabs">
+        <button class="nav-link active" data-cat="Home">Home</button>
+        <button class="nav-link" data-cat="US &amp; Canada">US &amp; Canada</button>
+        <button class="nav-link" data-cat="World">World</button>
+        <button class="nav-link" data-cat="Business">Business</button>
+        <button class="nav-link" data-cat="Innovation">Innovation</button>
+        <button class="nav-link" data-cat="Culture">Culture</button>
+        <button class="nav-link" data-cat="Earth">Earth</button>
+        <button class="nav-link" data-cat="Sport">Sport</button>
       </div>
     </nav>
   </header>
 
-  <main class="container page-main">
-    <section id="hero-band" class="hero-band"></section>
+  <main id="app-root">
+    <!-- Home View (Dense BBC Front Page) -->
+    <div id="home-view">
+      <section class="container top-grid-section">
+        <div id="bbc-hero" class="bbc-hero"></div>
+      </section>
 
-    <section id="gear-section" class="gear-showcase" style="display:none;">
-      <div class="gear-banner">
-        <img src="assets/gear-flatlay.jpg" alt="American Survival & Preparedness Gear Flatlay" />
-        <div class="gear-banner-overlay">
-          <span class="badge-olive">WIRECUTTER-STYLE GEAR DESK · U.S. MARKET</span>
-          <h2>Field-Tested 72-Hour Survival &amp; Utility Essentials</h2>
-          <p>Practical backup power, clean water filtration, and NOAA emergency comms vetted for American households.</p>
+      <section class="container strip-section">
+        <div class="strip-head"><h2>More Top Stories</h2></div>
+        <div id="more-top-grid" class="grid-4"></div>
+      </section>
+
+      <section class="dark-band">
+        <div class="container">
+          <div class="strip-head strip-head-dark"><h2>Featured &amp; In-Depth</h2></div>
+          <div id="dark-band-grid" class="grid-4"></div>
         </div>
-      </div>
-      <p class="disclosure-note" id="gear-disclosure"></p>
-      <div id="gear-grid" class="cards-grid-2"></div>
-    </section>
+      </section>
 
-    <section id="news-layout" class="content-split">
-      <div class="main-col">
-        <div class="section-head"><h2 id="grid-heading">Top Stories Across America &amp; The World</h2></div>
-        <div id="news-grid" class="cards-grid-3"></div>
-      </div>
+      <section class="container strip-section" id="strip-us"></section>
+      <section class="container strip-section" id="strip-world"></section>
+      <section class="container strip-section" id="strip-business"></section>
+      <section class="container strip-section" id="strip-innovation"></section>
+      <section class="container strip-section" id="strip-earth"></section>
+      <section class="container strip-section" id="strip-culture"></section>
 
-      <aside class="side-col">
-        <div class="sidebar-card">
-          <div class="side-head">
-            <h3>Latest Wire</h3>
-            <span class="pulse-dot">LIVE</span>
-          </div>
-          <ol id="wire-list" class="wire-list"></ol>
-        </div>
+      <section class="container strip-section most-read-section">
+        <div class="strip-head"><h2>Most Read</h2></div>
+        <ol id="most-read-grid" class="most-read-grid"></ol>
+      </section>
+    </div>
 
-        <div class="gear-promo-card" id="gear-desk">
-          <img src="assets/gear-flatlay.jpg" alt="72-Hour Preparedness Gear" class="promo-thumb" />
-          <div class="promo-body">
-            <span class="badge-olive">PREPAREDNESS DESK</span>
-            <h3>72-Hour U.S. Survival &amp; Utility Picks</h3>
-            <p>Solar power stations, water filters, and NOAA emergency radios built for severe weather and blackouts.</p>
-            <button class="promo-btn" onclick="openGearTab()">Shop Preparedness Picks →</button>
-          </div>
-        </div>
-      </aside>
-    </section>
-
-    <section id="editorial-band" class="editorial-band">
-      <div class="editorial-head">
-        <div>
-          <span class="kicker-light">OPINION &amp; HOT TAKES · READER DISCUSSION</span>
-          <h2>Editorial Commentary on Today's Biggest Stories</h2>
-        </div>
-        <span class="sub-note">Original analysis · Weigh in below</span>
-      </div>
-      <div id="editorial-grid" class="editorial-grid"></div>
-    </section>
+    <!-- Category / Search View -->
+    <div id="category-view" class="container" style="display:none; padding-top:24px; padding-bottom:48px;">
+      <div class="strip-head"><h2 id="cat-title">News</h2></div>
+      <div id="cat-grid" class="grid-4"></div>
+    </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong class="footer-brand">THE MERIDIAN WIRE</strong>
-        <p class="footer-copy">Independent U.S. news index, original commentary, and preparedness gear briefings. Headlines link directly to original publishers; all external reporting copyrights remain with their respective outlets.</p>
+  <!-- Reader Discussion Modal for Any Hot Story -->
+  <dialog id="discuss-dialog" class="discuss-dialog">
+    <div class="dialog-top">
+      <span id="d-source" class="d-kicker"></span>
+      <button class="d-close" onclick="document.getElementById('discuss-dialog').close()">✕</button>
+    </div>
+    <h3 id="d-title"></h3>
+    <p id="d-summary"></p>
+    <a id="d-link" class="d-external" href="#" target="_blank" rel="noopener noreferrer">Read full article at original publisher ↗</a>
+    <div class="d-comments">
+      <h4>Reader Commentary</h4>
+      <form id="d-form" class="d-form">
+        <input id="d-input" type="text" placeholder="Share your view on this story…" maxlength="260" required />
+        <button type="submit">Post</button>
+      </form>
+      <ul id="d-list" class="d-list"></ul>
+    </div>
+  </dialog>
+
+  <footer class="bbc-footer">
+    <div class="container">
+      <div class="footer-brand-row">
+        <div class="monogram monogram-sm"><span>M</span><span>W</span><span>N</span></div>
+        <div class="footer-nav">
+          <a href="#" onclick="selectCategory('Home'); return false;">Home</a>
+          <a href="#" onclick="selectCategory('US & Canada'); return false;">US &amp; Canada</a>
+          <a href="#" onclick="selectCategory('World'); return false;">World</a>
+          <a href="#" onclick="selectCategory('Business'); return false;">Business</a>
+          <a href="#" onclick="selectCategory('Innovation'); return false;">Innovation</a>
+          <a href="#" onclick="selectCategory('Earth'); return false;">Earth</a>
+          <a href="#" onclick="selectCategory('Culture'); return false;">Culture</a>
+          <a href="#" onclick="selectCategory('Sport'); return false;">Sport</a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="#about" onclick="showNotice('about'); return false;">About</a>
-        <a href="#privacy" onclick="showNotice('privacy'); return false;">Privacy</a>
-        <a href="#ftc" onclick="showNotice('ftc'); return false;">FTC Disclosure</a>
-        <a href="#dmca" onclick="showNotice('dmca'); return false;">DMCA &amp; Attribution</a>
-      </div>
+      <p class="footer-legal">
+        <strong>Meridian World News (MWN)</strong> is an automated independent news index. All headlines, official RSS thumbnails, and short excerpts link directly back to the credited publishers (BBC, The New York Times, The Guardian, CBS News, NPR, The Verge). Copyright of all external reporting belongs strictly to the original publishers.
+      </p>
     </div>
   </footer>
-
-  <dialog id="info-dialog" class="info-dialog">
-    <h3 id="dialog-title"></h3>
-    <p id="dialog-body"></p>
-    <button onclick="document.getElementById('info-dialog').close()" class="close-btn">Close</button>
-  </dialog>
 
   <script src="app.js"></script>
 </body>
