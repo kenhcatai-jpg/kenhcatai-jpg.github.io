@@ -3,26 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Meridian Wire — U.S. News, Commentary &amp; Preparedness Gear</title>
-  <meta name="description" content="U.S. & global news wire covering Politics, World, Economy, Tech, Science & Weather — plus original hot-topic commentary and field-tested survival gear briefings." />
+  <title>The Meridian Wire — U.S. Breaking News, Commentary &amp; Preparedness Gear</title>
+  <meta name="description" content="Visual U.S. & global news magazine covering Politics, World, Economy, Tech & Weather — with original hot-topic commentary and field-tested survival gear." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="breaking-bar">
+    <div class="container breaking-inner">
+      <span class="breaking-badge">LIVE WIRE</span>
+      <div class="ticker-wrap"><div id="breaking-ticker" class="ticker-track">Loading live U.S. &amp; global headlines…</div></div>
+    </div>
+  </div>
+
   <header class="masthead">
     <div class="container">
       <div class="topbar">
-        <span id="today-date" class="meta-text">Loading date…</span>
-        <span class="meta-text">U.S. Edition · Auto-Updated Every 2 Hours</span>
-        <span id="last-updated" class="meta-text">Syncing…</span>
+        <span id="today-date">Loading date…</span>
+        <span class="edition-pill">U.S. NATIONAL EDITION · AUTO-SYNCED EVERY 2H</span>
+        <span id="last-updated">Syncing…</span>
       </div>
       <div class="brand-row">
-        <h1 class="brand-title">The Meridian Wire</h1>
-        <p class="brand-tagline">U.S. &amp; WORLD NEWS · ORIGINAL COMMENTARY · PREPAREDNESS &amp; UTILITY GEAR</p>
+        <h1 class="brand-title">THE MERIDIAN WIRE</h1>
+        <p class="brand-tagline">BREAKING U.S. &amp; WORLD NEWS · EDITORIAL COMMENTARY · PREPAREDNESS &amp; UTILITY GEAR</p>
       </div>
-      <nav class="nav-bar" aria-label="News sections">
+    </div>
+    <nav class="nav-shell" aria-label="News sections">
+      <div class="container nav-bar">
         <div class="nav-tabs" id="category-tabs">
           <button class="tab active" data-cat="All">Front Page</button>
           <button class="tab" data-cat="U.S. &amp; Politics">U.S. &amp; Politics</button>
@@ -30,64 +39,80 @@
           <button class="tab" data-cat="Economy">Economy</button>
           <button class="tab" data-cat="Tech &amp; AI">Tech &amp; AI</button>
           <button class="tab" data-cat="Science &amp; Weather">Science &amp; Weather</button>
-          <button class="tab tab-gear" data-cat="Gear">Preparedness &amp; Gear</button>
+          <button class="tab tab-gear" data-cat="Gear">★ Survival &amp; Gear</button>
         </div>
         <div class="search-wrap">
-          <input id="search-input" type="search" placeholder="Search headlines…" aria-label="Search headlines" />
+          <input id="search-input" type="search" placeholder="Search stories…" aria-label="Search stories" />
         </div>
-      </nav>
-    </div>
+      </div>
+    </nav>
   </header>
 
-  <main class="container main-layout">
-    <section class="primary-column">
-      <div id="hero-slot"></div>
+  <main class="container page-main">
+    <section id="hero-band" class="hero-band"></section>
 
-      <div id="editorial-section">
-        <div class="section-divider"><span>Editorial Desk · Hot-Topic Commentary &amp; Reader Discussion</span></div>
-        <div id="editorial-grid" class="editorial-grid"></div>
+    <section id="gear-section" class="gear-showcase" style="display:none;">
+      <div class="gear-banner">
+        <img src="assets/gear-flatlay.jpg" alt="American Survival & Preparedness Gear Flatlay" />
+        <div class="gear-banner-overlay">
+          <span class="badge-olive">WIRECUTTER-STYLE GEAR DESK · U.S. MARKET</span>
+          <h2>Field-Tested 72-Hour Survival &amp; Utility Essentials</h2>
+          <p>Practical backup power, clean water filtration, and NOAA emergency comms vetted for American households.</p>
+        </div>
       </div>
-
-      <div id="gear-section" class="gear-section" style="display:none;">
-        <div class="section-divider"><span>Field-Tested Preparedness &amp; Survival Gear (U.S. Market)</span></div>
-        <p class="disclosure-note" id="gear-disclosure"></p>
-        <div id="gear-grid" class="news-grid"></div>
-      </div>
-
-      <div id="news-section">
-        <div class="section-divider"><span id="grid-heading">Latest Briefings Across All Desks</span></div>
-        <div id="news-grid" class="news-grid"></div>
-      </div>
+      <p class="disclosure-note" id="gear-disclosure"></p>
+      <div id="gear-grid" class="cards-grid-2"></div>
     </section>
 
-    <aside class="wire-sidebar">
-      <div class="sidebar-header">
-        <h2>Live News Wire</h2>
-        <span class="live-dot">LIVE</span>
-      </div>
-      <ol id="wire-list" class="wire-list"></ol>
-
-      <div class="gear-promo-box" id="gear-desk">
-        <span class="kicker">GEAR DESK · U.S. READINESS</span>
-        <h3>Essential 72-Hour Survival &amp; Utility Gear</h3>
-        <p>Practical backup power, water filtration, and NOAA weather radios recommended by our preparedness desk.</p>
-        <button class="promo-btn" onclick="openGearTab()">Explore Preparedness Gear →</button>
+    <section id="news-layout" class="content-split">
+      <div class="main-col">
+        <div class="section-head"><h2 id="grid-heading">Top Stories Across America &amp; The World</h2></div>
+        <div id="news-grid" class="cards-grid-3"></div>
       </div>
 
-      <div class="compliance-box">
-        <h3>Editorial, Attribution &amp; FTC Policy</h3>
-        <p>News wire items display only official public RSS headlines, short excerpts, and direct links to original publishers. Original commentary and gear reviews are produced independently; affiliate links, where used, are clearly disclosed per FTC guidelines.</p>
+      <aside class="side-col">
+        <div class="sidebar-card">
+          <div class="side-head">
+            <h3>Latest Wire</h3>
+            <span class="pulse-dot">LIVE</span>
+          </div>
+          <ol id="wire-list" class="wire-list"></ol>
+        </div>
+
+        <div class="gear-promo-card" id="gear-desk">
+          <img src="assets/gear-flatlay.jpg" alt="72-Hour Preparedness Gear" class="promo-thumb" />
+          <div class="promo-body">
+            <span class="badge-olive">PREPAREDNESS DESK</span>
+            <h3>72-Hour U.S. Survival &amp; Utility Picks</h3>
+            <p>Solar power stations, water filters, and NOAA emergency radios built for severe weather and blackouts.</p>
+            <button class="promo-btn" onclick="openGearTab()">Shop Preparedness Picks →</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="editorial-band" class="editorial-band">
+      <div class="editorial-head">
+        <div>
+          <span class="kicker-light">OPINION &amp; HOT TAKES · READER DISCUSSION</span>
+          <h2>Editorial Commentary on Today's Biggest Stories</h2>
+        </div>
+        <span class="sub-note">Original analysis · Weigh in below</span>
       </div>
-    </aside>
+      <div id="editorial-grid" class="editorial-grid"></div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>The Meridian Wire</strong> — Independent U.S. News Briefing, Commentary &amp; Preparedness Desk.</div>
+      <div>
+        <strong class="footer-brand">THE MERIDIAN WIRE</strong>
+        <p class="footer-copy">Independent U.S. news index, original commentary, and preparedness gear briefings. Headlines link directly to original publishers; all external reporting copyrights remain with their respective outlets.</p>
+      </div>
       <div class="footer-links">
         <a href="#about" onclick="showNotice('about'); return false;">About</a>
         <a href="#privacy" onclick="showNotice('privacy'); return false;">Privacy</a>
-        <a href="#ftc" onclick="showNotice('ftc'); return false;">FTC &amp; Affiliate Disclosure</a>
+        <a href="#ftc" onclick="showNotice('ftc'); return false;">FTC Disclosure</a>
         <a href="#dmca" onclick="showNotice('dmca'); return false;">DMCA &amp; Attribution</a>
       </div>
     </div>

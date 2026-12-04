@@ -1,36 +1,41 @@
 {
-  "disclosure": "Editorial Gear Desk: When you add your own store or affiliate links in data/gear.json, this section automatically displays FTC-compliant product cards.",
+  "hero_image": "assets/gear-flatlay.jpg",
+  "disclosure": "FTC Disclosure: Some links in our Preparedness & Gear Desk may be store or affiliate links that earn a commission at no extra cost to readers. Edit data/gear.json anytime to plug in your live Shopify, Amazon, or TikTok Shop URLs.",
   "items": [
     {
-      "badge": "POWER BACKUP",
+      "badge": "EDITOR'S PICK · POWER",
       "name": "300W Portable Solar Power Station (LiFePO4)",
-      "use_case": "Keeps phones, routers, and emergency LEDs running during 24–72h blackouts.",
+      "rating": "4.9 / 5",
+      "use_case": "Runs smartphones, Wi-Fi routers, CPAPs, and emergency lanterns silently indoors during 24–72h outages.",
       "price_range": "$179 – $249",
-      "cta_label": "View Gear Specs (Add Your Store Link)",
+      "cta_label": "Check U.S. Availability →",
       "url": "#gear-desk"
     },
     {
-      "badge": "WATER SAFETY",
-      "name": "0.1-Micron Portable Water Filtration Kit",
-      "use_case": "Filters up to 1,000+ gallons for emergency boil-water advisories and trail use.",
+      "badge": "ESSENTIAL · WATER",
+      "name": "0.1-Micron Hollow-Fiber Water Filtration Kit",
+      "rating": "4.8 / 5",
+      "use_case": "Filters up to 1,000+ gallons for emergency boil-water advisories, hurricanes, and backcountry travel.",
       "price_range": "$29 – $45",
-      "cta_label": "View Gear Specs (Add Your Store Link)",
+      "cta_label": "Check U.S. Availability →",
       "url": "#gear-desk"
     },
     {
-      "badge": "COMMS & ALERTS",
-      "name": "NOAA Hand-Crank Solar Emergency Radio + Flashlight",
-      "use_case": "Receives live NOAA severe weather alerts even when Wi-Fi and cell networks drop.",
+      "badge": "STORM ALERTS · COMMS",
+      "name": "NOAA Hand-Crank Solar Emergency Radio + LED",
+      "rating": "4.8 / 5",
+      "use_case": "Receives official NOAA severe-weather broadcasts when cell towers and home internet go dark.",
       "price_range": "$28 – $39",
-      "cta_label": "View Gear Specs (Add Your Store Link)",
+      "cta_label": "Check U.S. Availability →",
       "url": "#gear-desk"
     },
     {
-      "badge": "EVERYDAY CARRY",
-      "name": "Compact Car & Home 72-Hour Trauma + Utility Kit",
-      "use_case": "Essential first-aid, thermal blankets, paracord, and firestarter in one grab-bag.",
+      "badge": "CAR & HOME · 72-HOUR KIT",
+      "name": "Compact Trauma & Everyday Utility Survival Pack",
+      "rating": "4.7 / 5",
+      "use_case": "Tactical MOLLE pouch packed with trauma supplies, thermal blankets, paracord, and all-weather firestarter.",
       "price_range": "$49 – $79",
-      "cta_label": "View Gear Specs (Add Your Store Link)",
+      "cta_label": "Check U.S. Availability →",
       "url": "#gear-desk"
     }
   ]

@@ -5,22 +5,10 @@ let activeCategory = "All";
 let searchQuery = "";
 
 const NOTICES = {
-  about: {
-    title: "About The Meridian Wire",
-    body: "The Meridian Wire is an independent U.S. & global news briefing index featuring automated RSS headlines, original editorial commentary on breaking developments, and practical preparedness gear guides."
-  },
-  privacy: {
-    title: "Privacy Policy",
-    body: "This static site does not require accounts or collect personal browsing profiles. Reader comments entered locally are stored only in your browser unless connected to a hosted discussion provider."
-  },
-  ftc: {
-    title: "FTC & Affiliate Disclosure",
-    body: "In accordance with U.S. Federal Trade Commission (FTC) guidelines, some product links in our Preparedness & Gear Desk may be affiliate or store links that earn a commission at no extra cost to readers."
-  },
-  dmca: {
-    title: "DMCA & Publisher Attribution",
-    body: "We never copy full news articles. News wire listings display only public RSS titles, brief metadata excerpts (under 180 characters), and direct outbound attribution links to original publishers."
-  }
+  about: { title: "About The Meridian Wire", body: "The Meridian Wire is a visual U.S. & global news briefing magazine combining live official RSS headlines with original preparedness commentary and utility gear guides." },
+  privacy: { title: "Privacy Policy", body: "This static website does not require user logins or collect personal tracking profiles." },
+  ftc: { title: "FTC & Affiliate Disclosure", body: "Per U.S. FTC guidelines, product links in our Preparedness & Gear Desk may be store or affiliate links earning a commission at no extra cost to readers." },
+  dmca: { title: "DMCA & Publisher Attribution", body: "No full articles are reproduced. Every wire item displays only official public RSS metadata (title, thumbnail, brief excerpt) with a direct outbound link to the original publisher." }
 };
 
 function showNotice(key) {
@@ -31,8 +19,8 @@ function showNotice(key) {
   document.getElementById("info-dialog").showModal();
 }
 
-function escapeHtml(str) {
-  return (str || "").replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+function escapeHtml(s) {
+  return (s || "").replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
 }
 
 function timeAgo(iso) {
@@ -61,12 +49,22 @@ function postComment(e, id) {
 }
 
 function openGearTab() {
-  document.querySelectorAll("#category-tabs .tab").forEach((b) => {
-    b.classList.toggle("active", b.dataset.cat === "Gear");
-  });
+  document.querySelectorAll("#category-tabs .tab").forEach((b) => b.classList.toggle("active", b.dataset.cat === "Gear"));
   activeCategory = "Gear";
   render();
   window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function imgTag(src, alt, fallback = "assets/editorial-grid.jpg") {
+  const safeSrc = escapeHtml(src || fallback);
+  return `<img src="${safeSrc}" alt="${escapeHtml(alt)}" loading="lazy" onerror="this.onerror=null;this.src='${fallback}';" />`;
+}
+
+function renderTicker() {
+  const el = document.getElementById("breaking-ticker");
+  el.innerHTML = allArticles.slice(0, 12).map((a) =>
+    `<a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer"><strong>[${escapeHtml(a.source)}]</strong> ${escapeHtml(a.title)}</a>`
+  ).join("");
 }
 
 function renderEditorials() {
@@ -75,19 +73,22 @@ function renderEditorials() {
     const comments = getComments(ed.id);
     const commentHtml = comments.length
       ? `<ul class="comment-list">${comments.map((c) => `<li><strong>Reader</strong> (${escapeHtml(c.at)}): ${escapeHtml(c.text)}</li>`).join("")}</ul>`
-      : `<div style="font-size:12px;color:#777;margin-top:6px;">Be the first to weigh in on this briefing.</div>`;
+      : `<div style="font-size:12px;color:#94a3b8;margin-top:8px;">Be the first to share your take on this briefing.</div>`;
     return `
       <article class="editorial-card">
-        <span class="kicker" style="color:var(--olive);">${escapeHtml(ed.tag)}</span>
-        <h3>${escapeHtml(ed.title)}</h3>
-        <p>${escapeHtml(ed.body)}</p>
-        <div class="story-meta"><span>${escapeHtml(ed.date)} · ${escapeHtml(ed.read_time)}</span><span>Original Commentary</span></div>
-        <div class="comment-box">
-          <form class="comment-form" onsubmit="postComment(event, '${escapeHtml(ed.id)}')">
-            <input type="text" placeholder="Add your take on this story…" maxlength="240" required />
-            <button type="submit">Post</button>
-          </form>
-          ${commentHtml}
+        <img src="${escapeHtml(ed.image)}" alt="${escapeHtml(ed.title)}" loading="lazy" />
+        <div class="editorial-body">
+          <span class="kicker-light">${escapeHtml(ed.tag)}</span>
+          <h3>${escapeHtml(ed.title)}</h3>
+          <p>${escapeHtml(ed.body)}</p>
+          <div style="font-size:12px;color:#94a3b8;margin-bottom:12px;">${escapeHtml(ed.date)} · ${escapeHtml(ed.read_time)}</div>
+          <div class="comment-box">
+            <form class="comment-form" onsubmit="postComment(event, '${escapeHtml(ed.id)}')">
+              <input type="text" placeholder="Add your opinion on this story…" maxlength="240" required />
+              <button type="submit">Post</button>
+            </form>
+            ${commentHtml}
+          </div>
         </div>
       </article>
     `;
@@ -96,13 +97,13 @@ function renderEditorials() {
 
 function renderGear() {
   document.getElementById("gear-disclosure").textContent = gearData.disclosure || "";
-  const ggrid = document.getElementById("gear-grid");
-  ggrid.innerHTML = (gearData.items || []).map((g) => `
+  document.getElementById("gear-grid").innerHTML = (gearData.items || []).map((g) => `
     <article class="gear-card">
       <div>
-        <span class="kicker" style="color:var(--olive);">${escapeHtml(g.badge)}</span>
+        <span class="badge-olive">${escapeHtml(g.badge)}</span>
         <h3>${escapeHtml(g.name)}</h3>
-        <p style="font-size:14px;color:#404040;">${escapeHtml(g.use_case)}</p>
+        <div class="gear-rating">★★★★★ ${escapeHtml(g.rating)}</div>
+        <p style="font-size:14px;color:#404040;margin:0 0 14px;">${escapeHtml(g.use_case)}</p>
       </div>
       <div>
         <div class="gear-price">Est. U.S. Price: ${escapeHtml(g.price_range)}</div>
@@ -115,10 +116,8 @@ function renderGear() {
 function render() {
   const isGear = activeCategory === "Gear";
   document.getElementById("gear-section").style.display = isGear ? "block" : "none";
-  document.getElementById("editorial-section").style.display = (activeCategory === "All" || isGear) ? "block" : "none";
-  document.getElementById("hero-slot").style.display = isGear ? "none" : "block";
-  document.getElementById("news-section").style.display = isGear ? "none" : "block";
-
+  document.getElementById("hero-band").style.display = isGear ? "none" : "grid";
+  document.getElementById("news-layout").style.display = isGear ? "none" : "grid";
   if (isGear) return;
 
   const filtered = allArticles.filter((a) => {
@@ -128,47 +127,75 @@ function render() {
     return catOk && qOk;
   });
 
-  const heroSlot = document.getElementById("hero-slot");
+  const heroBand = document.getElementById("hero-band");
   const grid = document.getElementById("news-grid");
-  document.getElementById("grid-heading").textContent = activeCategory === "All" ? "Latest Briefings Across All Desks" : `${activeCategory} Desk`;
+  document.getElementById("grid-heading").textContent = activeCategory === "All" ? "Top Stories Across America & The World" : `${activeCategory} Desk`;
 
   if (!filtered.length) {
-    heroSlot.innerHTML = `<div class="hero-card"><p>No matching headlines found.</p></div>`;
+    heroBand.innerHTML = `<div style="padding:24px;background:#fff;border-radius:8px;">No matching stories found.</div>`;
     grid.innerHTML = "";
     return;
   }
 
-  const [lead, ...rest] = filtered;
-  heroSlot.innerHTML = `
-    <article class="hero-card">
-      <span class="kicker">${escapeHtml(lead.category)} · LEAD STORY</span>
-      <h2><a href="${escapeHtml(lead.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(lead.title)}</a></h2>
-      <p class="hero-summary">${escapeHtml(lead.summary)}</p>
-      <div class="story-meta">
-        <span><strong>${escapeHtml(lead.source)}</strong> · ${timeAgo(lead.published_at)}</span>
-        <a class="source-link" href="${escapeHtml(lead.url)}" target="_blank" rel="noopener noreferrer">Read full story at ${escapeHtml(lead.source)} ↗</a>
+  const lead = filtered[0];
+  const sideTwo = filtered.slice(1, 3);
+  const gridItems = filtered.slice(3, 21);
+
+  heroBand.innerHTML = `
+    <article class="hero-lead">
+      ${imgTag(lead.image, lead.title)}
+      <div class="hero-overlay">
+        <span class="pill-red">${escapeHtml(lead.category)} · TOP STORY</span>
+        <h2><a href="${escapeHtml(lead.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(lead.title)}</a></h2>
+        <p>${escapeHtml(lead.summary)}</p>
+        <div class="hero-meta">
+          <span><strong>${escapeHtml(lead.source)}</strong> · ${timeAgo(lead.published_at)}</span>
+          <a href="${escapeHtml(lead.url)}" target="_blank" rel="noopener noreferrer">Read full story at ${escapeHtml(lead.source)} ↗</a>
+        </div>
       </div>
     </article>
+    <div class="hero-side">
+      ${sideTwo.map((s) => `
+        <article class="side-feature">
+          ${imgTag(s.image, s.title)}
+          <div class="side-feature-body">
+            <div>
+              <span style="font-size:10.5px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:0.06em;">${escapeHtml(s.category)}</span>
+              <h3><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.title)}</a></h3>
+              <p>${escapeHtml(s.summary)}</p>
+            </div>
+            <div class="story-meta">
+              <span>${escapeHtml(s.source)} · ${timeAgo(s.published_at)}</span>
+              <a class="source-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">Read ↗</a>
+            </div>
+          </div>
+        </article>
+      `).join("")}
+    </div>
   `;
 
-  grid.innerHTML = rest.slice(0, 20).map((a) => `
+  grid.innerHTML = gridItems.map((a) => `
     <article class="story-card">
-      <div>
-        <span class="kicker">${escapeHtml(a.category)}</span>
-        <h3><a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a></h3>
-        <p>${escapeHtml(a.summary)}</p>
+      <div class="card-thumb">
+        <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${imgTag(a.image, a.title)}</a>
+        <span class="cat-tag">${escapeHtml(a.category)}</span>
       </div>
-      <div class="story-meta">
-        <span>${escapeHtml(a.source)} · ${timeAgo(a.published_at)}</span>
-        <a class="source-link" href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">Full article ↗</a>
+      <div class="card-body">
+        <div>
+          <h3><a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a></h3>
+          <p>${escapeHtml(a.summary)}</p>
+        </div>
+        <div class="story-meta">
+          <span>${escapeHtml(a.source)} · ${timeAgo(a.published_at)}</span>
+          <a class="source-link" href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">Full story ↗</a>
+        </div>
       </div>
     </article>
   `).join("");
 }
 
 function renderWire() {
-  const wire = document.getElementById("wire-list");
-  wire.innerHTML = allArticles.slice(0, 14).map((a) => `
+  document.getElementById("wire-list").innerHTML = allArticles.slice(0, 12).map((a) => `
     <li class="wire-item">
       <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
       <div class="wire-meta">${escapeHtml(a.source)} · ${escapeHtml(a.category)} · ${timeAgo(a.published_at)}</div>
@@ -180,7 +207,6 @@ async function init() {
   document.getElementById("today-date").textContent = new Date().toLocaleDateString("en-US", {
     weekday: "long", year: "numeric", month: "long", day: "numeric"
   });
-
   document.querySelectorAll("#category-tabs .tab").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll("#category-tabs .tab").forEach((b) => b.classList.remove("active"));
@@ -189,7 +215,6 @@ async function init() {
       render();
     });
   });
-
   document.getElementById("search-input").addEventListener("input", (e) => {
     searchQuery = e.target.value.trim();
     render();
@@ -206,11 +231,11 @@ async function init() {
   editorials = (await edRes.json()).briefings || [];
   gearData = await gearRes.json();
 
-  document.getElementById("last-updated").textContent = "Last synced: " + new Date(newsData.updated_at).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", timeZoneName: "short" });
+  document.getElementById("last-updated").textContent = "Synced " + new Date(newsData.updated_at).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", timeZoneName: "short" });
+  renderTicker();
   renderEditorials();
   renderGear();
   render();
   renderWire();
 }
-
 init();
