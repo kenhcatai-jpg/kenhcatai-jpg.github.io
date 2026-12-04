@@ -23,6 +23,7 @@ jobs:
       - name: Fetch RSS, auto-write full articles (if API key set) & build static SEO
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
         run: |
           python3 scripts/fetch_feeds.py
           python3 scripts/write_articles.py
