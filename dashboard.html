@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Báo cáo tăng trưởng Fanpage — Nhóm Báo Mỹ (3 Fanpage)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --sky: #38bdf8;
+      --green: #22c55e;
+      --purple: #a855f7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: "Inter", sans-serif; padding: 28px 20px 60px; }
+    .wrap { max-width: 1200px; margin: 0 auto; }
+
+    .top-tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 22px; }
+    .pill {
+      padding: 8px 16px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      border: 1px solid var(--border); background: var(--card); color: #cbd5e1; text-decoration: none;
+    }
+    .pill.active { background: var(--sky); color: #0b1120; border-color: var(--sky); }
+    .pill:hover { border-color: var(--sky); }
+
+    .header-row { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 14px; margin-bottom: 22px; }
+    h1 { margin: 0 0 6px; font-size: 24px; font-weight: 800; }
+    .sub { margin: 0; font-size: 13px; color: var(--muted); }
+
+    .range-group { display: flex; gap: 6px; }
+    .rbtn {
+      padding: 7px 14px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: #cbd5e1; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .rbtn.active { background: var(--sky); color: #0b1120; border-color: var(--sky); }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 22px; }
+    .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+    .kpi-label { font-size: 11px; font-weight: 700; color: var(--muted); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 10px; }
+    .kpi-val { font-size: 28px; font-weight: 800; line-height: 1.1; }
+    .kpi-sub { font-size: 12px; color: var(--green); margin-top: 6px; font-weight: 500; }
+
+    .charts-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; margin-bottom: 22px; }
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+    .panel h2 { margin: 0 0 18px; font-size: 16px; font-weight: 700; }
+
+    /* Daily Bar Chart */
+    .bar-chart { display: flex; align-items: flex-end; gap: 8px; height: 220px; padding-top: 14px; border-bottom: 1px solid var(--border); }
+    .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; min-width: 18px; }
+    .bar-rect { width: 100%; max-width: 34px; background: var(--purple); border-radius: 5px 5px 0 0; min-height: 4px; transition: height 0.3s; }
+    .bar-val { font-size: 11px; color: #cbd5e1; margin-bottom: 5px; font-weight: 600; }
+    .bar-lbl { font-size: 10.5px; color: var(--muted); margin-top: 8px; }
+
+    /* Top Pages Horizontal Chart */
+    .h-list { display: flex; flex-direction: column; gap: 16px; }
+    .h-row { display: grid; grid-template-columns: 165px 1fr 48px; align-items: center; gap: 12px; }
+    .h-name { font-size: 13.5px; font-weight: 600; color: #e2e8f0; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .h-name:hover { color: var(--sky); text-decoration: underline; }
+    .h-track { background: #1e293b; height: 26px; border-radius: 6px; overflow: hidden; }
+    .h-fill { background: var(--green); height: 100%; border-radius: 6px; min-width: 6px; }
+    .h-num { font-size: 13px; font-weight: 700; text-align: right; }
+
+    /* Table */
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th { text-align: left; padding: 12px 10px; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--border); font-size: 12px; }
+    td { padding: 14px 10px; border-bottom: 1px solid #162032; }
+    tr:last-child td { border-bottom: none; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+    .page-link { color: var(--sky); font-weight: 700; text-decoration: none; }
+    .page-link:hover { text-decoration: underline; }
+    .open-btn {
+      display: inline-block; padding: 5px 10px; border-radius: 6px; background: #1e293b;
+      color: #e2e8f0; font-size: 12px; font-weight: 600; text-decoration: none;
+    }
+    .open-btn:hover { background: var(--sky); color: #0b1120; }
+    .mono { font-family: ui-monospace, monospace; color: var(--muted); font-size: 12.5px; }
+
+    @media (max-width: 960px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .charts-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top-tabs">
+      <a class="pill active" href="dashboard.html">Nhóm Báo Mỹ (3 Fanpage)</a>
+      <a class="pill" href="./">← Về Trang Báo MWN</a>
+      <a class="pill" href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer">Cửa hàng EleSurvivor ↗</a>
+    </div>
+
+    <div class="header-row">
+      <div>
+        <h1>Báo cáo tăng trưởng nhóm Báo Mỹ (3 Fanpage)</h1>
+        <p id="meta-line" class="sub">Đang tải dữ liệu trực tiếp…</p>
+      </div>
+      <div class="range-group" id="range-group">
+        <button class="rbtn active" data-days="7">7 ngày</button>
+        <button class="rbtn" data-days="30">30 ngày</button>
+        <button class="rbtn" data-days="90">90 ngày</button>
+        <button class="rbtn" data-days="9999">Tất cả</button>
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi"><div class="kpi-label">Tổng Reach trong kỳ</div><div id="k-reach" class="kpi-val">0</div><div id="k-range-lbl" class="kpi-sub">7 ngày</div></div>
+      <div class="kpi"><div class="kpi-label" id="k-latest-lbl">Reach ngày gần nhất</div><div id="k-latest" class="kpi-val">0</div><div id="k-delta" class="kpi-sub">Cập nhật 3 lần/ngày</div></div>
+      <div class="kpi"><div class="kpi-label">Tổng lượt xem</div><div id="k-views" class="kpi-val">0</div><div class="kpi-sub">Tích lũy trong kỳ</div></div>
+      <div class="kpi"><div class="kpi-label">Tổng tương tác</div><div id="k-eng" class="kpi-val">0</div><div class="kpi-sub">Like / Comment / Share</div></div>
+      <div class="kpi"><div class="kpi-label">Tổng Follower</div><div id="k-fol" class="kpi-val">0</div><div class="kpi-sub">3 Fanpage</div></div>
+    </div>
+
+    <div class="charts-grid">
+      <div class="panel">
+        <h2>Biểu đồ cột: Tổng Reach theo ngày</h2>
+        <div id="daily-chart" class="bar-chart"></div>
+      </div>
+      <div class="panel">
+        <h2>Top Fanpage có Reach tốt nhất (bấm tên để mở Page)</h2>
+        <div id="top-pages" class="h-list"></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Chi tiết 3 Fanpage trong kỳ</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Fanpage</th>
+            <th>Page ID</th>
+            <th class="num">Reach</th>
+            <th class="num">Lượt xem</th>
+            <th class="num">Tương tác</th>
+            <th class="num">Follower</th>
+            <th class="num">Xem Page</th>
+          </tr>
+        </thead>
+        <tbody id="pages-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/metrics_history.json";
+    let rawData = null;
+    let activeDays = 7;
+
+    const fmt = n => Number(n || 0).toLocaleString("vi-VN");
+
+    function render() {
+      if (!rawData) return;
+      const dailyAll = rawData.daily || [];
+      const slice = activeDays >= 9999 ? dailyAll : dailyAll.slice(-activeDays);
+      const firstD = slice[0]?.date || "-";
+      const lastD = slice[slice.length - 1]?.date || "-";
+      document.getElementById("meta-line").textContent =
+        `Cập nhật lúc: ${rawData.updated_at} · Dữ liệu tích lũy: ${dailyAll.length} ngày (${firstD} → ${lastD}) · Tự làm mới 3 lần/ngày (07:00, 15:00, 23:00)`;
+
+      const totReach = slice.reduce((s, d) => s + (d.reach || 0), 0);
+      const totViews = slice.reduce((s, d) => s + (d.views || 0), 0);
+      const totEng = slice.reduce((s, d) => s + (d.engagement || 0), 0);
+      const latest = slice[slice.length - 1] || { date: "-", reach: 0, followers: 0 };
+      const prev = slice[slice.length - 2] || null;
+      const delta = prev ? (latest.reach - prev.reach) : 0;
+
+      document.getElementById("k-reach").textContent = fmt(totReach);
+      document.getElementById("k-range-lbl").textContent = activeDays >= 9999 ? "Tất cả" : `${activeDays} ngày`;
+      document.getElementById("k-latest-lbl").textContent = `Reach ngày gần nhất (${latest.date})`;
+      document.getElementById("k-latest").textContent = fmt(latest.reach);
+      document.getElementById("k-delta").textContent = prev ? `${delta >= 0 ? "+" : ""}${fmt(delta)} so với hôm trước` : "Ngày đầu ghi nhận";
+      document.getElementById("k-views").textContent = fmt(totViews);
+      document.getElementById("k-eng").textContent = fmt(totEng);
+      document.getElementById("k-fol").textContent = fmt(latest.followers || 0);
+
+      // Daily Bar Chart
+      const maxR = Math.max(1, ...slice.map(d => d.reach || 0));
+      document.getElementById("daily-chart").innerHTML = slice.map(d => {
+        const pct = Math.max(3, Math.round(((d.reach || 0) / maxR) * 100));
+        return `<div class="bar-col">
+          <div class="bar-val">${fmt(d.reach)}</div>
+          <div class="bar-rect" style="height:${pct}%"></div>
+          <div class="bar-lbl">${d.date.slice(5)}</div>
+        </div>`;
+      }).join("");
+
+      // Aggregate per page over selected range
+      const pageMap = {};
+      (rawData.pages || []).forEach(p => {
+        pageMap[p.page_id] = { ...p, reach: 0, views: 0, engagement: 0 };
+      });
+      slice.forEach(d => {
+        const bp = d.by_page || {};
+        Object.keys(bp).forEach(pid => {
+          if (pageMap[pid]) {
+            pageMap[pid].reach += bp[pid].reach || 0;
+            pageMap[pid].views += bp[pid].views || 0;
+            pageMap[pid].engagement += bp[pid].engagement || 0;
+            pageMap[pid].followers = bp[pid].followers ?? pageMap[pid].followers;
+          }
+        });
+      });
+      const ranked = Object.values(pageMap).sort((a, b) => b.reach - a.reach || b.followers - a.followers);
+      const maxP = Math.max(1, ...ranked.map(p => p.reach));
+
+      document.getElementById("top-pages").innerHTML = ranked.map(p => {
+        const w = Math.max(4, Math.round((p.reach / maxP) * 100));
+        return `<div class="h-row">
+          <a class="h-name" href="${p.url}" target="_blank" rel="noopener noreferrer">${p.name} ↗</a>
+          <div class="h-track"><div class="h-fill" style="width:${w}%"></div></div>
+          <div class="h-num">${fmt(p.reach)}</div>
+        </div>`;
+      }).join("");
+
+      document.getElementById("pages-tbody").innerHTML = ranked.map((p, i) => `
+        <tr>
+          <td>${i + 1}</td>
+          <td><a class="page-link" href="${p.url}" target="_blank" rel="noopener noreferrer">${p.name} ↗</a></td>
+          <td class="mono">${p.page_id}</td>
+          <td class="num">${fmt(p.reach)}</td>
+          <td class="num">${fmt(p.views)}</td>
+          <td class="num">${fmt(p.engagement)}</td>
+          <td class="num">${fmt(p.followers)}</td>
+          <td class="num"><a class="open-btn" href="${p.url}" target="_blank" rel="noopener noreferrer">Mở Fanpage ↗</a></td>
+        </tr>
+      `).join("");
+    }
+
+    document.querySelectorAll("#range-group .rbtn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#range-group .rbtn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeDays = Number(btn.dataset.days);
+        render();
+      });
+    });
+
+    fetch(DATA_URL + "?v=" + Date.now())
+      .then(r => r.json())
+      .then(d => { rawData = d; render(); })
+      .catch(() => { document.getElementById("meta-line").textContent = "Chưa tải được dữ liệu — vui lòng tải lại sau 30 giây."; });
+  </script>
+</body>
+</html>
