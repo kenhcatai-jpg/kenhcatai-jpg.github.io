@@ -1,0 +1,37 @@
+{
+  "disclosure": "Editorial Gear Desk: When you add your own store or affiliate links in data/gear.json, this section automatically displays FTC-compliant product cards.",
+  "items": [
+    {
+      "badge": "POWER BACKUP",
+      "name": "300W Portable Solar Power Station (LiFePO4)",
+      "use_case": "Keeps phones, routers, and emergency LEDs running during 24–72h blackouts.",
+      "price_range": "$179 – $249",
+      "cta_label": "View Gear Specs (Add Your Store Link)",
+      "url": "#gear-desk"
+    },
+    {
+      "badge": "WATER SAFETY",
+      "name": "0.1-Micron Portable Water Filtration Kit",
+      "use_case": "Filters up to 1,000+ gallons for emergency boil-water advisories and trail use.",
+      "price_range": "$29 – $45",
+      "cta_label": "View Gear Specs (Add Your Store Link)",
+      "url": "#gear-desk"
+    },
+    {
+      "badge": "COMMS & ALERTS",
+      "name": "NOAA Hand-Crank Solar Emergency Radio + Flashlight",
+      "use_case": "Receives live NOAA severe weather alerts even when Wi-Fi and cell networks drop.",
+      "price_range": "$28 – $39",
+      "cta_label": "View Gear Specs (Add Your Store Link)",
+      "url": "#gear-desk"
+    },
+    {
+      "badge": "EVERYDAY CARRY",
+      "name": "Compact Car & Home 72-Hour Trauma + Utility Kit",
+      "use_case": "Essential first-aid, thermal blankets, paracord, and firestarter in one grab-bag.",
+      "price_range": "$49 – $79",
+      "cta_label": "View Gear Specs (Add Your Store Link)",
+      "url": "#gear-desk"
+    }
+  ]
+}

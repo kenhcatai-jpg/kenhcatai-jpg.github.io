@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Meridian Wire — U.S. &amp; Global News Briefing</title>
-  <meta name="description" content="Independent U.S. & global news wire curating top headlines across World, Tech, Business, and Science with full publisher attribution." />
+  <title>The Meridian Wire — U.S. News, Commentary &amp; Preparedness Gear</title>
+  <meta name="description" content="U.S. & global news wire covering Politics, World, Economy, Tech, Science & Weather — plus original hot-topic commentary and field-tested survival gear briefings." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -15,20 +15,22 @@
     <div class="container">
       <div class="topbar">
         <span id="today-date" class="meta-text">Loading date…</span>
-        <span class="meta-text">Automated News Wire · Updated every 2 hours</span>
+        <span class="meta-text">U.S. Edition · Auto-Updated Every 2 Hours</span>
         <span id="last-updated" class="meta-text">Syncing…</span>
       </div>
       <div class="brand-row">
         <h1 class="brand-title">The Meridian Wire</h1>
-        <p class="brand-tagline">CURATED U.S. &amp; WORLD BRIEFINGS · DIRECT PUBLISHER ATTRIBUTION</p>
+        <p class="brand-tagline">U.S. &amp; WORLD NEWS · ORIGINAL COMMENTARY · PREPAREDNESS &amp; UTILITY GEAR</p>
       </div>
       <nav class="nav-bar" aria-label="News sections">
         <div class="nav-tabs" id="category-tabs">
           <button class="tab active" data-cat="All">Front Page</button>
-          <button class="tab" data-cat="US &amp; World">U.S. &amp; World</button>
+          <button class="tab" data-cat="U.S. &amp; Politics">U.S. &amp; Politics</button>
+          <button class="tab" data-cat="World &amp; Security">World</button>
+          <button class="tab" data-cat="Economy">Economy</button>
           <button class="tab" data-cat="Tech &amp; AI">Tech &amp; AI</button>
-          <button class="tab" data-cat="Business">Business</button>
-          <button class="tab" data-cat="Science">Science</button>
+          <button class="tab" data-cat="Science &amp; Weather">Science &amp; Weather</button>
+          <button class="tab tab-gear" data-cat="Gear">Preparedness &amp; Gear</button>
         </div>
         <div class="search-wrap">
           <input id="search-input" type="search" placeholder="Search headlines…" aria-label="Search headlines" />
@@ -40,8 +42,22 @@
   <main class="container main-layout">
     <section class="primary-column">
       <div id="hero-slot"></div>
-      <div class="section-divider"><span>Latest Briefings</span></div>
-      <div id="news-grid" class="news-grid"></div>
+
+      <div id="editorial-section">
+        <div class="section-divider"><span>Editorial Desk · Hot-Topic Commentary &amp; Reader Discussion</span></div>
+        <div id="editorial-grid" class="editorial-grid"></div>
+      </div>
+
+      <div id="gear-section" class="gear-section" style="display:none;">
+        <div class="section-divider"><span>Field-Tested Preparedness &amp; Survival Gear (U.S. Market)</span></div>
+        <p class="disclosure-note" id="gear-disclosure"></p>
+        <div id="gear-grid" class="news-grid"></div>
+      </div>
+
+      <div id="news-section">
+        <div class="section-divider"><span id="grid-heading">Latest Briefings Across All Desks</span></div>
+        <div id="news-grid" class="news-grid"></div>
+      </div>
     </section>
 
     <aside class="wire-sidebar">
@@ -51,21 +67,27 @@
       </div>
       <ol id="wire-list" class="wire-list"></ol>
 
+      <div class="gear-promo-box" id="gear-desk">
+        <span class="kicker">GEAR DESK · U.S. READINESS</span>
+        <h3>Essential 72-Hour Survival &amp; Utility Gear</h3>
+        <p>Practical backup power, water filtration, and NOAA weather radios recommended by our preparedness desk.</p>
+        <button class="promo-btn" onclick="openGearTab()">Explore Preparedness Gear →</button>
+      </div>
+
       <div class="compliance-box">
-        <h3>Editorial &amp; Attribution Policy</h3>
-        <p>The Meridian Wire is a curated news index. We display only official RSS headlines, brief excerpts, and direct links to the original publishers. All reporting copyright belongs to the credited outlets.</p>
+        <h3>Editorial, Attribution &amp; FTC Policy</h3>
+        <p>News wire items display only official public RSS headlines, short excerpts, and direct links to original publishers. Original commentary and gear reviews are produced independently; affiliate links, where used, are clearly disclosed per FTC guidelines.</p>
       </div>
     </aside>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>The Meridian Wire</strong> — Independent News Aggregator &amp; Briefing Index.
-      </div>
+      <div><strong>The Meridian Wire</strong> — Independent U.S. News Briefing, Commentary &amp; Preparedness Desk.</div>
       <div class="footer-links">
-        <a href="#policy" onclick="showNotice('about'); return false;">About</a>
+        <a href="#about" onclick="showNotice('about'); return false;">About</a>
         <a href="#privacy" onclick="showNotice('privacy'); return false;">Privacy</a>
+        <a href="#ftc" onclick="showNotice('ftc'); return false;">FTC &amp; Affiliate Disclosure</a>
         <a href="#dmca" onclick="showNotice('dmca'); return false;">DMCA &amp; Attribution</a>
       </div>
     </div>

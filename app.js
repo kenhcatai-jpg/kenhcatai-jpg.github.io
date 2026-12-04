@@ -1,19 +1,25 @@
 let allArticles = [];
+let editorials = [];
+let gearData = { disclosure: "", items: [] };
 let activeCategory = "All";
 let searchQuery = "";
 
 const NOTICES = {
   about: {
     title: "About The Meridian Wire",
-    body: "The Meridian Wire is an automated U.S. & global news briefing index. It aggregates official public RSS headlines and brief excerpts from major publishers, always linking directly to the original reporting."
+    body: "The Meridian Wire is an independent U.S. & global news briefing index featuring automated RSS headlines, original editorial commentary on breaking developments, and practical preparedness gear guides."
   },
   privacy: {
     title: "Privacy Policy",
-    body: "This static website does not collect personal data, require logins, or store tracking cookies by default. External publisher links are governed by each publisher's own privacy policy."
+    body: "This static site does not require accounts or collect personal browsing profiles. Reader comments entered locally are stored only in your browser unless connected to a hosted discussion provider."
+  },
+  ftc: {
+    title: "FTC & Affiliate Disclosure",
+    body: "In accordance with U.S. Federal Trade Commission (FTC) guidelines, some product links in our Preparedness & Gear Desk may be affiliate or store links that earn a commission at no extra cost to readers."
   },
   dmca: {
     title: "DMCA & Publisher Attribution",
-    body: "We strictly respect publisher copyright: no full articles are reproduced. Only public RSS titles, short metadata excerpts, and direct outbound attribution links are shown. Publishers requesting removal from our RSS index may open an issue on the repository for immediate exclusion."
+    body: "We never copy full news articles. News wire listings display only public RSS titles, brief metadata excerpts (under 180 characters), and direct outbound attribution links to original publishers."
   }
 };
 
@@ -37,7 +43,84 @@ function timeAgo(iso) {
   return `${Math.floor(hrs / 24)}d ago`;
 }
 
+function getComments(id) {
+  try { return JSON.parse(localStorage.getItem("mw_comments_" + id) || "[]"); }
+  catch { return []; }
+}
+
+function postComment(e, id) {
+  e.preventDefault();
+  const input = e.target.querySelector("input");
+  const text = input.value.trim();
+  if (!text) return;
+  const list = getComments(id);
+  list.unshift({ text, at: new Date().toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" }) });
+  localStorage.setItem("mw_comments_" + id, JSON.stringify(list.slice(0, 15)));
+  input.value = "";
+  renderEditorials();
+}
+
+function openGearTab() {
+  document.querySelectorAll("#category-tabs .tab").forEach((b) => {
+    b.classList.toggle("active", b.dataset.cat === "Gear");
+  });
+  activeCategory = "Gear";
+  render();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderEditorials() {
+  const grid = document.getElementById("editorial-grid");
+  grid.innerHTML = editorials.map((ed) => {
+    const comments = getComments(ed.id);
+    const commentHtml = comments.length
+      ? `<ul class="comment-list">${comments.map((c) => `<li><strong>Reader</strong> (${escapeHtml(c.at)}): ${escapeHtml(c.text)}</li>`).join("")}</ul>`
+      : `<div style="font-size:12px;color:#777;margin-top:6px;">Be the first to weigh in on this briefing.</div>`;
+    return `
+      <article class="editorial-card">
+        <span class="kicker" style="color:var(--olive);">${escapeHtml(ed.tag)}</span>
+        <h3>${escapeHtml(ed.title)}</h3>
+        <p>${escapeHtml(ed.body)}</p>
+        <div class="story-meta"><span>${escapeHtml(ed.date)} · ${escapeHtml(ed.read_time)}</span><span>Original Commentary</span></div>
+        <div class="comment-box">
+          <form class="comment-form" onsubmit="postComment(event, '${escapeHtml(ed.id)}')">
+            <input type="text" placeholder="Add your take on this story…" maxlength="240" required />
+            <button type="submit">Post</button>
+          </form>
+          ${commentHtml}
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function renderGear() {
+  document.getElementById("gear-disclosure").textContent = gearData.disclosure || "";
+  const ggrid = document.getElementById("gear-grid");
+  ggrid.innerHTML = (gearData.items || []).map((g) => `
+    <article class="gear-card">
+      <div>
+        <span class="kicker" style="color:var(--olive);">${escapeHtml(g.badge)}</span>
+        <h3>${escapeHtml(g.name)}</h3>
+        <p style="font-size:14px;color:#404040;">${escapeHtml(g.use_case)}</p>
+      </div>
+      <div>
+        <div class="gear-price">Est. U.S. Price: ${escapeHtml(g.price_range)}</div>
+        <a class="gear-cta" href="${escapeHtml(g.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(g.cta_label)}</a>
+      </div>
+    </article>
+  `).join("");
+}
+
 function render() {
+  const isGear = activeCategory === "Gear";
+  document.getElementById("gear-section").style.display = isGear ? "block" : "none";
+  document.getElementById("editorial-section").style.display = (activeCategory === "All" || isGear) ? "block" : "none";
+  document.getElementById("hero-slot").style.display = isGear ? "none" : "block";
+  document.getElementById("news-section").style.display = isGear ? "none" : "block";
+
+  if (isGear) return;
+
   const filtered = allArticles.filter((a) => {
     const catOk = activeCategory === "All" || a.category === activeCategory;
     const q = searchQuery.toLowerCase();
@@ -47,6 +130,7 @@ function render() {
 
   const heroSlot = document.getElementById("hero-slot");
   const grid = document.getElementById("news-grid");
+  document.getElementById("grid-heading").textContent = activeCategory === "All" ? "Latest Briefings Across All Desks" : `${activeCategory} Desk`;
 
   if (!filtered.length) {
     heroSlot.innerHTML = `<div class="hero-card"><p>No matching headlines found.</p></div>`;
@@ -67,7 +151,7 @@ function render() {
     </article>
   `;
 
-  grid.innerHTML = rest.slice(0, 18).map((a) => `
+  grid.innerHTML = rest.slice(0, 20).map((a) => `
     <article class="story-card">
       <div>
         <span class="kicker">${escapeHtml(a.category)}</span>
@@ -84,7 +168,7 @@ function render() {
 
 function renderWire() {
   const wire = document.getElementById("wire-list");
-  wire.innerHTML = allArticles.slice(0, 12).map((a) => `
+  wire.innerHTML = allArticles.slice(0, 14).map((a) => `
     <li class="wire-item">
       <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
       <div class="wire-meta">${escapeHtml(a.source)} · ${escapeHtml(a.category)} · ${timeAgo(a.published_at)}</div>
@@ -111,16 +195,22 @@ async function init() {
     render();
   });
 
-  try {
-    const res = await fetch("data/news.json?v=" + Date.now());
-    const data = await res.json();
-    allArticles = data.articles || [];
-    document.getElementById("last-updated").textContent = "Last synced: " + new Date(data.updated_at).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", timeZoneName: "short" });
-    render();
-    renderWire();
-  } catch (err) {
-    document.getElementById("hero-slot").innerHTML = `<div class="hero-card"><p>Unable to load news wire. Please refresh.</p></div>`;
-  }
+  const v = Date.now();
+  const [newsRes, edRes, gearRes] = await Promise.all([
+    fetch("data/news.json?v=" + v),
+    fetch("data/editorials.json?v=" + v),
+    fetch("data/gear.json?v=" + v),
+  ]);
+  const newsData = await newsRes.json();
+  allArticles = newsData.articles || [];
+  editorials = (await edRes.json()).briefings || [];
+  gearData = await gearRes.json();
+
+  document.getElementById("last-updated").textContent = "Last synced: " + new Date(newsData.updated_at).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", timeZoneName: "short" });
+  renderEditorials();
+  renderGear();
+  render();
+  renderWire();
 }
 
 init();
