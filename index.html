@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Meridian Wire — U.S. &amp; Global News Briefing</title>
+  <meta name="description" content="Independent U.S. & global news wire curating top headlines across World, Tech, Business, and Science with full publisher attribution." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container">
+      <div class="topbar">
+        <span id="today-date" class="meta-text">Loading date…</span>
+        <span class="meta-text">Automated News Wire · Updated every 2 hours</span>
+        <span id="last-updated" class="meta-text">Syncing…</span>
+      </div>
+      <div class="brand-row">
+        <h1 class="brand-title">The Meridian Wire</h1>
+        <p class="brand-tagline">CURATED U.S. &amp; WORLD BRIEFINGS · DIRECT PUBLISHER ATTRIBUTION</p>
+      </div>
+      <nav class="nav-bar" aria-label="News sections">
+        <div class="nav-tabs" id="category-tabs">
+          <button class="tab active" data-cat="All">Front Page</button>
+          <button class="tab" data-cat="US &amp; World">U.S. &amp; World</button>
+          <button class="tab" data-cat="Tech &amp; AI">Tech &amp; AI</button>
+          <button class="tab" data-cat="Business">Business</button>
+          <button class="tab" data-cat="Science">Science</button>
+        </div>
+        <div class="search-wrap">
+          <input id="search-input" type="search" placeholder="Search headlines…" aria-label="Search headlines" />
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <section class="primary-column">
+      <div id="hero-slot"></div>
+      <div class="section-divider"><span>Latest Briefings</span></div>
+      <div id="news-grid" class="news-grid"></div>
+    </section>
+
+    <aside class="wire-sidebar">
+      <div class="sidebar-header">
+        <h2>Live News Wire</h2>
+        <span class="live-dot">LIVE</span>
+      </div>
+      <ol id="wire-list" class="wire-list"></ol>
+
+      <div class="compliance-box">
+        <h3>Editorial &amp; Attribution Policy</h3>
+        <p>The Meridian Wire is a curated news index. We display only official RSS headlines, brief excerpts, and direct links to the original publishers. All reporting copyright belongs to the credited outlets.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>The Meridian Wire</strong> — Independent News Aggregator &amp; Briefing Index.
+      </div>
+      <div class="footer-links">
+        <a href="#policy" onclick="showNotice('about'); return false;">About</a>
+        <a href="#privacy" onclick="showNotice('privacy'); return false;">Privacy</a>
+        <a href="#dmca" onclick="showNotice('dmca'); return false;">DMCA &amp; Attribution</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="info-dialog" class="info-dialog">
+    <h3 id="dialog-title"></h3>
+    <p id="dialog-body"></p>
+    <button onclick="document.getElementById('info-dialog').close()" class="close-btn">Close</button>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
