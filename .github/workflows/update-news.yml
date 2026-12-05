@@ -2,7 +2,7 @@ name: Auto-Update News Wire, AI Reports & Static SEO
 
 on:
   schedule:
-    - cron: "0 */2 * * *"
+    - cron: "7 */2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -35,6 +35,7 @@ jobs:
           git add data/news.json data/articles.json data/slugs.json articles sitemap.xml robots.txt feed.xml
           if ! git diff --cached --quiet; then
             git commit -m "chore(news): auto-refresh wire, articles & SEO $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase origin main || true
             git push
           else
             echo "No new updates."
