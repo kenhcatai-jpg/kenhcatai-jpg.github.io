@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""
+Daily Grounded U.S. Niche SEO Desk Writer (Category: Readiness).
+- Strictly publishes AT MOST 1 deep, practical, human-grade U.S. household/infrastructure
+  impact article per day, anchored 100% to a real breaking U.S. or global news event in data/news.json.
+- Avoids competing head-on with NYT/CNN on generic breaking headlines by targeting high-intent,
+  low-competition U.S. long-tail queries (power bills, grid outages, storm readiness, supply costs).
+- Enforces strict anti-AI cliché rules, varied human journalism rhythm, and 100% real event photography.
+"""
+import hashlib
+import json
+import os
+import re
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
+RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
+API_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
+
+BANNED_AI_PHRASES = (
+    "delve", "tapestry", "pivotal", "underscore", "landscape", "game-changer",
+    "in today's fast-paced", "it is important to note", "comprehensive guide",
+    "testament to", "navigate the complexities", "beacon of", "ever-evolving",
+    "furthermore", "moreover", "in conclusion", "paramount", "foster a sense",
+)
+
+NICHE_WEIGHTS = {
+    "blackout": 6, "outage": 6, "power grid": 6, "grid": 5, "electric": 4,
+    "winter storm": 6, "storm": 5, "hurricane": 6, "wildfire": 6, "flood": 5,
+    "el niño": 5, "el nino": 5, "heat wave": 5, "drought": 4, "freeze": 5,
+    "energy": 4, "data center": 5, "utility": 5, "oil": 4, "gas": 4,
+    "tariff": 5, "shortage": 5, "supply chain": 5, "inflation": 4, "grocery": 5,
+    "water": 4, "evacuation": 6, "emergency": 5, "cyberattack": 5, "strike": 3,
+    "war": 3, "sanction": 3, "earthquake": 6, "infrastructure": 5,
+}
+
+
+def score_story(item: dict) -> int:
+    blob = (item.get("title", "") + " " + item.get("summary", "") + " " + item.get("category", "")).lower()
+    score = 0
+    for kw, w in NICHE_WEIGHTS.items():
+        if kw in blob:
+            score += w
+    if item.get("image"):
+        score += 3
+    if item.get("category") in ("Earth", "US & Canada", "Business", "Innovation"):
+        score += 2
+    return score
+
+
+def pick_best_event(news_articles: list[dict], used_source_urls: set[str]) -> dict | None:
+    candidates = []
+    for a in news_articles:
+        url = a.get("url", "")
+        if not url or url in used_source_urls or a.get("category") == "Readiness":
+            continue
+        if not a.get("image") or not str(a.get("image", "")).startswith("http"):
+            continue
+        sc = score_story(a)
+        if sc >= 5:
+            candidates.append((sc, a))
+    if not candidates:
+        # Fallback to top fresh U.S./Earth/Business story with real photo
+        for a in news_articles[:25]:
+            url = a.get("url", "")
+            if url and url not in used_source_urls and a.get("category") != "Readiness" and a.get("image"):
+                return a
+        return None
+    candidates.sort(key=lambda x: x[0], reverse=True)
+    return candidates[0][1]
+
+
+def generate_niche_article(event: dict, full_report: dict | None, key_idx: list[int]) -> dict | None:
+    event_body = "\n".join((full_report or {}).get("paragraphs", [])) or event.get("summary", "")
+    sys_prompt = (
+        "You are a veteran U.S. consumer infrastructure and preparedness journalist writing for "
+        "Meridian World News (MWN) — U.S. Readiness Desk.\n"
+        "Your job: take a REAL breaking U.S. or global news development and write a grounded, practical "
+        "long-tail explainer answering what ordinary American households should understand and do right now.\n"
+        "STRICT JOURNALISM & ANTI-AI RULES:\n"
+        "- Base the opening and stakes strictly on the REAL news facts provided below (never invent fake statistics, fake quotes, or fake official warnings).\n"
+        "- Write like a sharp, plain-spoken American newspaper reporter (Wall Street Journal Personal Finance / Texas Tribune tone).\n"
+        "- Vary sentence length naturally: mix crisp 7–11 word sentences with clear 16–22 word explanations.\n"
+        "- ZERO AI clichés. Strictly forbidden words/phrases: delve, tapestry, pivotal, underscore, landscape, "
+        "crucial, navigate, game-changer, comprehensive guide, realm, testament, beacon, foster, empower, "
+        "moreover, furthermore, in conclusion, it is important to note, in today's fast-paced world.\n"
+        "- Write 5 to 6 cohesive, substantive paragraphs (roughly 520–720 words total):\n"
+        "  * Paragraph 1: Lead directly with the real news development and why it hits closer to home than headlines suggest.\n"
+        "  * Paragraph 2–3: Explain the concrete household mechanism (electric bills, local grid strain, supply delays, food/fuel costs, or regional weather risk).\n"
+        "  * Paragraph 4–5: Give calm, realistic, specific practical steps U.S. families can check this week (e.g., backup power capacity, utility alerts, water/food rotation, heating safety, or budget buffers — tailored strictly to THIS event, never generic fear-mongering and NEVER mentioning store brand names).\n"
+        "  * Paragraph 6: Close with what timeline, agency update, or market signal readers should watch next.\n"
+        "- Headline: clear, specific U.S. search-friendly headline (55–82 chars) that captures the real event + practical household angle (not generic clickbait).\n"
+        "- Return ONLY valid JSON with exact keys:\n"
+        '  {"headline": "...", "summary": "1-2 crisp sentences <= 155 chars for meta description", '
+        '"byline": "MWN U.S. Readiness Desk", "paragraphs": ["p1", "p2", "p3", "p4", "p5", "p6"]}'
+    )
+    user_txt = (
+        f"Real Breaking Event Title: {event.get('title', '')}\n"
+        f"Category: {event.get('category', '')} | Original Wire Source: {event.get('source', '')}\n"
+        f"Summary: {event.get('summary', '')}\n"
+        f"Additional Verified Reporting:\n{event_body[:1800]}"
+    )
+    payload = json.dumps({
+        "systemInstruction": {"parts": [{"text": sys_prompt}]},
+        "contents": [{"role": "user", "parts": [{"text": user_txt}]}],
+        "generationConfig": {"temperature": 0.68, "responseMimeType": "application/json", "maxOutputTokens": 2048},
+    }).encode("utf-8")
+
+    while key_idx[0] < len(API_KEYS):
+        key = API_KEYS[key_idx[0]]
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key}"
+        req = urllib.request.Request(url, data=payload, method="POST", headers={"Content-Type": "application/json", "User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            txt = data["candidates"][0]["content"]["parts"][0]["text"]
+            parsed = json.loads(txt)
+            paras = [p.strip() for p in parsed.get("paragraphs", []) if isinstance(p, str) and len(p.strip()) > 40]
+            if len(paras) < 4 or not parsed.get("headline"):
+                return None
+            # Reject if AI cliché slipped through; lightly clean or accept clean text
+            joined_low = " ".join(paras).lower()
+            cliche_hits = [w for w in BANNED_AI_PHRASES if w in joined_low]
+            if len(cliche_hits) >= 2:
+                print(f"[NICHE SEO WARN] Too many AI clichés ({cliche_hits}), skipping.")
+                return None
+            return {
+                "headline": parsed["headline"].strip()[:110],
+                "summary": parsed.get("summary", paras[0][:155]).strip()[:165],
+                "byline": parsed.get("byline", "MWN U.S. Readiness Desk").strip(),
+                "paragraphs": paras[:6],
+            }
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 403):
+                print(f"[NICHE SEO ROTATE] Key #{key_idx[0] + 1} hit HTTP {e.code}, switching...")
+                key_idx[0] += 1
+                continue
+            print(f"[NICHE SEO ERR] HTTP {e.code}")
+            return None
+        except Exception as e:
+            print(f"[NICHE SEO ERR] {e}")
+            return None
+    return None
+
+
+def main():
+    if not API_KEYS:
+        print("[NICHE SEO] No GEMINI_API_KEYS configured — skipping.")
+        return
+
+    today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    log_path = Path("data/niche_seo_log.json")
+    log = json.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else []
+
+    if any(x.get("date") == today_utc for x in log):
+        print(f"[NICHE SEO] Already published today's Readiness SEO analysis ({today_utc}) — skipping.")
+        return
+
+    news_path = Path("data/news.json")
+    arts_path = Path("data/articles.json")
+    if not news_path.exists() or not arts_path.exists():
+        return
+
+    news = json.loads(news_path.read_text(encoding="utf-8"))
+    articles_map = json.loads(arts_path.read_text(encoding="utf-8"))
+    used_sources = {x.get("source_url") for x in log if x.get("source_url")}
+
+    event = pick_best_event(news.get("articles", []), used_sources)
+    if not event:
+        print("[NICHE SEO] No eligible breaking event found today.")
+        return
+
+    print(f"[NICHE SEO] Selected real event: ({event.get('category')}) {event.get('title', '')[:75]}")
+    key_idx = [0]
+    res = generate_niche_article(event, articles_map.get(event["url"]), key_idx)
+    if not res:
+        print("[NICHE SEO] Generation failed or skipped.")
+        return
+
+    now_iso = datetime.now(timezone.utc).isoformat()
+    uid = hashlib.md5(f"{today_utc}:{event['url']}".encode("utf-8")).hexdigest()[:8]
+    synthetic_url = f"https://mwnwire.live/readiness/{today_utc}-{uid}"
+
+    new_entry = {
+        "title": res["headline"],
+        "summary": res["summary"],
+        "url": synthetic_url,
+        "source": f"MWN Readiness Desk · via {event.get('source', 'Wire')}",
+        "category": "Readiness",
+        "published_at": now_iso,
+        "image": event.get("image", ""),
+    }
+
+    # Insert near top of news.json (after lead story so homepage keeps breaking lead fresh)
+    arr = news.get("articles", [])
+    arr.insert(min(3, len(arr)), new_entry)
+    news["articles"] = arr
+    news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    articles_map[synthetic_url] = {
+        "byline": res["byline"],
+        "paragraphs": res["paragraphs"],
+        "written_at": now_iso,
+        "niche_source_url": event["url"],
+    }
+    arts_path.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    log.append({
+        "date": today_utc,
+        "url": synthetic_url,
+        "source_url": event["url"],
+        "headline": res["headline"],
+        "event_title": event.get("title", ""),
+    })
+    log_path.write_text(json.dumps(log[-365:], indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"[NICHE SEO OK] Published daily Readiness article: {res['headline']}")
+
+
+if __name__ == "__main__":
+    main()
