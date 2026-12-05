@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>Báo cáo tăng trưởng Fanpage &amp; Sức khỏe Website — MWN</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -254,6 +255,7 @@
   </div>
 
   <script>
+  function esc(s) { return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
     const FB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/metrics_history.json";
     const WEB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json";
     let fbData = null;
@@ -332,7 +334,7 @@
       document.getElementById("top-pages").innerHTML = ranked.map(p => {
         const w = Math.max(4, Math.round((p.reach / maxP) * 100));
         return `<div class="h-row">
-          <a class="h-name" href="${p.url}" target="_blank" rel="noopener noreferrer">${p.name} ↗</a>
+          <a class="h-name" href="${p.url}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a>
           <div class="h-track"><div class="h-fill" style="width:${w}%"></div></div>
           <div class="h-num">${fmt(p.reach)}</div>
         </div>`;
@@ -341,8 +343,8 @@
       document.getElementById("pages-tbody").innerHTML = ranked.map((p, i) => `
         <tr>
           <td>${i + 1}</td>
-          <td><a class="page-link" href="${p.url}" target="_blank" rel="noopener noreferrer">${p.name} ↗</a></td>
-          <td class="mono">${p.page_id}</td>
+          <td><a class="page-link" href="${p.url}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a></td>
+          <td class="mono">${esc(p.page_id)}</td>
           <td class="num">${fmt(p.reach)}</td>
           <td class="num">${fmt(p.views)}</td>
           <td class="num">${fmt(p.engagement)}</td>
