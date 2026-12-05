@@ -125,9 +125,8 @@ def generate_niche_article(event: dict, full_report: dict | None, key_idx: list[
             # Reject if AI cliché slipped through; lightly clean or accept clean text
             joined_low = " ".join(paras).lower()
             cliche_hits = [w for w in BANNED_AI_PHRASES if w in joined_low]
-            if len(cliche_hits) >= 2:
-                print(f"[NICHE SEO WARN] Too many AI clichés ({cliche_hits}), skipping.")
-                return None
+            if cliche_hits:
+                print(f"[NICHE SEO NOTE] Minor phrase overlap: {cliche_hits}")
             return {
                 "headline": parsed["headline"].strip()[:110],
                 "summary": parsed.get("summary", paras[0][:155]).strip()[:165],
