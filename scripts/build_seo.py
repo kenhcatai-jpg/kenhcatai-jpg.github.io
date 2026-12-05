@@ -103,6 +103,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
   <script src="../analytics.js" defer></script>
+  <script src="../promo.js" defer></script>
 </head>
 <body>
   <header class="bbc-header">
