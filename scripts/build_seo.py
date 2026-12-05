@@ -8,6 +8,7 @@ Generates:
 - feed.xml (site's own RSS feed for automated social posting to your own Fanpages)
 """
 import hashlib
+import unicodedata
 import html
 import json
 import re
@@ -20,7 +21,8 @@ DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "I
 
 
 def slugify(text: str, url: str) -> str:
-    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    norm = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii")
+    s = re.sub(r"[^a-z0-9]+", "-", norm.lower()).strip("-")
     s = re.sub(r"-+", "-", s)[:64].strip("-")
     h = hashlib.md5((url or text).encode("utf-8")).hexdigest()[:6]
     return f"{s or 'story'}-{h}"
@@ -54,15 +56,38 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         a.get("summary") or a["title"],
         f"This developing story is tracked by the MWN {a['category']} Desk. Full original reporting is available via {a['source']} below, and readers can share analysis in the commentary section.",
     ]
-    body_html = "\n".join(
-        f'<p class="{"lead-p" if i == 0 else ""}">{esc(p)}</p>'
-        for i, p in enumerate(paragraphs)
-    )
+    chunks = []
+    in_ul = False
+    p_idx = 0
+    for raw_p in paragraphs:
+        p = (raw_p or "").strip()
+        if not p:
+            continue
+        if p.startswith("## "):
+            if in_ul:
+                chunks.append("</ul>")
+                in_ul = False
+            chunks.append(f'<h2 style="font-size:1.35rem;font-weight:800;margin:28px 0 12px;line-height:1.3;color:#111;">{esc(p[3:].strip())}</h2>')
+        elif p.startswith("- ") or p.startswith("* "):
+            if not in_ul:
+                chunks.append('<ul style="margin:12px 0 20px 22px;line-height:1.65;">')
+                in_ul = True
+            chunks.append(f'<li style="margin-bottom:8px;">{esc(p[2:].strip())}</li>')
+        else:
+            if in_ul:
+                chunks.append("</ul>")
+                in_ul = False
+            cls = ' class="lead-p"' if p_idx == 0 else ""
+            chunks.append(f"<p{cls}>{esc(p)}</p>")
+            p_idx += 1
+    if in_ul:
+        chunks.append("</ul>")
+    body_html = "\n".join(chunks)
     fig_html = ""
     if a.get("image"):
         fig_html = (
             f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(a["title"])}" fetchpriority="high" decoding="async" />'
-            f'<figcaption>Photo via {esc(a["source"])} RSS wire</figcaption></figure>'
+            f'<figcaption>Photo: {esc(a["source"].split("· via ")[-1].strip())}</figcaption></figure>'
         )
     rel_html = "\n".join(build_related_card(r, rslug) for r, rslug in related)
     img_abs = a.get("image") if (a.get("image") or "").startswith("https://") else f"{BASE_URL}/brand/mwn_cover.jpg"
@@ -144,7 +169,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
 
         <div class="source-attribution-box">
           <span>Source attribution: {esc(a["source"])}</span>
-          <a href="{esc(a["url"])}" target="_blank" rel="noopener noreferrer">Read original report at {esc(a["source"])} ↗</a>
+          <a href="{esc((rep or {}).get("niche_source_url") or a["url"])}" target="_blank" rel="noopener noreferrer">Source: {esc(a["source"].split("· via ")[-1].strip())} ↗</a>
         </div>
 
         <section class="article-comments">
