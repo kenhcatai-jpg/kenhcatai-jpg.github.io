@@ -7,6 +7,7 @@ Generates:
 - robots.txt
 - feed.xml (site's own RSS feed for automated social posting to your own Fanpages)
 """
+import hashlib
 import html
 import json
 import re
@@ -17,10 +18,11 @@ from pathlib import Path
 BASE_URL = "https://mwnwire.live"
 
 
-def slugify(text: str, idx: int) -> str:
+def slugify(text: str, url: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
-    s = re.sub(r"-+", "-", s)[:68].strip("-")
-    return f"{s or 'story'}-{idx}"
+    s = re.sub(r"-+", "-", s)[:64].strip("-")
+    h = hashlib.md5((url or text).encode("utf-8")).hexdigest()[:6]
+    return f"{s or 'story'}-{h}"
 
 
 def esc(s: str) -> str:
@@ -58,12 +60,20 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     fig_html = ""
     if a.get("image"):
         fig_html = (
-            f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(a["title"])}" />'
+            f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(a["title"])}" fetchpriority="high" decoding="async" />'
             f'<figcaption>Photo via {esc(a["source"])} RSS wire</figcaption></figure>'
         )
     rel_html = "\n".join(build_related_card(r, rslug) for r, rslug in related)
-    og_img = f'<meta property="og:image" content="{esc(a["image"])}" />' if a.get("image") else ""
-    tw_img = f'<meta name="twitter:image" content="{esc(a["image"])}" />' if a.get("image") else ""
+    img_abs = a.get("image") if (a.get("image") or "").startswith("https://") else f"{BASE_URL}/brand/mwn_cover.jpg"
+    og_img = "\n  ".join([
+        f'<meta property="og:image" content="{esc(img_abs)}" />',
+        '<meta property="og:image:width" content="1200" />',
+        '<meta property="og:image:height" content="630" />',
+        f'<meta property="og:image:alt" content="{esc(a["title"])}" />',
+        f'<meta property="article:published_time" content="{esc(a["published_at"])}" />',
+        f'<meta property="article:section" content="{esc(a["category"])}" />',
+    ])
+    tw_img = f'<meta name="twitter:image" content="{esc(img_abs)}" />'
     orig_badge = '<span class="orig-tag">MWN REPORT</span>' if rep else ""
 
     ld_json = json.dumps({
@@ -71,11 +81,18 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         "@type": "NewsArticle",
         "headline": a["title"][:110],
         "description": a.get("summary") or a["title"],
-        "image": [a["image"]] if a.get("image") else [],
+        "image": [img_abs],
         "datePublished": a["published_at"],
         "dateModified": a["published_at"],
-        "author": {"@type": "Organization", "name": byline},
-        "publisher": {"@type": "Organization", "name": "Meridian World News (MWN)"},
+        "articleSection": a["category"],
+        "inLanguage": "en-US",
+        "author": {"@type": "Organization", "name": byline, "url": f"{BASE_URL}/about.html"},
+        "publisher": {
+            "@type": "Organization",
+            "name": "Meridian World News (MWN)",
+            "url": f"{BASE_URL}/",
+            "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/brand/mwn_avatar.jpg", "width": 512, "height": 512},
+        },
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
     }, ensure_ascii=False)
 
@@ -200,7 +217,7 @@ def main():
     selected = []
     for idx, a in enumerate(articles):
         if a["url"] in reports:
-            slug = slugify(a["title"], idx)
+            slug = slugify(a["title"], a["url"])
             slug_map[a["url"]] = f"articles/{slug}.html"
             selected.append((a, slug))
 
@@ -220,6 +237,7 @@ def main():
         urls_xml.append(f"  <url><loc>{BASE_URL}/articles/{slug}.html</loc><lastmod>{lastmod}</lastmod><changefreq>daily</changefreq><priority>{prio}</priority></url>")
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls_xml) + "\n</urlset>\n"
     Path("sitemap.xml").write_text(sitemap, encoding="utf-8")
+    Path("CNAME").write_text("mwnwire.live\n", encoding="utf-8")
     Path("robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}/sitemap.xml\n", encoding="utf-8")
 
     rss_items = []
