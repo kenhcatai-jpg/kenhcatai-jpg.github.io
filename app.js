@@ -25,6 +25,9 @@ function getComments(key) {
   catch { return []; }
 }
 
+function storyHref(a, idx) { return slugMap[a.url] || `?story=${idx}`; }
+function storyAttr(a, idx) { return slugMap[a.url] ? `href="${slugMap[a.url]}"` : `href="?story=${idx}" onclick="openStory(event, ${idx})"`; }
+
 function cardHtml(a, idx, showSummary = true) {
   const hasFull = Boolean(fullReports[a.url]);
   const staticPath = slugMap[a.url];
@@ -157,11 +160,11 @@ function renderHome() {
     </div>
     <div class="hero-center">
       ${lead ? `
-        <a href="?story=${lead.i}" onclick="openStory(event, ${lead.i})">
+        <a ${storyAttr(lead.a, lead.i)}>
           <img class="lead-img" src="${esc(lead.a.image)}" alt="${esc(lead.a.title)}" />
         </a>
         ${fullReports[lead.a.url] ? `<span class="orig-tag">MWN REPORT</span>` : ""}
-        <h1><a href="?story=${lead.i}" onclick="openStory(event, ${lead.i})">${esc(lead.a.title)}</a></h1>
+        <h1><a ${storyAttr(lead.a, lead.i)}>${esc(lead.a.title)}</a></h1>
         <p class="lead-desc">${esc(lead.a.summary)}</p>
         <div class="meta-row">
           <span>${timeAgo(lead.a.published_at)}</span>
@@ -169,14 +172,14 @@ function renderHome() {
           <span class="meta-cat">${esc(lead.a.category)}</span>
         </div>
         <ul class="related-bullets">
-          ${bullets.map((b) => `<li><a href="?story=${b.i}" onclick="openStory(event, ${b.i})">${esc(b.a.title)}</a></li>`).join("")}
+          ${bullets.map((b) => `<li><a ${storyAttr(b.a, b.i)}>${esc(b.a.title)}</a></li>`).join("")}
         </ul>
       ` : ""}
     </div>
     <div class="hero-right">
       ${rightFour.map((x) => `
         <article class="text-story">
-          <h3><a href="?story=${x.i}" onclick="openStory(event, ${x.i})">${esc(x.a.title)}</a></h3>
+          <h3><a ${storyAttr(x.a, x.i)}>${esc(x.a.title)}</a></h3>
           <p>${esc(x.a.summary)}</p>
           <div class="meta-row">
             <span>${timeAgo(x.a.published_at)}</span>
@@ -215,7 +218,7 @@ function renderHome() {
   document.getElementById("most-read-grid").innerHTML = withIdx.slice(0, 10).map((x, n) => `
     <li class="most-read-item">
       <span class="mr-num">${n + 1}</span>
-      <a class="mr-title" href="?story=${x.i}" onclick="openStory(event, ${x.i})">${esc(x.a.title)}</a>
+      <a class="mr-title" ${storyAttr(x.a, x.i)}>${esc(x.a.title)}</a>
     </li>
   `).join("");
 }
