@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-05T22:05:19.914604+00:00",
-  "total": 164,
+  "updated_at": "2026-12-05T23:59:00.026295+00:00",
+  "total": 166,
   "articles": [
+    {
+      "title": "Army Set to Execute Nidal Hasan by Firing Squad",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+      "summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The…",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T23:13:49+00:00"
+    },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
@@ -9,7 +18,16 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-05T22:02:07+00:00"
+      "published_at": "2026-12-05T23:09:51+00:00"
+    },
+    {
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-05T22:08:10+00:00"
     },
     {
       "title": "Record El Niño Intensity: How U.S. Households Should Prep for Grid Strain and Floods",
@@ -19,24 +37,6 @@
       "category": "Readiness",
       "published_at": "2026-12-05T21:36:27.920552+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a7a0/live/471393a0-ee6c-11f1-b90e-97940d1d4fba.jpg"
-    },
-    {
-      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-05T20:38:32+00:00"
-    },
-    {
-      "title": "Army Set to Execute Nidal Hasan by Firing Squad",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
-      "summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The…",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T20:07:27+00:00"
     },
     {
       "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
@@ -417,13 +417,166 @@
       "published_at": "2026-12-04T11:36:23+00:00"
     },
     {
-      "title": "Anderson shines as Thiago gets reward - player ratings for Brentford v Man City",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
-      "summary": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ee63/live/c1a33f60-f0ee-11f1-bf3d-334a97efb5ce.jpg",
+      "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+      "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T23:50:47+00:00"
+    },
+    {
+      "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+      "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+      "summary": "Team owners have different incentives.",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-05T23:49:32+00:00"
+    },
+    {
+      "title": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
+      "summary": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T23:47:23+00:00"
+    },
+    {
+      "title": "Trump to face world champion Wu in UK final",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Former world number one Judd Trump will play China's reigning world champion Wu Yize in an exciting UK Championship final at York Barbican on Sunday.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8b7e/live/55c9af50-f0d4-11f1-9105-71ad8febac3b.png",
       "source": "BBC Sport",
       "category": "Sport",
-      "published_at": "2026-12-05T21:58:18+00:00"
+      "published_at": "2026-12-05T23:43:37+00:00"
+    },
+    {
+      "title": "Chaos, confusion and a game that nearly didn't happen",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against…",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T22:58:35+00:00"
+    },
+    {
+      "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
+      "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+      "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/db5018f2-5bfb-438c-b38e-8b6284158bcb/thumbnail/60x60/fb3347b63e41472b9d39cb6738527067/ap26329118019604-hasan.jpg",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T22:55:53+00:00"
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-05T22:46:47+00:00"
+    },
+    {
+      "title": "Forest and Brighton both miss chances in goalless draw",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b88f/live/05debbe0-f0eb-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T22:46:33+00:00"
+    },
+    {
+      "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
+      "summary": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f7a/live/b0cfaed0-f0df-11f1-99b6-a35a62fa4264.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T22:46:16+00:00"
+    },
+    {
+      "title": "Hull end Bournemouth's unbeaten run with ruthless away victory",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo?at_medium=RSS&at_campaign=rss",
+      "summary": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b63f/live/7ba3bbd0-f0de-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T22:45:46+00:00"
+    },
+    {
+      "title": "Villa fight back from three goals down to earn draw against Palace",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c68081zp1x78o?at_medium=RSS&at_campaign=rss",
+      "summary": "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2521/live/aa9609e0-f0e6-11f1-99b6-a35a62fa4264.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T22:45:26+00:00"
+    },
+    {
+      "title": "Chelsea impress in victory over 10-man Liverpool",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a1dd/live/f848e8a0-f0c4-11f1-99b6-a35a62fa4264.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T22:45:10+00:00"
+    },
+    {
+      "title": "This podcast brings you to the frontlines of Operation Metro Surge in Minnesota",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota",
+      "summary": "NPR's Felix Contreras speaks with Ben Hovland, host of the podcast We Had Whistles , from Minnesota Public Radio.",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060535",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T22:42:54+00:00"
+    },
+    {
+      "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
+      "summary": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ccce/live/942a8c70-f0fb-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T22:39:11+00:00"
+    },
+    {
+      "title": "Meet the goats soft-launching Scottish-grown cashmere",
+      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/92cf/live/21cd1f00-ed7a-11f1-b51d-fbf7c298adc7.jpg",
+      "source": "BBC Science",
+      "category": "Earth",
+      "published_at": "2026-12-05T22:37:56+00:00"
+    },
+    {
+      "title": "Man Utd claim first win under Pochettino against Coventry",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to…",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9446/live/57490d40-f0dd-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T22:31:04+00:00"
+    },
+    {
+      "title": "Protesters Call for Change After Latest ICE Shooting in Texas",
+      "url": "https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html",
+      "summary": "An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-ICE-sanantonio-sub-glbj/04nat-ICE-sanantonio-sub-glbj-mediumSquareAt3X.jpg",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T22:26:05+00:00"
+    },
+    {
+      "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
+      "url": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
+      "summary": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-executions-america-vftw/05nat-executions-america-vftw-mediumSquareAt3X.jpg",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T22:19:08+00:00"
     },
     {
       "title": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
@@ -433,15 +586,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-05T21:57:47+00:00"
-    },
-    {
-      "title": "Foden could leave Man City - Sunday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Phil Foden could leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on…",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6e4f/live/35d2b090-f0f5-11f1-9ead-8bd38ce17237.png",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T21:55:54+00:00"
     },
     {
       "title": "US military executes Fort Hood attacker by firing squad",
@@ -471,15 +615,6 @@
       "published_at": "2026-12-05T21:37:24+00:00"
     },
     {
-      "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-      "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T21:25:14+00:00"
-    },
-    {
       "title": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
       "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
       "summary": "The shooting was the latest involving federal immigration agents during President Trump's second term.",
@@ -487,24 +622,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-05T21:03:52+00:00"
-    },
-    {
-      "title": "Protesters Call for Change After Latest ICE Shooting in Texas",
-      "url": "https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html",
-      "summary": "An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-ICE-sanantonio-sub-glbj/04nat-ICE-sanantonio-sub-glbj-mediumSquareAt3X.jpg",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T21:03:22+00:00"
-    },
-    {
-      "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
-      "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
-      "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/db5018f2-5bfb-438c-b38e-8b6284158bcb/thumbnail/60x60/fb3347b63e41472b9d39cb6738527067/ap26329118019604-hasan.jpg",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T21:02:16+00:00"
     },
     {
       "title": "Yo, one of the most pointless apps ever, is back",
@@ -552,15 +669,6 @@
       "published_at": "2026-12-05T20:16:36+00:00"
     },
     {
-      "title": "Leicester put five past non-league Dover to reach third round",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
-      "summary": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5b39/live/a9a0b7f0-f0e7-11f1-a094-5fdc692f3e33.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T20:10:12+00:00"
-    },
-    {
       "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
       "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
       "summary": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
@@ -586,15 +694,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-05T19:43:19+00:00"
-    },
-    {
-      "title": "Pochettino credits players after 'tough' day",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win…",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fe0a/live/47a32ca0-f0e1-11f1-99a1-253766e7ad8b.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T19:40:41+00:00"
     },
     {
       "title": "12/5: CBS Saturday Morning",
@@ -642,15 +741,6 @@
       "published_at": "2026-12-05T18:55:01+00:00"
     },
     {
-      "title": "York put six past Carlisle to reach third round",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
-      "summary": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bd3d/live/92d4b8e0-f0d9-11f1-a094-5fdc692f3e33.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T18:31:23+00:00"
-    },
-    {
       "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
       "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
       "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
@@ -660,15 +750,6 @@
       "published_at": "2026-12-05T18:25:34+00:00"
     },
     {
-      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T18:09:12+00:00"
-    },
-    {
       "title": "Mangione's lawyers seek 25-year sentence in death of healthcare CEO",
       "url": "https://www.cbsnews.com/news/luigi-mangione-lawyers-seek-25-year-sentence-memo/",
       "summary": "The 81-page document details Mangione's life history and his struggle with \"being in intense, never-ending pain.\"",
@@ -676,33 +757,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-05T17:58:33+00:00"
-    },
-    {
-      "title": "Trump beats Chang to reach third UK final in a row",
-      "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8b7e/live/55c9af50-f0d4-11f1-9105-71ad8febac3b.png",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T17:58:03+00:00"
-    },
-    {
-      "title": "Former Stockport County player Stokes hits double to send Reading through",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
-      "summary": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c11e/live/93a84110-f0cf-11f1-99a1-253766e7ad8b.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T17:30:38+00:00"
-    },
-    {
-      "title": "Exeter upset League One Stevenage to reach FA Cup third round",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwdd1g8639n1o?at_medium=RSS&at_campaign=rss",
-      "summary": "League Two Exeter reach the FA Cup third round with a 3-1 victory over League One Stevenage .",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1c5b/live/72d70760-f0ce-11f1-a094-5fdc692f3e33.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T17:21:00+00:00"
     },
     {
       "title": "Pearl Harbor survivor looks back 85 years later: \"Just like yesterday\"",
@@ -777,15 +831,6 @@
       "published_at": "2026-12-05T15:00:00+00:00"
     },
     {
-      "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
-      "url": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
-      "summary": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-executions-america-vftw/05nat-executions-america-vftw-mediumSquareAt3X.jpg",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T14:44:00+00:00"
-    },
-    {
       "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
       "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
       "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
@@ -802,15 +847,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-05T13:08:28+00:00"
-    },
-    {
-      "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-      "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
-      "summary": "Team owners have different incentives.",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-05T13:00:07+00:00"
     },
     {
       "title": "Solitaire is having a moment",
@@ -903,15 +939,6 @@
       "published_at": "2026-12-05T10:00:00+00:00"
     },
     {
-      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-      "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of…",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Ff8%2F845a639d42e88440518cab30c52c%2Fimg-3929.jpeg",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T10:00:00+00:00"
-    },
-    {
       "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
       "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
       "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on…",
@@ -982,15 +1009,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-04T23:32:35+00:00"
-    },
-    {
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-04T22:57:28+00:00"
     },
     {
       "title": "Trump posthumously pardons jazz legend Billie Holiday",
@@ -1317,15 +1335,6 @@
       "published_at": "2026-12-03T22:10:56+00:00"
     },
     {
-      "title": "Watch: World's largest wildlife crossing opens in California",
-      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-      "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ef4b/live/48c685d0-ef53-11f1-99b6-a35a62fa4264.jpg",
-      "source": "BBC Science",
-      "category": "Earth",
-      "published_at": "2026-12-03T20:03:29+00:00"
-    },
-    {
       "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
       "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
       "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under…",
@@ -1468,6 +1477,15 @@
       "source": "NPR Science",
       "category": "Earth",
       "published_at": "2026-11-16T23:48:15+00:00"
+    },
+    {
+      "title": "Susan Russo, Who Challenged Her Firing Over the Pledge of Allegiance, Has Died",
+      "url": "https://www.nytimes.com/2026/12/05/us/susan-russo-dead.html",
+      "summary": "She was dismissed from her job as an art teacher in 1970 then successfully sued her school district for violating her First Amendment rights.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T22:44:14+00:00"
     },
     {
       "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
