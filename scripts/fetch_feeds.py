@@ -119,16 +119,31 @@ def main():
                     all_items.append(it)
         except Exception as e:
             print(f"[WARN] {feed['source']}: {e}")
-    all_items.sort(key=lambda x: (1 if x["image"] else 0, x["published_at"]), reverse=True)
+    # Permanently preserve every published article whose URL is in data/articles.json
+    p = Path("data/news.json")
+    art_path = Path("data/articles.json")
+    written_urls = set(json.loads(art_path.read_text(encoding="utf-8")).keys()) if art_path.exists() else set()
+    prev_articles = json.loads(p.read_text(encoding="utf-8")).get("articles", []) if p.exists() else []
+    for old_it in prev_articles:
+        u = old_it.get("url")
+        if u in written_urls and u not in seen:
+            seen.add(u)
+            all_items.append(old_it)
+
+    written_items = [x for x in all_items if x["url"] in written_urls]
+    fresh_items = [x for x in all_items if x["url"] not in written_urls]
+    written_items.sort(key=lambda x: x["published_at"], reverse=True)
+    fresh_items.sort(key=lambda x: (1 if x["image"] else 0, x["published_at"]), reverse=True)
+    merged = written_items + fresh_items[:120]
+
     out = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
-        "total": len(all_items),
-        "articles": all_items[:120],
+        "total": len(merged),
+        "articles": merged,
     }
-    p = Path("data/news.json")
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Saved {len(out['articles'])} articles ({sum(1 for a in out['articles'] if a['image'])} with real photos).")
+    print(f"Saved {len(merged)} items ({len(written_items)} permanent published articles + {min(len(fresh_items), 120)} fresh wire items).")
 
 if __name__ == "__main__":
     main()
