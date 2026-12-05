@@ -1,15 +1,24 @@
 {
-  "updated_at": "2026-12-05T18:21:16.633410+00:00",
-  "total": 159,
+  "updated_at": "2026-12-05T20:05:19.362644+00:00",
+  "total": 161,
   "articles": [
     {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-05T18:08:07+00:00"
+      "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+      "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
+      "summary": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with…",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-crustables-kjcv/04xp-crustables-kjcv-mediumSquareAt3X.jpg",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-05T19:15:44+00:00"
+    },
+    {
+      "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+      "summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The…",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T19:05:28+00:00"
     },
     {
       "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
@@ -18,25 +27,16 @@
       "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-05T17:49:13+00:00"
+      "published_at": "2026-12-05T18:50:40+00:00"
     },
     {
-      "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
-      "summary": "A firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T17:01:27+00:00"
-    },
-    {
-      "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
-      "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-      "summary": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with…",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-crustables-kjcv/04xp-crustables-kjcv-mediumSquareAt3X.jpg",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-05T13:47:08+00:00"
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-05T18:08:07+00:00"
     },
     {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
@@ -133,8 +133,8 @@
       "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
       "summary": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
       "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05xp-nvidia-takeaways-ghwp/05xp-nvidia-takeaways-ghwp-mediumSquareAt3X.jpg",
-      "source": "The New York Times",
-      "category": "US & Canada",
+      "source": "NYT Business",
+      "category": "Business",
       "published_at": "2026-12-05T08:22:37+00:00"
     },
     {
@@ -408,6 +408,159 @@
       "published_at": "2026-12-04T11:36:23+00:00"
     },
     {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-05T20:02:03+00:00"
+    },
+    {
+      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+      "summary": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/BIZ-SKYDANCE-1-01-gpkm/BIZ-SKYDANCE-1-01-gpkm-mediumSquareAt3X.jpg",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-05T19:59:07+00:00"
+    },
+    {
+      "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+      "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T19:58:32+00:00"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-05T19:49:32+00:00"
+    },
+    {
+      "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
+      "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+      "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, was executed on Saturday.",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/db5018f2-5bfb-438c-b38e-8b6284158bcb/thumbnail/60x60/fb3347b63e41472b9d39cb6738527067/ap26329118019604-hasan.jpg",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T19:43:53+00:00"
+    },
+    {
+      "title": "Trump names Mike Waltz as White House press secretary",
+      "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+      "summary": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting…",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2025/07/15/2bc18afe-c424-47d5-9764-7570e55c431b/thumbnail/60x60/e46cf53bf2892bc93a7b42187e0d711e/gettyimages-2224574625.jpg",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T19:43:19+00:00"
+    },
+    {
+      "title": "Pochettino credits players after 'tough' day",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win…",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fe0a/live/47a32ca0-f0e1-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T19:40:41+00:00"
+    },
+    {
+      "title": "12/5: CBS Saturday Morning",
+      "url": "https://www.cbsnews.com/video/120526-cbs-saturday-morning/",
+      "summary": "Lawmakers question Nvidia CEO Jensen Huang. Plus, a Pearl Harbor survivor remembers the fateful attack, nearly 85 years later. All this and more.",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/05/1bfd071c-2f78-49ef-8b68-93b5d7a8f202/thumbnail/60x60/6838bea1f04ffd4e6126270a67bfce34/cbs-saturday-morning-47-clean-backup-7-07-26-am-2026-12-05-ssvbcvmj.jpg",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T19:35:00+00:00"
+    },
+    {
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old…",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c9c9/live/089ff630-f0d4-11f1-9105-71ad8febac3b.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T19:27:35+00:00"
+    },
+    {
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25…",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T19:27:13+00:00"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-05T19:04:15+00:00"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-05T18:55:01+00:00"
+    },
+    {
+      "title": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
+      "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
+      "summary": "The shooting was the latest involving federal immigration agents during President Trump's second term.",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/65350653-0e64-4f94-8a60-23a48ee3fca1/thumbnail/60x60/492a2c2b988ba226c4ea670163bed14b/ap26338794056252.jpg",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T18:46:59+00:00"
+    },
+    {
+      "title": "Grimsby score stoppage-time winner to beat Oldham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm742wp33013o?at_medium=RSS&at_campaign=rss",
+      "summary": "Andy Cook scores a stoppage-time winner for Grimsby as they beat Oldham 3-2 in the second round of the FA Cup.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f74/live/1e1e6040-f0da-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T18:34:42+00:00"
+    },
+    {
+      "title": "York put six past Carlisle to reach third round",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
+      "summary": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bd3d/live/92d4b8e0-f0d9-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-05T18:31:23+00:00"
+    },
+    {
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T18:25:34+00:00"
+    },
+    {
+      "title": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
+      "summary": "Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-gitmo-hasan-top-art-01-hpjf/05dc-gitmo-hasan-top-art-01-hpjf-mediumSquareAt3X.jpg",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-05T18:18:56+00:00"
+    },
+    {
       "title": "Sang strikes twice in Shrewsbury comeback win against Burton",
       "url": "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro?at_medium=RSS&at_campaign=rss",
       "summary": "Tom Sang scores twice as Shrewsbury come from behind to beat Burton Albion 3-2 and progress to the third round of the FA Cup.",
@@ -444,33 +597,6 @@
       "published_at": "2026-12-05T17:58:03+00:00"
     },
     {
-      "title": "Burrowes scores twice as Wigan beat Barnsley",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq4gnr1dzprno?at_medium=RSS&at_campaign=rss",
-      "summary": "Brad Burrowes scores two first-half goals as Wigan Athletic beat Barnsley 2-1 to reach the FA Cup third round.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ee91/live/44392470-f0d2-11f1-99a1-253766e7ad8b.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T17:56:55+00:00"
-    },
-    {
-      "title": "Trump names Mike Waltz as White House press secretary",
-      "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
-      "summary": "President Trump announced late Friday that U.S. Ambassador to the United Nations Mike Waltz will serve as his next White House press secretary starting…",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2025/07/15/2bc18afe-c424-47d5-9764-7570e55c431b/thumbnail/60x60/e46cf53bf2892bc93a7b42187e0d711e/gettyimages-2224574625.jpg",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T17:43:35+00:00"
-    },
-    {
-      "title": "McLaughlin winner sends Mansfield past Colchester in FA Cup second round",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym13xzx93o?at_medium=RSS&at_campaign=rss",
-      "summary": "Stephen McLaughlin's first-half header earns Mansfield a 1-0 win over Colchester in the second round of the FA Cup.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b085/live/aed7c9b0-f0cf-11f1-a094-5fdc692f3e33.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T17:39:01+00:00"
-    },
-    {
       "title": "Former Stockport County player Stokes hits double to send Reading through",
       "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
       "summary": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
@@ -487,15 +613,6 @@
       "source": "BBC Sport",
       "category": "Sport",
       "published_at": "2026-12-05T17:21:00+00:00"
-    },
-    {
-      "title": "Eight-try Gloucester crush lacklustre Newcastle",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmglrg612wzko?at_medium=RSS&at_campaign=rss",
-      "summary": "Gloucester to cruise to a 53-21 win over lacklustre Newcastle Red Bulls as they run in eight tries at Kingsholm.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d353/live/b5f81330-f0ca-11f1-9105-71ad8febac3b.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T17:11:42+00:00"
     },
     {
       "title": "Pearl Harbor survivor looks back 85 years later: \"Just like yesterday\"",
@@ -534,13 +651,13 @@
       "published_at": "2026-12-05T16:39:43+00:00"
     },
     {
-      "title": "Fort Hood gunman to be executed by firing squad today",
-      "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
-      "summary": "Nidal Hasan, who killed 13 people and wounded dozens more in a 2009 mass shooting at the Fort Hood Army post in Texas, is set to be executed by firing…",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/db5018f2-5bfb-438c-b38e-8b6284158bcb/thumbnail/60x60/fb3347b63e41472b9d39cb6738527067/ap26329118019604-hasan.jpg",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T16:32:06+00:00"
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-05T16:00:00+00:00"
     },
     {
       "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
@@ -559,24 +676,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-05T15:55:50+00:00"
-    },
-    {
-      "title": "Chelsea's 'most complete' performance of season - Alonso",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8b6c/live/6b001a10-f0bd-11f1-99a1-253766e7ad8b.jpg",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-05T15:12:29+00:00"
-    },
-    {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-05T15:11:37+00:00"
     },
     {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -613,24 +712,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-05T14:22:41+00:00"
-    },
-    {
-      "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
-      "summary": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-waltz-asda/04dc-waltz-asda-mediumSquareAt3X.jpg",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T14:20:29+00:00"
-    },
-    {
-      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-      "summary": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/BIZ-SKYDANCE-1-01-gpkm/BIZ-SKYDANCE-1-01-gpkm-mediumSquareAt3X.jpg",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-05T13:13:50+00:00"
     },
     {
       "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
@@ -723,15 +804,6 @@
       "published_at": "2026-12-05T12:39:51+00:00"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-05T12:28:39+00:00"
-    },
-    {
       "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
       "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
@@ -811,33 +883,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-05T06:05:38+00:00"
-    },
-    {
-      "title": "Trump renames Southern California forest, mountain after John Wayne",
-      "url": "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
-      "summary": "President Trump announced he will rename the San Bernardino National Forest after John Wayne, following Orange County's decision to remove the actor's…",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/05/2157ddc7-8bf0-4acd-b81b-a211dfee68ec/thumbnail/60x60/659ba0982c8d1f8bbaa81e40284d3654/trump-reagan-johnwayne.jpg",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T05:40:17+00:00"
-    },
-    {
-      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-      "summary": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on…",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5422x3614+0+0/resize/5422x3614!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F56%2F4c%2F272151c149d39393882e01bbe9af%2Fap26339025586099.jpg",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T05:33:26+00:00"
-    },
-    {
-      "title": "Man in surgery after being shot by ICE agent in San Antonio",
-      "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
-      "summary": "A man is undergoing surgery after being shot by a U.S. Immigration and Customs Enforcement officer in San Antonio on Friday, local officials said.",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/65350653-0e64-4f94-8a60-23a48ee3fca1/thumbnail/60x60/492a2c2b988ba226c4ea670163bed14b/ap26338794056252.jpg",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-05T04:08:50+00:00"
     },
     {
       "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
@@ -948,15 +993,6 @@
       "published_at": "2026-12-04T21:14:42+00:00"
     },
     {
-      "title": "Federal court allows Kennedy Center's main building to close for renovations",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-      "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would…",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2Fc5%2Ffa48d26d44379e4c8b68fbb19168%2Fgettyimages-2295439750.jpg",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-04T20:55:52+00:00"
-    },
-    {
       "title": "Chancellor confirms £1.2bn miners' pension cash move",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
       "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
@@ -973,24 +1009,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-04T19:29:18+00:00"
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-04T19:27:07+00:00"
-    },
-    {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-04T18:45:03+00:00"
     },
     {
       "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
