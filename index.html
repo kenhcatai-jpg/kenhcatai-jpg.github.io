@@ -23,6 +23,46 @@
   <link rel="stylesheet" href="styles.css" />
   <script src="analytics.js" defer></script>
   <script src="promo.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NewsMediaOrganization",
+        "@id": "https://mwnwire.live/#organization",
+        "name": "Meridian World News (MWN)",
+        "alternateName": "MWN",
+        "url": "https://mwnwire.live/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://mwnwire.live/brand/mwn_cover.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "publishingPrinciples": "https://mwnwire.live/editorial-policy.html",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "editorial",
+          "email": "contact@mwnwire.live"
+        },
+        "sameAs": [
+          "https://bsky.app/profile/mwnwire.live",
+          "https://www.facebook.com/1531460410046280",
+          "https://www.facebook.com/1401313029732748",
+          "https://www.facebook.com/1484406524758332"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://mwnwire.live/#website",
+        "url": "https://mwnwire.live/",
+        "name": "Meridian World News (MWN)",
+        "inLanguage": "en-US",
+        "publisher": { "@id": "https://mwnwire.live/#organization" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="bbc-header">
