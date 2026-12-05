@@ -88,11 +88,11 @@ def generate_niche_article(event: dict, full_report: dict | None, key_idx: list[
         "- ZERO AI clichés. Strictly forbidden words/phrases: delve, tapestry, pivotal, underscore, landscape, "
         "crucial, navigate, game-changer, comprehensive guide, realm, testament, beacon, foster, empower, "
         "moreover, furthermore, in conclusion, it is important to note, in today's fast-paced world.\n"
-        "- Write 5 to 6 cohesive, substantive paragraphs (roughly 520–720 words total):\n"
-        "  * Paragraph 1: Lead directly with the real news development and why it hits closer to home than headlines suggest.\n"
-        "  * Paragraph 2–3: Explain the concrete household mechanism (electric bills, local grid strain, supply delays, food/fuel costs, or regional weather risk).\n"
-        "  * Paragraph 4–5: Give calm, realistic, specific practical steps U.S. families can check this week (e.g., backup power capacity, utility alerts, water/food rotation, heating safety, or budget buffers — tailored strictly to THIS event, never generic fear-mongering and NEVER mentioning store brand names).\n"
-        "  * Paragraph 6: Close with what timeline, agency update, or market signal readers should watch next.\n"
+        "- Target length: 800 to 1,050 words (4–5 min read) formatted for easy mobile scanning with H2 subheadings and crisp checklists:\n"
+        "  * Start with 2 tight opening paragraphs leading directly with the real news development and why it hits home for U.S. households.\n"
+        "  * Include 3 clear section subheadings prefixed with '## ' (e.g., '## What Is Driving the Risk Right Now', '## How It Hits U.S. Households and Utility Bills', '## Practical Steps Families Can Check This Week').\n"
+        "  * Under the practical steps section, include 4–5 concrete checklist items prefixed with '- ' (1–2 crisp sentences each, tailored strictly to THIS real event — backup power, utility alerts, water/heating safety, or budget buffers; never generic fear-mongering and NEVER mentioning store brand names).\n"
+        "  * Close with 1–2 short paragraphs on the exact timeline, agency update, or market signal readers should watch next.\n"
         "- Headline: clear, specific U.S. search-friendly headline (55–82 chars) that captures the real event + practical household angle (not generic clickbait).\n"
         "- Return ONLY valid JSON with exact keys:\n"
         '  {"headline": "...", "summary": "1-2 crisp sentences <= 155 chars for meta description", '
@@ -107,7 +107,7 @@ def generate_niche_article(event: dict, full_report: dict | None, key_idx: list[
     payload = json.dumps({
         "systemInstruction": {"parts": [{"text": sys_prompt}]},
         "contents": [{"role": "user", "parts": [{"text": user_txt}]}],
-        "generationConfig": {"temperature": 0.68, "responseMimeType": "application/json", "maxOutputTokens": 2048},
+        "generationConfig": {"temperature": 0.68, "responseMimeType": "application/json", "maxOutputTokens": 3200},
     }).encode("utf-8")
 
     while key_idx[0] < len(API_KEYS):
@@ -119,7 +119,7 @@ def generate_niche_article(event: dict, full_report: dict | None, key_idx: list[
                 data = json.loads(r.read().decode("utf-8"))
             txt = data["candidates"][0]["content"]["parts"][0]["text"]
             parsed = json.loads(txt)
-            paras = [p.strip() for p in parsed.get("paragraphs", []) if isinstance(p, str) and len(p.strip()) > 40]
+            paras = [p.strip() for p in parsed.get("paragraphs", []) if isinstance(p, str) and len(p.strip()) > 10]
             if len(paras) < 4 or not parsed.get("headline"):
                 return None
             # Reject if AI cliché slipped through; lightly clean or accept clean text
@@ -131,7 +131,7 @@ def generate_niche_article(event: dict, full_report: dict | None, key_idx: list[
                 "headline": parsed["headline"].strip()[:110],
                 "summary": parsed.get("summary", paras[0][:155]).strip()[:165],
                 "byline": parsed.get("byline", "MWN U.S. Readiness Desk").strip(),
-                "paragraphs": paras[:6],
+                "paragraphs": paras[:22],
             }
         except urllib.error.HTTPError as e:
             if e.code in (429, 403):
@@ -188,7 +188,7 @@ def main():
         "title": res["headline"],
         "summary": res["summary"],
         "url": synthetic_url,
-        "source": f"MWN Readiness Desk · via {event.get('source', 'Wire')}",
+        "source": event.get("source", "MWN Wire"),
         "category": "Readiness",
         "published_at": now_iso,
         "image": event.get("image", ""),
