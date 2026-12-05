@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 BASE_URL = "https://mwnwire.live"
-DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk"}
+DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk", "Readiness": "readiness-desk"}
 
 
 def slugify(text: str, url: str) -> str:
