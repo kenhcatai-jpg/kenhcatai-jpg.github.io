@@ -16,6 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 BASE_URL = "https://mwnwire.live"
+DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk"}
 
 
 def slugify(text: str, url: str) -> str:
@@ -86,7 +87,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         "dateModified": a["published_at"],
         "articleSection": a["category"],
         "inLanguage": "en-US",
-        "author": {"@type": "Organization", "name": byline, "url": f"{BASE_URL}/about.html"},
+        "author": {"@type": "Organization", "name": byline, "url": f"{BASE_URL}/about.html#{DESK_ANCHORS.get(a['category'], 'global-desk')}"},
         "publisher": {
             "@type": "Organization",
             "name": "Meridian World News (MWN)",
