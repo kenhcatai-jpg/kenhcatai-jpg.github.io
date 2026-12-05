@@ -2,8 +2,17 @@ name: Auto-Update News Wire, AI Reports & Static SEO
 
 on:
   schedule:
+    # Primary every-2h slots (even UTC hours :07)
     - cron: "7 */2 * * *"
+    # Watchdog Tier-1 (+30m after primary; exits in 2s if primary already ran)
+    - cron: "37 */2 * * *"
+    # Watchdog Tier-2 (+1h after primary; exits in 2s if primary or +30m ran)
+    - cron: "7 1-23/2 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: mwn-update-news
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -20,7 +29,35 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Watchdog freshness check (skip if already updated < 90m ago)
+        id: guard
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python3 - << 'EOF'
+          import json, os, time
+          from datetime import datetime
+          from pathlib import Path
+          p = Path("data/news.json")
+          should_run = True
+          if p.exists():
+              try:
+                  gen = json.loads(p.read_text(encoding="utf-8")).get("generated_at", "")
+                  if gen:
+                      age_m = (time.time() - datetime.fromisoformat(gen.replace("Z", "+00:00")).timestamp()) / 60.0
+                      if age_m < 90:
+                          print(f"[WATCHDOG] News already refreshed {age_m:.1f}m ago (< 90m) — skipping catch-up.")
+                          should_run = False
+              except Exception:
+                  pass
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"run={'true' if should_run else 'false'}\n")
+          EOF
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Fetch official RSS feeds, write original reports & rebuild static SEO
+        if: steps.guard.outputs.run == 'true'
         env:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
         run: |
@@ -29,6 +66,7 @@ jobs:
           python3 scripts/build_seo.py
 
       - name: Commit updated wire, articles, static HTML, sitemap & RSS
+        if: steps.guard.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
