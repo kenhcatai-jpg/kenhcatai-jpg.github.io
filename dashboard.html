@@ -121,6 +121,7 @@
       <button class="pill active" id="tab-btn-fb" data-tab="fb">Nhóm Báo Mỹ (3 Fanpage)</button>
       <button class="pill" id="tab-btn-web" data-tab="web">Sức khỏe Website (MWN)</button>
       <span class="spacer"></span>
+      <a class="pill" href="https://mwnwire.goatcounter.com/" target="_blank" rel="noopener noreferrer">Xem Live GoatCounter ↗</a>
       <a class="pill" href="./">← Về Trang Báo MWN</a>
       <a class="pill" href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer">Cửa hàng EleSurvivor ↗</a>
     </div>
@@ -379,7 +380,7 @@
 
       document.getElementById("web-connect-notice").classList.toggle("hidden", connected);
       document.getElementById("web-meta-line").textContent =
-        `Cập nhật lúc: ${webData.updated_at} · Nguồn đo: ${webData.analytics_provider} · Tự làm mới 3 lần/ngày (07:00, 15:00, 23:00)`;
+        `Cập nhật lúc: ${webData.updated_at} · Nguồn đo: ${webData.analytics_provider} · Tự làm mới mỗi 2 tiếng · Bấm 'Xem Live' để soi từng giây`;
 
       // Health KPIs (always live)
       document.getElementById("w-ttfb").textContent = h.ttfb_ms ? `${fmt(h.ttfb_ms)} ms` : "—";
