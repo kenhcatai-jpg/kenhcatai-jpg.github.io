@@ -48,8 +48,8 @@ def build_related_card(r: dict, rslug: str) -> str:
 
 def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple[dict, str]]) -> str:
     url = f"{BASE_URL}/articles/{slug}.html"
-    byline = rep["byline"] if rep else "MWN News Desk"
-    read_time = rep["read_time"] if rep else "1 min briefing"
+    byline = rep.get("byline", "MWN News Desk") if rep else "MWN News Desk"
+    read_time = rep.get("read_time", "3 min read") if rep else "1 min briefing"
     paragraphs = rep["paragraphs"] if (rep and rep.get("paragraphs")) else [
         a.get("summary") or a["title"],
         f"This developing story is tracked by the MWN {a['category']} Desk. Full original reporting is available via {a['source']} below, and readers can share analysis in the commentary section.",
