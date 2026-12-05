@@ -1,4 +1,4 @@
-name: Auto-Update News Wire & Static SEO
+name: Auto-Update News Wire, AI Reports & Static SEO
 
 on:
   schedule:
@@ -20,18 +20,21 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Fetch official RSS feeds & rebuild static SEO pages
+      - name: Fetch official RSS feeds, write original reports & rebuild static SEO
+        env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
         run: |
           python3 scripts/fetch_feeds.py
+          python3 scripts/write_articles.py
           python3 scripts/build_seo.py
 
-      - name: Commit updated wire, static HTML, sitemap & RSS
+      - name: Commit updated wire, articles, static HTML, sitemap & RSS
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/slugs.json articles sitemap.xml robots.txt feed.xml
+          git add data/news.json data/articles.json data/slugs.json articles sitemap.xml robots.txt feed.xml
           if ! git diff --cached --quiet; then
-            git commit -m "chore(news): auto-refresh wire & SEO $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git commit -m "chore(news): auto-refresh wire, articles & SEO $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
           else
             echo "No new updates."
