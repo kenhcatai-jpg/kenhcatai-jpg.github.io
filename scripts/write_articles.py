@@ -18,6 +18,7 @@ RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_K
 API_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
 MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "6"))
+WEB_HEALTH_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json"
 
 PERSONAS = {
     "US & Canada": (
@@ -56,11 +57,24 @@ PERSONAS = {
 }
 
 
-def build_system_prompt(category: str, target_paras: int) -> str:
+
+def fetch_top_read_signals() -> list[str]:
+    """Pull Top-3 most-read live article titles from GoatCounter web_health.json as reader-interest feedback."""
+    try:
+        req = urllib.request.Request(WEB_HEALTH_URL, headers={"User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            d = json.loads(r.read().decode("utf-8"))
+        pages = d.get("traffic", {}).get("top_pages", [])
+        return [p.get("title", "") for p in pages if p.get("title") and "/articles/" in p.get("path", "")][:3]
+    except Exception:
+        return []
+
+def build_system_prompt(category: str, target_paras: int, top_signals: list[str] | None = None) -> str:
     byline_hint, voice_guide = PERSONAS.get(category, PERSONAS["World"])
+    sig_line = ("Reader Interest Signal (recent top-clicked articles on MWN — match this clarity and practical angle): " + "; ".join(top_signals) + "\n") if top_signals else ""
     return f"""You are a senior human journalist at an independent American newsroom ({byline_hint}).
 Voice & Angle: {voice_guide}
-
+{sig_line}
 Write an original {target_paras}-paragraph news briefing based ONLY on the provided headline, source, category, and RSS summary.
 
 STRICT EDITORIAL RULES:
@@ -72,9 +86,9 @@ STRICT EDITORIAL RULES:
 """
 
 
-def generate_article(item: dict, key_idx: list[int]) -> dict | None:
+def generate_article(item: dict, key_idx: list[int], top_signals: list[str] | None = None) -> dict | None:
     target_paras = random.choice([3, 4, 4, 5])
-    sys_prompt = build_system_prompt(item.get("category", "World"), target_paras)
+    sys_prompt = build_system_prompt(item.get("category", "World"), target_paras, top_signals)
     user_text = (
         f"Category: {item['category']}\n"
         f"Source: {item['source']}\n"
@@ -130,6 +144,9 @@ def main():
     art_path = Path("data/articles.json")
     articles_map = json.loads(art_path.read_text(encoding="utf-8")) if art_path.exists() else {}
 
+    top_signals = fetch_top_read_signals()
+    if top_signals:
+        print(f"[FEEDBACK] Loaded {len(top_signals)} top-read GoatCounter signals.")
     key_idx = [0]
     written = 0
     for item in news.get("articles", [])[:45]:
@@ -138,7 +155,7 @@ def main():
         if item["url"] in articles_map or not item.get("image"):
             continue
         try:
-            rep = generate_article(item, key_idx)
+            rep = generate_article(item, key_idx, top_signals)
             if rep:
                 articles_map[item["url"]] = rep
                 written += 1
