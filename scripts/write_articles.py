@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """
 Automated Newsroom Article Writer for MWN (runs in GitHub Actions).
-Supports multi-key rotation via GEMINI_API_KEYS (comma-separated) or GEMINI_API_KEY.
-Automatically rotates to the next key if one hits rate/quota limits (HTTP 429/403).
+- 5 distinct human journalist personas by category (no robotic cookie-cutter template)
+- Dynamic 3-5 paragraph structure with "Why it matters" U.S. reader angle
+- Strict anti-AI cliché rules + 100% factual grounding (never invents quotes/stats)
+- Permanent article archive (no 120-article cap)
+- Multi-key rotation via GEMINI_API_KEYS on gemini-3-flash-preview
 """
 import json
 import os
+import random
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -13,20 +17,64 @@ from pathlib import Path
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 API_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
-MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "8"))
+MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "6"))
 
-SYSTEM_PROMPT = """You are a senior wire editor at an American broadsheet newsroom.
-Write a crisp, natural, 4-paragraph original news briefing based ONLY on the provided headline, source, category, and RSS summary.
+PERSONAS = {
+    "US & Canada": (
+        "MWN Washington & National Desk",
+        "Write like a veteran Washington political & national correspondent. Lead with the sharpest concrete development, "
+        "cut out bureaucratic jargon, and explain plainly what this means for ordinary Americans or the political balance in Congress."
+    ),
+    "Business": (
+        "MWN Markets & Economy Desk",
+        "Write like a Wall Street Journal / Bloomberg markets reporter. Focus on money flows, corporate pressure, and how "
+        "the shift hits everyday U.S. households, jobs, or investors. Keep sentences tight and grounded."
+    ),
+    "Innovation": (
+        "MWN Tech & Silicon Valley Desk",
+        "Write like a sharp Silicon Valley tech & privacy reporter. Cut through corporate PR spin, highlight the real trade-off "
+        "for consumers, engineers, or national security, and use concrete, plainspoken verbs."
+    ),
+    "Earth": (
+        "MWN Weather & Infrastructure Desk",
+        "Write like a calm, authoritative U.S. weather, energy, and infrastructure reporter. Explain the real-world physical stakes—"
+        "power grids, roads, supply chains, and household preparedness—without sensationalism."
+    ),
+    "World": (
+        "MWN Global Affairs Desk",
+        "Write like a seasoned international correspondent (Reuters/BBC style). Connect the breaking event to the broader "
+        "geopolitical chessboard in clear, understated prose."
+    ),
+    "Culture": (
+        "MWN Culture & Media Desk",
+        "Write like a crisp magazine culture writer. Give the story narrative rhythm and wit without sounding forced or academic."
+    ),
+    "Sport": (
+        "MWN Sports Desk",
+        "Write like a punchy sports columnist. Lead with the decisive moment or stakes and keep the pace brisk."
+    ),
+}
 
-STRICT RULES:
-1. Never invent quotes, statistics, dates, or names not present in the input. You may provide accurate general background context relevant to the topic.
-2. Write like a real human journalist: active voice, concrete verbs, varied sentence rhythm (mix short punchy sentences with longer explanatory ones).
-3. Strictly avoid AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "in today's fast-paced world", "it is worth noting", "remains to be seen", or "pivotal".
-4. Return ONLY valid JSON with keys: "byline" (e.g. "MWN Innovation Desk"), "read_time" (e.g. "2 min read"), and "paragraphs" (array of 4 strings).
+
+def build_system_prompt(category: str, target_paras: int) -> str:
+    byline_hint, voice_guide = PERSONAS.get(category, PERSONAS["World"])
+    return f"""You are a senior human journalist at an independent American newsroom ({byline_hint}).
+Voice & Angle: {voice_guide}
+
+Write an original {target_paras}-paragraph news briefing based ONLY on the provided headline, source, category, and RSS summary.
+
+STRICT EDITORIAL RULES:
+1. NEVER invent quotes, statistics, dates, polling numbers, or names not present in the input. You may add accurate, concise general context that helps a U.S. reader understand why the story matters.
+2. Sound unmistakably human: lead with the sharpest fact (no throat-clearing), mix short punchy sentences (8-12 words) with fuller analytical ones, use active voice and concrete verbs.
+3. End with a sharp forward-looking observation or "what to watch next" angle—never a generic summary sentence.
+4. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
+5. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "2 min read" or "3 min read"), and "paragraphs" (array of {target_paras} strings).
 """
 
 
 def generate_article(item: dict, key_idx: list[int]) -> dict | None:
+    target_paras = random.choice([3, 4, 4, 5])
+    sys_prompt = build_system_prompt(item.get("category", "World"), target_paras)
     user_text = (
         f"Category: {item['category']}\n"
         f"Source: {item['source']}\n"
@@ -34,9 +82,9 @@ def generate_article(item: dict, key_idx: list[int]) -> dict | None:
         f"RSS Summary: {item.get('summary', '')}\n"
     )
     payload = json.dumps({
-        "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+        "systemInstruction": {"parts": [{"text": sys_prompt}]},
         "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-        "generationConfig": {"temperature": 0.65, "responseMimeType": "application/json"},
+        "generationConfig": {"temperature": 0.72, "responseMimeType": "application/json"},
     }).encode("utf-8")
 
     while key_idx[0] < len(API_KEYS):
@@ -57,9 +105,10 @@ def generate_article(item: dict, key_idx: list[int]) -> dict | None:
             raw = data["candidates"][0]["content"]["parts"][0]["text"]
             parsed = json.loads(raw)
             if isinstance(parsed.get("paragraphs"), list) and len(parsed["paragraphs"]) >= 3:
+                byline_default = PERSONAS.get(item.get("category", "World"), PERSONAS["World"])[0]
                 return {
-                    "byline": str(parsed.get("byline") or f"MWN {item['category']} Desk"),
-                    "read_time": str(parsed.get("read_time") or "2 min read"),
+                    "byline": str(parsed.get("byline") or byline_default),
+                    "read_time": str(parsed.get("read_time") or f"{max(2, len(parsed['paragraphs']) - 1)} min read"),
                     "paragraphs": [str(p).strip() for p in parsed["paragraphs"] if str(p).strip()],
                 }
             return None
@@ -83,7 +132,7 @@ def main():
 
     key_idx = [0]
     written = 0
-    for item in news.get("articles", [])[:35]:
+    for item in news.get("articles", [])[:45]:
         if written >= MAX_NEW_PER_RUN or key_idx[0] >= len(API_KEYS):
             break
         if item["url"] in articles_map or not item.get("image"):
@@ -93,16 +142,14 @@ def main():
             if rep:
                 articles_map[item["url"]] = rep
                 written += 1
-                print(f"[WROTE] {item['title'][:70]}")
+                print(f"[WROTE] ({item['category']}) {item['title'][:70]}")
         except Exception as e:
             print(f"[WARN] Failed {item['title'][:50]}: {e}")
 
     if written:
-        if len(articles_map) > 120:
-            keys = list(articles_map.keys())[-120:]
-            articles_map = {k: articles_map[k] for k in keys}
+        # Permanent archive: never drop older published SEO articles
         art_path.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Auto-writer finished: wrote {written} new full report(s).")
+    print(f"Auto-writer finished: wrote {written} new full report(s) | Total archive: {len(articles_map)}.")
 
 
 if __name__ == "__main__":
