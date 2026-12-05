@@ -201,8 +201,10 @@ def main():
     news["articles"] = arr
     news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
 
+    word_cnt = sum(len(p.split()) for p in res["paragraphs"])
     articles_map[synthetic_url] = {
         "byline": res["byline"],
+        "read_time": f"{max(2, round(word_cnt / 200))} min read",
         "paragraphs": res["paragraphs"],
         "written_at": now_iso,
         "niche_source_url": event["url"],
