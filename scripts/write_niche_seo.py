@@ -57,7 +57,7 @@ def pick_best_event(news_articles: list[dict], used_source_urls: set[str]) -> di
     candidates = []
     for a in news_articles:
         url = a.get("url", "")
-        if not url or url in used_source_urls or a.get("category") == "Readiness":
+        if not url or url in used_source_urls or "mwnwire.live" in url.lower() or a.get("category") == "Readiness":
             continue
         sc = score_story(a)
         if sc >= 5:
@@ -66,7 +66,7 @@ def pick_best_event(news_articles: list[dict], used_source_urls: set[str]) -> di
         # Fallback to top fresh U.S./Earth/Business story with real photo
         for a in news_articles[:25]:
             url = a.get("url", "")
-            if url and url not in used_source_urls and a.get("category") != "Readiness" and a.get("image"):
+            if url and url not in used_source_urls and "mwnwire.live" not in url.lower() and a.get("category") != "Readiness" and a.get("image"):
                 return a
         return None
     candidates.sort(key=lambda x: x[0], reverse=True)

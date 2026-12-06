@@ -1,13 +1,6 @@
 name: Auto-Update News Wire, AI Reports & Static SEO
 
 on:
-  schedule:
-    # Primary every-2h slots (even UTC hours :07)
-    - cron: "7 */2 * * *"
-    # Watchdog Tier-1 (+30m after primary; exits in 2s if primary already ran)
-    - cron: "37 */2 * * *"
-    # Watchdog Tier-2 (+1h after primary; exits in 2s if primary or +30m ran)
-    - cron: "7 1-23/2 * * *"
   workflow_dispatch:
 
 concurrency:
