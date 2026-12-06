@@ -2,7 +2,8 @@
   "enabled": true,
   "provider": "formsubmit",
   "endpoint": "https://formsubmit.co/ajax/contact@mwnwire.live",
-  "headline": "Get the 7:00 AM U.S. Morning & Grid Alert Briefing",
+  "headline": "Get the 7:00 AM U.S. Morning Briefing",
+  "grid_headline": "Get the 7:00 AM U.S. Morning & Grid Alert Briefing",
   "subtext": "Free 3-minute daily briefing on U.S. economy, severe weather, power grid risks, and major tech shifts. Zero spam — unsubscribe anytime.",
   "cta_text": "Subscribe Free"
 }

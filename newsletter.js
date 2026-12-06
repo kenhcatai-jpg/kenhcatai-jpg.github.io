@@ -4,10 +4,27 @@
     enabled: true,
     provider: "formsubmit",
     endpoint: "https://formsubmit.co/ajax/contact@mwnwire.live",
-    headline: "Get the 7:00 AM U.S. Morning & Grid Alert Briefing",
-    subtext: "Free 3-minute daily briefing on U.S. economy, severe weather, power grid risks, and major tech shifts. Zero spam.",
+    headline: "Get the 7:00 AM U.S. Morning Briefing",
+    grid_headline: "Get the 7:00 AM U.S. Morning & Grid Alert Briefing",
+    subtext: "Free 3-minute daily briefing on U.S. economy, severe weather, power grid risks, and major tech shifts. Zero spam — unsubscribe anytime.",
     cta_text: "Subscribe Free"
   };
+
+  function getArticleCategory() {
+    const meta = document.querySelector('meta[property="article:section"]');
+    if (meta && meta.content) return meta.content.trim();
+    if (!document.getElementById("home-view")) {
+      const pill = document.querySelector(".header-right .sync-pill");
+      if (pill && pill.textContent) return pill.textContent.trim();
+    }
+    return "";
+  }
+
+  function isGridArticle() {
+    if (document.getElementById("home-view")) return false;
+    const cat = getArticleCategory().toLowerCase();
+    return cat === "earth" || cat === "readiness";
+  }
 
   function injectStyles() {
     if (document.getElementById("mwn-nl-style")) return;
@@ -16,7 +33,7 @@
     style.textContent = `
       .mwn-nl-box {
         margin: 28px 0;
-        padding: 24px 26px;
+        padding: 22px 26px 20px 26px;
         background: #0B1324;
         color: #F8FAFC;
         border-left: 5px solid #C8102E;
@@ -53,15 +70,20 @@
       .mwn-nl-form input[type="email"] {
         flex: 1 1 240px;
         padding: 12px 14px;
-        border: 1px solid #334155;
+        border: 1px solid #CBD5E1;
         border-radius: 4px;
-        background: #111C33;
-        color: #FFFFFF;
+        background: #FFFFFF;
+        color: #0F172A;
         font-size: 14px;
         outline: none;
       }
+      .mwn-nl-form input[type="email"]::placeholder {
+        color: #64748B;
+        opacity: 1;
+      }
       .mwn-nl-form input[type="email"]:focus {
         border-color: #FDE047;
+        box-shadow: 0 0 0 2px rgba(253, 224, 71, 0.25);
       }
       .mwn-nl-form button {
         padding: 12px 20px;
@@ -85,8 +107,9 @@
         margin-top: 10px;
         font-size: 13px;
         font-weight: 600;
-        min-height: 18px;
+        line-height: 1.4;
       }
+      .mwn-nl-msg:empty { display: none; }
       .mwn-nl-msg.ok { color: #4ADE80; }
       .mwn-nl-msg.err { color: #FCA5A5; }
       .mwn-nl-home-wrap {
@@ -98,15 +121,88 @@
     document.head.appendChild(style);
   }
 
+  async function submitEmail(cfg, email, category) {
+    const provider = (cfg.provider || "").toLowerCase();
+    const endpoint = cfg.endpoint || "";
+    const basePayload = {
+      email: email,
+      source_page: window.location.href,
+      article_title: document.title,
+      category: category || "General"
+    };
+
+    if (provider === "apps_script" || endpoint.indexOf("script.google.com") !== -1) {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(basePayload)
+      });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json().catch(() => ({}));
+      if (data && (data.ok === false || data.success === false)) {
+        throw new Error(data.message || "Signup rejected");
+      }
+      return;
+    }
+
+    if (provider === "formspree" || endpoint.indexOf("formspree.io") !== -1) {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(basePayload)
+      });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json().catch(() => ({}));
+      if (data && (data.errors || data.ok === false)) {
+        throw new Error("Formspree error");
+      }
+      return;
+    }
+
+    if (provider === "formsubmit" || endpoint.indexOf("formsubmit.co") !== -1) {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(Object.assign({}, basePayload, {
+          _subject: "New MWN Newsletter Subscriber: " + email,
+          _captcha: "false",
+          _template: "table"
+        }))
+      });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json().catch(() => ({}));
+      if (!(data && (data.success === "true" || data.success === true))) {
+        throw new Error((data && data.message) || "Signup not confirmed");
+      }
+      return;
+    }
+
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(basePayload)
+    });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json().catch(() => ({}));
+    if (data && (data.ok === false || data.success === false)) {
+      throw new Error(data.message || "Signup not confirmed");
+    }
+  }
+
   function buildWidget(cfg) {
     const box = document.createElement("section");
     box.className = "mwn-nl-box";
     box.id = "mwn-newsletter-box";
 
+    const category = getArticleCategory();
+    const headline = isGridArticle()
+      ? (cfg.grid_headline || DEFAULT_CFG.grid_headline)
+      : (cfg.headline || DEFAULT_CFG.headline);
+
     const already = localStorage.getItem("mwn_newsletter_subscribed");
     box.innerHTML = `
       <div class="mwn-nl-kicker">MERIDIAN WIRE · FREE U.S. BRIEFING</div>
-      <h3>${cfg.headline}</h3>
+      <h3>${headline}</h3>
       <p>${cfg.subtext}</p>
       <form class="mwn-nl-form" id="mwn-nl-form">
         <input type="email" id="mwn-nl-email" name="email" placeholder="Enter your email address..." required autocomplete="email" />
@@ -134,23 +230,7 @@
       msgEl.textContent = "";
 
       try {
-        const res = await fetch(cfg.endpoint, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", "Accept": "application/json" },
-          body: JSON.stringify({
-            email: email,
-            source_page: window.location.href,
-            article_title: document.title,
-            _subject: "New MWN Newsletter Subscriber: " + email,
-            _captcha: "false",
-            _template: "table"
-          })
-        });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const data = await res.json().catch(() => ({}));
-        if (!(data && (data.success === "true" || data.success === true))) {
-          throw new Error((data && data.message) || "Signup not confirmed");
-        }
+        await submitEmail(cfg, email, category);
         localStorage.setItem("mwn_newsletter_subscribed", email);
         emailEl.value = "";
         msgEl.className = "mwn-nl-msg ok";
