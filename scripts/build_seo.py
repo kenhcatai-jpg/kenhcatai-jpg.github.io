@@ -87,14 +87,14 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     if a.get("image"):
         fig_html = (
             f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(a["title"])}" fetchpriority="high" decoding="async" />'
-            f'<figcaption>Photo: {esc(a["source"].split("· via ")[-1].strip())}</figcaption></figure>'
+            f'<figcaption>{esc(a.get("image_credit") or (rep or {}).get("image_credit") or "Photo: Wikimedia Commons (Public Domain)")}</figcaption></figure>'
         )
     rel_html = "\n".join(build_related_card(r, rslug) for r, rslug in related)
     img_abs = a.get("image") if (a.get("image") or "").startswith("https://") else f"{BASE_URL}/brand/mwn_cover.jpg"
     og_img = "\n  ".join([
         f'<meta property="og:image" content="{esc(img_abs)}" />',
         '<meta property="og:image:width" content="1200" />',
-        '<meta property="og:image:height" content="630" />',
+        '<meta property="og:image:height" content="675" />',
         f'<meta property="og:image:alt" content="{esc(a["title"])}" />',
         f'<meta property="article:published_time" content="{esc(a["published_at"])}" />',
         f'<meta property="article:section" content="{esc(a["category"])}" />',
