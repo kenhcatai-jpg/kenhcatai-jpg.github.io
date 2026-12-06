@@ -17,6 +17,9 @@ def main():
     parser.add_argument("--img-id", required=True, help="10-char article image ID")
     parser.add_argument("--source", required=True, help="Path to generated image file")
     parser.add_argument("--credit", default="Illustration: MWN Editorial Art", help="Image credit string")
+    parser.add_argument("--source-url", default="", help="Original media source URL (TASL)")
+    parser.add_argument("--license-name", default="", help="License short name (TASL)")
+    parser.add_argument("--license-url", default="", help="License URL (TASL)")
     args = parser.parse_args()
 
     src_path = Path(args.source)
@@ -50,14 +53,26 @@ def main():
         except Exception:
             drafts = {}
 
+    def _apply_tasl(target: dict):
+        target["image"] = pub_url
+        target["image_credit"] = args.credit
+        tasl_pairs = {
+            "image_source_url": args.source_url.strip(),
+            "image_license_name": args.license_name.strip(),
+            "image_license_url": args.license_url.strip(),
+        }
+        for k, val in tasl_pairs.items():
+            if val and is_photo:
+                target[k] = val
+            else:
+                target.pop(k, None)
+
     if args.img_id in drafts:
         draft = drafts.pop(args.img_id)
         d_item = draft.get("item") or {}
         d_rep = draft.get("report") or {}
-        d_item["image"] = pub_url
-        d_item["image_credit"] = args.credit
-        d_rep["image"] = pub_url
-        d_rep["image_credit"] = args.credit
+        _apply_tasl(d_item)
+        _apply_tasl(d_rep)
         d_url = d_item.get("url")
         if d_url:
             arr = [x for x in news.get("articles", []) if x.get("url") != d_url]
@@ -83,15 +98,13 @@ def main():
             u = item.get("url", "")
             uid = hashlib.md5((u or item.get("title") or "story").encode("utf-8")).hexdigest()[:10]
             if uid == args.img_id or str(item.get("image", "")).endswith(f"/{args.img_id}.jpg"):
-                item["image"] = pub_url
-                item["image_credit"] = args.credit
+                _apply_tasl(item)
                 updated += 1
 
         for u, art in arts.items():
             uid = hashlib.md5(u.encode("utf-8")).hexdigest()[:10]
             if uid == args.img_id or str(art.get("image", "")).endswith(f"/{args.img_id}.jpg"):
-                art["image"] = pub_url
-                art["image_credit"] = args.credit
+                _apply_tasl(art)
                 updated += 1
 
     news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")

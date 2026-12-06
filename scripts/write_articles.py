@@ -10,9 +10,11 @@ Automated Newsroom Article Writer for MWN (runs in GitHub Actions).
 import json
 import os
 import random
+import re
 import time
 import urllib.error
 import urllib.request
+from datetime import datetime
 from pathlib import Path
 import media_engine
 
@@ -71,9 +73,114 @@ def fetch_top_read_signals() -> list[str]:
     except Exception:
         return []
 
-def build_system_prompt(category: str, target_paras: int, top_signals: list[str] | None = None) -> str:
+_TITLE_STOPWORDS = {
+    "that", "this", "with", "from", "into", "over", "after", "before", "about",
+    "amid", "under", "what", "when", "where", "which", "while", "will", "would",
+    "could", "should", "have", "has", "been", "being", "their", "there", "they",
+    "them", "more", "most", "some", "such", "than", "then", "very", "just", "says",
+    "said", "report", "reports", "news", "breaking", "update", "live", "watch",
+}
+
+_ENTITY_SKIP = {
+    "The", "This", "That", "After", "Before", "Amid", "Over", "Under", "How",
+    "Why", "What", "When", "Where", "Who", "Will", "New", "More", "First", "Last",
+    "Breaking", "Report", "Reports", "Watch", "Live", "Inside", "Could", "Should",
+}
+
+
+def _clean_source_name(src: str) -> str:
+    s = (src or "").strip()
+    if "· via " in s:
+        s = s.split("· via ")[-1].strip()
+    return s or "the reporting outlet"
+
+
+def _parse_iso_ts(val: str) -> float | None:
+    if not val:
+        return None
+    try:
+        return datetime.fromisoformat(val.replace("Z", "+00:00")).timestamp()
+    except Exception:
+        return None
+
+
+def _sig_tokens(title: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", (title or "").lower())
+    return {w for w in words if len(w) >= 4 and w not in _TITLE_STOPWORDS}
+
+
+def _entity_tokens(title: str) -> set[str]:
+    words = re.findall(r"\b[A-Z][A-Za-z0-9'-]{2,}\b", title or "")
+    return {w.lower() for w in words if w not in _ENTITY_SKIP}
+
+
+def find_corroborating_sources(target: dict, all_articles: list[dict], max_extra: int = 2) -> list[dict]:
+    """Conservatively find up to max_extra other outlets covering the exact same event."""
+    t_url = target.get("url") or ""
+    t_src = _clean_source_name(target.get("source", "")).lower()
+    t_ts = _parse_iso_ts(target.get("published_at", ""))
+    sig_t = _sig_tokens(target.get("title", ""))
+    ent_t = _entity_tokens(target.get("title", ""))
+    if len(sig_t) < 3 or t_ts is None:
+        return []
+
+    matches: list[tuple[tuple[float, int, int], dict]] = []
+    seen_sources = {t_src}
+    for cand in all_articles:
+        c_url = cand.get("url") or ""
+        if not c_url or c_url == t_url:
+            continue
+        c_src = _clean_source_name(cand.get("source", "")).lower()
+        if not c_src or c_src in seen_sources:
+            continue
+        c_ts = _parse_iso_ts(cand.get("published_at", ""))
+        if c_ts is None or abs(t_ts - c_ts) > 36 * 3600:
+            continue
+        sig_o = _sig_tokens(cand.get("title", ""))
+        if len(sig_o) < 3:
+            continue
+        shared_sig = sig_t & sig_o
+        union_sig = sig_t | sig_o
+        jaccard = len(shared_sig) / len(union_sig) if union_sig else 0.0
+        min_len = min(len(sig_t), len(sig_o))
+        overlap_ratio = len(shared_sig) / min_len if min_len else 0.0
+        if not (jaccard >= 0.42 or (len(shared_sig) >= 4 and overlap_ratio >= 0.55)):
+            continue
+        ent_o = _entity_tokens(cand.get("title", ""))
+        shared_ent = ent_t & ent_o
+        if ent_t and ent_o:
+            if not shared_ent:
+                continue
+            if len(ent_t) >= 2 and len(shared_ent) < 2 and jaccard < 0.50:
+                continue
+        seen_sources.add(c_src)
+        matches.append(((jaccard, len(shared_ent), len(shared_sig)), cand))
+
+    matches.sort(key=lambda x: x[0], reverse=True)
+    return [m[1] for m in matches[:max_extra]]
+
+
+def build_system_prompt(
+    category: str,
+    target_paras: int,
+    primary_source: str,
+    extra_source_names: list[str] | None = None,
+    top_signals: list[str] | None = None,
+) -> str:
     byline_hint, voice_guide = PERSONAS.get(category, PERSONAS["World"])
     sig_line = ("Reader Interest Signal (recent top-clicked articles on MWN — match this clarity and practical angle): " + "; ".join(top_signals) + "\n") if top_signals else ""
+    if extra_source_names:
+        all_outlets = ", ".join([primary_source] + extra_source_names)
+        attr_rule = (
+            f"2. Synthesize ONLY overlapping, verified facts across the provided outlets ({all_outlets}) in your own original voice. "
+            f'Include natural in-text attribution in paragraph 1 or 2 (e.g., "according to {primary_source} and {extra_source_names[0]}"). '
+            "Never blend uncertain details or invent facts not present in the input."
+        )
+    else:
+        attr_rule = (
+            f'2. Include natural in-text attribution to the primary outlet in paragraph 1 or 2 '
+            f'(e.g., "according to {primary_source}" or "as reported by {primary_source}").'
+        )
     return f"""You are a senior human journalist at an independent American newsroom ({byline_hint}).
 Voice & Angle: {voice_guide}
 {sig_line}
@@ -81,22 +188,31 @@ Write an original {target_paras}-paragraph news briefing based ONLY on the provi
 
 STRICT EDITORIAL RULES:
 1. NEVER invent quotes, statistics, dates, polling numbers, or names not present in the input. You may add accurate, concise general context that helps a U.S. reader understand why the story matters.
-2. Sound unmistakably human: lead with the sharpest fact (no throat-clearing), mix short punchy sentences (8-12 words) with fuller analytical ones, use active voice and concrete verbs.
-3. End with a sharp forward-looking observation or "what to watch next" angle—never a generic summary sentence.
-4. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
-5. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "2 min read" or "3 min read"), and "paragraphs" (array of {target_paras} strings).
+{attr_rule}
+3. Sound unmistakably human: lead with the sharpest fact (no throat-clearing), mix short punchy sentences (8-12 words) with fuller analytical ones, use active voice and concrete verbs.
+4. End with a sharp forward-looking observation or "what to watch next" angle—never a generic summary sentence.
+5. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
+6. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "2 min read" or "3 min read"), and "paragraphs" (array of {target_paras} strings).
 """
 
 
-def generate_article(item: dict, key_idx: list[int], top_signals: list[str] | None = None) -> dict | None:
+def generate_article(item: dict, key_idx: list[int], top_signals: list[str] | None = None, extra_sources: list[dict] | None = None) -> dict | None:
     target_paras = random.choice([3, 4, 4, 5])
-    sys_prompt = build_system_prompt(item.get("category", "World"), target_paras, top_signals)
+    primary_source = _clean_source_name(item.get("source", ""))
+    extra_names = [_clean_source_name(s.get("source", "")) for s in (extra_sources or [])]
+    sys_prompt = build_system_prompt(item.get("category", "World"), target_paras, primary_source, extra_names, top_signals)
     user_text = (
         f"Category: {item['category']}\n"
-        f"Source: {item['source']}\n"
+        f"Source: {primary_source}\n"
         f"Headline: {item['title']}\n"
         f"RSS Summary: {item.get('summary', '')}\n"
     )
+    for idx, ex in enumerate(extra_sources or [], 1):
+        user_text += (
+            f"\nCorroborating Source {idx}: {_clean_source_name(ex.get('source', ''))}\n"
+            f"Headline {idx}: {ex.get('title', '')}\n"
+            f"RSS Summary {idx}: {ex.get('summary', '')}\n"
+        )
     payload = json.dumps({
         "systemInstruction": {"parts": [{"text": sys_prompt}]},
         "contents": [{"role": "user", "parts": [{"text": user_text}]}],
@@ -180,8 +296,15 @@ def main():
         if written >= MAX_NEW_PER_RUN or key_idx[0] >= len(API_KEYS):
             break
         try:
-            rep = generate_article(item, key_idx, top_signals)
+            extra_sources = find_corroborating_sources(item, news.get("articles", []))
+            rep = generate_article(item, key_idx, top_signals, extra_sources=extra_sources)
             if rep:
+                if extra_sources:
+                    rep["corroborating_sources"] = [
+                        {"source": _clean_source_name(s.get("source", "")), "url": s.get("url", "")}
+                        for s in extra_sources
+                        if s.get("url")
+                    ]
                 pub_img, credit, info = media_engine.ensure_clean_image(item, allow_fallback_card=False)
                 if info.get("is_fallback") or not pub_img:
                     img_id = info.get("img_id") or ""
@@ -201,6 +324,9 @@ def main():
                 else:
                     rep["image"] = pub_img
                     rep["image_credit"] = credit
+                    for k in ("image_source_url", "image_license_name", "image_license_url"):
+                        if info.get(k):
+                            rep[k] = info[k]
                     articles_map[item["url"]] = rep
                     written += 1
                     print(f"[WROTE] ({item['category']}) {item['title'][:65]} | {credit}")

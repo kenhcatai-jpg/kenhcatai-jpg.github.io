@@ -218,6 +218,10 @@ def main():
         "image_credit": credit,
         "niche_source_url": event["url"],
     }
+    for k in ("image_source_url", "image_license_name", "image_license_url"):
+        if info.get(k):
+            report_obj[k] = info[k]
+            new_entry[k] = info[k]
     log_entry = {
         "date": today_utc,
         "url": synthetic_url,

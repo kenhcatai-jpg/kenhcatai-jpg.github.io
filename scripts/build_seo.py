@@ -98,9 +98,18 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     body_html = "\n".join(chunks)
     fig_html = ""
     if a.get("image"):
+        cred_text = a.get("image_credit") or (rep or {}).get("image_credit") or "Photo: Wikimedia Commons (Public Domain)"
+        src_u = (a.get("image_source_url") or (rep or {}).get("image_source_url") or "").strip()
+        lic_u = (a.get("image_license_url") or (rep or {}).get("image_license_url") or "").strip()
+        lic_n = (a.get("image_license_name") or (rep or {}).get("image_license_name") or "").strip()
+        cap_parts = [esc(cred_text)]
+        if src_u.startswith("https://"):
+            cap_parts.append(f'<a href="{esc(src_u)}" target="_blank" rel="nofollow noopener">Source</a>')
+        if lic_u.startswith("https://"):
+            cap_parts.append(f'<a href="{esc(lic_u)}" target="_blank" rel="nofollow noopener">{esc(lic_n or "License")}</a>')
         fig_html = (
             f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(a["title"])}" fetchpriority="high" decoding="async" />'
-            f'<figcaption>{esc(a.get("image_credit") or (rep or {}).get("image_credit") or "Photo: Wikimedia Commons (Public Domain)")}</figcaption></figure>'
+            f'<figcaption>{" · ".join(cap_parts)}</figcaption></figure>'
         )
     rel_html = "\n".join(build_related_card(r, rslug) for r, rslug in related)
     img_abs = a.get("image") if (a.get("image") or "").startswith("https://") else f"{BASE_URL}/brand/mwn-cover.jpg"
@@ -182,7 +191,8 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
 
         <div class="source-attribution-box">
           <span>Source attribution: {esc(a["source"])}</span>
-          <a href="{esc((rep or {}).get("niche_source_url") or a["url"])}" target="_blank" rel="noopener noreferrer">Source: {esc(a["source"].split("· via ")[-1].strip())} ↗</a>
+          <a href="{esc((rep or {}).get("niche_source_url") or a["url"])}" target="_blank" rel="nofollow noopener">Source: {esc(a["source"].split("· via ")[-1].strip())} ↗</a>
+          {"".join(f' <a href="{esc(cs["url"])}" target="_blank" rel="nofollow noopener">Corroborating: {esc(cs["source"])} ↗</a>' for cs in ((rep or {}).get("corroborating_sources") or []) if isinstance(cs, dict) and cs.get("url") and cs.get("source"))}
         </div>
 
         <section class="article-comments">
@@ -210,7 +220,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     <div class="container">
       <div class="footer-brand-row">
         <a href="../" class="monogram monogram-sm"><span>M</span><span>W</span><span>N</span></a>
-        <div class="footer-nav"><a href="../">Home</a><a href="../about.html">About MWN</a><a href="../editorial-policy.html">Editorial Policy</a><a href="../privacy.html">Privacy</a><a href="../feed.xml">RSS Feed</a><a href="../sitemap.xml">Sitemap</a><a href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer">Survival Gear</a></div>
+        <div class="footer-nav"><a href="../">Home</a><a href="../about.html">About MWN</a><a href="../editorial-policy.html">Editorial Policy</a><a href="../dmca.html">DMCA / Copyright</a><a href="../privacy.html">Privacy</a><a href="../feed.xml">RSS Feed</a><a href="../sitemap.xml">Sitemap</a><a href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer">Survival Gear</a></div>
       </div>
       <p class="footer-legal"><strong>Meridian World News (MWN)</strong> — Original newsroom briefings and curated global news with direct publisher attribution.</p>
     </div>
@@ -281,7 +291,13 @@ def main():
     Path("data/slugs.json").write_text(json.dumps(slug_map, indent=2), encoding="utf-8")
 
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    urls_xml = [f"  <url><loc>{BASE_URL}/</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>"]
+    urls_xml = [
+        f"  <url><loc>{BASE_URL}/</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>",
+        f"  <url><loc>{BASE_URL}/about.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
+        f"  <url><loc>{BASE_URL}/editorial-policy.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
+        f"  <url><loc>{BASE_URL}/dmca.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
+        f"  <url><loc>{BASE_URL}/privacy.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
+    ]
     for a, slug in selected:
         lastmod = (a.get("published_at") or now_iso)[:10]
         prio = "0.9" if a["url"] in reports else "0.7"

@@ -340,7 +340,37 @@ def _clean_html_text(val: str) -> str:
     return txt.strip(" ,;:-|/")
 
 
-def _format_wikimedia_credit(meta: dict) -> str:
+def _is_commercial_derivative_license(lic: str) -> bool:
+    low = (lic or "").strip().lower()
+    if not low:
+        return False
+    if re.search(
+        r"(?:\bnc\b|non-?commercial|\bnd\b|no-?derivs|by-nc|by-nd|cc-by-nc|cc-by-nd|fair\s*use|copyrighted|all\s*rights\s*reserved|restricted)",
+        low,
+    ):
+        return False
+    return low == "pd" or any(ok in low for ok in ("public domain", "cc0", "pdm", "pd-", "pd ", "cc by", "cc-by"))
+
+
+def _resolve_license_url(lic_short: str, meta: dict | None = None) -> str:
+    raw_url = _clean_html_text(((meta or {}).get("LicenseUrl") or {}).get("value") or "")
+    if raw_url.startswith(("http://", "https://")):
+        return raw_url.replace("http://", "https://", 1)
+    low = (lic_short or "").strip().lower()
+    if "cc0" in low:
+        return "https://creativecommons.org/publicdomain/zero/1.0/"
+    if any(k in low for k in ("public domain", "pdm", "pd-", "pd ")) or low == "pd":
+        return "https://creativecommons.org/publicdomain/mark/1.0/"
+    ver_m = re.search(r"\b(4\.0|3\.0|2\.5|2\.0)\b", low)
+    ver = ver_m.group(1) if ver_m else "4.0"
+    if "by-sa" in low:
+        return f"https://creativecommons.org/licenses/by-sa/{ver}/"
+    if "cc by" in low or "cc-by" in low:
+        return f"https://creativecommons.org/licenses/by/{ver}/"
+    return ""
+
+
+def _extract_wikimedia_tasl(meta: dict, page_title: str = "", fallback_desc_url: str = "") -> dict:
     lic_clean = _clean_html_text((meta.get("LicenseShortName") or {}).get("value") or "")
     artist_raw = _clean_html_text((meta.get("Artist") or {}).get("value") or "")
     artist = ""
@@ -353,13 +383,34 @@ def _format_wikimedia_credit(meta: dict) -> str:
             artist = seg[:42].rstrip()
 
     low_lic = lic_clean.lower()
+    allowed = _is_commercial_derivative_license(lic_clean)
     is_pd = (not lic_clean) or any(k in low_lic for k in ("public domain", "cc0", "pd-", "pd ")) or low_lic == "pd"
+    license_name = "Public Domain" if is_pd else lic_clean
     if is_pd:
-        return (f"Photo: {artist} / Wikimedia Commons (Public Domain)" if artist else "Photo: Wikimedia Commons (Public Domain)")[:100]
-    return (f"Photo: {artist} / Wikimedia Commons ({lic_clean})" if artist else f"Photo: Wikimedia Commons ({lic_clean})")[:100]
+        credit = (f"Photo: {artist} / Wikimedia Commons (Public Domain)" if artist else "Photo: Wikimedia Commons (Public Domain)")[:100]
+    else:
+        credit = (f"Photo: {artist} / Wikimedia Commons ({lic_clean})" if artist else f"Photo: Wikimedia Commons ({lic_clean})")[:100]
+
+    source_url = (fallback_desc_url or "").strip()
+    if not source_url and page_title:
+        norm_title = page_title.replace(" ", "_")
+        if not norm_title.startswith("File:"):
+            norm_title = f"File:{norm_title}"
+        source_url = f"https://commons.wikimedia.org/wiki/{urllib.parse.quote(norm_title, safe=':/()')}"
+    return {
+        "allowed": allowed,
+        "credit": credit,
+        "source_url": source_url,
+        "license_name": license_name,
+        "license_url": _resolve_license_url(lic_clean, meta) if allowed else "",
+    }
 
 
-def _lookup_commons_file_credit(image_url: str) -> str:
+def _format_wikimedia_credit(meta: dict) -> str:
+    return _extract_wikimedia_tasl(meta)["credit"]
+
+
+def _lookup_commons_file_meta(image_url: str) -> dict | None:
     try:
         path = urllib.parse.urlparse(image_url).path
         parts = [p for p in path.split("/") if p]
@@ -372,10 +423,10 @@ def _lookup_commons_file_credit(image_url: str) -> str:
             fname = parts[-1]
         fname = urllib.parse.unquote(fname).strip()
         if not fname:
-            return "Photo: Wikimedia Commons (CC BY-SA)"
+            return None
         api = (
             "https://commons.wikimedia.org/w/api.php?action=query&format=json"
-            "&prop=imageinfo&iiprop=extmetadata&titles="
+            "&prop=imageinfo&iiprop=url|extmetadata&titles="
             + urllib.parse.quote(f"File:{fname}")
         )
         req = urllib.request.Request(api, headers={"User-Agent": COMMONS_UA})
@@ -385,10 +436,18 @@ def _lookup_commons_file_credit(image_url: str) -> str:
             ii = (pg.get("imageinfo") or [{}])[0]
             meta = ii.get("extmetadata") or {}
             if meta:
-                return _format_wikimedia_credit(meta)
+                tasl = _extract_wikimedia_tasl(meta, f"File:{fname}", ii.get("descriptionurl") or "")
+                if tasl.get("allowed"):
+                    return tasl
+                return None
     except Exception:
         pass
-    return "Photo: Wikimedia Commons (CC BY-SA)"
+    return None
+
+
+def _lookup_commons_file_credit(image_url: str) -> str:
+    tasl = _lookup_commons_file_meta(image_url)
+    return tasl["credit"] if tasl else "Photo: Wikimedia Commons (CC BY-SA)"
 
 
 def _is_acceptable_editorial_photo(raw: bytes, allow_portrait: bool = False) -> bool:
@@ -520,12 +579,18 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2, is_p
             raw = _download_bytes(thumb_url, timeout=6) or _download_bytes(src, timeout=6)
             if not raw or not _is_acceptable_editorial_photo(raw, allow_portrait=is_person):
                 continue
+            tasl = _lookup_commons_file_meta(src)
+            if not tasl:
+                continue
             b64 = _make_thumb_b64(raw)
             if b64:
                 out.append({
                     "full_url": src,
                     "thumb_b64": b64,
-                    "credit": _lookup_commons_file_credit(src),
+                    "credit": tasl["credit"],
+                    "source_url": tasl["source_url"],
+                    "license_name": tasl["license_name"],
+                    "license_url": tasl["license_url"],
                     "source_type": "wikipedia",
                     "is_person": is_person,
                 })
@@ -560,6 +625,9 @@ def _fetch_pexels_candidates(query: str, used: set[str], limit: int = 3) -> list
                     "full_url": full_u,
                     "thumb_b64": b64,
                     "credit": f"Photo: {author} / Pexels",
+                    "source_url": ph.get("url") or "",
+                    "license_name": "Pexels License",
+                    "license_url": "https://www.pexels.com/license/",
                     "source_type": "pexels",
                     "is_person": False,
                 })
@@ -610,8 +678,8 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
             elif w < 1000 or h < 560 or w < h * 1.2:
                 continue
             meta = ii.get("extmetadata") or {}
-            lic = ((meta.get("LicenseShortName") or {}).get("value") or "").lower()
-            if lic and not any(ok in lic for ok in ("public domain", "cc0", "cc-by", "cc by", "pd")):
+            tasl = _extract_wikimedia_tasl(meta, pg.get("title") or "", ii.get("descriptionurl") or "")
+            if not tasl.get("allowed"):
                 continue
             full_u = ii.get("thumburl") or ii.get("url") or ""
             if not full_u or full_u in used:
@@ -625,7 +693,10 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
                 out.append({
                     "full_url": full_u,
                     "thumb_b64": b64,
-                    "credit": _format_wikimedia_credit(meta),
+                    "credit": tasl["credit"],
+                    "source_url": tasl["source_url"],
+                    "license_name": tasl["license_name"],
+                    "license_url": tasl["license_url"],
                     "source_type": "wikimedia",
                     "is_person": allow_portrait,
                 })
@@ -647,7 +718,7 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 2) -> l
     try:
         api = "https://api.openverse.org/v1/images/?" + urllib.parse.urlencode({
             "q": query,
-            "license_type": "commercial",
+            "license_type": "commercial,modification",
             "page_size": 8,
         })
         req = urllib.request.Request(api, headers={"User-Agent": "mwn-newsroom/1.0 (+https://mwnwire.live)"})
@@ -675,14 +746,23 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 2) -> l
                 continue
             b64 = _make_thumb_b64(raw)
             if b64:
-                lic = (res.get("license") or "by").upper()
+                lic_raw = (res.get("license") or "").strip().lower()
+                lic_check = lic_raw if lic_raw in ("cc0", "pdm") else f"cc-{lic_raw}"
+                if not _is_commercial_derivative_license(lic_check):
+                    continue
+                lic = lic_raw.upper() or "BY"
                 creator = (res.get("creator") or "Openverse Contributor").strip()
                 cred = "Photo: Openverse (Public Domain)" if lic in ("CC0", "PDM") else f"Photo: {creator} / Openverse (CC-{lic})"
+                lic_name = "Public Domain" if lic in ("CC0", "PDM") else f"CC {lic}"
+                lic_url = (res.get("license_url") or "").strip() or _resolve_license_url(lic_check)
                 out.append({
                     "full_url": full_u,
                     "fallback_url": thumb_u,
                     "thumb_b64": b64,
                     "credit": cred[:90],
+                    "source_url": (res.get("foreign_landing_url") or full_u).strip(),
+                    "license_name": lic_name,
+                    "license_url": lic_url,
                     "source_type": "openverse",
                     "is_person": False,
                 })
@@ -715,6 +795,7 @@ def step2_vision_select(title: str, summary: str, candidates: list[dict], is_lan
             "Review the candidate images (indexed 0 to N-1) for the news article below and pick the ONE photo that genuinely fits.\n"
             "ACCEPTED EDITORIAL STANDARD:\n"
             "- For a named person story, ONLY accept an authentic photo of that named person OR their real institution/venue (never a different person's face).\n"
+            "- DEFAMATION & IDENTITY RULE: For any named real person story, ONLY accept a portrait if you are 100% certain it depicts that exact named individual. If there is ANY doubt about identity, REJECT (-1) so the pipeline falls back to a verified venue/context photo or an AI editorial illustration.\n"
             "- For events/policies/science/weather/sports/business where an exact breaking photo isn't in free archives, clean modern THEMATIC editorial photos "
             "depicting the real subject, venue, or setting (e.g., ocean coast for coastal incident, NFL stadium for NFL spending, power grid/storm for blackout prep, chip cleanroom/servers for AI race, UK Parliament for BBC debate) ARE good fits.\n"
             "STRICT REJECTION RULES — Return selected_index = -1 if ALL candidates have ANY of these defects:\n"
@@ -1117,9 +1198,9 @@ def _generate_unique_editorial_card(title: str, category: str, img_id: str, out_
         return False
 
 
-def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out_path: Path, is_landmark_fallback: bool = False) -> tuple[str | None, str]:
+def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out_path: Path, is_landmark_fallback: bool = False) -> tuple[str | None, dict, str]:
     if not candidates:
-        return None, "REJECTED ALL (No candidates found)"
+        return None, {}, "REJECTED ALL (No candidates found)"
     sel_idx, reason = step2_vision_select(title, summary, candidates, is_landmark_fallback=is_landmark_fallback)
     if sel_idx >= 0:
         win = candidates[sel_idx]
@@ -1129,12 +1210,17 @@ def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out
         history = _load_used_history()
         used = _load_used_urls()
         if raw_hi and _is_duplicate_media(win["full_url"], raw_hi, history, used):
-            return None, f"REJECTED DUPLICATE [{sel_idx}]"
+            return None, {}, f"REJECTED DUPLICATE [{sel_idx}]"
         if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=win["is_person"]):
             _record_used_media(win["full_url"], raw_hi, out_path.stem)
-            return win["credit"], f"PASS [{sel_idx}] ({reason})"
-        return None, f"Download fail [{sel_idx}]"
-    return None, f"REJECTED ALL ({reason})"
+            credit_meta = {
+                "image_source_url": (win.get("source_url") or "").strip(),
+                "image_license_name": (win.get("license_name") or "").strip(),
+                "image_license_url": (win.get("license_url") or "").strip(),
+            }
+            return win["credit"], credit_meta, f"PASS [{sel_idx}] ({reason})"
+        return None, {}, f"Download fail [{sel_idx}]"
+    return None, {}, f"REJECTED ALL ({reason})"
 
 
 def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: bool = True) -> tuple[str, str, dict]:
@@ -1178,6 +1264,7 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
 
     vision_note = ""
     credit = None
+    credit_meta: dict = {}
 
     # STEP 2 / 3: Strictly Vision-Gated Selection
     if route == "ai_illustration":
@@ -1192,7 +1279,7 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
                 vision_note = f"{hf_note} -> {ai_note}"
             else:
                 cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=4)
-                credit, stock_note = _try_stock_with_vision(title, summary, cands, out_path)
+                credit, credit_meta, stock_note = _try_stock_with_vision(title, summary, cands, out_path)
                 vision_note = f"{hf_note} -> {ai_note} -> {stock_note}".strip(" ->")
                 if not credit:
                     ok_pol, pol_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
@@ -1201,7 +1288,7 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
                         vision_note = f"{vision_note} -> {pol_note}".strip(" ->")
     else:
         cands = _gather_stock_candidates(queries, route, person_name, used, max_cands=4)
-        credit, vision_note = _try_stock_with_vision(title, summary, cands, out_path)
+        credit, credit_meta, vision_note = _try_stock_with_vision(title, summary, cands, out_path)
 
         # If person lookup failed, try thematic stock queries (Openverse + Commons + Wikipedia) before fallback
         if not credit and route == "wikipedia_person" and queries:
@@ -1209,7 +1296,7 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
             seen_u = {c["full_url"] for c in cands}
             theme_cands = [c for c in theme_cands if c["full_url"] not in seen_u]
             if theme_cands:
-                credit, theme_note = _try_stock_with_vision(title, summary, theme_cands, out_path)
+                credit, credit_meta, theme_note = _try_stock_with_vision(title, summary, theme_cands, out_path)
                 vision_note = f"{vision_note} -> Theme {theme_note}".strip(" ->")
 
         if not credit:
@@ -1223,7 +1310,7 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
                         break
                 if not lm_cands:
                     lm_cands = _fetch_commons_candidates(ordered_lm[0], set(), limit=3, allow_portrait=False)
-                credit, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
+                credit, credit_meta, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
                 vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
             else:
                 ok_ai, ai_credit, ai_note = _generate_ai_editorial_with_fallback(title, ai_prompt, cat, out_path, base_seed)
@@ -1237,7 +1324,15 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
         _mark_image_request_resolved(img_id)
         item["image"] = pub_url
         item["image_credit"] = credit
-        return pub_url, credit, {"route": route, "vision": vision_note, "final_source": credit, "is_fallback": False, "img_id": img_id}
+        for k in ("image_source_url", "image_license_name", "image_license_url"):
+            val = (credit_meta or {}).get(k, "")
+            if val:
+                item[k] = val
+            else:
+                item.pop(k, None)
+        audit_info = {"route": route, "vision": vision_note, "final_source": credit, "is_fallback": False, "img_id": img_id}
+        audit_info.update({k: v for k, v in (credit_meta or {}).items() if v})
+        return pub_url, credit, audit_info
 
     if not allow_fallback_card:
         _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "held awaiting image")

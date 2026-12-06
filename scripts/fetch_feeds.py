@@ -164,8 +164,9 @@ def main():
         prev = prev_by_url.get(u)
         if prev and str(prev.get("image", "")).startswith("https://mwnwire.live/"):
             it["image"] = prev["image"]
-            if prev.get("image_credit"):
-                it["image_credit"] = prev["image_credit"]
+            for k in ("image_credit", "image_source_url", "image_license_name", "image_license_url"):
+                if prev.get(k):
+                    it[k] = prev[k]
         elif not str(it.get("image", "")).startswith("https://mwnwire.live/"):
             it["image"] = ""
     for old_it in prev_articles:
