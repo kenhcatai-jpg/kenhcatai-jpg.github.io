@@ -178,10 +178,13 @@
     injectStyles();
     const widget = buildWidget(cfg);
 
-    const attrBox = document.querySelector(".article-main .source-attribution-box");
-    if (attrBox && attrBox.parentNode) {
-      attrBox.parentNode.insertBefore(widget, attrBox.nextSibling);
-      return;
+    const isSpaHome = !!document.getElementById("home-view");
+    if (!isSpaHome) {
+      const attrBox = document.querySelector(".article-main .source-attribution-box");
+      if (attrBox && attrBox.parentNode) {
+        attrBox.parentNode.insertBefore(widget, attrBox.nextSibling);
+        return;
+      }
     }
 
     const footer = document.querySelector("footer.bbc-footer");

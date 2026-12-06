@@ -704,6 +704,6 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
         item["image_credit"] = credit
         return pub_url, credit, {"route": route, "vision": vision_note, "final_source": credit}
 
-    item["image"] = f"{SITE_BASE}/brand/mwn_cover.jpg"
+    item["image"] = f"{SITE_BASE}/brand/mwn-cover.jpg"
     item["image_credit"] = "Illustration: MWN Graphics"
     return item["image"], item["image_credit"], {"route": route, "vision": vision_note or "fallback cover", "final_source": "MWN Cover"}
