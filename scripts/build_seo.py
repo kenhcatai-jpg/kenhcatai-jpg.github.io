@@ -224,6 +224,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     }});
     renderC();
   </script>
+  <script src="../newsletter.js" defer></script>
 </body>
 </html>
 """

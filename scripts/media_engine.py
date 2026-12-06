@@ -339,7 +339,14 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
         )
         data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=14).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        bad_tokens = (
+            "satellite", "earth_from_space", "blue_marble", "map", "flag_of", "logo",
+            "icon", "diagram", "chart", "coat_of_arms", "seal_of", "signature", "svg", "locator",
+        )
         for pg in pages:
+            pg_title = (pg.get("title") or "").lower()
+            if any(bt in pg_title for bt in bad_tokens):
+                continue
             ii = (pg.get("imageinfo") or [{}])[0]
             mime = (ii.get("mime") or "").lower()
             if mime not in ("image/jpeg", "image/png"):
@@ -458,9 +465,7 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
         ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
         if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False):
             return True, f"AI QC PASS ({qc_reason})"
-        if attempt == len(attempts_cfg) - 1 and _process_and_save(raw, out_path, is_portrait_bias=False):
-            return True, f"AI accepted on retry ({qc_reason})"
-    return False, "Pollinations rate-limited after 3 retries"
+    return False, "Pollinations rejected by QC or rate-limited"
 
 
 def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]:
@@ -528,9 +533,17 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
         else:
             vision_note = f"REJECTED ALL ({reason})"
 
-    # STEP 3: Fallback to AI Editorial Illustration (non-politician) OR vetted U.S. landmark (politician)
+    # STEP 3: Fallback to AI Editorial Illustration (non-politician) OR vetted U.S. landmark (U.S. political only)
     if not credit:
-        if political:
+        us_blob = f" {title} {summary} {cat} ".lower()
+        us_political = political and any(
+            k in us_blob for k in (
+                "u.s.", "us ", "united states", "america", "american", "trump", "biden",
+                "congress", "senate", "white house", "washington", "pentagon", "supreme court",
+                "federal", "usaid", "ice ", "capitol",
+            )
+        )
+        if us_political:
             lm_idx = base_seed % len(US_LANDMARK_QUERIES)
             ordered_lm = US_LANDMARK_QUERIES[lm_idx:] + US_LANDMARK_QUERIES[:lm_idx]
             for lm_q in ordered_lm:
