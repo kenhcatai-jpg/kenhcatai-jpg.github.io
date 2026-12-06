@@ -16,6 +16,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+import editorial_guard as eg
 import media_engine
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
@@ -54,11 +55,22 @@ def score_story(item: dict) -> int:
     return score
 
 
-def pick_best_event(news_articles: list[dict], used_source_urls: set[str]) -> dict | None:
+def pick_best_event(
+    news_articles: list[dict],
+    used_source_urls: set[str],
+    recent_readiness_topics: list[tuple[str, float | None]] | None = None,
+) -> dict | None:
     candidates = []
+    recent = recent_readiness_topics or []
     for a in news_articles:
         url = a.get("url", "")
+        title = a.get("title", "")
         if not url or url in used_source_urls or "mwnwire.live" in url.lower() or a.get("category") == "Readiness":
+            continue
+        if eg.is_stub_title(title):
+            continue
+        is_dup, _ = eg.is_duplicate_topic(title, eg.parse_iso_ts(a.get("published_at", "")), recent, window_hours=72.0)
+        if is_dup:
             continue
         sc = score_story(a)
         if sc >= 5:
@@ -67,8 +79,13 @@ def pick_best_event(news_articles: list[dict], used_source_urls: set[str]) -> di
         # Fallback to top fresh U.S./Earth/Business story with real photo
         for a in news_articles[:25]:
             url = a.get("url", "")
+            title = a.get("title", "")
             if url and url not in used_source_urls and "mwnwire.live" not in url.lower() and a.get("category") != "Readiness" and a.get("image"):
-                return a
+                if eg.is_stub_title(title):
+                    continue
+                is_dup, _ = eg.is_duplicate_topic(title, eg.parse_iso_ts(a.get("published_at", "")), recent, window_hours=72.0)
+                if not is_dup:
+                    return a
         return None
     candidates.sort(key=lambda x: x[0], reverse=True)
     return candidates[0][1]
@@ -98,50 +115,62 @@ def generate_niche_article(event: dict, full_report: dict | None, key_idx: list[
         '  {"headline": "...", "summary": "1-2 crisp sentences <= 155 chars for meta description", '
         '"byline": "MWN U.S. Readiness Desk", "paragraphs": ["p1", "p2", "p3", "p4", "p5", "p6"]}'
     )
-    user_txt = (
+    base_user_txt = (
         f"Real Breaking Event Title: {event.get('title', '')}\n"
         f"Category: {event.get('category', '')} | Original Wire Source: {event.get('source', '')}\n"
         f"Summary: {event.get('summary', '')}\n"
         f"Additional Verified Reporting:\n{event_body[:1800]}"
     )
-    payload = json.dumps({
-        "systemInstruction": {"parts": [{"text": sys_prompt}]},
-        "contents": [{"role": "user", "parts": [{"text": user_txt}]}],
-        "generationConfig": {"temperature": 0.68, "responseMimeType": "application/json", "maxOutputTokens": 3200},
-    }).encode("utf-8")
 
-    while key_idx[0] < len(API_KEYS):
-        key = API_KEYS[key_idx[0]]
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key}"
-        req = urllib.request.Request(url, data=payload, method="POST", headers={"Content-Type": "application/json", "User-Agent": UA})
-        try:
-            with urllib.request.urlopen(req, timeout=40) as r:
-                data = json.loads(r.read().decode("utf-8"))
-            txt = data["candidates"][0]["content"]["parts"][0]["text"]
-            parsed = json.loads(txt)
-            paras = [p.strip() for p in parsed.get("paragraphs", []) if isinstance(p, str) and len(p.strip()) > 10]
-            if len(paras) < 4 or not parsed.get("headline"):
+    retry_feedback = ""
+    for attempt in range(2):
+        user_txt = base_user_txt if not retry_feedback else (
+            base_user_txt + f"\n\nREVISION REQUIRED — fix these issues from the previous draft: {retry_feedback}\n"
+        )
+        payload = json.dumps({
+            "systemInstruction": {"parts": [{"text": sys_prompt}]},
+            "contents": [{"role": "user", "parts": [{"text": user_txt}]}],
+            "generationConfig": {"temperature": 0.68, "responseMimeType": "application/json", "maxOutputTokens": 3200},
+        }).encode("utf-8")
+
+        parsed = None
+        while key_idx[0] < len(API_KEYS):
+            key = API_KEYS[key_idx[0]]
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key}"
+            req = urllib.request.Request(url, data=payload, method="POST", headers={"Content-Type": "application/json", "User-Agent": UA})
+            try:
+                with urllib.request.urlopen(req, timeout=40) as r:
+                    data = json.loads(r.read().decode("utf-8"))
+                txt = data["candidates"][0]["content"]["parts"][0]["text"]
+                parsed = json.loads(txt)
+                break
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 403):
+                    print(f"[NICHE SEO ROTATE] Key #{key_idx[0] + 1} hit HTTP {e.code}, switching...")
+                    key_idx[0] += 1
+                    continue
+                print(f"[NICHE SEO ERR] HTTP {e.code}")
                 return None
-            # Reject if AI cliché slipped through; lightly clean or accept clean text
-            joined_low = " ".join(paras).lower()
-            cliche_hits = [w for w in BANNED_AI_PHRASES if w in joined_low]
-            if cliche_hits:
-                print(f"[NICHE SEO NOTE] Minor phrase overlap: {cliche_hits}")
+            except Exception as e:
+                print(f"[NICHE SEO ERR] {e}")
+                return None
+
+        if not parsed or not parsed.get("headline"):
+            return None
+        paras = [eg.strip_markdown(p) for p in parsed.get("paragraphs", []) if isinstance(p, str) and len(p.strip()) > 10]
+        failures = eg.check_article_quality(paras, min_words=650, min_paragraphs=6)
+        if not failures:
             return {
                 "headline": parsed["headline"].strip()[:110],
                 "summary": parsed.get("summary", paras[0][:155]).strip()[:165],
                 "byline": parsed.get("byline", "MWN U.S. Readiness Desk").strip(),
                 "paragraphs": paras[:22],
             }
-        except urllib.error.HTTPError as e:
-            if e.code in (429, 403):
-                print(f"[NICHE SEO ROTATE] Key #{key_idx[0] + 1} hit HTTP {e.code}, switching...")
-                key_idx[0] += 1
-                continue
-            print(f"[NICHE SEO ERR] HTTP {e.code}")
-            return None
-        except Exception as e:
-            print(f"[NICHE SEO ERR] {e}")
+        if attempt == 0:
+            retry_feedback = "; ".join(failures)
+            print(f"[NICHE SEO RETRY] {retry_feedback}")
+        else:
+            print(f"[NICHE SEO REJECT] {'; '.join(failures)}")
             return None
     return None
 
@@ -180,8 +209,21 @@ def main():
     news = json.loads(news_path.read_text(encoding="utf-8"))
     articles_map = json.loads(arts_path.read_text(encoding="utf-8"))
     used_sources = {x.get("source_url") for x in log if x.get("source_url")}
+    recent_readiness_topics: list[tuple[str, float | None]] = []
+    for x in log:
+        ts = eg.parse_iso_ts(f"{x.get('date', '')}T12:00:00+00:00") if x.get("date") else None
+        for t in (x.get("event_title", ""), x.get("headline", "")):
+            if t:
+                recent_readiness_topics.append((t, ts))
+    for d in drafts.values():
+        if isinstance(d, dict) and d.get("kind") == "niche_seo":
+            nle = d.get("niche_log_entry") or {}
+            ts = float(d["held_at"]) if d.get("held_at") else None
+            for t in (nle.get("event_title", ""), nle.get("headline", "")):
+                if t:
+                    recent_readiness_topics.append((t, ts))
 
-    event = pick_best_event(news.get("articles", []), used_sources)
+    event = pick_best_event(news.get("articles", []), used_sources, recent_readiness_topics)
     if not event:
         print("[NICHE SEO] No eligible breaking event found today.")
         return

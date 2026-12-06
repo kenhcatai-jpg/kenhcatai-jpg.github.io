@@ -45,12 +45,26 @@ def version_local_image(img_url: str) -> str:
     return img_url
 
 
+def clean_inline_md(s: str) -> str:
+    s = re.sub(r"\*\*(.+?)\*\*", r"\1", s or "")
+    s = re.sub(r"__(.+?)__", r"\1", s)
+    return s
+
+
+def make_image_alt(a: dict, rep: dict | None) -> str:
+    alt = (rep or {}).get("image_alt") or ""
+    if alt.strip():
+        return alt.strip()[:160]
+    cat = a.get("category") or "News"
+    return f"{a.get('title', 'MWN story')} — {cat} news photo"[:160]
+
+
 def build_related_card(r: dict, rslug: str) -> str:
     img = ""
     if r.get("image"):
         img = (
             f'<div class="card-img-wrap"><a href="{esc(rslug)}.html">'
-            f'<img src="{esc(r["image"])}" alt="{esc(r["title"])}" loading="lazy" />'
+            f'<img src="{esc(r["image"])}" alt="{esc(make_image_alt(r, None))}" width="1200" height="675" loading="lazy" decoding="async" />'
             f"</a></div>"
         )
     return (
@@ -73,7 +87,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     in_ul = False
     p_idx = 0
     for raw_p in paragraphs:
-        p = (raw_p or "").strip()
+        p = clean_inline_md((raw_p or "").strip())
         if not p:
             continue
         if p.startswith("## "):
@@ -107,8 +121,9 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             cap_parts.append(f'<a href="{esc(src_u)}" target="_blank" rel="nofollow noopener">Source</a>')
         if lic_u.startswith("https://"):
             cap_parts.append(f'<a href="{esc(lic_u)}" target="_blank" rel="nofollow noopener">{esc(lic_n or "License")}</a>')
+        img_alt = make_image_alt(a, rep)
         fig_html = (
-            f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(a["title"])}" fetchpriority="high" decoding="async" />'
+            f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(img_alt)}" width="1200" height="675" fetchpriority="high" decoding="async" />'
             f'<figcaption>{" · ".join(cap_parts)}</figcaption></figure>'
         )
     rel_html = "\n".join(build_related_card(r, rslug) for r, rslug in related)
@@ -124,14 +139,20 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     tw_img = f'<meta name="twitter:image" content="{esc(img_abs)}" />'
     orig_badge = '<span class="orig-tag">MWN REPORT</span>' if rep else ""
 
+    date_modified = (rep or {}).get("written_at") or a["published_at"]
     ld_json = json.dumps({
         "@context": "https://schema.org",
         "@type": "NewsArticle",
         "headline": a["title"][:110],
         "description": a.get("summary") or a["title"],
-        "image": [img_abs],
+        "image": {
+            "@type": "ImageObject",
+            "url": img_abs,
+            "width": 1200,
+            "height": 675,
+        },
         "datePublished": a["published_at"],
-        "dateModified": a["published_at"],
+        "dateModified": date_modified,
         "articleSection": a["category"],
         "inLanguage": "en-US",
         "author": {"@type": "Organization", "name": byline, "url": f"{BASE_URL}/about.html#{DESK_ANCHORS.get(a['category'], 'global-desk')}"},
@@ -139,10 +160,27 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             "@type": "Organization",
             "name": "Meridian World News (MWN)",
             "url": f"{BASE_URL}/",
-            "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/brand/mwn_avatar.jpg", "width": 512, "height": 512},
+            "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/brand/mwn-avatar.jpg", "width": 800, "height": 800},
         },
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
     }, ensure_ascii=False)
+    breadcrumb_json = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{BASE_URL}/"},
+            {"@type": "ListItem", "position": 2, "name": a["category"], "item": f"{BASE_URL}/"},
+            {"@type": "ListItem", "position": 3, "name": a["title"][:110], "item": url},
+        ],
+    }, ensure_ascii=False)
+    crumb_title = a["title"] if len(a["title"]) <= 68 else a["title"][:65].rstrip() + "…"
+    breadcrumb_html = (
+        f'<nav class="breadcrumb" aria-label="Breadcrumb">'
+        f'<a href="../">Home</a><span aria-hidden="true">›</span>'
+        f'<a href="../">{esc(a["category"])}</a><span aria-hidden="true">›</span>'
+        f'<span aria-current="page">{esc(crumb_title)}</span>'
+        f'</nav>'
+    )
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -164,6 +202,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <meta name="twitter:description" content="{esc(a.get("summary") or a["title"])}" />
   {tw_img}
   <script type="application/ld+json">{ld_json}</script>
+  <script type="application/ld+json">{breadcrumb_json}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -183,6 +222,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <main class="container article-page">
     <div class="article-layout">
       <article class="article-main">
+        {breadcrumb_html}
         {orig_badge}
         <h1>{esc(a["title"])}</h1>
         <div class="art-meta"><strong>{esc(byline)}</strong> · <span>{esc(a["published_at"][:10])}</span> · <span>{esc(read_time)}</span></div>
@@ -290,7 +330,8 @@ def main():
 
     Path("data/slugs.json").write_text(json.dumps(slug_map, indent=2), encoding="utf-8")
 
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    now_dt = datetime.now(timezone.utc)
+    now_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%S+00:00")
     urls_xml = [
         f"  <url><loc>{BASE_URL}/</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>",
         f"  <url><loc>{BASE_URL}/about.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
@@ -298,14 +339,45 @@ def main():
         f"  <url><loc>{BASE_URL}/dmca.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
         f"  <url><loc>{BASE_URL}/privacy.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
     ]
+    news_urls_xml = []
     for a, slug in selected:
-        lastmod = (a.get("published_at") or now_iso)[:10]
+        lastmod = a.get("published_at") or now_iso
         prio = "0.9" if a["url"] in reports else "0.7"
-        urls_xml.append(f"  <url><loc>{BASE_URL}/articles/{slug}.html</loc><lastmod>{lastmod}</lastmod><changefreq>daily</changefreq><priority>{prio}</priority></url>")
+        urls_xml.append(f"  <url><loc>{BASE_URL}/articles/{slug}.html</loc><lastmod>{esc(lastmod)}</lastmod><changefreq>daily</changefreq><priority>{prio}</priority></url>")
+        try:
+            pub_dt = datetime.fromisoformat(lastmod.replace("Z", "+00:00"))
+            age_hours = (now_dt - pub_dt).total_seconds() / 3600.0
+        except Exception:
+            age_hours = 9999.0
+        if age_hours <= 48.0 and len(news_urls_xml) < 1000:
+            news_urls_xml.append(
+                f"  <url>\n"
+                f"    <loc>{BASE_URL}/articles/{slug}.html</loc>\n"
+                f"    <news:news>\n"
+                f"      <news:publication>\n"
+                f"        <news:name>Meridian World News (MWN)</news:name>\n"
+                f"        <news:language>en</news:language>\n"
+                f"      </news:publication>\n"
+                f"      <news:publication_date>{esc(lastmod)}</news:publication_date>\n"
+                f"      <news:title>{esc(a['title'])}</news:title>\n"
+                f"    </news:news>\n"
+                f"  </url>"
+            )
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls_xml) + "\n</urlset>\n"
     Path("sitemap.xml").write_text(sitemap, encoding="utf-8")
+    news_sitemap = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+        + "\n".join(news_urls_xml) + "\n</urlset>\n"
+    )
+    Path("news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
     Path("CNAME").write_text("mwnwire.live\n", encoding="utf-8")
-    Path("robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /dashboard.html\n\nSitemap: {BASE_URL}/sitemap.xml\n", encoding="utf-8")
+    Path("robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nDisallow: /dashboard.html\n\n"
+        f"Sitemap: {BASE_URL}/sitemap.xml\n"
+        f"Sitemap: {BASE_URL}/news-sitemap.xml\n",
+        encoding="utf-8",
+    )
 
     rss_items = []
     for a, slug in selected[:20]:
@@ -328,7 +400,80 @@ def main():
         + "\n".join(rss_items) + "\n  </channel>\n</rss>\n"
     )
     Path("feed.xml").write_text(feed_xml, encoding="utf-8")
-    print(f"Built {len(selected)} static SEO HTML pages, sitemap.xml, robots.txt, and feed.xml.")
+    ssr_count = inject_index_ssr(selected, reports)
+    print(f"Built {len(selected)} static SEO HTML pages, sitemap.xml, news-sitemap.xml ({len(news_urls_xml)} URLs), robots.txt, feed.xml, and {ssr_count} SSR links in index.html.")
+
+
+def inject_index_ssr(selected: list[tuple[dict, str]], reports: dict) -> int:
+    idx_path = Path("index.html")
+    if not idx_path.exists():
+        return 0
+    html_txt = idx_path.read_text(encoding="utf-8")
+    with_img = [(a, s) for a, s in selected if a.get("image")]
+    lead = with_img[0] if with_img else None
+    left_two = with_img[1:3]
+    bullets = selected[3:6]
+    right_four = selected[6:10]
+
+    def ssr_card(a: dict, s: str) -> str:
+        href = f"articles/{esc(s)}.html"
+        img_b = (
+            f'<div class="card-img-wrap"><a href="{href}">'
+            f'<img src="{esc(a["image"])}" alt="{esc(make_image_alt(a, reports.get(a["url"])))}" width="1200" height="675" loading="lazy" />'
+            f'</a></div>'
+        ) if a.get("image") else ""
+        return (
+            f'<article class="card">{img_b}'
+            f'<span class="orig-tag">MWN REPORT</span>'
+            f'<h3><a href="{href}">{esc(a["title"])}</a></h3>'
+            f'<p>{esc(a.get("summary") or "")}</p>'
+            f'<div class="meta-row"><span class="meta-cat">{esc(a["category"])}</span></div>'
+            f'</article>'
+        )
+
+    lead_html = ""
+    if lead:
+        la, ls = lead
+        lhref = f"articles/{esc(ls)}.html"
+        lead_html = (
+            f'<a href="{lhref}"><img class="lead-img" src="{esc(la["image"])}" alt="{esc(make_image_alt(la, reports.get(la["url"])))}" width="1200" height="675" /></a>'
+            f'<span class="orig-tag">MWN REPORT</span>'
+            f'<h1><a href="{lhref}">{esc(la["title"])}</a></h1>'
+            f'<p class="lead-desc">{esc(la.get("summary") or "")}</p>'
+            f'<ul class="related-bullets">'
+            + "".join(f'<li><a href="articles/{esc(bs)}.html">{esc(ba["title"])}</a></li>' for ba, bs in bullets)
+            + '</ul>'
+        )
+    right_html = "".join(
+        f'<article class="text-story"><h3><a href="articles/{esc(rs)}.html">{esc(ra["title"])}</a></h3>'
+        f'<p>{esc(ra.get("summary") or "")}</p>'
+        f'<div class="meta-row"><span class="meta-cat">{esc(ra["category"])}</span></div></article>'
+        for ra, rs in right_four
+    )
+    hero_ssr = (
+        f'<div class="hero-left">{"".join(ssr_card(a, s) for a, s in left_two)}</div>'
+        f'<div class="hero-center">{lead_html}</div>'
+        f'<div class="hero-right">{right_html}</div>'
+    )
+    most_read_ssr = "".join(
+        f'<li class="most-read-item"><span class="mr-num">{n + 1}</span>'
+        f'<a class="mr-title" href="articles/{esc(s)}.html">{esc(a["title"])}</a></li>'
+        for n, (a, s) in enumerate(selected[:10])
+    )
+    html_txt = re.sub(
+        r"<!-- MWN_SSR_START -->.*?<!-- MWN_SSR_END -->",
+        lambda _: f"<!-- MWN_SSR_START -->{hero_ssr}<!-- MWN_SSR_END -->",
+        html_txt,
+        flags=re.DOTALL,
+    )
+    html_txt = re.sub(
+        r"<!-- MWN_MOST_READ_START -->.*?<!-- MWN_MOST_READ_END -->",
+        lambda _: f"<!-- MWN_MOST_READ_START -->{most_read_ssr}<!-- MWN_MOST_READ_END -->",
+        html_txt,
+        flags=re.DOTALL,
+    )
+    idx_path.write_text(html_txt, encoding="utf-8")
+    return min(10, len(selected))
 
 
 if __name__ == "__main__":

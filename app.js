@@ -33,7 +33,7 @@ function cardHtml(a, idx, showSummary = true) {
   const staticPath = slugMap[a.url];
   const href = staticPath || `?story=${idx}`;
   const imgBlock = a.image
-    ? `<div class="card-img-wrap"><a href="${href}" ${staticPath ? "" : `onclick="openStory(event, ${idx})"`}><img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy" onerror="this.parentElement.parentElement.style.display='none'" /></a></div>`
+    ? `<div class="card-img-wrap"><a href="${href}" ${staticPath ? "" : `onclick="openStory(event, ${idx})"`}><img src="${esc(a.image)}" alt="${esc(a.title)}" width="1200" height="675" loading="lazy" onerror="this.parentElement.parentElement.style.display='none'" /></a></div>`
     : "";
   return `
     <article class="card">
@@ -77,7 +77,7 @@ function openStory(e, idx, pushState = true) {
   const fig = document.getElementById("art-figure");
   if (a.image) {
     fig.style.display = "block";
-    fig.innerHTML = `<img src="${esc(a.image)}" alt="${esc(a.title)}" /><figcaption>Photo via ${esc(a.source)} RSS wire</figcaption>`;
+    fig.innerHTML = `<img src="${esc(a.image)}" alt="${esc(a.title)}" width="1200" height="675" /><figcaption>Photo via ${esc(a.source)} RSS wire</figcaption>`;
   } else {
     fig.style.display = "none";
   }
@@ -161,7 +161,7 @@ function renderHome() {
     <div class="hero-center">
       ${lead ? `
         <a ${storyAttr(lead.a, lead.i)}>
-          <img class="lead-img" src="${esc(lead.a.image)}" alt="${esc(lead.a.title)}" />
+          <img class="lead-img" src="${esc(lead.a.image)}" alt="${esc(lead.a.title)}" width="1200" height="675" />
         </a>
         ${fullReports[lead.a.url] ? `<span class="orig-tag">MWN REPORT</span>` : ""}
         <h1><a ${storyAttr(lead.a, lead.i)}>${esc(lead.a.title)}</a></h1>

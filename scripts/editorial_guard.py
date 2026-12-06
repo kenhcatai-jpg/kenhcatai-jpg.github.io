@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""Shared editorial quality gate, anti-AI-slop filter, and 72-hour topic dedup."""
+import re
+from datetime import datetime
+
+BANNED_AI_PHRASES = (
+    "delve", "delves", "delving", "tapestry", "testament", "pivotal",
+    "underscore", "underscores", "underscoring", "landscape", "crucial",
+    "game-changer", "game changer", "in conclusion", "it is worth noting",
+    "it is important to note", "remains to be seen", "a stark reminder",
+    "navigating the complexities", "navigate the complexities",
+    "raises important questions", "ever-evolving", "moreover", "furthermore",
+    "paramount", "beacon of", "foster a sense", "comprehensive guide",
+    "realm", "empower", "empowering", "in today's fast-paced",
+)
+
+_BANNED_PATTERNS = [
+    (phrase, re.compile(r"\b" + re.escape(phrase) + r"\b", re.IGNORECASE))
+    for phrase in BANNED_AI_PHRASES
+]
+
+PLACEHOLDER_PATTERNS = (
+    re.compile(r"\[(?:insert|source|citation|link|name|date|tbd|todo|placeholder|your [^\]]+)[^\]]*\]", re.IGNORECASE),
+    re.compile(r"\blorem ipsum\b", re.IGNORECASE),
+    re.compile(r"\bTBD\b"),
+    re.compile(r"\bTODO\b"),
+    re.compile(r"\{\{[^}]+\}\}"),
+)
+
+_THROAT_CLEARING_PREFIXES = (
+    "in recent years",
+    "in today's",
+    "as the world",
+    "throughout history",
+    "it is no secret",
+)
+
+_STUB_TITLE_RE = re.compile(
+    r"^(here'?s the latest|live updates?|what to know|latest updates?|watch live|breaking news)\b\.?$",
+    re.IGNORECASE,
+)
+
+_TITLE_STOPWORDS = {
+    "that", "this", "with", "from", "into", "over", "after", "before", "about",
+    "amid", "under", "what", "when", "where", "which", "while", "will", "would",
+    "could", "should", "have", "has", "been", "being", "their", "there", "they",
+    "them", "more", "most", "some", "such", "than", "then", "very", "just", "says",
+    "said", "report", "reports", "news", "breaking", "update", "live", "watch",
+}
+
+_ENTITY_SKIP = {
+    "The", "This", "That", "After", "Before", "Amid", "Over", "Under", "How",
+    "Why", "What", "When", "Where", "Who", "Will", "New", "More", "First", "Last",
+    "Breaking", "Report", "Reports", "Watch", "Live", "Inside", "Could", "Should",
+}
+
+
+def strip_markdown(text: str) -> str:
+    """Strip inline markdown artifacts while preserving leading '## ', '- ', '* '."""
+    s = (text or "").strip()
+    prefix = ""
+    for pfx in ("## ", "- ", "* "):
+        if s.startswith(pfx):
+            prefix = pfx
+            s = s[len(pfx):]
+            break
+    s = re.sub(r"\*\*(.+?)\*\*", r"\1", s)
+    s = re.sub(r"__(.+?)__", r"\1", s)
+    s = re.sub(r"`([^`]+)`", r"\1", s)
+    return prefix + s.strip()
+
+
+def is_stub_title(title: str) -> bool:
+    """Return True if headline is a generic live-blog stub or too short."""
+    t = (title or "").strip()
+    if len(t) < 20 or len(t.split()) < 4:
+        return True
+    return bool(_STUB_TITLE_RE.match(t))
+
+
+def _source_mentioned(text: str, source_name: str) -> bool:
+    low = text.lower()
+    src = (source_name or "").strip().lower()
+    if not src:
+        return True
+    if src in low:
+        return True
+    for tok in re.findall(r"[a-z0-9]{2,}", src):
+        if tok in {"the", "news", "wire", "via", "and", "of", "com"}:
+            continue
+        if re.search(r"\b" + re.escape(tok) + r"\b", low):
+            return True
+    return False
+
+
+def check_article_quality(
+    paragraphs: list[str],
+    *,
+    min_words: int,
+    require_source: str | None = None,
+    extra_sources: list[str] | None = None,
+    min_paragraphs: int = 3,
+) -> list[str]:
+    """Return list of quality-gate failure reasons; empty list means PASS."""
+    reasons: list[str] = []
+    clean_paras = [p.strip() for p in (paragraphs or []) if p and p.strip()]
+    if len(clean_paras) < min_paragraphs:
+        reasons.append(f"too few paragraphs ({len(clean_paras)} < {min_paragraphs})")
+        return reasons
+
+    joined = " ".join(clean_paras)
+    words = len(joined.split())
+    if words < min_words:
+        reasons.append(f"too short ({words} words < {min_words})")
+
+    cliches = [phrase for phrase, pat in _BANNED_PATTERNS if pat.search(joined)]
+    if cliches:
+        reasons.append(f"banned AI clichés: {', '.join(cliches[:5])}")
+
+    for pat in PLACEHOLDER_PATTERNS:
+        m = pat.search(joined)
+        if m:
+            reasons.append(f"placeholder/template artifact: {m.group(0)}")
+            break
+
+    if "**" in joined or "__" in joined or "```" in joined:
+        reasons.append("raw markdown formatting found")
+
+    lead_low = clean_paras[0].lower()
+    if any(lead_low.startswith(pfx) for pfx in _THROAT_CLEARING_PREFIXES):
+        reasons.append("vague throat-clearing lead in paragraph 1")
+
+    if require_source:
+        first_two = " ".join(clean_paras[:2])
+        candidates = [require_source] + list(extra_sources or [])
+        if not any(_source_mentioned(first_two, s) for s in candidates if s):
+            reasons.append(f"missing source attribution ({require_source}) in paragraphs 1-2")
+
+    return reasons
+
+
+def parse_iso_ts(val: str) -> float | None:
+    if not val:
+        return None
+    try:
+        return datetime.fromisoformat(val.replace("Z", "+00:00")).timestamp()
+    except Exception:
+        return None
+
+
+def sig_tokens(title: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", (title or "").lower())
+    return {w for w in words if len(w) >= 4 and w not in _TITLE_STOPWORDS}
+
+
+def entity_tokens(title: str) -> set[str]:
+    words = re.findall(r"\b[A-Z][A-Za-z0-9'-]{2,}\b", title or "")
+    return {w.lower() for w in words if w not in _ENTITY_SKIP}
+
+
+def is_duplicate_topic(
+    candidate_title: str,
+    candidate_ts: float | None,
+    existing_records: list[tuple[str, float | None]],
+    window_hours: float = 72.0,
+) -> tuple[bool, str]:
+    """Check if candidate_title duplicates any existing topic within window_hours."""
+    sig_c = sig_tokens(candidate_title)
+    ent_c = entity_tokens(candidate_title)
+    if len(sig_c) < 2:
+        return False, ""
+
+    window_sec = window_hours * 3600.0
+    for ex_title, ex_ts in existing_records:
+        if not ex_title:
+            continue
+        if candidate_ts is not None and ex_ts is not None:
+            if abs(candidate_ts - ex_ts) > window_sec:
+                continue
+        sig_e = sig_tokens(ex_title)
+        if len(sig_e) < 2:
+            continue
+        shared_sig = sig_c & sig_e
+        union_sig = sig_c | sig_e
+        jaccard = len(shared_sig) / len(union_sig) if union_sig else 0.0
+        min_len = min(len(sig_c), len(sig_e))
+        overlap_ratio = len(shared_sig) / min_len if min_len else 0.0
+        shared_ent = ent_c & entity_tokens(ex_title)
+
+        if (
+            jaccard >= 0.35
+            or (len(shared_sig) >= 3 and overlap_ratio >= 0.55)
+            or (len(shared_ent) >= 2 and jaccard >= 0.25)
+        ):
+            return True, ex_title
+
+    return False, ""

@@ -14,8 +14,9 @@ import re
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
+import editorial_guard as eg
 import media_engine
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
@@ -184,72 +185,98 @@ def build_system_prompt(
     return f"""You are a senior human journalist at an independent American newsroom ({byline_hint}).
 Voice & Angle: {voice_guide}
 {sig_line}
-Write an original {target_paras}-paragraph news briefing based ONLY on the provided headline, source, category, and RSS summary.
+Write an original {target_paras}-paragraph news briefing (260 to 380 words total) based ONLY on the provided headline, source, category, and RSS summary.
 
 STRICT EDITORIAL RULES:
 1. NEVER invent quotes, statistics, dates, polling numbers, or names not present in the input. You may add accurate, concise general context that helps a U.S. reader understand why the story matters.
 {attr_rule}
-3. Sound unmistakably human: lead with the sharpest fact (no throat-clearing), mix short punchy sentences (8-12 words) with fuller analytical ones, use active voice and concrete verbs.
+3. Inverted pyramid & human rhythm: Paragraph 1 MUST state the sharpest concrete development, named entity/number, and source attribution immediately (zero throat-clearing). Mix short punchy sentences (8-12 words) with fuller analytical ones, using active voice and concrete verbs. No markdown (**bold**, bullets) inside paragraphs.
 4. End with a sharp forward-looking observation or "what to watch next" angle—never a generic summary sentence.
-5. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
+5. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "crucial", "game-changer", "moreover", "furthermore", "paramount", "realm", "empower", "in conclusion", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
 6. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "2 min read" or "3 min read"), and "paragraphs" (array of {target_paras} strings).
 """
 
 
 def generate_article(item: dict, key_idx: list[int], top_signals: list[str] | None = None, extra_sources: list[dict] | None = None) -> dict | None:
-    target_paras = random.choice([3, 4, 4, 5])
+    target_paras = random.choice([4, 4, 5])
     primary_source = _clean_source_name(item.get("source", ""))
     extra_names = [_clean_source_name(s.get("source", "")) for s in (extra_sources or [])]
     sys_prompt = build_system_prompt(item.get("category", "World"), target_paras, primary_source, extra_names, top_signals)
-    user_text = (
+    base_user_text = (
         f"Category: {item['category']}\n"
         f"Source: {primary_source}\n"
         f"Headline: {item['title']}\n"
         f"RSS Summary: {item.get('summary', '')}\n"
     )
     for idx, ex in enumerate(extra_sources or [], 1):
-        user_text += (
+        base_user_text += (
             f"\nCorroborating Source {idx}: {_clean_source_name(ex.get('source', ''))}\n"
             f"Headline {idx}: {ex.get('title', '')}\n"
             f"RSS Summary {idx}: {ex.get('summary', '')}\n"
         )
-    payload = json.dumps({
-        "systemInstruction": {"parts": [{"text": sys_prompt}]},
-        "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-        "generationConfig": {"temperature": 0.72, "responseMimeType": "application/json"},
-    }).encode("utf-8")
 
-    while key_idx[0] < len(API_KEYS):
-        key = API_KEYS[key_idx[0]]
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key}"
-        req = urllib.request.Request(
-            url,
-            data=payload,
-            method="POST",
-            headers={
-                "Content-Type": "application/json",
-                "User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)",
-            },
+    retry_feedback = ""
+    for attempt in range(2):
+        user_text = base_user_text if not retry_feedback else (
+            base_user_text + f"\nREVISION REQUIRED — fix these issues from the previous draft: {retry_feedback}\n"
         )
-        try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            raw = data["candidates"][0]["content"]["parts"][0]["text"]
-            parsed = json.loads(raw)
-            if isinstance(parsed.get("paragraphs"), list) and len(parsed["paragraphs"]) >= 3:
-                byline_default = PERSONAS.get(item.get("category", "World"), PERSONAS["World"])[0]
-                return {
-                    "byline": str(parsed.get("byline") or byline_default),
-                    "read_time": str(parsed.get("read_time") or f"{max(2, len(parsed['paragraphs']) - 1)} min read"),
-                    "paragraphs": [str(p).strip() for p in parsed["paragraphs"] if str(p).strip()],
-                }
+        payload = json.dumps({
+            "systemInstruction": {"parts": [{"text": sys_prompt}]},
+            "contents": [{"role": "user", "parts": [{"text": user_text}]}],
+            "generationConfig": {"temperature": 0.72, "responseMimeType": "application/json"},
+        }).encode("utf-8")
+
+        parsed = None
+        while key_idx[0] < len(API_KEYS):
+            key = API_KEYS[key_idx[0]]
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key}"
+            req = urllib.request.Request(
+                url,
+                data=payload,
+                method="POST",
+                headers={
+                    "Content-Type": "application/json",
+                    "User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)",
+                },
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                raw = data["candidates"][0]["content"]["parts"][0]["text"]
+                parsed = json.loads(raw)
+                break
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 403):
+                    print(f"[ROTATE] Key #{key_idx[0] + 1} hit HTTP {e.code}, switching to next key...")
+                    key_idx[0] += 1
+                    continue
+                raise
+
+        if not parsed or not isinstance(parsed.get("paragraphs"), list):
             return None
-        except urllib.error.HTTPError as e:
-            if e.code in (429, 403):
-                print(f"[ROTATE] Key #{key_idx[0] + 1} hit HTTP {e.code}, switching to next key...")
-                key_idx[0] += 1
-                continue
-            raise
+
+        paras = [eg.strip_markdown(str(p)) for p in parsed["paragraphs"] if str(p).strip()]
+        failures = eg.check_article_quality(
+            paras,
+            min_words=220,
+            require_source=primary_source,
+            extra_sources=extra_names,
+            min_paragraphs=3,
+        )
+        if not failures:
+            byline_default = PERSONAS.get(item.get("category", "World"), PERSONAS["World"])[0]
+            return {
+                "byline": str(parsed.get("byline") or byline_default),
+                "read_time": str(parsed.get("read_time") or f"{max(2, len(paras) - 1)} min read"),
+                "paragraphs": paras,
+                "written_at": datetime.now(timezone.utc).isoformat(),
+            }
+        if attempt == 0:
+            retry_feedback = "; ".join(failures)
+            print(f"[QUALITY-RETRY] {item['title'][:55]} | {retry_feedback}")
+        else:
+            print(f"[QUALITY-REJECT] {item['title'][:55]} | {'; '.join(failures)}")
+            return None
     return None
 
 
@@ -290,11 +317,34 @@ def main():
     written = 0
     held_count = 0
     newly_held_urls: set[str] = set()
+    covered_urls: set[str] = set()
+
+    recent_topics: list[tuple[str, float | None]] = []
+    for a in news.get("articles", []):
+        u = a.get("url", "")
+        if u in articles_map:
+            ts = eg.parse_iso_ts(a.get("published_at") or articles_map[u].get("written_at", ""))
+            recent_topics.append((a.get("title", ""), ts))
+    for d in drafts.values():
+        if isinstance(d, dict) and isinstance(d.get("item"), dict):
+            it = d["item"]
+            recent_topics.append((it.get("title", ""), eg.parse_iso_ts(it.get("published_at", "")) or float(d.get("held_at", now_ts))))
+
     unwritten = [a for a in news.get("articles", []) if a["url"] not in articles_map and a["url"] not in held_urls]
     unwritten.sort(key=lambda a: a.get("published_at") or "", reverse=True)
     for item in unwritten:
         if written >= MAX_NEW_PER_RUN or key_idx[0] >= len(API_KEYS):
             break
+        if item["url"] in covered_urls:
+            continue
+        if eg.is_stub_title(item.get("title", "")):
+            print(f"[SKIP-STUB] {item.get('title', '')[:65]}")
+            continue
+        item_ts = eg.parse_iso_ts(item.get("published_at", ""))
+        is_dup, matched = eg.is_duplicate_topic(item.get("title", ""), item_ts, recent_topics, window_hours=72.0)
+        if is_dup:
+            print(f"[SKIP-DUP-72H] {item['title'][:55]} ~ {matched[:55]}")
+            continue
         try:
             extra_sources = find_corroborating_sources(item, news.get("articles", []))
             rep = generate_article(item, key_idx, top_signals, extra_sources=extra_sources)
@@ -330,6 +380,10 @@ def main():
                     articles_map[item["url"]] = rep
                     written += 1
                     print(f"[WROTE] ({item['category']}) {item['title'][:65]} | {credit}")
+                recent_topics.append((item["title"], item_ts))
+                for ex in extra_sources:
+                    if ex.get("url"):
+                        covered_urls.add(ex["url"])
         except Exception as e:
             print(f"[WARN] Failed {item['title'][:50]}: {e}")
 
