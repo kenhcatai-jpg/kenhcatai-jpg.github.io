@@ -16,6 +16,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -33,11 +35,9 @@ jobs:
           rm -rf scripts/__pycache__
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/images data/ articles sitemap.xml robots.txt feed.xml
-          [ -f news-sitemap.xml ] && git add news-sitemap.xml || true
+          git add -A
           if ! git diff --cached --quiet; then
             git commit -m "chore(media): Gemini Vision vetted 1200x675 local images across mwnwire.live"
-            git fetch origin main
-            git rebase -X ours origin/main || (git rebase --abort && git pull --no-rebase -X ours origin main)
+            git pull --rebase -X ours origin main || true
             git push origin main
           fi
