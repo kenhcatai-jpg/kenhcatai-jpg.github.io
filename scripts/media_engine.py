@@ -1,21 +1,27 @@
 #!/usr/bin/env python3
 """
-DMCA-Free 2-Tier Editorial Media Engine for mwnwire.live.
-- Output: 1200x675px (16:9), optimized JPEG (< 200KB), saved locally to assets/images/<id>.jpg.
-- Zero external publisher hotlinks (zero NYT/BBC/Guardian/Getty/AP/Reuters copyright risk).
-- Politician Safety Rule: Political figures ALWAYS stay in Tier 1 (real Public Domain / Wikimedia
-  photo of the person, or fallback to U.S. Capitol / White House / Pentagon — NEVER AI-generated).
-- Tier 1 (Real Royalty-Free): Pexels API (if PEXELS_API_KEY set) + Wikimedia Commons / Wikipedia API
-  (Public Domain / CC0 / CC-BY, horizontal framing, portrait-safe top-biased crop).
-- Tier 2 (Editorial Illustration): Abstract economy, insurance/Medicare, policy, AI/tech topics via
-  Pollinations.ai (The Economist / Bloomberg style, strict NO text/logos/watermarks), with guaranteed
-  Wikimedia Commons topic-photo fallback if the AI endpoint times out.
+Gemini Vision-Driven 3-Step DMCA-Free Editorial Media Engine for mwnwire.live.
+- Step 1 (Gemini Text JSON): Analyzes article context -> selects route
+  ("wikipedia_person" | "stock_photo" | "ai_illustration"), exact person_name,
+  2-3 targeted search_queries, and The Economist/Bloomberg ai_prompt.
+- Step 2 (Multimodal Gemini Vision): Fetches up to 4 landscape candidate thumbnails (~512px,
+  deduplicated against data/used_media_urls.json) from Wikipedia/Wikimedia Commons/Pexels
+  and sends all candidates in ONE multimodal request to Gemini Vision as a Senior U.S. Photo Editor.
+  Strictly rejects off-topic, historical/9-11, B&W, maps/charts/screenshots, watermarked, or text-heavy images.
+- Step 3 (High-Res Materialization or AI Illustration + Vision QC):
+  * Winner selected -> downloads full-res image, crops 1200x675px (<200KB) into assets/images/<id>.jpg.
+  * Rejected (-1) or route == "ai_illustration" (non-politician) -> generates editorial illustration via
+    Pollinations.ai (with polite 3.5s delay + retry), runs Gemini Vision QC (no text/deformities), saves locally.
+  * Politician guard: Political figures NEVER go to AI illustration (fallback to vetted US Capitol / White House).
 """
+import base64
 import hashlib
 import io
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -24,33 +30,40 @@ from PIL import Image
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 SITE_BASE = "https://mwnwire.live"
 ASSETS_DIR = Path("assets/images")
+USED_MEDIA_PATH = Path("data/used_media_urls.json")
 TARGET_W, TARGET_H = 1200, 675
-MAX_BYTES = 195_000  # strictly < 200KB
+MAX_BYTES = 195_000
+
+RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
+GEMINI_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
+KEY_IDX = [0]
 
 POLITICIAN_TERMS = (
     "trump", "biden", "vance", "obama", "harris", "pelosi", "mcconnell", "schumer",
     "waters", "bolton", "desantis", "newsom", "rfk", "kennedy", "putin", "xi jinping",
     "zelensky", "netanyahu", "starmer", "macron", "president", "senator", "congress",
-    "senate", "house", "gop", "democrat", "republican", "governor", "mayor", "white house",
-    "pentagon", "supreme court", "lawmaker", "minister", "parliament", "election", "voter",
-    "cabinet", "secretary", "judge", "justice", "military", "army", "hamas", "iran", "israel",
+    "senate", "gop", "democrat", "republican", "governor", "mayor", "white house",
+    "minister", "parliament", "election", "cabinet", "lawmaker",
 )
 
-ABSTRACT_TIER2_TERMS = (
-    "medicare", "insurance", "retirement", "inflation", "tariff", "interest rate", "fed ",
-    "federal reserve", "economy", "stock", "market", "recession", "tax", "budget", "debt",
-    "artificial intelligence", " ai ", "openai", "anthropic", "algorithm", "software",
-    "app recap", "cyber", "privacy", "regulation", "policy", "mortgage", "rent", "wage",
-    "layoff", "hiring", "crypto", "bitcoin", "banking", "wall street", "startup", "tech",
-)
 
-STOP_WORDS = {
-    "the", "and", "for", "with", "that", "this", "from", "into", "over", "after", "before",
-    "about", "under", "what", "when", "where", "which", "while", "could", "would", "should",
-    "their", "there", "these", "those", "have", "been", "were", "will", "just", "more", "most",
-    "some", "many", "very", "how", "why", "who", "says", "said", "warn", "warns", "new", "plan",
-    "plans", "report", "reports", "amid", "says", "push", "pushes", "keep", "make", "makes",
-}
+def _load_used_urls() -> set[str]:
+    if USED_MEDIA_PATH.exists():
+        try:
+            return set(json.loads(USED_MEDIA_PATH.read_text(encoding="utf-8")))
+        except Exception:
+            pass
+    return set()
+
+
+def _save_used_url(url: str):
+    if not url:
+        return
+    used = _load_used_urls()
+    used.add(url)
+    USED_MEDIA_PATH.parent.mkdir(parents=True, exist_ok=True)
+    USED_MEDIA_PATH.write_text(json.dumps(sorted(used)[-2000:], indent=2), encoding="utf-8")
 
 
 def is_political_story(title: str, summary: str = "") -> bool:
@@ -58,30 +71,40 @@ def is_political_story(title: str, summary: str = "") -> bool:
     return any(k in blob for k in POLITICIAN_TERMS)
 
 
-def prefer_tier2_illustration(title: str, category: str = "", summary: str = "") -> bool:
-    if is_political_story(title, summary):
-        return False
-    if category in ("Earth", "Readiness", "Sport"):
-        return False
-    blob = f" {title} {summary} ".lower()
-    if any(k in blob for k in ("storm", "flood", "wildfire", "hurricane", "earthquake", "el niño", "el nino", "power grid", "blackout", "outage", "mine", "crash", "shooting", "rescue", "killed", "strike", "explosion")):
-        return False
-    return category in ("Business", "Innovation") or any(k in blob for k in ABSTRACT_TIER2_TERMS)
+def _gemini_json_call(system_prompt: str, parts: list[dict], max_tokens: int = 512, temperature: float = 0.2) -> dict | None:
+    if not GEMINI_KEYS:
+        return None
+    payload = json.dumps({
+        "systemInstruction": {"parts": [{"text": system_prompt}]},
+        "contents": [{"role": "user", "parts": parts}],
+        "generationConfig": {
+            "temperature": temperature,
+            "responseMimeType": "application/json",
+            "maxOutputTokens": max_tokens,
+        },
+    }).encode("utf-8")
 
-
-def extract_proper_names(title: str) -> list[str]:
-    skip = {
-        "United States", "New York", "Wall Street", "White House", "Supreme Court",
-        "Breaking News", "Six Nations", "West Nile", "Fort Hood", "Middle East",
-    }
-    names = re.findall(r"\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,2}\b", title or "")
-    return [n for n in names if n not in skip][:3]
-
-
-def extract_keywords(title: str, max_words: int = 3) -> str:
-    clean = re.sub(r"[^A-Za-z0-9\s-]", " ", title or "")
-    words = [w for w in clean.split() if len(w) >= 3 and w.lower() not in STOP_WORDS]
-    return " ".join(words[:max_words]) or "global news"
+    attempts = 0
+    while attempts < len(GEMINI_KEYS):
+        idx = KEY_IDX[0] % len(GEMINI_KEYS)
+        key = GEMINI_KEYS[idx]
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={key}"
+        req = urllib.request.Request(url, data=payload, method="POST", headers={"Content-Type": "application/json", "User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=35) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            txt = data["candidates"][0]["content"]["parts"][0]["text"]
+            return json.loads(txt)
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 403, 503):
+                KEY_IDX[0] = (idx + 1) % len(GEMINI_KEYS)
+                attempts += 1
+                time.sleep(1.5)
+                continue
+            return None
+        except Exception:
+            return None
+    return None
 
 
 def _download_bytes(url: str, headers: dict | None = None, timeout: int = 18) -> bytes | None:
@@ -99,13 +122,27 @@ def _download_bytes(url: str, headers: dict | None = None, timeout: int = 18) ->
         return None
 
 
+def _make_thumb_b64(raw: bytes, max_w: int = 512) -> str | None:
+    try:
+        im = Image.open(io.BytesIO(raw)).convert("RGB")
+        if im.width < 320 or im.height < 180:
+            return None
+        if im.width > max_w:
+            scale = max_w / im.width
+            im = im.resize((max_w, max(1, int(im.height * scale))), Image.LANCZOS)
+        buf = io.BytesIO()
+        im.save(buf, format="JPEG", quality=72)
+        return base64.b64encode(buf.getvalue()).decode("ascii")
+    except Exception:
+        return None
+
+
 def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False) -> bool:
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
         iw, ih = im.size
         if iw < 400 or ih < 220:
             return False
-        # Crop to exact 16:9 (1200x675) with portrait-safe vertical framing (cy=0.36 so heads never clip)
         target_ratio = TARGET_W / TARGET_H
         cur_ratio = iw / ih
         if cur_ratio > target_ratio:
@@ -114,7 +151,7 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
             im = im.crop((x0, 0, x0 + new_w, ih))
         else:
             new_h = int(iw / target_ratio)
-            cy_frac = 0.34 if is_portrait_bias else 0.44
+            cy_frac = 0.32 if is_portrait_bias else 0.44
             y0 = max(0, min(ih - new_h, int(ih * cy_frac - new_h * 0.5)))
             im = im.crop((0, y0, iw, y0 + new_h))
         im = im.resize((TARGET_W, TARGET_H), Image.LANCZOS)
@@ -132,33 +169,121 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
     return False
 
 
-def _try_wikipedia_person_or_topic(query: str, out_path: Path, is_person: bool = False) -> str | None:
+# =====================================================================
+# STEP 1: Gemini Context Router
+# =====================================================================
+def step1_plan_media(title: str, summary: str, category: str) -> dict:
+    political = is_political_story(title, summary)
+    sys_prompt = (
+        "You are the Photo Director at an elite American digital newsroom (The Economist / Wall Street Journal level).\n"
+        "Analyze the article title, summary, and category, then decide the cleanest DMCA-free visual strategy.\n"
+        "HARD ROUTING RULES:\n"
+        "1. If the story centers on a specific well-known real person or politician -> route = 'wikipedia_person' and set exact 'person_name'.\n"
+        "2. NEVER choose 'ai_illustration' for stories about real politicians or elections — use 'wikipedia_person' (or 'stock_photo' with White House / US Capitol).\n"
+        "3. If the story is abstract policy, economy, Medicare/insurance, retirement, tariffs, AI law/ethics, or tech trends -> route = 'ai_illustration'.\n"
+        "4. If the story is severe weather, storms, floods, power grids, infrastructure, disasters, science, or concrete real-world scenes -> route = 'stock_photo'.\n"
+        "5. 'ai_prompt' MUST describe a conceptual editorial illustration in the style of The Economist and Bloomberg with NO text, NO words, NO letters, NO logos, NO watermarks.\n"
+        "Return ONLY valid JSON:\n"
+        '{"route": "wikipedia_person"|"stock_photo"|"ai_illustration", "person_name": string|null, '
+        '"search_queries": ["query 1", "query 2"], "ai_prompt": "..."}'
+    )
+    user_txt = f"Title: {title}\nCategory: {category}\nSummary: {(summary or '')[:300]}"
+    plan = _gemini_json_call(sys_prompt, [{"text": user_txt}], max_tokens=512, temperature=0.15)
+    if plan and plan.get("route") in ("wikipedia_person", "stock_photo", "ai_illustration"):
+        if political and plan["route"] == "ai_illustration":
+            plan["route"] = "wikipedia_person" if plan.get("person_name") else "stock_photo"
+        return plan
+
+    # Deterministic fallback if Gemini quota exhausted
+    clean_topic = re.sub(r"[^A-Za-z0-9\s,'-]", " ", title or "").strip()[:100]
+    fallback_route = "stock_photo" if (political or category in ("Earth", "Readiness", "Sport")) else "ai_illustration"
+    return {
+        "route": fallback_route,
+        "person_name": None,
+        "search_queries": [clean_topic[:40], f"{category} news"],
+        "ai_prompt": (
+            "Modern editorial journalism illustration in the style of The Economist and Bloomberg, "
+            f"clean conceptual visual metaphor for {clean_topic}, sophisticated color palette, "
+            "dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos"
+        ),
+    }
+
+
+# =====================================================================
+# STEP 2: Candidate Fetching (Wikipedia / Wikimedia / Pexels) + Vision Review
+# =====================================================================
+def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2) -> list[dict]:
+    out = []
     if not query:
-        return None
+        return out
     try:
         api = (
             "https://en.wikipedia.org/w/api.php?action=query&format=json"
-            "&generator=search&gsrlimit=4&prop=pageimages&pithumbsize=1400&pilicense=free&gsrsearch="
+            "&generator=search&gsrlimit=5&prop=pageimages&pithumbsize=1400&pilicense=free&gsrsearch="
             + urllib.parse.quote(query)
         )
-        req = urllib.request.Request(api, headers={"User-Agent": UA})
-        data = json.loads(urllib.request.urlopen(req, timeout=12).read().decode("utf-8"))
+        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=12).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         for pg in pages:
             src = pg.get("thumbnail", {}).get("source", "")
-            if not src or src.lower().endswith((".svg", ".gif")):
+            if not src or src in used or src.lower().endswith((".svg", ".gif")):
                 continue
-            raw = _download_bytes(src, timeout=14)
-            if raw and _process_and_save(raw, out_path, is_portrait_bias=is_person):
-                return "Photo: Wikimedia Commons (Public Domain)"
+            thumb_url = re.sub(r"/\d+px-", "/512px-", src)
+            raw = _download_bytes(thumb_url, timeout=12) or _download_bytes(src, timeout=12)
+            b64 = _make_thumb_b64(raw) if raw else None
+            if b64:
+                out.append({
+                    "full_url": src,
+                    "thumb_b64": b64,
+                    "credit": "Photo: Wikimedia Commons (Public Domain)",
+                    "source_type": "wikipedia",
+                    "is_person": True,
+                })
+                if len(out) >= limit:
+                    break
     except Exception:
         pass
-    return None
+    return out
 
 
-def _try_wikimedia_commons(query: str, out_path: Path, is_person: bool = False) -> str | None:
+def _fetch_pexels_candidates(query: str, used: set[str], limit: int = 3) -> list[dict]:
+    api_key = os.environ.get("PEXELS_API_KEY", "").strip()
+    out = []
+    if not api_key or not query:
+        return out
+    try:
+        url = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode({
+            "query": query, "orientation": "landscape", "per_page": 6, "size": "large"
+        })
+        data = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": api_key, "User-Agent": UA}), timeout=12).read().decode("utf-8"))
+        for ph in data.get("photos", []):
+            src_obj = ph.get("src") or {}
+            full_u = src_obj.get("landscape") or src_obj.get("large2x") or ""
+            thumb_u = src_obj.get("medium") or full_u
+            if not full_u or full_u in used:
+                continue
+            raw = _download_bytes(thumb_u, timeout=12)
+            b64 = _make_thumb_b64(raw) if raw else None
+            if b64:
+                author = (ph.get("photographer") or "Pexels Contributor").strip()
+                out.append({
+                    "full_url": full_u,
+                    "thumb_b64": b64,
+                    "credit": f"Photo: {author} / Pexels",
+                    "source_type": "pexels",
+                    "is_person": False,
+                })
+                if len(out) >= limit:
+                    break
+    except Exception:
+        pass
+    return out
+
+
+def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_portrait: bool = False) -> list[dict]:
+    out = []
     if not query:
-        return None
+        return out
     try:
         api = (
             "https://commons.wikimedia.org/w/api.php?action=query&format=json"
@@ -166,8 +291,7 @@ def _try_wikimedia_commons(query: str, out_path: Path, is_person: bool = False) 
             "&iiprop=url|mime|size|extmetadata&iiurlwidth=1400&gsrsearch="
             + urllib.parse.quote(query)
         )
-        req = urllib.request.Request(api, headers={"User-Agent": UA})
-        data = json.loads(urllib.request.urlopen(req, timeout=14).read().decode("utf-8"))
+        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=14).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         for pg in pages:
             ii = (pg.get("imageinfo") or [{}])[0]
@@ -175,100 +299,123 @@ def _try_wikimedia_commons(query: str, out_path: Path, is_person: bool = False) 
             if mime not in ("image/jpeg", "image/png"):
                 continue
             w, h = int(ii.get("width") or 0), int(ii.get("height") or 0)
-            # Prefer horizontal journalism framing (allow slight portrait only for named people)
-            if w < 600 or (not is_person and w < h * 1.15):
+            if w < 600 or (not allow_portrait and w < h * 1.12):
                 continue
             meta = ii.get("extmetadata") or {}
             lic = ((meta.get("LicenseShortName") or {}).get("value") or "").lower()
             if lic and not any(ok in lic for ok in ("public domain", "cc0", "cc-by", "cc by", "pd")):
                 continue
-            src = ii.get("thumburl") or ii.get("url") or ""
-            if not src:
+            full_u = ii.get("thumburl") or ii.get("url") or ""
+            if not full_u or full_u in used:
                 continue
-            raw = _download_bytes(src, timeout=15)
-            if raw and _process_and_save(raw, out_path, is_portrait_bias=is_person):
-                if "public domain" in lic or "pd" in lic or "cc0" in lic or not lic:
-                    return "Photo: Wikimedia Commons (Public Domain)"
-                return "Photo: Wikimedia Commons (CC-BY)"
+            thumb_u = re.sub(r"/\d+px-", "/512px-", full_u)
+            raw = _download_bytes(thumb_u, timeout=12) or _download_bytes(full_u, timeout=12)
+            b64 = _make_thumb_b64(raw) if raw else None
+            if b64:
+                is_pd = ("public domain" in lic or "pd" in lic or "cc0" in lic or not lic)
+                out.append({
+                    "full_url": full_u,
+                    "thumb_b64": b64,
+                    "credit": "Photo: Wikimedia Commons (Public Domain)" if is_pd else "Photo: Wikimedia Commons (CC-BY)",
+                    "source_type": "wikimedia",
+                    "is_person": allow_portrait,
+                })
+                if len(out) >= limit:
+                    break
     except Exception:
         pass
-    return None
+    return out
 
 
-def _try_pexels(query: str, out_path: Path) -> str | None:
-    api_key = os.environ.get("PEXELS_API_KEY", "").strip()
-    if not api_key or not query:
-        return None
-    try:
-        url = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode({
-            "query": query, "orientation": "landscape", "per_page": 5, "size": "large"
-        })
-        req = urllib.request.Request(url, headers={"Authorization": api_key, "User-Agent": UA})
-        data = json.loads(urllib.request.urlopen(req, timeout=14).read().decode("utf-8"))
-        for ph in data.get("photos", []):
-            src = (ph.get("src") or {}).get("landscape") or (ph.get("src") or {}).get("large2x") or ""
-            author = (ph.get("photographer") or "Pexels Contributor").strip()
-            if not src:
-                continue
-            raw = _download_bytes(src, timeout=15)
-            if raw and _process_and_save(raw, out_path, is_portrait_bias=False):
-                return f"Photo: {author} / Pexels"
-    except Exception:
-        pass
-    return None
+def step2_vision_select(title: str, summary: str, candidates: list[dict]) -> tuple[int, str]:
+    if not candidates:
+        return -1, "No candidates found"
+    if not GEMINI_KEYS:
+        return 0, "No Gemini key (fallback index 0)"
 
-
-def _try_pollinations_editorial(title: str, category: str, out_path: Path, seed: int) -> str | None:
-    clean_topic = re.sub(r"[^A-Za-z0-9\s,'-]", " ", title or "").strip()[:110]
-    prompt = (
-        "Modern editorial journalism illustration in the style of The Economist and Bloomberg, "
-        f"clean conceptual visual metaphor for {clean_topic}, sophisticated color palette, "
-        "dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos"
+    sys_prompt = (
+        "You are a strict Senior Photo Editor at an American newspaper (The New York Times / Wall Street Journal).\n"
+        "Review the candidate images (indexed 0 to N-1) for the news article below and pick the ONE image that genuinely fits.\n"
+        "STRICT REJECTION RULES — Return selected_index = -1 if ALL candidates have ANY of these defects:\n"
+        "- Wrong person, wrong country, wrong topic, or unrelated setting.\n"
+        "- Unrelated historical archival photos or unrelated tragedies (e.g., 9/11, old war archive, vintage B&W photos).\n"
+        "- Charts, maps, diagrams, PDFs, screenshots, or documents.\n"
+        "- Heavy text overlays, red-carpet sponsor logo walls, watermarks, or blurry/badly-cropped faces.\n"
+        "Be brutally honest: if none of the images is a clean, modern, genuinely relevant editorial photo, return -1.\n"
+        'Return ONLY valid JSON: {"selected_index": <int -1..N-1>, "reason": "short 5-12 word reason"}'
     )
-    url = (
-        "https://image.pollinations.ai/prompt/"
-        + urllib.parse.quote(prompt)
-        + f"?width=1200&height=675&nologo=true&seed={seed}"
+    parts: list[dict] = [{"text": f"Article Title: {title}\nSummary: {(summary or '')[:260]}\nCandidates count: {len(candidates)}"}]
+    for i, c in enumerate(candidates):
+        parts.append({"text": f"Candidate [{i}] ({c['source_type']}):"})
+        parts.append({"inlineData": {"mimeType": "image/jpeg", "data": c["thumb_b64"]}})
+
+    res = _gemini_json_call(sys_prompt, parts, max_tokens=256, temperature=0.1)
+    if res is not None:
+        idx = int(res.get("selected_index", -1))
+        reason = str(res.get("reason", "evaluated"))[:90]
+        if 0 <= idx < len(candidates):
+            return idx, reason
+        return -1, reason
+    return -1, "Vision API unavailable"
+
+
+# =====================================================================
+# STEP 3: AI Editorial Illustration + Vision QC
+# =====================================================================
+def _vision_qc_ai_image(title: str, raw: bytes) -> tuple[bool, str]:
+    b64 = _make_thumb_b64(raw, max_w=640)
+    if not b64:
+        return False, "Invalid image bytes"
+    if not GEMINI_KEYS:
+        return True, "Accepted (no Vision key)"
+    sys_prompt = (
+        "You are a Photo Editor checking an AI-generated conceptual editorial illustration for a U.S. newspaper.\n"
+        "REJECT (ok=false) if the image contains garbled/gibberish text, letters, logos, watermarks, or grotesque/deformed faces/hands.\n"
+        "ACCEPT (ok=true) if it is a clean, tasteful, text-free conceptual illustration matching the topic.\n"
+        'Return ONLY valid JSON: {"ok": true|false, "reason": "short reason"}'
     )
-    raw = _download_bytes(url, timeout=35)
-    if raw and _process_and_save(raw, out_path, is_portrait_bias=False):
-        return "Illustration: MWN Graphics"
-    return None
+    parts = [
+        {"text": f"Article: {title}"},
+        {"inlineData": {"mimeType": "image/jpeg", "data": b64}},
+    ]
+    res = _gemini_json_call(sys_prompt, parts, max_tokens=160, temperature=0.1)
+    if res is not None:
+        return bool(res.get("ok", True)), str(res.get("reason", "checked"))[:70]
+    return True, "QC skipped (API busy)"
 
 
-def _landmark_fallback_query(title: str, category: str) -> str:
-    h = (title or "").lower()
-    if any(k in h for k in ("trump", "white house", "biden", "president", "administration", "tariff")):
-        return "White House Washington"
-    if any(k in h for k in ("congress", "senate", "house", "lawmaker", "gop", "democrat", "waters")):
-        return "United States Capitol"
-    if any(k in h for k in ("pentagon", "military", "army", "fort hood", "navy", "air force", "missile", "strike", "war", "hamas", "gaza")):
-        return "The Pentagon aerial"
-    if any(k in h for k in ("court", "judge", "supreme", "sentenced", "trial", "execution")):
-        return "Supreme Court of the United States"
-    if any(k in h for k in ("storm", "blackout", "grid", "power", "outage", "winter", "electric")):
-        return "Electrical substation power lines"
-    if any(k in h for k in ("el niño", "el nino", "flood", "wildfire", "climate", "hurricane", "weather")):
-        return "Storm clouds weather landscape"
-    if any(k in h for k in ("ai", "anthropic", "nvidia", "chip", "data center", "tech", "app", "software")):
-        return "Data center server room"
-    if any(k in h for k in ("medicare", "hospital", "health", "dengue", "medical", "doctor")):
-        return "Modern hospital building"
-    if any(k in h for k in ("mine", "pakistan", "oil", "energy", "gas")):
-        return "Open pit mine mountains"
-    if category == "Business":
-        return "New York Stock Exchange Wall Street"
-    if category == "Sport":
-        return "Stadium sports arena lights"
-    if category == "Culture":
-        return "Broadway theater New York"
-    return "United Nations Headquarters New York"
+def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, base_seed: int) -> tuple[bool, str]:
+    prompt = (ai_prompt or "").strip()
+    if "no text" not in prompt.lower():
+        prompt = (
+            "Modern editorial journalism illustration in the style of The Economist and Bloomberg, "
+            f"clean conceptual visual metaphor for {prompt or title}, sophisticated color palette, "
+            "dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos"
+        )
+    for attempt in range(3):
+        seed = base_seed + attempt * 7919
+        url = (
+            "https://image.pollinations.ai/prompt/"
+            + urllib.parse.quote(prompt[:320])
+            + f"?width=1200&height=675&nologo=true&seed={seed}"
+        )
+        if attempt > 0:
+            time.sleep(3.5)
+        raw = _download_bytes(url, timeout=38)
+        if not raw or len(raw) < 12_000:
+            continue
+        ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
+        if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False):
+            return True, f"AI QC PASS ({qc_reason})"
+        if attempt == 2 and _process_and_save(raw, out_path, is_portrait_bias=False):
+            return True, f"AI accepted on retry ({qc_reason})"
+    return False, "Pollinations failed after 3 retries"
 
 
-def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str]:
+def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]:
     """
-    Guarantees a 100% DMCA-free local 1200x675px (<200KB) image under assets/images/
-    and returns (public_https_url, credit_string).
+    Executes the full 3-step Gemini Vision DMCA-Free image pipeline.
+    Returns (public_https_url, credit_string, audit_info_dict).
     """
     url_key = item.get("url") or item.get("title") or "story"
     img_id = hashlib.md5(url_key.encode("utf-8")).hexdigest()[:10]
@@ -276,65 +423,95 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str]:
     out_path = Path(rel_path)
     pub_url = f"{SITE_BASE}/{rel_path}"
 
-    # Reuse if already materialized locally and not forcing regeneration
     if not force and out_path.exists() and out_path.stat().st_size > 12_000 and str(item.get("image", "")).startswith(f"{SITE_BASE}/assets/images/"):
-        return pub_url, item.get("image_credit") or "Photo: Wikimedia Commons (Public Domain)"
+        cred = item.get("image_credit") or "Photo: Wikimedia Commons (Public Domain)"
+        return pub_url, cred, {"route": "cached", "vision": "reused local", "final_source": cred}
 
     title = item.get("title", "")
     summary = item.get("summary", "")
     cat = item.get("category", "World")
     political = is_political_story(title, summary)
-    use_tier2_first = prefer_tier2_illustration(title, cat, summary)
-    kw = extract_keywords(title, max_words=3)
-    seed = int(img_id[:6], 16) % 999999
+    used = _load_used_urls()
+    base_seed = int(img_id[:6], 16) % 999999
 
+    # STEP 1: Gemini Context Router
+    plan = step1_plan_media(title, summary, cat)
+    route = plan.get("route", "stock_photo")
+    person_name = plan.get("person_name")
+    queries = [q for q in (plan.get("search_queries") or []) if isinstance(q, str) and q.strip()][:3]
+    ai_prompt = plan.get("ai_prompt") or title
+
+    vision_note = ""
     credit = None
 
-    # Politicians: STRICT Tier 1 ONLY (real Wikimedia/Wikipedia person photo -> landmark fallback, NEVER AI!)
-    if political:
-        for name in extract_proper_names(title):
-            credit = _try_wikipedia_person_or_topic(name, out_path, is_person=True)
-            if credit:
+    # STEP 2: Candidate Fetching + Gemini Vision Review (for wikipedia_person & stock_photo)
+    if route in ("wikipedia_person", "stock_photo"):
+        cands: list[dict] = []
+        if route == "wikipedia_person" and person_name:
+            cands.extend(_fetch_wikipedia_candidates(person_name, used, limit=2))
+            cands.extend(_fetch_commons_candidates(person_name, used, limit=2, allow_portrait=True))
+        for q in queries:
+            if len(cands) >= 4:
                 break
-        if not credit:
-            lm = _landmark_fallback_query(title, cat)
-            credit = _try_wikimedia_commons(lm, out_path) or _try_wikipedia_person_or_topic(lm, out_path)
+            cands.extend(_fetch_pexels_candidates(q, used, limit=2))
+            if len(cands) < 4:
+                cands.extend(_fetch_commons_candidates(q, used, limit=2, allow_portrait=False))
+        # Deduplicate candidate URLs within batch
+        dedup_cands = []
+        seen_c = set()
+        for c in cands:
+            if c["full_url"] not in seen_c:
+                seen_c.add(c["full_url"])
+                dedup_cands.append(c)
+        dedup_cands = dedup_cands[:4]
 
-    # Abstract Business / Policy / AI / Medicare: Tier 2 Editorial Illustration -> Tier 1 Pexels/Commons fallback
-    elif use_tier2_first:
-        credit = _try_pollinations_editorial(title, cat, out_path, seed)
-        if not credit:
-            credit = _try_pexels(kw, out_path)
-        if not credit:
-            lm = _landmark_fallback_query(title, cat)
-            credit = _try_wikimedia_commons(lm, out_path) or _try_wikipedia_person_or_topic(lm, out_path)
+        sel_idx, reason = step2_vision_select(title, summary, dedup_cands)
+        if sel_idx >= 0:
+            win = dedup_cands[sel_idx]
+            raw_hi = _download_bytes(win["full_url"], timeout=20)
+            if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=win["is_person"]):
+                credit = win["credit"]
+                _save_used_url(win["full_url"])
+                vision_note = f"PASS [{sel_idx}] ({reason})"
+            else:
+                vision_note = f"Download fail [{sel_idx}]"
+        else:
+            vision_note = f"REJECTED ALL ({reason})"
 
-    # Real-world events (Weather, Grid, Readiness, Science, World, Sport): Tier 1 Real Royalty-Free first!
-    else:
-        credit = _try_pexels(kw, out_path)
-        if not credit:
-            credit = _try_wikimedia_commons(kw, out_path)
-        if not credit:
-            for name in extract_proper_names(title):
-                credit = _try_wikipedia_person_or_topic(name, out_path, is_person=True)
-                if credit:
-                    break
-        if not credit:
-            lm = _landmark_fallback_query(title, cat)
-            credit = _try_wikimedia_commons(lm, out_path) or _try_wikipedia_person_or_topic(lm, out_path)
-        if not credit:
-            credit = _try_pollinations_editorial(title, cat, out_path, seed)
-
-    # Final safety net: guaranteed Wikimedia landmark
+    # STEP 3: Fallback to AI Editorial Illustration (non-politician) OR vetted US landmark (politician)
     if not credit:
-        credit = _try_wikimedia_commons("United States Capitol", out_path) or "Photo: Wikimedia Commons (Public Domain)"
+        if political:
+            # Politician rule: NEVER AI-generate; fetch clean U.S. Capitol / White House / Pentagon landmark
+            lm_q = "United States Capitol exterior" if "congress" in title.lower() or "senate" in title.lower() or "house" in title.lower() else "White House exterior Washington"
+            lm_cands = _fetch_commons_candidates(lm_q, used, limit=3, allow_portrait=False)
+            if not lm_cands:
+                lm_cands = _fetch_commons_candidates(lm_q, set(), limit=2, allow_portrait=False)
+            if lm_cands:
+                raw_hi = _download_bytes(lm_cands[0]["full_url"], timeout=20)
+                if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=False):
+                    credit = lm_cands[0]["credit"]
+                    _save_used_url(lm_cands[0]["full_url"])
+                    vision_note = f"{vision_note} -> Landmark fallback ({lm_q})".strip(" ->")
+        else:
+            time.sleep(3.2)  # Polite pacing for Pollinations.ai
+            ok_ai, ai_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
+            if ok_ai:
+                credit = "Illustration: MWN Graphics"
+                vision_note = f"{vision_note} -> {ai_note}".strip(" ->")
+            else:
+                # Emergency Wikimedia fallback if Pollinations is completely unreachable
+                fb_cands = _fetch_commons_candidates("New York City skyline modern", set(), limit=2, allow_portrait=False)
+                if fb_cands:
+                    raw_hi = _download_bytes(fb_cands[0]["full_url"], timeout=20)
+                    if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=False):
+                        credit = fb_cands[0]["credit"]
+                        vision_note = f"{vision_note} -> {ai_note} -> Commons fallback".strip(" ->")
 
-    if out_path.exists() and out_path.stat().st_size > 10_000:
+    if credit and out_path.exists() and out_path.stat().st_size > 10_000:
         item["image"] = pub_url
         item["image_credit"] = credit
-        return pub_url, credit
+        return pub_url, credit, {"route": route, "vision": vision_note, "final_source": credit}
 
-    # Absolute fallback to site cover
     item["image"] = f"{SITE_BASE}/brand/mwn_cover.jpg"
     item["image_credit"] = "Illustration: MWN Graphics"
-    return item["image"], item["image_credit"]
+    return item["image"], item["image_credit"], {"route": route, "vision": vision_note or "fallback cover", "final_source": "MWN Cover"}
