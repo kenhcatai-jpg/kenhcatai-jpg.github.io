@@ -1,5 +1,26 @@
 /* Plug-and-play lightweight analytics loader (supports GA4 & GoatCounter) */
 (function () {
+  var hash = window.location.hash || "";
+  if (hash !== "#toggle-goatcounter") {
+    try {
+      if (window.localStorage && window.localStorage.getItem("skipgc") === "t") {
+        return;
+      }
+    } catch (e) {}
+  }
+
+  // Client-side bot, crawler, and headless browser filter
+  try {
+    var ua = navigator.userAgent || "";
+    if (
+      navigator.webdriver === true ||
+      document.visibilityState === "prerender" ||
+      /(bot|crawl|spider|slurp|mediapartners|adsbot|google-inspectiontool|googleother|google-extended|lighthouse|pagespeed|gtmetrix|pingdom|uptime|headlesschrome|phantomjs|playwright|puppeteer|selenium|curl|wget|python-requests|python-urllib|axios|node-fetch|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|telegrambot|discordbot|applebot|bingbot|duckduckbot|yandexbot|baiduspider|semrush|ahrefs|mj12bot|dotbot|petalbot|bytespider|gptbot|claudebot|ccbot)/i.test(ua)
+    ) {
+      return;
+    }
+  } catch (e) {}
+
   var isSub = window.location.pathname.indexOf("/articles/") !== -1;
   var cfgUrl = (isSub ? "../" : "./") + "data/analytics_config.json";
   fetch(cfgUrl)
