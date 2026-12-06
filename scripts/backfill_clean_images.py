@@ -20,6 +20,8 @@ def main():
     # Reset used_media_urls.json for a clean, deduplicated full backfill
     if media_engine.USED_MEDIA_PATH.exists():
         media_engine.USED_MEDIA_PATH.unlink()
+    if media_engine.USED_HISTORY_PATH.exists():
+        media_engine.USED_HISTORY_PATH.unlink()
 
     rows = [
         "| # | Tiêu đề | Route | Kết quả Gemini Vision duyệt / Lý do | Nguồn ảnh cuối cùng |",
@@ -49,7 +51,7 @@ def main():
                 vision_pass += 1
             elif "AI QC PASS" in vision_raw:
                 ai_pass += 1
-            elif src == "MWN Cover":
+            elif src in ("MWN Cover", "MWN Editorial Graphic"):
                 cover_fb += 1
             line = f"| {processed} | {title_short} | `{route}` | {vision} | {src} |"
             rows.append(line)

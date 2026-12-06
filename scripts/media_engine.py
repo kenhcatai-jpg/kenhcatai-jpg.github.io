@@ -25,12 +25,14 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageDraw
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 SITE_BASE = "https://mwnwire.live"
 ASSETS_DIR = Path("assets/images")
 USED_MEDIA_PATH = Path("data/used_media_urls.json")
+USED_HISTORY_PATH = Path("data/used_media_history.json")
+DEDUP_WINDOW_SEC = 7 * 86400
 TARGET_W, TARGET_H = 1200, 675
 MAX_BYTES = 195_000
 
@@ -63,6 +65,84 @@ US_LANDMARK_QUERIES = [
 ]
 
 
+def _canonical_media_key(url: str) -> str:
+    if not url:
+        return ""
+    p = urllib.parse.urlparse(url.strip())
+    path = re.sub(r"/thumb/", "/", p.path)
+    path = re.sub(r"/\d+px-[^/]+$", "", path)
+    return f"{p.netloc.lower()}{path}".rstrip("/")
+
+
+def _compute_dhash(raw: bytes) -> int | None:
+    try:
+        im = Image.open(io.BytesIO(raw)).convert("L").resize((9, 8), Image.LANCZOS)
+        px = list(im.getdata())
+        h = 0
+        for row in range(8):
+            off = row * 9
+            for col in range(8):
+                if px[off + col] > px[off + col + 1]:
+                    h |= 1 << (row * 8 + col)
+        return h
+    except Exception:
+        return None
+
+
+def _hamming_dist(a: int, b: int) -> int:
+    return (a ^ b).bit_count()
+
+
+def _load_used_history() -> list[dict]:
+    if not USED_HISTORY_PATH.exists():
+        return []
+    try:
+        items = json.loads(USED_HISTORY_PATH.read_text(encoding="utf-8"))
+        cutoff = time.time() - DEDUP_WINDOW_SEC
+        return [e for e in items if isinstance(e, dict) and float(e.get("ts", 0)) >= cutoff]
+    except Exception:
+        return []
+
+
+def _is_duplicate_media(url: str, raw: bytes | None, history: list[dict], used_urls: set[str]) -> bool:
+    if url in used_urls:
+        return True
+    ckey = _canonical_media_key(url)
+    if ckey and any(e.get("key") == ckey for e in history):
+        return True
+    if raw:
+        dh = _compute_dhash(raw)
+        if dh is not None:
+            for e in history:
+                ed = e.get("dhash")
+                if ed is not None and _hamming_dist(dh, int(ed)) <= 6:
+                    return True
+    return False
+
+
+def _record_used_media(url: str, raw: bytes | None, article_id: str = ""):
+    if not url:
+        return
+    history = _load_used_history()
+    ckey = _canonical_media_key(url)
+    dh = _compute_dhash(raw) if raw else None
+    history = [e for e in history if e.get("key") != ckey]
+    history.append({
+        "url": url,
+        "key": ckey,
+        "dhash": dh,
+        "ts": int(time.time()),
+        "article_id": article_id,
+    })
+    USED_HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
+    USED_HISTORY_PATH.write_text(json.dumps(history[-2500:], indent=2), encoding="utf-8")
+
+    used = _load_used_urls()
+    used.add(url)
+    USED_MEDIA_PATH.parent.mkdir(parents=True, exist_ok=True)
+    USED_MEDIA_PATH.write_text(json.dumps(sorted(used)[-2000:], indent=2), encoding="utf-8")
+
+
 def _load_used_urls() -> set[str]:
     if USED_MEDIA_PATH.exists():
         try:
@@ -73,12 +153,7 @@ def _load_used_urls() -> set[str]:
 
 
 def _save_used_url(url: str):
-    if not url:
-        return
-    used = _load_used_urls()
-    used.add(url)
-    USED_MEDIA_PATH.parent.mkdir(parents=True, exist_ok=True)
-    USED_MEDIA_PATH.write_text(json.dumps(sorted(used)[-2000:], indent=2), encoding="utf-8")
+    _record_used_media(url, None)
 
 
 def is_political_story(title: str, summary: str = "") -> bool:
@@ -597,6 +672,61 @@ def _gather_stock_candidates(queries: list[str], route: str, person_name: str | 
     return dedup[:max_cands]
 
 
+def _generate_unique_editorial_card(title: str, category: str, img_id: str, out_path: Path) -> bool:
+    """Generates a clean, unique 1200x675 geometric editorial graphic seeded by img_id."""
+    try:
+        seed = int(hashlib.md5(f"{img_id}:{title}".encode("utf-8")).hexdigest()[:12], 16)
+        palettes = {
+            "Business": ((13, 27, 42), (27, 58, 75), (212, 163, 115)),
+            "Innovation": ((18, 22, 48), (44, 54, 110), (72, 202, 228)),
+            "World": ((24, 30, 38), (52, 66, 84), (200, 75, 49)),
+            "US & Canada": ((16, 32, 58), (38, 68, 112), (184, 0, 0)),
+            "Earth": ((18, 42, 36), (38, 84, 68), (116, 198, 157)),
+            "Readiness": ((34, 24, 18), (78, 52, 34), (244, 162, 97)),
+            "Sport": ((16, 38, 28), (32, 82, 58), (82, 183, 136)),
+            "Culture": ((38, 20, 42), (76, 38, 84), (229, 152, 155)),
+        }
+        c_bg1, c_bg2, c_acc = palettes.get(category, ((18, 24, 36), (38, 52, 74), (184, 0, 0)))
+
+        im = Image.new("RGB", (TARGET_W, TARGET_H), c_bg1)
+        draw = ImageDraw.Draw(im, "RGBA")
+
+        # Subtle vertical gradient
+        for y in range(0, TARGET_H, 3):
+            t = y / TARGET_H
+            r = int(c_bg1[0] * (1 - t) + c_bg2[0] * t)
+            g = int(c_bg1[1] * (1 - t) + c_bg2[1] * t)
+            b = int(c_bg1[2] * (1 - t) + c_bg2[2] * t)
+            draw.line([(0, y), (TARGET_W, y)], fill=(r, g, b, 255), width=3)
+
+        # Architectural grid lines
+        step = 60 + (seed % 3) * 15
+        for x in range(0, TARGET_W, step):
+            draw.line([(x, 0), (x, TARGET_H)], fill=(255, 255, 255, 14), width=1)
+        for y in range(0, TARGET_H, step):
+            draw.line([(0, y), (TARGET_W, y)], fill=(255, 255, 255, 14), width=1)
+
+        # Seeded geometric shapes unique to this article
+        for i in range(4):
+            s = (seed >> (i * 7)) & 0xFF
+            cx = 160 + ((s * 97 + i * 240) % (TARGET_W - 320))
+            cy = 120 + ((s * 53 + i * 130) % (TARGET_H - 240))
+            rad = 90 + (s % 140)
+            alpha = 28 + (i * 12)
+            if (seed + i) % 2 == 0:
+                draw.ellipse([cx - rad, cy - rad, cx + rad, cy + rad], fill=(c_acc[0], c_acc[1], c_acc[2], alpha))
+            else:
+                draw.rectangle([cx - rad, cy - rad // 2, cx + rad, cy + rad // 2], outline=(c_acc[0], c_acc[1], c_acc[2], alpha + 35), width=3)
+
+        # Clean editorial accent bar
+        draw.rectangle([0, TARGET_H - 10, TARGET_W, TARGET_H], fill=(c_acc[0], c_acc[1], c_acc[2], 230))
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        im.save(out_path, format="JPEG", quality=84, optimize=True, progressive=True)
+        return True
+    except Exception:
+        return False
+
+
 def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out_path: Path, is_landmark_fallback: bool = False) -> tuple[str | None, str]:
     if not candidates:
         return None, "REJECTED ALL (No candidates found)"
@@ -606,8 +736,12 @@ def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out
         raw_hi = _download_bytes(win["full_url"], timeout=12)
         if (not raw_hi or len(raw_hi) < 12_000) and win.get("fallback_url"):
             raw_hi = _download_bytes(win["fallback_url"], timeout=12)
+        history = _load_used_history()
+        used = _load_used_urls()
+        if raw_hi and _is_duplicate_media(win["full_url"], raw_hi, history, used):
+            return None, f"REJECTED DUPLICATE [{sel_idx}]"
         if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=win["is_person"]):
-            _save_used_url(win["full_url"])
+            _record_used_media(win["full_url"], raw_hi, out_path.stem)
             return win["credit"], f"PASS [{sel_idx}] ({reason})"
         return None, f"Download fail [{sel_idx}]"
     return None, f"REJECTED ALL ({reason})"
@@ -703,6 +837,12 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
         item["image"] = pub_url
         item["image_credit"] = credit
         return pub_url, credit, {"route": route, "vision": vision_note, "final_source": credit}
+
+    if _generate_unique_editorial_card(title, cat, img_id, out_path):
+        item["image"] = pub_url
+        item["image_credit"] = "Graphic: MWN Editorial Desk"
+        _record_used_media(pub_url, out_path.read_bytes(), img_id)
+        return pub_url, item["image_credit"], {"route": route, "vision": vision_note or "unique editorial graphic", "final_source": "MWN Editorial Graphic"}
 
     item["image"] = f"{SITE_BASE}/brand/mwn-cover.jpg"
     item["image_credit"] = "Illustration: MWN Graphics"
