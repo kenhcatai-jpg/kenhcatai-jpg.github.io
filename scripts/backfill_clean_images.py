@@ -27,6 +27,9 @@ def main():
     ]
     processed = 0
     cleared_wire = 0
+    vision_pass = 0
+    ai_pass = 0
+    cover_fb = 0
 
     for item in news.get("articles", []):
         u = item.get("url", "")
@@ -37,24 +40,33 @@ def main():
             arts[u]["image_credit"] = credit
             title_short = (item.get("title") or "").replace("|", "-")[:58]
             route = info.get("route", "")
-            vision = (info.get("vision") or "").replace("|", "-")[:80]
+            vision_raw = info.get("vision") or ""
+            vision = vision_raw.replace("|", "-")[:80]
             src = (info.get("final_source") or credit).replace("|", "-")
+            if "PASS [" in vision_raw:
+                vision_pass += 1
+            elif "AI QC PASS" in vision_raw:
+                ai_pass += 1
+            elif src == "MWN Cover":
+                cover_fb += 1
             line = f"| {processed} | {title_short} | `{route}` | {vision} | {src} |"
             rows.append(line)
             print(line, flush=True)
             # Polite delay to respect Gemini RPM and Pollinations.ai rate limits
-            time.sleep(1.0)
+            time.sleep(1.5)
         else:
             cur_img = str(item.get("image") or "")
             if cur_img and not cur_img.startswith("https://mwnwire.live/"):
                 item["image"] = ""
                 cleared_wire += 1
 
+    rows.append("")
+    rows.append(f"**Summary:** `{processed}` articles total | `{vision_pass}` Vision-approved stock/Wiki photos | `{ai_pass}` Vision-QC AI illustrations | `{cover_fb}` MWN Cover fallbacks (0 unverified images).")
     news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
     arts_path.write_text(json.dumps(arts, indent=2, ensure_ascii=False), encoding="utf-8")
     report_path = Path("data/media_backfill_report.md")
     report_path.write_text("\n".join(rows) + "\n", encoding="utf-8")
-    print(f"\nBACKFILL COMPLETE: {processed} published articles vetted by Gemini Vision, {cleared_wire} wire hotlinks cleared.")
+    print(f"\nBACKFILL COMPLETE: {processed} total | {vision_pass} Vision Stock | {ai_pass} AI QC | {cover_fb} Cover | {cleared_wire} wire hotlinks cleared.")
 
 
 if __name__ == "__main__":
