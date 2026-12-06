@@ -1,0 +1,35 @@
+name: Backfill 100% DMCA-Free Local Images (One-Time)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Pillow
+        run: pip install --quiet pillow
+      - name: Replace all external publisher images with local 1200x675px DMCA-free assets
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          python3 scripts/backfill_clean_images.py
+          python3 scripts/build_seo.py
+      - name: Commit clean local assets, metadata & rebuilt SEO pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/images data/ articles sitemap.xml robots.txt feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(media): backfill 100% DMCA-free 1200x675 local images across mwnwire.live"
+            git pull --rebase origin main || true
+            git push
+          fi
