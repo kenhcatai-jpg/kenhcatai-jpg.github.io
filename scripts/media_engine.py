@@ -32,6 +32,7 @@ SITE_BASE = "https://mwnwire.live"
 ASSETS_DIR = Path("assets/images")
 USED_MEDIA_PATH = Path("data/used_media_urls.json")
 USED_HISTORY_PATH = Path("data/used_media_history.json")
+IMAGE_REQUESTS_PATH = Path("data/image_requests.json")
 DEDUP_WINDOW_SEC = 7 * 86400
 TARGET_W, TARGET_H = 1200, 675
 MAX_BYTES = 195_000
@@ -167,6 +168,51 @@ def _load_used_urls() -> set[str]:
 
 def _save_used_url(url: str):
     _record_used_media(url, None)
+
+
+def _enqueue_image_request(item: dict, img_id: str, rel_path: str, ai_prompt: str, reason: str):
+    try:
+        items = []
+        if IMAGE_REQUESTS_PATH.exists():
+            loaded = json.loads(IMAGE_REQUESTS_PATH.read_text(encoding="utf-8"))
+            if isinstance(loaded, list):
+                items = loaded
+        items = [e for e in items if isinstance(e, dict) and e.get("img_id") != img_id]
+        items.append({
+            "img_id": img_id,
+            "url": item.get("url", ""),
+            "title": item.get("title", ""),
+            "category": item.get("category", "World"),
+            "summary": (item.get("summary") or "")[:240],
+            "ai_prompt": ai_prompt,
+            "target_path": rel_path,
+            "status": "pending",
+            "reason": (reason or "")[:140],
+            "requested_at": int(time.time()),
+        })
+        IMAGE_REQUESTS_PATH.parent.mkdir(parents=True, exist_ok=True)
+        IMAGE_REQUESTS_PATH.write_text(json.dumps(items[-100:], indent=2, ensure_ascii=False), encoding="utf-8")
+    except Exception:
+        pass
+
+
+def _mark_image_request_resolved(img_id: str):
+    if not IMAGE_REQUESTS_PATH.exists():
+        return
+    try:
+        items = json.loads(IMAGE_REQUESTS_PATH.read_text(encoding="utf-8"))
+        if not isinstance(items, list):
+            return
+        changed = False
+        for e in items:
+            if isinstance(e, dict) and e.get("img_id") == img_id and e.get("status") == "pending":
+                e["status"] = "resolved"
+                e["resolved_at"] = int(time.time())
+                changed = True
+        if changed:
+            IMAGE_REQUESTS_PATH.write_text(json.dumps(items[-100:], indent=2, ensure_ascii=False), encoding="utf-8")
+    except Exception:
+        pass
 
 
 def is_political_story(title: str, summary: str = "") -> bool:
@@ -1079,16 +1125,19 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
                     vision_note = f"{vision_note} -> {ai_note}".strip(" ->")
 
     if credit and out_path.exists() and out_path.stat().st_size > 10_000:
+        _mark_image_request_resolved(img_id)
         item["image"] = pub_url
         item["image_credit"] = credit
         return pub_url, credit, {"route": route, "vision": vision_note, "final_source": credit}
 
     if _generate_unique_editorial_card(title, cat, img_id, out_path):
+        _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "fallback graphic")
         item["image"] = pub_url
         item["image_credit"] = "Graphic: MWN Editorial Desk"
         _record_used_media(pub_url, out_path.read_bytes(), img_id)
         return pub_url, item["image_credit"], {"route": route, "vision": vision_note or "unique editorial graphic", "final_source": "MWN Editorial Graphic"}
 
+    _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "fallback cover")
     item["image"] = f"{SITE_BASE}/brand/mwn-cover.jpg"
     item["image_credit"] = "Illustration: MWN Graphics"
     return item["image"], item["image_credit"], {"route": route, "vision": vision_note or "fallback cover", "final_source": "MWN Cover"}
