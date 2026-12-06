@@ -158,7 +158,7 @@ def main():
         try:
             rep = generate_article(item, key_idx, top_signals)
             if rep:
-                pub_img, credit = media_engine.ensure_clean_image(item)
+                pub_img, credit, _ = media_engine.ensure_clean_image(item)
                 rep["image"] = pub_img
                 rep["image_credit"] = credit
                 articles_map[item["url"]] = rep
