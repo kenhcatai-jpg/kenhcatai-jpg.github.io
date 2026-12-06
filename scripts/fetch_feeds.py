@@ -124,6 +124,17 @@ def main():
     art_path = Path("data/articles.json")
     written_urls = set(json.loads(art_path.read_text(encoding="utf-8")).keys()) if art_path.exists() else set()
     prev_articles = json.loads(p.read_text(encoding="utf-8")).get("articles", []) if p.exists() else []
+    prev_by_url = {old_it.get("url"): old_it for old_it in prev_articles if old_it.get("url")}
+    # Never hotlink external publisher images: preserve clean local assets/images for published articles, clear external hotlinks on fresh wire
+    for it in all_items:
+        u = it.get("url")
+        prev = prev_by_url.get(u)
+        if prev and str(prev.get("image", "")).startswith("https://mwnwire.live/"):
+            it["image"] = prev["image"]
+            if prev.get("image_credit"):
+                it["image_credit"] = prev["image_credit"]
+        elif not str(it.get("image", "")).startswith("https://mwnwire.live/"):
+            it["image"] = ""
     for old_it in prev_articles:
         u = old_it.get("url")
         if u in written_urls and u not in seen:
