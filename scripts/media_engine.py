@@ -439,9 +439,8 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
             "dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos"
         )
     attempts_cfg = [
-        ("flux", 4.0),
-        ("turbo", 7.0),
-        ("", 11.0),
+        ("flux", 2.0),
+        ("turbo", 4.5),
     ]
     for attempt, (model_tag, wait_s) in enumerate(attempts_cfg):
         if attempt > 0:
@@ -453,7 +452,7 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
             + urllib.parse.quote(prompt[:300])
             + f"?width=1200&height=675&nologo=true&seed={seed}{model_q}"
         )
-        raw = _download_bytes(url, timeout=45)
+        raw = _download_bytes(url, timeout=24)
         if not raw or len(raw) < 12_000:
             continue
         ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
@@ -546,7 +545,7 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
                         vision_note = f"{vision_note} -> Landmark ({lm_q})".strip(" ->")
                         break
         else:
-            time.sleep(4.5)  # Polite pacing for Pollinations.ai
+            time.sleep(2.5)  # Polite pacing for Pollinations.ai
             ok_ai, ai_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
             if ok_ai:
                 credit = "Illustration: MWN Graphics"
