@@ -149,11 +149,11 @@ def main():
         print(f"[FEEDBACK] Loaded {len(top_signals)} top-read GoatCounter signals.")
     key_idx = [0]
     written = 0
-    for item in news.get("articles", [])[:45]:
+    unwritten = [a for a in news.get("articles", []) if a["url"] not in articles_map and a.get("image")]
+    unwritten.sort(key=lambda a: a.get("published_at") or "", reverse=True)
+    for item in unwritten:
         if written >= MAX_NEW_PER_RUN or key_idx[0] >= len(API_KEYS):
             break
-        if item["url"] in articles_map or not item.get("image"):
-            continue
         try:
             rep = generate_article(item, key_idx, top_signals)
             if rep:
