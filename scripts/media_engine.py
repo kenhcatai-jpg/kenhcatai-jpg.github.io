@@ -1,18 +1,17 @@
 #!/usr/bin/env python3
 """
-Gemini Vision-Driven 3-Step DMCA-Free Editorial Media Engine for mwnwire.live.
-- Step 1 (Gemini Text JSON): Analyzes article context -> selects route
+Gemini Vision-Driven 3-Step DMCA-Free Editorial Media Engine for mwnwire.live (v2.1).
+- Step 1 (Gemini 2.5 Flash JSON, thinkingBudget=0): Analyzes article context -> selects route
   ("wikipedia_person" | "stock_photo" | "ai_illustration"), exact person_name,
-  2-3 targeted search_queries, and The Economist/Bloomberg ai_prompt.
-- Step 2 (Multimodal Gemini Vision): Fetches up to 4 landscape candidate thumbnails (~512px,
-  deduplicated against data/used_media_urls.json) from Wikipedia/Wikimedia Commons/Pexels
+  2-3 targeted English search_queries, and The Economist/Bloomberg ai_prompt.
+- Step 2 (Multimodal Gemini Vision): Fetches up to 4 candidate thumbnails (~512px,
+  deduplicated against data/used_media_urls.json) from Wikipedia / Pexels / Wikimedia Commons
   and sends all candidates in ONE multimodal request to Gemini Vision as a Senior U.S. Photo Editor.
-  Strictly rejects off-topic, historical/9-11, B&W, maps/charts/screenshots, watermarked, or text-heavy images.
-- Step 3 (High-Res Materialization or AI Illustration + Vision QC):
-  * Winner selected -> downloads full-res image, crops 1200x675px (<200KB) into assets/images/<id>.jpg.
+- Step 3 (High-Res Local Save or AI Editorial Illustration + Vision QC):
+  * Winner selected -> downloads full-res, crops 1200x675px (<200KB) into assets/images/<id>.jpg.
   * Rejected (-1) or route == "ai_illustration" (non-politician) -> generates editorial illustration via
-    Pollinations.ai (with polite 3.5s delay + retry), runs Gemini Vision QC (no text/deformities), saves locally.
-  * Politician guard: Political figures NEVER go to AI illustration (fallback to vetted US Capitol / White House).
+    Pollinations.ai (model fallback flux -> turbo -> default with exponential backoff), runs Gemini Vision QC.
+  * Politician guard: Political figures NEVER go to AI illustration (fallback to diverse vetted U.S. landmarks).
 """
 import base64
 import hashlib
@@ -36,16 +35,28 @@ MAX_BYTES = 195_000
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 GEMINI_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
+GEMINI_MODELS = [
+    os.environ.get("GEMINI_VISION_MODEL", "gemini-2.5-flash"),
+    "gemini-2.0-flash",
+]
 KEY_IDX = [0]
 
 POLITICIAN_TERMS = (
     "trump", "biden", "vance", "obama", "harris", "pelosi", "mcconnell", "schumer",
     "waters", "bolton", "desantis", "newsom", "rfk", "kennedy", "putin", "xi jinping",
     "zelensky", "netanyahu", "starmer", "macron", "president", "senator", "congress",
-    "senate", "gop", "democrat", "republican", "governor", "mayor", "white house",
-    "minister", "parliament", "election", "cabinet", "lawmaker",
+    "senate", "gop", "g.o.p.", "democrat", "republican", "governor", "mayor", "white house",
+    "minister", "parliament", "election", "cabinet", "lawmaker", "capitol",
 )
+
+US_LANDMARK_QUERIES = [
+    "United States Capitol exterior",
+    "White House exterior Washington",
+    "Supreme Court of the United States building",
+    "Washington Monument National Mall",
+    "United States Department of the Treasury building",
+    "Pentagon building Arlington",
+]
 
 
 def _load_used_urls() -> set[str]:
@@ -71,39 +82,73 @@ def is_political_story(title: str, summary: str = "") -> bool:
     return any(k in blob for k in POLITICIAN_TERMS)
 
 
-def _gemini_json_call(system_prompt: str, parts: list[dict], max_tokens: int = 512, temperature: float = 0.2) -> dict | None:
+def _extract_json_obj(raw_txt: str) -> dict | None:
+    txt = (raw_txt or "").strip()
+    if txt.startswith("```"):
+        txt = re.sub(r"^```(?:json)?\s*", "", txt)
+        txt = re.sub(r"\s*```$", "", txt)
+    try:
+        obj = json.loads(txt)
+        return obj if isinstance(obj, dict) else None
+    except Exception:
+        m = re.search(r"\{[\s\S]*\}", txt)
+        if m:
+            try:
+                obj = json.loads(m.group(0))
+                return obj if isinstance(obj, dict) else None
+            except Exception:
+                return None
+    return None
+
+
+def _gemini_json_call(system_prompt: str, parts: list[dict], max_tokens: int = 1024, temperature: float = 0.15) -> dict | None:
     if not GEMINI_KEYS:
         return None
-    payload = json.dumps({
-        "systemInstruction": {"parts": [{"text": system_prompt}]},
-        "contents": [{"role": "user", "parts": parts}],
-        "generationConfig": {
+    for model_name in GEMINI_MODELS:
+        gen_cfg: dict = {
             "temperature": temperature,
             "responseMimeType": "application/json",
             "maxOutputTokens": max_tokens,
-        },
-    }).encode("utf-8")
+        }
+        if "2.5" in model_name:
+            gen_cfg["thinkingConfig"] = {"thinkingBudget": 0}
 
-    attempts = 0
-    while attempts < len(GEMINI_KEYS):
-        idx = KEY_IDX[0] % len(GEMINI_KEYS)
-        key = GEMINI_KEYS[idx]
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={key}"
-        req = urllib.request.Request(url, data=payload, method="POST", headers={"Content-Type": "application/json", "User-Agent": UA})
-        try:
-            with urllib.request.urlopen(req, timeout=35) as r:
-                data = json.loads(r.read().decode("utf-8"))
-            txt = data["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(txt)
-        except urllib.error.HTTPError as e:
-            if e.code in (429, 403, 503):
-                KEY_IDX[0] = (idx + 1) % len(GEMINI_KEYS)
+        payload = json.dumps({
+            "systemInstruction": {"parts": [{"text": system_prompt}]},
+            "contents": [{"role": "user", "parts": parts}],
+            "generationConfig": gen_cfg,
+        }).encode("utf-8")
+
+        attempts = 0
+        while attempts < len(GEMINI_KEYS):
+            idx = KEY_IDX[0] % len(GEMINI_KEYS)
+            key = GEMINI_KEYS[idx]
+            KEY_IDX[0] = (idx + 1) % len(GEMINI_KEYS)
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={key}"
+            req = urllib.request.Request(
+                url,
+                data=payload,
+                method="POST",
+                headers={"Content-Type": "application/json", "User-Agent": UA},
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=35) as r:
+                    data = json.loads(r.read().decode("utf-8"))
+                txt = data["candidates"][0]["content"]["parts"][0]["text"]
+                parsed = _extract_json_obj(txt)
+                if parsed is not None:
+                    return parsed
                 attempts += 1
-                time.sleep(1.5)
-                continue
-            return None
-        except Exception:
-            return None
+            except urllib.error.HTTPError as e:
+                if e.code == 404:
+                    break  # Try next model
+                if e.code in (429, 403, 500, 503):
+                    attempts += 1
+                    time.sleep(1.5)
+                    continue
+                attempts += 1
+            except Exception:
+                attempts += 1
     return None
 
 
@@ -125,7 +170,7 @@ def _download_bytes(url: str, headers: dict | None = None, timeout: int = 18) ->
 def _make_thumb_b64(raw: bytes, max_w: int = 512) -> str | None:
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
-        if im.width < 320 or im.height < 180:
+        if im.width < 260 or im.height < 160:
             return None
         if im.width > max_w:
             scale = max_w / im.width
@@ -141,7 +186,7 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
         iw, ih = im.size
-        if iw < 400 or ih < 220:
+        if iw < 380 or ih < 220:
             return False
         target_ratio = TARGET_W / TARGET_H
         cur_ratio = iw / ih
@@ -151,7 +196,7 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
             im = im.crop((x0, 0, x0 + new_w, ih))
         else:
             new_h = int(iw / target_ratio)
-            cy_frac = 0.32 if is_portrait_bias else 0.44
+            cy_frac = 0.28 if is_portrait_bias else 0.44
             y0 = max(0, min(ih - new_h, int(ih * cy_frac - new_h * 0.5)))
             im = im.crop((0, y0, iw, y0 + new_h))
         im = im.resize((TARGET_W, TARGET_H), Image.LANCZOS)
@@ -175,32 +220,33 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
 def step1_plan_media(title: str, summary: str, category: str) -> dict:
     political = is_political_story(title, summary)
     sys_prompt = (
-        "You are the Photo Director at an elite American digital newsroom (The Economist / Wall Street Journal level).\n"
-        "Analyze the article title, summary, and category, then decide the cleanest DMCA-free visual strategy.\n"
-        "HARD ROUTING RULES:\n"
-        "1. If the story centers on a specific well-known real person or politician -> route = 'wikipedia_person' and set exact 'person_name'.\n"
-        "2. NEVER choose 'ai_illustration' for stories about real politicians or elections — use 'wikipedia_person' (or 'stock_photo' with White House / US Capitol).\n"
-        "3. If the story is abstract policy, economy, Medicare/insurance, retirement, tariffs, AI law/ethics, or tech trends -> route = 'ai_illustration'.\n"
-        "4. If the story is severe weather, storms, floods, power grids, infrastructure, disasters, science, or concrete real-world scenes -> route = 'stock_photo'.\n"
-        "5. 'ai_prompt' MUST describe a conceptual editorial illustration in the style of The Economist and Bloomberg with NO text, NO words, NO letters, NO logos, NO watermarks.\n"
+        "You are the Photo Director at an elite American digital newsroom (The Economist / Wall Street Journal).\n"
+        "Analyze the article title, summary, and category, then choose the best DMCA-free visual strategy.\n"
+        "STRICT ROUTING RULES:\n"
+        "1. If the story focuses on a specific well-known real person (politician, CEO, athlete, actor, public figure) -> "
+        "route = 'wikipedia_person' and set exact full Wikipedia name in 'person_name' (e.g., 'Chuck Schumer', 'Donald Trump', 'Jensen Huang', 'Rory McIlroy', 'Maxine Waters', 'John Bolton', 'Michael Caine').\n"
+        "2. NEVER choose 'ai_illustration' for real politicians or elections — use 'wikipedia_person' (or 'stock_photo' with White House / US Capitol).\n"
+        "3. If the story is abstract policy, economy, jobs/unemployment, Medicare/insurance, retirement, tariffs, AI law/ethics, software/app trends, or corporate strategy (without a single main person) -> route = 'ai_illustration'.\n"
+        "4. If the story is severe weather, storms, floods, wildfires, power grids, infrastructure, disasters, wildlife, science, military hardware, or concrete real-world scenes -> route = 'stock_photo'.\n"
+        "5. 'search_queries': 2-3 clean, short (2-4 words) visual English search phrases for Pexels/Wikimedia (concrete physical subjects, NEVER full headlines).\n"
+        "6. 'ai_prompt': conceptual editorial illustration in the style of The Economist and Bloomberg, NO text, NO words, NO letters, NO logos, NO watermarks.\n"
         "Return ONLY valid JSON:\n"
         '{"route": "wikipedia_person"|"stock_photo"|"ai_illustration", "person_name": string|null, '
         '"search_queries": ["query 1", "query 2"], "ai_prompt": "..."}'
     )
     user_txt = f"Title: {title}\nCategory: {category}\nSummary: {(summary or '')[:300]}"
-    plan = _gemini_json_call(sys_prompt, [{"text": user_txt}], max_tokens=512, temperature=0.15)
+    plan = _gemini_json_call(sys_prompt, [{"text": user_txt}], max_tokens=1024, temperature=0.1)
     if plan and plan.get("route") in ("wikipedia_person", "stock_photo", "ai_illustration"):
         if political and plan["route"] == "ai_illustration":
             plan["route"] = "wikipedia_person" if plan.get("person_name") else "stock_photo"
         return plan
 
-    # Deterministic fallback if Gemini quota exhausted
     clean_topic = re.sub(r"[^A-Za-z0-9\s,'-]", " ", title or "").strip()[:100]
     fallback_route = "stock_photo" if (political or category in ("Earth", "Readiness", "Sport")) else "ai_illustration"
     return {
         "route": fallback_route,
         "person_name": None,
-        "search_queries": [clean_topic[:40], f"{category} news"],
+        "search_queries": [clean_topic[:35], f"{category} photography"],
         "ai_prompt": (
             "Modern editorial journalism illustration in the style of The Economist and Bloomberg, "
             f"clean conceptual visual metaphor for {clean_topic}, sophisticated color palette, "
@@ -210,7 +256,7 @@ def step1_plan_media(title: str, summary: str, category: str) -> dict:
 
 
 # =====================================================================
-# STEP 2: Candidate Fetching (Wikipedia / Wikimedia / Pexels) + Vision Review
+# STEP 2: Candidate Fetching (Wikipedia / Pexels / Wikimedia) + Vision Review
 # =====================================================================
 def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2) -> list[dict]:
     out = []
@@ -219,7 +265,7 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2) -> l
     try:
         api = (
             "https://en.wikipedia.org/w/api.php?action=query&format=json"
-            "&generator=search&gsrlimit=5&prop=pageimages&pithumbsize=1400&pilicense=free&gsrsearch="
+            "&generator=search&gsrlimit=5&prop=pageimages&pithumbsize=1200&pilicense=free&gsrsearch="
             + urllib.parse.quote(query)
         )
         data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=12).read().decode("utf-8"))
@@ -287,8 +333,8 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
     try:
         api = (
             "https://commons.wikimedia.org/w/api.php?action=query&format=json"
-            "&generator=search&gsrnamespace=6&gsrlimit=8&prop=imageinfo"
-            "&iiprop=url|mime|size|extmetadata&iiurlwidth=1400&gsrsearch="
+            "&generator=search&gsrnamespace=6&gsrlimit=10&prop=imageinfo"
+            "&iiprop=url|mime|size|extmetadata&iiurlwidth=1280&gsrsearch="
             + urllib.parse.quote(query)
         )
         data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=14).read().decode("utf-8"))
@@ -299,7 +345,7 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
             if mime not in ("image/jpeg", "image/png"):
                 continue
             w, h = int(ii.get("width") or 0), int(ii.get("height") or 0)
-            if w < 600 or (not allow_portrait and w < h * 1.12):
+            if w < 550 or (not allow_portrait and w < h * 1.1):
                 continue
             meta = ii.get("extmetadata") or {}
             lic = ((meta.get("LicenseShortName") or {}).get("value") or "").lower()
@@ -338,10 +384,10 @@ def step2_vision_select(title: str, summary: str, candidates: list[dict]) -> tup
         "Review the candidate images (indexed 0 to N-1) for the news article below and pick the ONE image that genuinely fits.\n"
         "STRICT REJECTION RULES — Return selected_index = -1 if ALL candidates have ANY of these defects:\n"
         "- Wrong person, wrong country, wrong topic, or unrelated setting.\n"
-        "- Unrelated historical archival photos or unrelated tragedies (e.g., 9/11, old war archive, vintage B&W photos).\n"
+        "- Unrelated historical archival photos or unrelated tragedies (e.g., 9/11, vintage B&W photos).\n"
         "- Charts, maps, diagrams, PDFs, screenshots, or documents.\n"
         "- Heavy text overlays, red-carpet sponsor logo walls, watermarks, or blurry/badly-cropped faces.\n"
-        "Be brutally honest: if none of the images is a clean, modern, genuinely relevant editorial photo, return -1.\n"
+        "Be honest: if a clean, modern portrait of the named person or a genuinely relevant real photo is present, select it; otherwise return -1.\n"
         'Return ONLY valid JSON: {"selected_index": <int -1..N-1>, "reason": "short 5-12 word reason"}'
     )
     parts: list[dict] = [{"text": f"Article Title: {title}\nSummary: {(summary or '')[:260]}\nCandidates count: {len(candidates)}"}]
@@ -349,7 +395,7 @@ def step2_vision_select(title: str, summary: str, candidates: list[dict]) -> tup
         parts.append({"text": f"Candidate [{i}] ({c['source_type']}):"})
         parts.append({"inlineData": {"mimeType": "image/jpeg", "data": c["thumb_b64"]}})
 
-    res = _gemini_json_call(sys_prompt, parts, max_tokens=256, temperature=0.1)
+    res = _gemini_json_call(sys_prompt, parts, max_tokens=512, temperature=0.1)
     if res is not None:
         idx = int(res.get("selected_index", -1))
         reason = str(res.get("reason", "evaluated"))[:90]
@@ -378,7 +424,7 @@ def _vision_qc_ai_image(title: str, raw: bytes) -> tuple[bool, str]:
         {"text": f"Article: {title}"},
         {"inlineData": {"mimeType": "image/jpeg", "data": b64}},
     ]
-    res = _gemini_json_call(sys_prompt, parts, max_tokens=160, temperature=0.1)
+    res = _gemini_json_call(sys_prompt, parts, max_tokens=256, temperature=0.1)
     if res is not None:
         return bool(res.get("ok", True)), str(res.get("reason", "checked"))[:70]
     return True, "QC skipped (API busy)"
@@ -392,24 +438,30 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
             f"clean conceptual visual metaphor for {prompt or title}, sophisticated color palette, "
             "dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos"
         )
-    for attempt in range(3):
+    attempts_cfg = [
+        ("flux", 4.0),
+        ("turbo", 7.0),
+        ("", 11.0),
+    ]
+    for attempt, (model_tag, wait_s) in enumerate(attempts_cfg):
+        if attempt > 0:
+            time.sleep(wait_s)
         seed = base_seed + attempt * 7919
+        model_q = f"&model={model_tag}" if model_tag else ""
         url = (
             "https://image.pollinations.ai/prompt/"
-            + urllib.parse.quote(prompt[:320])
-            + f"?width=1200&height=675&nologo=true&seed={seed}"
+            + urllib.parse.quote(prompt[:300])
+            + f"?width=1200&height=675&nologo=true&seed={seed}{model_q}"
         )
-        if attempt > 0:
-            time.sleep(3.5)
-        raw = _download_bytes(url, timeout=38)
+        raw = _download_bytes(url, timeout=45)
         if not raw or len(raw) < 12_000:
             continue
         ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
         if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False):
             return True, f"AI QC PASS ({qc_reason})"
-        if attempt == 2 and _process_and_save(raw, out_path, is_portrait_bias=False):
+        if attempt == len(attempts_cfg) - 1 and _process_and_save(raw, out_path, is_portrait_bias=False):
             return True, f"AI accepted on retry ({qc_reason})"
-    return False, "Pollinations failed after 3 retries"
+    return False, "Pollinations rate-limited after 3 retries"
 
 
 def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]:
@@ -444,7 +496,7 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
     vision_note = ""
     credit = None
 
-    # STEP 2: Candidate Fetching + Gemini Vision Review (for wikipedia_person & stock_photo)
+    # STEP 2: Candidate Fetching + Gemini Vision Review
     if route in ("wikipedia_person", "stock_photo"):
         cands: list[dict] = []
         if route == "wikipedia_person" and person_name:
@@ -456,7 +508,6 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
             cands.extend(_fetch_pexels_candidates(q, used, limit=2))
             if len(cands) < 4:
                 cands.extend(_fetch_commons_candidates(q, used, limit=2, allow_portrait=False))
-        # Deduplicate candidate URLs within batch
         dedup_cands = []
         seen_c = set()
         for c in cands:
@@ -478,34 +529,39 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
         else:
             vision_note = f"REJECTED ALL ({reason})"
 
-    # STEP 3: Fallback to AI Editorial Illustration (non-politician) OR vetted US landmark (politician)
+    # STEP 3: Fallback to AI Editorial Illustration (non-politician) OR vetted U.S. landmark (politician)
     if not credit:
         if political:
-            # Politician rule: NEVER AI-generate; fetch clean U.S. Capitol / White House / Pentagon landmark
-            lm_q = "United States Capitol exterior" if "congress" in title.lower() or "senate" in title.lower() or "house" in title.lower() else "White House exterior Washington"
-            lm_cands = _fetch_commons_candidates(lm_q, used, limit=3, allow_portrait=False)
-            if not lm_cands:
-                lm_cands = _fetch_commons_candidates(lm_q, set(), limit=2, allow_portrait=False)
-            if lm_cands:
-                raw_hi = _download_bytes(lm_cands[0]["full_url"], timeout=20)
-                if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=False):
-                    credit = lm_cands[0]["credit"]
-                    _save_used_url(lm_cands[0]["full_url"])
-                    vision_note = f"{vision_note} -> Landmark fallback ({lm_q})".strip(" ->")
+            lm_idx = base_seed % len(US_LANDMARK_QUERIES)
+            ordered_lm = US_LANDMARK_QUERIES[lm_idx:] + US_LANDMARK_QUERIES[:lm_idx]
+            for lm_q in ordered_lm:
+                lm_cands = _fetch_commons_candidates(lm_q, used, limit=2, allow_portrait=False)
+                if not lm_cands:
+                    lm_cands = _fetch_commons_candidates(lm_q, set(), limit=1, allow_portrait=False)
+                if lm_cands:
+                    raw_hi = _download_bytes(lm_cands[0]["full_url"], timeout=20)
+                    if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=False):
+                        credit = lm_cands[0]["credit"]
+                        _save_used_url(lm_cands[0]["full_url"])
+                        vision_note = f"{vision_note} -> Landmark ({lm_q})".strip(" ->")
+                        break
         else:
-            time.sleep(3.2)  # Polite pacing for Pollinations.ai
+            time.sleep(4.5)  # Polite pacing for Pollinations.ai
             ok_ai, ai_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
             if ok_ai:
                 credit = "Illustration: MWN Graphics"
                 vision_note = f"{vision_note} -> {ai_note}".strip(" ->")
             else:
-                # Emergency Wikimedia fallback if Pollinations is completely unreachable
-                fb_cands = _fetch_commons_candidates("New York City skyline modern", set(), limit=2, allow_portrait=False)
-                if fb_cands:
-                    raw_hi = _download_bytes(fb_cands[0]["full_url"], timeout=20)
-                    if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=False):
-                        credit = fb_cands[0]["credit"]
-                        vision_note = f"{vision_note} -> {ai_note} -> Commons fallback".strip(" ->")
+                # Topic-matched Wikimedia fallback (never hardcoded NYC skyline for everything)
+                for fb_q in (queries + [f"{cat} United States", "modern city skyline"]):
+                    fb_cands = _fetch_commons_candidates(fb_q, used, limit=2, allow_portrait=False)
+                    if fb_cands:
+                        raw_hi = _download_bytes(fb_cands[0]["full_url"], timeout=20)
+                        if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=False):
+                            credit = fb_cands[0]["credit"]
+                            _save_used_url(fb_cands[0]["full_url"])
+                            vision_note = f"{vision_note} -> {ai_note} -> Commons ({fb_q})".strip(" ->")
+                            break
 
     if credit and out_path.exists() and out_path.stat().st_size > 10_000:
         item["image"] = pub_url
