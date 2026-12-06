@@ -32,6 +32,19 @@ def esc(s: str) -> str:
     return html.escape(s or "", quote=True)
 
 
+def version_local_image(img_url: str) -> str:
+    if not img_url:
+        return img_url
+    base = img_url.split("?", 1)[0]
+    prefix = f"{BASE_URL}/assets/images/"
+    if base.startswith(prefix):
+        rel = Path("assets/images") / base[len(prefix):]
+        if rel.exists():
+            h = hashlib.md5(rel.read_bytes()).hexdigest()[:8]
+            return f"{base}?v={h}"
+    return img_url
+
+
 def build_related_card(r: dict, rslug: str) -> str:
     img = ""
     if r.get("image"):
@@ -235,6 +248,16 @@ def main():
     art_path = Path("data/articles.json")
     reports = json.loads(art_path.read_text(encoding="utf-8")) if art_path.exists() else {}
     articles = news.get("articles", [])
+
+    for a in articles:
+        if a.get("image"):
+            a["image"] = version_local_image(a["image"])
+    for r in reports.values():
+        if isinstance(r, dict) and r.get("image"):
+            r["image"] = version_local_image(r["image"])
+    Path("data/news.json").write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
+    if art_path.exists():
+        art_path.write_text(json.dumps(reports, indent=2, ensure_ascii=False), encoding="utf-8")
 
     out_dir = Path("articles")
     if out_dir.exists():
