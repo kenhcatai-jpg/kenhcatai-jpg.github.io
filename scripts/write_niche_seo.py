@@ -15,6 +15,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+import media_engine
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
@@ -57,8 +58,6 @@ def pick_best_event(news_articles: list[dict], used_source_urls: set[str]) -> di
     for a in news_articles:
         url = a.get("url", "")
         if not url or url in used_source_urls or a.get("category") == "Readiness":
-            continue
-        if not a.get("image") or not str(a.get("image", "")).startswith("http"):
             continue
         sc = score_story(a)
         if sc >= 5:
@@ -191,8 +190,9 @@ def main():
         "source": event.get("source", "MWN Wire"),
         "category": "Readiness",
         "published_at": now_iso,
-        "image": event.get("image", ""),
+        "image": "",
     }
+    pub_img, credit = media_engine.ensure_clean_image(new_entry)
 
     # Insert near top of news.json (after lead story so homepage keeps breaking lead fresh)
     arr = news.get("articles", [])
@@ -206,6 +206,8 @@ def main():
         "read_time": f"{max(2, round(word_cnt / 200))} min read",
         "paragraphs": res["paragraphs"],
         "written_at": now_iso,
+        "image": pub_img,
+        "image_credit": credit,
         "niche_source_url": event["url"],
     }
     arts_path.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
