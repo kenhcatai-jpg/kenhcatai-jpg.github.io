@@ -13,6 +13,7 @@ import random
 import urllib.error
 import urllib.request
 from pathlib import Path
+import media_engine
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 API_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
@@ -149,7 +150,7 @@ def main():
         print(f"[FEEDBACK] Loaded {len(top_signals)} top-read GoatCounter signals.")
     key_idx = [0]
     written = 0
-    unwritten = [a for a in news.get("articles", []) if a["url"] not in articles_map and a.get("image")]
+    unwritten = [a for a in news.get("articles", []) if a["url"] not in articles_map]
     unwritten.sort(key=lambda a: a.get("published_at") or "", reverse=True)
     for item in unwritten:
         if written >= MAX_NEW_PER_RUN or key_idx[0] >= len(API_KEYS):
@@ -157,9 +158,12 @@ def main():
         try:
             rep = generate_article(item, key_idx, top_signals)
             if rep:
+                pub_img, credit = media_engine.ensure_clean_image(item)
+                rep["image"] = pub_img
+                rep["image_credit"] = credit
                 articles_map[item["url"]] = rep
                 written += 1
-                print(f"[WROTE] ({item['category']}) {item['title'][:70]}")
+                print(f"[WROTE] ({item['category']}) {item['title'][:65]} | {credit}")
         except Exception as e:
             print(f"[WARN] Failed {item['title'][:50]}: {e}")
 
