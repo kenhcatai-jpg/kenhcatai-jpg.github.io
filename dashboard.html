@@ -255,6 +255,8 @@
   </div>
 
   <script>
+  // Automatically exclude any browser/device that opens this private admin dashboard
+  try { localStorage.setItem("skipgc", "t"); } catch (e) {}
   function esc(s) { return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
     const FB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/metrics_history.json";
     const WEB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json";
