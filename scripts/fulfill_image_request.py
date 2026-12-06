@@ -39,20 +39,60 @@ def main():
     arts = json.loads(arts_path.read_text(encoding="utf-8"))
 
     updated = 0
-    for item in news.get("articles", []):
-        u = item.get("url", "")
-        uid = hashlib.md5((u or item.get("title") or "story").encode("utf-8")).hexdigest()[:10]
-        if uid == args.img_id or str(item.get("image", "")).endswith(f"/{args.img_id}.jpg"):
-            item["image"] = pub_url
-            item["image_credit"] = args.credit
-            updated += 1
+    promoted = False
+    draft_path = media_engine.DRAFT_ARTICLES_PATH
+    drafts = {}
+    if draft_path.exists():
+        try:
+            loaded_d = json.loads(draft_path.read_text(encoding="utf-8"))
+            if isinstance(loaded_d, dict):
+                drafts = loaded_d
+        except Exception:
+            drafts = {}
 
-    for u, art in arts.items():
-        uid = hashlib.md5(u.encode("utf-8")).hexdigest()[:10]
-        if uid == args.img_id or str(art.get("image", "")).endswith(f"/{args.img_id}.jpg"):
-            art["image"] = pub_url
-            art["image_credit"] = args.credit
-            updated += 1
+    if args.img_id in drafts:
+        draft = drafts.pop(args.img_id)
+        d_item = draft.get("item") or {}
+        d_rep = draft.get("report") or {}
+        d_item["image"] = pub_url
+        d_item["image_credit"] = args.credit
+        d_rep["image"] = pub_url
+        d_rep["image_credit"] = args.credit
+        d_url = d_item.get("url")
+        if d_url:
+            arr = [x for x in news.get("articles", []) if x.get("url") != d_url]
+            if draft.get("kind") == "niche_seo":
+                arr.insert(min(3, len(arr)), d_item)
+            else:
+                arr.insert(0, d_item)
+            news["articles"] = arr
+            arts[d_url] = d_rep
+            if draft.get("kind") == "niche_seo" and isinstance(draft.get("niche_log_entry"), dict):
+                nlog_path = Path("data/niche_seo_log.json")
+                nlog = json.loads(nlog_path.read_text(encoding="utf-8")) if nlog_path.exists() else []
+                if not any(x.get("url") == d_url for x in nlog):
+                    nlog.append(draft["niche_log_entry"])
+                    nlog_path.write_text(json.dumps(nlog[-365:], indent=2, ensure_ascii=False), encoding="utf-8")
+            updated += 2
+            promoted = True
+        draft_path.parent.mkdir(parents=True, exist_ok=True)
+        draft_path.write_text(json.dumps(drafts, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    if not promoted:
+        for item in news.get("articles", []):
+            u = item.get("url", "")
+            uid = hashlib.md5((u or item.get("title") or "story").encode("utf-8")).hexdigest()[:10]
+            if uid == args.img_id or str(item.get("image", "")).endswith(f"/{args.img_id}.jpg"):
+                item["image"] = pub_url
+                item["image_credit"] = args.credit
+                updated += 1
+
+        for u, art in arts.items():
+            uid = hashlib.md5(u.encode("utf-8")).hexdigest()[:10]
+            if uid == args.img_id or str(art.get("image", "")).endswith(f"/{args.img_id}.jpg"):
+                art["image"] = pub_url
+                art["image_credit"] = args.credit
+                updated += 1
 
     news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
     arts_path.write_text(json.dumps(arts, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -76,7 +116,7 @@ def main():
         reqs.append({"img_id": args.img_id, "status": "done", "fulfilled_at": int(time.time())})
     req_path.write_text(json.dumps(reqs[-100:], indent=2, ensure_ascii=False), encoding="utf-8")
 
-    print(f"FULFILLED {args.img_id}.jpg ({len(saved_bytes) // 1024} KB) | updated={updated} records | credit={args.credit}")
+    print(f"FULFILLED {args.img_id}.jpg ({len(saved_bytes) // 1024} KB) | updated={updated} records | PROMOTED_DRAFT={promoted} | credit={args.credit}")
 
 
 if __name__ == "__main__":

@@ -11,6 +11,7 @@ import hashlib
 import json
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -154,8 +155,21 @@ def main():
     log_path = Path("data/niche_seo_log.json")
     log = json.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else []
 
-    if any(x.get("date") == today_utc for x in log):
-        print(f"[NICHE SEO] Already published today's Readiness SEO analysis ({today_utc}) — skipping.")
+    draft_path = media_engine.DRAFT_ARTICLES_PATH
+    drafts: dict = {}
+    if draft_path.exists():
+        try:
+            loaded_d = json.loads(draft_path.read_text(encoding="utf-8"))
+            if isinstance(loaded_d, dict):
+                drafts = loaded_d
+        except Exception:
+            drafts = {}
+
+    if any(x.get("date") == today_utc for x in log) or any(
+        isinstance(d, dict) and d.get("kind") == "niche_seo" and (d.get("niche_log_entry") or {}).get("date") == today_utc
+        for d in drafts.values()
+    ):
+        print(f"[NICHE SEO] Already published or queued today's Readiness SEO analysis ({today_utc}) — skipping.")
         return
 
     news_path = Path("data/news.json")
@@ -192,16 +206,10 @@ def main():
         "published_at": now_iso,
         "image": "",
     }
-    pub_img, credit, _ = media_engine.ensure_clean_image(new_entry)
-
-    # Insert near top of news.json (after lead story so homepage keeps breaking lead fresh)
-    arr = news.get("articles", [])
-    arr.insert(min(3, len(arr)), new_entry)
-    news["articles"] = arr
-    news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
+    pub_img, credit, info = media_engine.ensure_clean_image(new_entry, allow_fallback_card=False)
 
     word_cnt = sum(len(p.split()) for p in res["paragraphs"])
-    articles_map[synthetic_url] = {
+    report_obj = {
         "byline": res["byline"],
         "read_time": f"{max(2, round(word_cnt / 200))} min read",
         "paragraphs": res["paragraphs"],
@@ -210,15 +218,40 @@ def main():
         "image_credit": credit,
         "niche_source_url": event["url"],
     }
-    arts_path.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
-
-    log.append({
+    log_entry = {
         "date": today_utc,
         "url": synthetic_url,
         "source_url": event["url"],
         "headline": res["headline"],
         "event_title": event.get("title", ""),
-    })
+    }
+
+    if info.get("is_fallback") or not pub_img:
+        img_id = info.get("img_id") or uid
+        drafts[img_id] = {
+            "img_id": img_id,
+            "kind": "niche_seo",
+            "item": dict(new_entry, image=""),
+            "report": report_obj,
+            "niche_log_entry": log_entry,
+            "held_at": int(time.time()),
+            "reason": str(info.get("vision", "awaiting image"))[:160],
+        }
+        draft_path.parent.mkdir(parents=True, exist_ok=True)
+        draft_path.write_text(json.dumps(drafts, indent=2, ensure_ascii=False), encoding="utf-8")
+        print(f"[NICHE SEO HELD] Queued Readiness draft awaiting image ({img_id}): {res['headline']}")
+        return
+
+    # Insert near top of news.json (after lead story so homepage keeps breaking lead fresh)
+    arr = news.get("articles", [])
+    arr.insert(min(3, len(arr)), new_entry)
+    news["articles"] = arr
+    news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    articles_map[synthetic_url] = report_obj
+    arts_path.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    log.append(log_entry)
     log_path.write_text(json.dumps(log[-365:], indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"[NICHE SEO OK] Published daily Readiness article: {res['headline']}")
 

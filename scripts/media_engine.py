@@ -34,6 +34,7 @@ ASSETS_DIR = Path("assets/images")
 USED_MEDIA_PATH = Path("data/used_media_urls.json")
 USED_HISTORY_PATH = Path("data/used_media_history.json")
 IMAGE_REQUESTS_PATH = Path("data/image_requests.json")
+DRAFT_ARTICLES_PATH = Path("data/draft_articles.json")
 DEDUP_WINDOW_SEC = 7 * 86400
 TARGET_W, TARGET_H = 1200, 675
 MAX_BYTES = 195_000
@@ -1122,7 +1123,7 @@ def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out
     return None, f"REJECTED ALL ({reason})"
 
 
-def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]:
+def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: bool = True) -> tuple[str, str, dict]:
     """
     Executes the full 3-step Gemini Vision DMCA-Free image pipeline.
     Returns (public_https_url, credit_string, audit_info_dict).
@@ -1136,7 +1137,7 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
 
     if not force and out_path.exists() and out_path.stat().st_size > 12_000 and str(item.get("image", "")).startswith(f"{SITE_BASE}/assets/images/"):
         cred = item.get("image_credit") or "Photo: Wikimedia Commons (Public Domain)"
-        return pub_url, cred, {"route": "cached", "vision": "reused local", "final_source": cred}
+        return pub_url, cred, {"route": "cached", "vision": "reused local", "final_source": cred, "is_fallback": False, "img_id": img_id}
 
     title = item.get("title", "")
     summary = item.get("summary", "")
@@ -1222,16 +1223,20 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
         _mark_image_request_resolved(img_id)
         item["image"] = pub_url
         item["image_credit"] = credit
-        return pub_url, credit, {"route": route, "vision": vision_note, "final_source": credit}
+        return pub_url, credit, {"route": route, "vision": vision_note, "final_source": credit, "is_fallback": False, "img_id": img_id}
+
+    if not allow_fallback_card:
+        _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "held awaiting image")
+        return "", "", {"route": route, "vision": vision_note or "held awaiting image", "final_source": "HELD_PENDING_IMAGE", "is_fallback": True, "img_id": img_id}
 
     if _generate_unique_editorial_card(title, cat, img_id, out_path):
         _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "fallback graphic")
         item["image"] = pub_url
         item["image_credit"] = "Graphic: MWN Editorial Desk"
         _record_used_media(pub_url, out_path.read_bytes(), img_id)
-        return pub_url, item["image_credit"], {"route": route, "vision": vision_note or "unique editorial graphic", "final_source": "MWN Editorial Graphic"}
+        return pub_url, item["image_credit"], {"route": route, "vision": vision_note or "unique editorial graphic", "final_source": "MWN Editorial Graphic", "is_fallback": True, "img_id": img_id}
 
     _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "fallback cover")
     item["image"] = f"{SITE_BASE}/brand/mwn-cover.jpg"
     item["image_credit"] = "Illustration: MWN Graphics"
-    return item["image"], item["image_credit"], {"route": route, "vision": vision_note or "fallback cover", "final_source": "MWN Cover"}
+    return item["image"], item["image_credit"], {"route": route, "vision": vision_note or "fallback cover", "final_source": "MWN Cover", "is_fallback": True, "img_id": img_id}

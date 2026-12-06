@@ -122,6 +122,21 @@ def main():
     # Permanently preserve every published article whose URL is in data/articles.json
     p = Path("data/news.json")
     art_path = Path("data/articles.json")
+    draft_path = Path("data/draft_articles.json")
+    held_urls = set()
+    if draft_path.exists():
+        try:
+            drafts = json.loads(draft_path.read_text(encoding="utf-8"))
+            if isinstance(drafts, dict):
+                held_urls = {
+                    d.get("item", {}).get("url")
+                    for d in drafts.values()
+                    if isinstance(d, dict) and isinstance(d.get("item"), dict) and d["item"].get("url")
+                }
+        except Exception:
+            held_urls = set()
+    all_items = [it for it in all_items if it.get("url") not in held_urls]
+    seen = {it.get("url") for it in all_items if it.get("url")}
     written_urls = set(json.loads(art_path.read_text(encoding="utf-8")).keys()) if art_path.exists() else set()
     prev_articles = json.loads(p.read_text(encoding="utf-8")).get("articles", []) if p.exists() else []
     prev_by_url = {old_it.get("url"): old_it for old_it in prev_articles if old_it.get("url")}
@@ -137,7 +152,7 @@ def main():
             it["image"] = ""
     for old_it in prev_articles:
         u = old_it.get("url")
-        if u in written_urls and u not in seen:
+        if u in written_urls and u not in seen and u not in held_urls:
             seen.add(u)
             all_items.append(old_it)
 

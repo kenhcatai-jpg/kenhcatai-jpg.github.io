@@ -10,6 +10,7 @@ Automated Newsroom Article Writer for MWN (runs in GitHub Actions).
 import json
 import os
 import random
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -144,13 +145,36 @@ def main():
     news = json.loads(Path("data/news.json").read_text(encoding="utf-8"))
     art_path = Path("data/articles.json")
     articles_map = json.loads(art_path.read_text(encoding="utf-8")) if art_path.exists() else {}
+    draft_path = media_engine.DRAFT_ARTICLES_PATH
+    drafts: dict = {}
+    if draft_path.exists():
+        try:
+            loaded_d = json.loads(draft_path.read_text(encoding="utf-8"))
+            if isinstance(loaded_d, dict):
+                drafts = loaded_d
+        except Exception:
+            drafts = {}
+    now_ts = time.time()
+    pruned_drafts = {
+        k: v for k, v in drafts.items()
+        if isinstance(v, dict) and (now_ts - float(v.get("held_at", now_ts))) <= 7 * 86400
+    }
+    drafts_changed = len(pruned_drafts) != len(drafts)
+    drafts = pruned_drafts
+    held_urls = {
+        d.get("item", {}).get("url")
+        for d in drafts.values()
+        if isinstance(d.get("item"), dict) and d["item"].get("url")
+    }
 
     top_signals = fetch_top_read_signals()
     if top_signals:
         print(f"[FEEDBACK] Loaded {len(top_signals)} top-read GoatCounter signals.")
     key_idx = [0]
     written = 0
-    unwritten = [a for a in news.get("articles", []) if a["url"] not in articles_map]
+    held_count = 0
+    newly_held_urls: set[str] = set()
+    unwritten = [a for a in news.get("articles", []) if a["url"] not in articles_map and a["url"] not in held_urls]
     unwritten.sort(key=lambda a: a.get("published_at") or "", reverse=True)
     for item in unwritten:
         if written >= MAX_NEW_PER_RUN or key_idx[0] >= len(API_KEYS):
@@ -158,27 +182,49 @@ def main():
         try:
             rep = generate_article(item, key_idx, top_signals)
             if rep:
-                pub_img, credit, _ = media_engine.ensure_clean_image(item)
-                rep["image"] = pub_img
-                rep["image_credit"] = credit
-                articles_map[item["url"]] = rep
-                written += 1
-                print(f"[WROTE] ({item['category']}) {item['title'][:65]} | {credit}")
+                pub_img, credit, info = media_engine.ensure_clean_image(item, allow_fallback_card=False)
+                if info.get("is_fallback") or not pub_img:
+                    img_id = info.get("img_id") or ""
+                    if img_id:
+                        drafts[img_id] = {
+                            "img_id": img_id,
+                            "kind": "news",
+                            "item": dict(item, image=""),
+                            "report": rep,
+                            "held_at": int(time.time()),
+                            "reason": str(info.get("vision", "awaiting image"))[:160],
+                        }
+                        drafts_changed = True
+                    newly_held_urls.add(item["url"])
+                    held_count += 1
+                    print(f"[HELD-DRAFT] ({item['category']}) {item['title'][:65]} | awaiting image ({img_id})")
+                else:
+                    rep["image"] = pub_img
+                    rep["image_credit"] = credit
+                    articles_map[item["url"]] = rep
+                    written += 1
+                    print(f"[WROTE] ({item['category']}) {item['title'][:65]} | {credit}")
         except Exception as e:
             print(f"[WARN] Failed {item['title'][:50]}: {e}")
 
-    if written:
-        # Permanent archive: never drop older published SEO articles
-        art_path.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
-        # Immediately bubble newly written articles to the top of news.json sorted newest-first
-        all_items = news.get("articles", [])
+    if drafts_changed or held_count > 0:
+        draft_path.parent.mkdir(parents=True, exist_ok=True)
+        draft_path.write_text(json.dumps(drafts, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    if written or held_count:
+        if written:
+            # Permanent archive: never drop older published SEO articles
+            art_path.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
+        # Immediately bubble newly written articles to the top of news.json sorted newest-first, excluding held drafts
+        all_held = held_urls | newly_held_urls
+        all_items = [x for x in news.get("articles", []) if x.get("url") not in all_held]
         written_items = [x for x in all_items if x.get("url") in articles_map]
         fresh_items = [x for x in all_items if x.get("url") not in articles_map]
         written_items.sort(key=lambda x: x.get("published_at") or "", reverse=True)
         fresh_items.sort(key=lambda x: (1 if x.get("image") else 0, x.get("published_at") or ""), reverse=True)
         news["articles"] = written_items + fresh_items
         Path("data/news.json").write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Auto-writer finished: wrote {written} new full report(s) | Total archive: {len(articles_map)}.")
+    print(f"Auto-writer finished: wrote {written} new full report(s), held {held_count} draft(s) | Total archive: {len(articles_map)} | Total drafts: {len(drafts)}.")
 
 
 if __name__ == "__main__":
