@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Automated Newsroom Article Writer for MWN (runs in GitHub Actions).
-- 5 distinct human journalist personas by category (no robotic cookie-cutter template)
+- 7 distinct human journalist personas by category (no robotic cookie-cutter template)
 - Dynamic 3-5 paragraph structure with "Why it matters" U.S. reader angle
 - Strict anti-AI cliché rules + 100% factual grounding (never invents quotes/stats)
 - Permanent article archive (no 120-article cap)
@@ -23,7 +23,11 @@ RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_K
 API_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
 MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "6"))
+MAX_SECONDARY_PER_RUN = int(os.environ.get("MAX_SECONDARY_ARTICLES", "1"))
+CORE_CATEGORIES = ("Earth", "Innovation", "US & Canada", "Business", "World")
+SECONDARY_CATEGORIES = ("Culture", "Sport")
 WEB_HEALTH_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json"
+WINNING_STRATEGY_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/winning_strategy.json"
 
 PERSONAS = {
     "US & Canada": (
@@ -64,15 +68,44 @@ PERSONAS = {
 
 
 def fetch_top_read_signals() -> list[str]:
-    """Pull Top-3 most-read live article titles from GoatCounter web_health.json as reader-interest feedback."""
+    """Pull Top-3 most-read live article titles (>= 10 views, non-stub) from GoatCounter web_health.json."""
     try:
         req = urllib.request.Request(WEB_HEALTH_URL, headers={"User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"})
         with urllib.request.urlopen(req, timeout=10) as r:
             d = json.loads(r.read().decode("utf-8"))
         pages = d.get("traffic", {}).get("top_pages", [])
-        return [p.get("title", "") for p in pages if p.get("title") and "/articles/" in p.get("path", "")][:3]
+        clean_titles: list[str] = []
+        for p in pages:
+            if "/articles/" not in p.get("path", ""):
+                continue
+            if int(p.get("views") or 0) < 10:
+                continue
+            raw_title = (p.get("title") or "").strip()
+            clean_title = re.sub(r"\s*[\u2014\-]\s*MWN\s*$", "", raw_title).strip()
+            if clean_title and not eg.is_stub_title(clean_title):
+                clean_titles.append(clean_title)
+            if len(clean_titles) >= 3:
+                break
+        return clean_titles
     except Exception:
         return []
+
+
+def fetch_reels_winning_signals() -> dict:
+    """Pull winning Reels hooks/categories from mwn-reels-studio winning_strategy.json."""
+    try:
+        req = urllib.request.Request(WINNING_STRATEGY_URL, headers={"User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            d = json.loads(r.read().decode("utf-8"))
+        hooks = [
+            h.strip() for h in (d.get("top_hooks") or [])
+            if isinstance(h, str) and h.strip() and not eg.is_stub_title(h.strip())
+        ][:3]
+        cats = [c.strip() for c in (d.get("top_categories") or []) if isinstance(c, str) and c.strip()][:3]
+        style = str(d.get("top_caption_style") or "").strip()
+        return {"top_hooks": hooks, "top_categories": cats, "top_caption_style": style}
+    except Exception:
+        return {}
 
 _TITLE_STOPWORDS = {
     "that", "this", "with", "from", "into", "over", "after", "before", "about",
@@ -167,9 +200,15 @@ def build_system_prompt(
     primary_source: str,
     extra_source_names: list[str] | None = None,
     top_signals: list[str] | None = None,
+    reels_signals: dict | None = None,
 ) -> str:
     byline_hint, voice_guide = PERSONAS.get(category, PERSONAS["World"])
-    sig_line = ("Reader Interest Signal (recent top-clicked articles on MWN — match this clarity and practical angle): " + "; ".join(top_signals) + "\n") if top_signals else ""
+    sig_parts: list[str] = []
+    if top_signals:
+        sig_parts.append("Reader Interest Signal (high-traffic articles on MWN — match this clarity and practical angle): " + "; ".join(top_signals))
+    if reels_signals and reels_signals.get("top_hooks"):
+        sig_parts.append("Social Reels Winning Hooks (angles driving strong U.S. engagement): " + "; ".join(reels_signals["top_hooks"]))
+    sig_line = ("\n".join(sig_parts) + "\n") if sig_parts else ""
     if extra_source_names:
         all_outlets = ", ".join([primary_source] + extra_source_names)
         attr_rule = (
@@ -191,17 +230,31 @@ STRICT EDITORIAL RULES:
 1. NEVER invent quotes, statistics, dates, polling numbers, or names not present in the input. You may add accurate, concise general context that helps a U.S. reader understand why the story matters.
 {attr_rule}
 3. Inverted pyramid & human rhythm: Paragraph 1 MUST state the sharpest concrete development, named entity/number, and source attribution immediately (zero throat-clearing). Mix short punchy sentences (8-12 words) with fuller analytical ones, using active voice and concrete verbs. No markdown (**bold**, bullets) inside paragraphs.
-4. End with a sharp forward-looking observation or "what to watch next" angle—never a generic summary sentence.
+4. End with a concrete next milestone, specific stakeholder trade-off, or grounded market/policy implication—NEVER open the final paragraph with "Watch for...", "Attention now turns/shifts...", "All eyes...", or "The focus shifts...".
 5. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "crucial", "game-changer", "moreover", "furthermore", "paramount", "realm", "empower", "in conclusion", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
 6. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "2 min read" or "3 min read"), and "paragraphs" (array of {target_paras} strings).
 """
 
 
-def generate_article(item: dict, key_idx: list[int], top_signals: list[str] | None = None, extra_sources: list[dict] | None = None) -> dict | None:
+def generate_article(
+    item: dict,
+    key_idx: list[int],
+    top_signals: list[str] | None = None,
+    extra_sources: list[dict] | None = None,
+    reels_signals: dict | None = None,
+    status_out: dict | None = None,
+) -> dict | None:
     target_paras = random.choice([4, 4, 5])
     primary_source = _clean_source_name(item.get("source", ""))
     extra_names = [_clean_source_name(s.get("source", "")) for s in (extra_sources or [])]
-    sys_prompt = build_system_prompt(item.get("category", "World"), target_paras, primary_source, extra_names, top_signals)
+    sys_prompt = build_system_prompt(
+        item.get("category", "World"),
+        target_paras,
+        primary_source,
+        extra_names,
+        top_signals,
+        reels_signals,
+    )
     base_user_text = (
         f"Category: {item['category']}\n"
         f"Source: {primary_source}\n"
@@ -253,6 +306,8 @@ def generate_article(item: dict, key_idx: list[int], top_signals: list[str] | No
                 raise
 
         if not parsed or not isinstance(parsed.get("paragraphs"), list):
+            if status_out is not None:
+                status_out["reason"] = "quota_exhausted" if key_idx[0] >= len(API_KEYS) else "empty_or_invalid_json"
             return None
 
         paras = [eg.strip_markdown(str(p)) for p in parsed["paragraphs"] if str(p).strip()]
@@ -276,8 +331,40 @@ def generate_article(item: dict, key_idx: list[int], top_signals: list[str] | No
             print(f"[QUALITY-RETRY] {item['title'][:55]} | {retry_feedback}")
         else:
             print(f"[QUALITY-REJECT] {item['title'][:55]} | {'; '.join(failures)}")
+            if status_out is not None:
+                status_out["reason"] = "quality_reject"
             return None
     return None
+
+
+def prioritize_unwritten(unwritten: list[dict]) -> list[dict]:
+    """Interleave core Reels categories round-robin, then append secondary categories."""
+    buckets: dict[str, list[dict]] = {}
+    for item in unwritten:
+        cat = item.get("category", "World")
+        buckets.setdefault(cat, []).append(item)
+    for lst in buckets.values():
+        lst.sort(key=lambda a: a.get("published_at") or "", reverse=True)
+
+    ordered: list[dict] = []
+    core_queues = [buckets.get(c, []) for c in CORE_CATEGORIES]
+    idx = 0
+    while True:
+        added = False
+        for q in core_queues:
+            if idx < len(q):
+                ordered.append(q[idx])
+                added = True
+        if not added:
+            break
+        idx += 1
+
+    for c in SECONDARY_CATEGORIES:
+        ordered.extend(buckets.get(c, []))
+    for c, q in buckets.items():
+        if c not in CORE_CATEGORIES and c not in SECONDARY_CATEGORIES:
+            ordered.extend(q)
+    return ordered
 
 
 def main():
@@ -312,10 +399,19 @@ def main():
 
     top_signals = fetch_top_read_signals()
     if top_signals:
-        print(f"[FEEDBACK] Loaded {len(top_signals)} top-read GoatCounter signals.")
+        print(f"[FEEDBACK] Loaded {len(top_signals)} high-traffic GoatCounter signals.")
+    reels_signals = fetch_reels_winning_signals()
+    if reels_signals.get("top_hooks"):
+        print(f"[FEEDBACK] Loaded {len(reels_signals['top_hooks'])} Reels winning hooks.")
     key_idx = [0]
     written = 0
     held_count = 0
+    secondary_written = 0
+    skipped_stub = 0
+    skipped_dup_72h = 0
+    skipped_secondary_cap = 0
+    quality_rejected = 0
+    api_errors = 0
     newly_held_urls: set[str] = set()
     covered_urls: set[str] = set()
 
@@ -330,24 +426,45 @@ def main():
             it = d["item"]
             recent_topics.append((it.get("title", ""), eg.parse_iso_ts(it.get("published_at", "")) or float(d.get("held_at", now_ts))))
 
-    unwritten = [a for a in news.get("articles", []) if a["url"] not in articles_map and a["url"] not in held_urls]
-    unwritten.sort(key=lambda a: a.get("published_at") or "", reverse=True)
+    unwritten = prioritize_unwritten([a for a in news.get("articles", []) if a["url"] not in articles_map and a["url"] not in held_urls])
     for item in unwritten:
-        if written >= MAX_NEW_PER_RUN or key_idx[0] >= len(API_KEYS):
+        if written >= MAX_NEW_PER_RUN:
+            break
+        if key_idx[0] >= len(API_KEYS):
+            print(f"[QUOTA-EXHAUSTED] All {len(API_KEYS)} Gemini API key(s) hit quota/403 limits.")
             break
         if item["url"] in covered_urls:
             continue
+        cat = item.get("category", "World")
+        if cat in SECONDARY_CATEGORIES and secondary_written >= MAX_SECONDARY_PER_RUN:
+            skipped_secondary_cap += 1
+            continue
         if eg.is_stub_title(item.get("title", "")):
+            skipped_stub += 1
             print(f"[SKIP-STUB] {item.get('title', '')[:65]}")
             continue
         item_ts = eg.parse_iso_ts(item.get("published_at", ""))
         is_dup, matched = eg.is_duplicate_topic(item.get("title", ""), item_ts, recent_topics, window_hours=72.0)
         if is_dup:
+            skipped_dup_72h += 1
             print(f"[SKIP-DUP-72H] {item['title'][:55]} ~ {matched[:55]}")
             continue
         try:
             extra_sources = find_corroborating_sources(item, news.get("articles", []))
-            rep = generate_article(item, key_idx, top_signals, extra_sources=extra_sources)
+            gen_status: dict = {}
+            rep = generate_article(
+                item,
+                key_idx,
+                top_signals,
+                extra_sources=extra_sources,
+                reels_signals=reels_signals,
+                status_out=gen_status,
+            )
+            if not rep:
+                if gen_status.get("reason") == "quality_reject":
+                    quality_rejected += 1
+                elif gen_status.get("reason") != "quota_exhausted":
+                    api_errors += 1
             if rep:
                 if extra_sources:
                     rep["corroborating_sources"] = [
@@ -379,12 +496,15 @@ def main():
                             rep[k] = info[k]
                     articles_map[item["url"]] = rep
                     written += 1
+                    if cat in SECONDARY_CATEGORIES:
+                        secondary_written += 1
                     print(f"[WROTE] ({item['category']}) {item['title'][:65]} | {credit}")
                 recent_topics.append((item["title"], item_ts))
                 for ex in extra_sources:
                     if ex.get("url"):
                         covered_urls.add(ex["url"])
         except Exception as e:
+            api_errors += 1
             print(f"[WARN] Failed {item['title'][:50]}: {e}")
 
     if drafts_changed or held_count > 0:
@@ -404,7 +524,15 @@ def main():
         fresh_items.sort(key=lambda x: (1 if x.get("image") else 0, x.get("published_at") or ""), reverse=True)
         news["articles"] = written_items + fresh_items
         Path("data/news.json").write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Auto-writer finished: wrote {written} new full report(s), held {held_count} draft(s) | Total archive: {len(articles_map)} | Total drafts: {len(drafts)}.")
+    print(
+        f"[SUMMARY] wrote={written} held={held_count} skip_stub={skipped_stub} "
+        f"skip_dup72h={skipped_dup_72h} skip_sec_cap={skipped_secondary_cap} "
+        f"quality_reject={quality_rejected} api_err={api_errors} "
+        f"quota_exhausted={key_idx[0] >= len(API_KEYS)} | "
+        f"archive={len(articles_map)} drafts={len(drafts)}"
+    )
+    if written == 0 and held_count == 0 and len(unwritten) > 0:
+        print(f"[WARN] Zero articles written or held despite {len(unwritten)} unwritten candidates.")
 
 
 if __name__ == "__main__":

@@ -19,7 +19,8 @@ STUB_TITLE_RE = re.compile(
     r"live\s+updates?:?|"
     r"what\s+to\s+know\.?|"
     r"(?:morning|evening)\s+briefing\.?|"
-    r"(?:watch|listen|video|audio|podcast|photos?|in\s+pictures|gallery)\s*:.*"
+    r"(?:watch|listen|video|audio|podcast|photos?|in\s+pictures|gallery)\s*:.*|"
+    r"\[(?:watch|listen|video|audio|podcast|photos?|gallery)\]\s*.*"
     r")$",
     re.I,
 )
@@ -46,8 +47,16 @@ FEEDS = [
     {"category": "Business", "source": "NYT Business", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"},
     {"category": "Innovation", "source": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
     {"category": "Innovation", "source": "NYT Tech", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"},
+    {"category": "Innovation", "source": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/technology-lab"},
+    {"category": "Innovation", "source": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
+    {"category": "Innovation", "source": "The Register", "url": "https://www.theregister.com/headlines.atom"},
     {"category": "Earth", "source": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
     {"category": "Earth", "source": "NPR Science", "url": "https://feeds.npr.org/1007/rss.xml"},
+    {"category": "Earth", "source": "Utility Dive", "url": "https://www.utilitydive.com/feeds/news/"},
+    {"category": "Earth", "source": "EIA Today in Energy", "url": "https://www.eia.gov/rss/todayinenergy.xml"},
+    {"category": "Earth", "source": "NOAA News", "url": "https://www.noaa.gov/rss.xml"},
+    {"category": "Earth", "source": "NYT Climate", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml"},
+    {"category": "Earth", "source": "Guardian US Environment", "url": "https://www.theguardian.com/us/environment/rss"},
     {"category": "Culture", "source": "BBC Entertainment", "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"},
     {"category": "Culture", "source": "The Guardian Culture", "url": "https://www.theguardian.com/culture/rss"},
     {"category": "Sport", "source": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml"},
@@ -203,7 +212,7 @@ def main():
     fresh_items = [x for x in all_items if x["url"] not in written_urls]
     written_items.sort(key=lambda x: x["published_at"], reverse=True)
     fresh_items.sort(key=lambda x: (1 if x["image"] else 0, x["published_at"]), reverse=True)
-    merged = written_items + fresh_items[:120]
+    merged = written_items + fresh_items[:180]
 
     out = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
@@ -212,7 +221,7 @@ def main():
     }
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Saved {len(merged)} items ({len(written_items)} permanent published articles + {min(len(fresh_items), 120)} fresh wire items).")
+    print(f"Saved {len(merged)} items ({len(written_items)} permanent published articles + {min(len(fresh_items), 180)} fresh wire items).")
 
 if __name__ == "__main__":
     main()

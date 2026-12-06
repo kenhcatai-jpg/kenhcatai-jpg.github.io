@@ -36,8 +36,27 @@ _THROAT_CLEARING_PREFIXES = (
 )
 
 _STUB_TITLE_RE = re.compile(
-    r"^(here'?s the latest|live updates?|what to know|latest updates?|watch live|breaking news)\b\.?$",
+    r"^(?:"
+    r"here's the latest|"
+    r"the latest|"
+    r"live updates?:?|"
+    r"what to know|"
+    r"what we know|"
+    r"latest updates?:?|"
+    r"watch live|"
+    r"breaking news|"
+    r"(?:morning|evening)\s+briefing|"
+    r"(?:watch|listen|video|audio|podcast|photos?|in\s+pictures|gallery)\s*:.*|"
+    r"\[(?:watch|listen|video|audio|podcast|photos?|gallery)\]\s*.*"
+    r")\.?$",
     re.IGNORECASE,
+)
+
+_BANNED_CLOSING_PATTERNS = (
+    ("Watch for...", re.compile(r"\bwatch\s+for\b", re.IGNORECASE)),
+    ("Attention now turns/shifts...", re.compile(r"\battention\s+now\s+(?:turns|shifts)\b", re.IGNORECASE)),
+    ("All eyes...", re.compile(r"\ball\s+eyes\b", re.IGNORECASE)),
+    ("The focus shifts...", re.compile(r"\b(?:the\s+)?focus\s+(?:now\s+|will\s+(?:likely\s+)?)?shifts?\b", re.IGNORECASE)),
 )
 
 _TITLE_STOPWORDS = {
@@ -72,7 +91,8 @@ def strip_markdown(text: str) -> str:
 
 def is_stub_title(title: str) -> bool:
     """Return True if headline is a generic live-blog stub or too short."""
-    t = (title or "").strip()
+    t = re.sub(r"[\u2018\u2019`]", "'", (title or "").strip())
+    t = re.sub(r"\s+", " ", t).strip()
     if len(t) < 20 or len(t.split()) < 4:
         return True
     return bool(_STUB_TITLE_RE.match(t))
@@ -135,6 +155,14 @@ def check_article_quality(
         candidates = [require_source] + list(extra_sources or [])
         if not any(_source_mentioned(first_two, s) for s in candidates if s):
             reasons.append(f"missing source attribution ({require_source}) in paragraphs 1-2")
+
+    last_para = clean_paras[-1]
+    matched_closings = [label for label, pat in _BANNED_CLOSING_PATTERNS if pat.search(last_para)]
+    if matched_closings:
+        reasons.append(
+            f"formulaic closing cliché in final paragraph: {', '.join(matched_closings[:3])} "
+            "(end with a concrete fact, stakeholder reaction, or specific upcoming date/decision instead)"
+        )
 
     return reasons
 
