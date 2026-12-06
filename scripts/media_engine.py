@@ -44,8 +44,15 @@ GEMINI_MODELS = [
     "gemini-3.6-flash",
     "gemini-3-flash-preview",
 ]
+GEMINI_IMAGE_MODELS = [
+    os.environ.get("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-lite-image"),
+    "gemini-nano-banana-2.1",
+    "gemini-3.1-flash-image",
+    "gemini-2.5-flash-image",
+]
 KEY_IDX = [0]
 _MODEL_COOLDOWN: dict[str, float] = {}
+_GEMINI_IMG_DEAD = [False]
 
 POLITICIAN_TERMS = (
     "trump", "biden", "vance", "obama", "harris", "pelosi", "mcconnell", "schumer",
@@ -604,6 +611,148 @@ def _vision_qc_ai_image(title: str, raw: bytes) -> tuple[bool, str]:
     return False, "QC skipped (Vision busy)"
 
 
+def _extract_image_bytes(data: dict) -> bytes | None:
+    b64_candidates: list[str] = []
+    out_img = data.get("output_image")
+    if isinstance(out_img, dict) and out_img.get("data"):
+        b64_candidates.append(out_img["data"])
+    for item in data.get("outputs") or []:
+        if isinstance(item, dict) and item.get("type") == "image" and item.get("data"):
+            b64_candidates.append(item["data"])
+    for step in data.get("steps") or []:
+        if isinstance(step, dict):
+            for c in step.get("content") or []:
+                if isinstance(c, dict) and c.get("type") == "image" and c.get("data"):
+                    b64_candidates.append(c["data"])
+    for cand in data.get("candidates") or []:
+        parts = ((cand.get("content") or {}).get("parts") or []) if isinstance(cand, dict) else []
+        for part in parts:
+            if not isinstance(part, dict):
+                continue
+            inl = part.get("inlineData") or part.get("inline_data") or {}
+            if isinstance(inl, dict) and inl.get("data"):
+                b64_candidates.append(inl["data"])
+    for b64 in b64_candidates:
+        try:
+            raw = base64.b64decode(b64)
+            if len(raw) >= 12_000:
+                return raw
+        except Exception:
+            continue
+    return None
+
+
+def _generate_gemini_editorial_image(title: str, ai_prompt: str, category: str, out_path: Path) -> tuple[bool, str]:
+    if not GEMINI_KEYS or _GEMINI_IMG_DEAD[0]:
+        return False, "Gemini image gen unavailable"
+    topic_desc = (ai_prompt or title or "").strip()
+    prompt = (
+        "Create a museum-grade editorial journalism illustration in the signature style of "
+        "The Economist, The New Yorker, and Wall Street Journal weekend magazine. "
+        f"Subject/metaphor: {topic_desc}. News desk section: {category}. "
+        "Style: tactile gouache and crisp ink editorial artwork, rich atmospheric lighting, "
+        "refined muted editorial color palette, strong focal composition in 16:9 widescreen framing, "
+        "intelligent visual storytelling. "
+        "STRICT RULES: ZERO text, ZERO letters, ZERO words, ZERO numbers, ZERO headlines, "
+        "ZERO logos, ZERO watermarks, ZERO UI borders, and NO recognizable real-world politicians."
+    )
+    last_err = ""
+    all_billing_or_forbidden = True
+    for model_name in GEMINI_IMAGE_MODELS:
+        if time.time() < _MODEL_COOLDOWN.get(f"img:{model_name}", 0.0):
+            continue
+        max_attempts = max(1, len(GEMINI_KEYS))
+        rate_limited = True
+        for attempt in range(max_attempts):
+            idx = KEY_IDX[0] % len(GEMINI_KEYS)
+            key = GEMINI_KEYS[idx]
+            KEY_IDX[0] = (idx + 1) % len(GEMINI_KEYS)
+            use_interactions = model_name != "gemini-2.5-flash-image"
+            endpoints = (
+                [
+                    (
+                        "https://generativelanguage.googleapis.com/v1beta/interactions",
+                        {"Content-Type": "application/json", "x-goog-api-key": key, "Api-Revision": "2026-05-20", "User-Agent": UA},
+                        json.dumps({
+                            "model": model_name,
+                            "input": prompt,
+                            "response_format": {"type": "image", "aspect_ratio": "16:9", "image_size": "1K"},
+                        }).encode("utf-8"),
+                    ),
+                    (
+                        f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={key}",
+                        {"Content-Type": "application/json", "User-Agent": UA},
+                        json.dumps({
+                            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "16:9"}},
+                        }).encode("utf-8"),
+                    ),
+                ]
+                if use_interactions
+                else [
+                    (
+                        f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={key}",
+                        {"Content-Type": "application/json", "User-Agent": UA},
+                        json.dumps({
+                            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "16:9"}},
+                        }).encode("utf-8"),
+                    )
+                ]
+            )
+            break_model = False
+            for url, hdrs, payload in endpoints:
+                req = urllib.request.Request(url, data=payload, method="POST", headers=hdrs)
+                try:
+                    with urllib.request.urlopen(req, timeout=45) as r:
+                        data = json.loads(r.read().decode("utf-8"))
+                    all_billing_or_forbidden = False
+                    rate_limited = False
+                    raw = _extract_image_bytes(data)
+                    if not raw:
+                        break
+                    if _is_duplicate_media(f"gemini://{out_path.stem}", raw, _load_used_history(), _load_used_urls()):
+                        break
+                    ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
+                    if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False):
+                        _record_used_media(f"gemini://{out_path.stem}", raw, out_path.stem)
+                        return True, f"AI QC PASS [Gemini {model_name}] ({qc_reason})"
+                    break
+                except urllib.error.HTTPError as e:
+                    err_body = ""
+                    try:
+                        err_body = e.read().decode("utf-8", errors="ignore")[:240].replace("\n", " ")
+                    except Exception:
+                        pass
+                    last_err = f"{model_name} HTTP {e.code}: {err_body}"
+                    if e.code in (400, 404):
+                        rate_limited = False
+                        all_billing_or_forbidden = False
+                        continue
+                    if e.code in (403, 429, 500, 503):
+                        time.sleep(0.5)
+                        break_model = False
+                        break
+                    rate_limited = False
+                    all_billing_or_forbidden = False
+                    break
+                except Exception as e:
+                    last_err = f"{model_name} ERR: {str(e)[:120]}"
+                    rate_limited = False
+                    all_billing_or_forbidden = False
+                    break
+            else:
+                if not rate_limited:
+                    break_model = True
+            if break_model:
+                break
+        if rate_limited:
+            _MODEL_COOLDOWN[f"img:{model_name}"] = time.time() + 120.0
+    if last_err:
+        print(f"  [Gemini Image] failed: {last_err}", flush=True)
+    return False, f"Gemini image failed ({last_err[:90]})" if last_err else "Gemini image failed"
+
+
 def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, base_seed: int) -> tuple[bool, str]:
     if _POLLINATIONS_FAILS[0] >= 3:
         return False, "Pollinations paused (rate-limited on runner)"
@@ -791,14 +940,19 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
 
     # STEP 2 / 3: Strictly Vision-Gated Selection
     if route == "ai_illustration":
-        ok_ai, ai_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
+        ok_ai, ai_note = _generate_gemini_editorial_image(title, ai_prompt, cat, out_path)
         if ok_ai:
-            credit = "Illustration: MWN Graphics"
+            credit = "Illustration: MWN Editorial AI"
             vision_note = ai_note
         else:
             cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=4)
             credit, stock_note = _try_stock_with_vision(title, summary, cands, out_path)
             vision_note = f"{ai_note} -> {stock_note}".strip(" ->")
+            if not credit:
+                ok_pol, pol_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
+                if ok_pol:
+                    credit = "Illustration: MWN Graphics"
+                    vision_note = f"{vision_note} -> {pol_note}".strip(" ->")
     else:
         cands = _gather_stock_candidates(queries, route, person_name, used, max_cands=4)
         credit, vision_note = _try_stock_with_vision(title, summary, cands, out_path)
@@ -826,12 +980,17 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
                 credit, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
                 vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
             else:
-                ok_ai, ai_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
+                ok_ai, ai_note = _generate_gemini_editorial_image(title, ai_prompt, cat, out_path)
                 if ok_ai:
-                    credit = "Illustration: MWN Graphics"
+                    credit = "Illustration: MWN Editorial AI"
                     vision_note = f"{vision_note} -> {ai_note}".strip(" ->")
                 else:
-                    vision_note = f"{vision_note} -> {ai_note}".strip(" ->")
+                    ok_pol, pol_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
+                    if ok_pol:
+                        credit = "Illustration: MWN Graphics"
+                        vision_note = f"{vision_note} -> {ai_note} -> {pol_note}".strip(" ->")
+                    else:
+                        vision_note = f"{vision_note} -> {ai_note} -> {pol_note}".strip(" ->")
 
     if credit and out_path.exists() and out_path.stat().st_size > 10_000:
         item["image"] = pub_url

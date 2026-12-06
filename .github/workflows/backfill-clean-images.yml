@@ -2,6 +2,12 @@ name: Backfill 100% DMCA-Free Local Images (Gemini Vision)
 
 on:
   workflow_dispatch:
+    inputs:
+      only_graphics:
+        description: "Only regenerate fallback editorial graphic cards (fast)"
+        required: false
+        default: false
+        type: boolean
 
 concurrency:
   group: mwn-site-write
@@ -28,7 +34,11 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }},${{ secrets.GEMINI_API_KEY_4 }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
-          python3 scripts/backfill_clean_images.py
+          if [ "${{ github.event.inputs.only_graphics }}" = "true" ]; then
+            python3 scripts/backfill_clean_images.py --only-graphics
+          else
+            python3 scripts/backfill_clean_images.py
+          fi
           python3 scripts/build_seo.py
       - name: Commit vetted local assets, report & rebuilt SEO pages
         run: |

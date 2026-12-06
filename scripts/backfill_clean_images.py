@@ -5,6 +5,7 @@ Re-processes ALL published articles in data/news.json & data/articles.json throu
 3-step Gemini Vision Photo Editor (media_engine.py), deduplicates every image URL,
 and outputs a clean Markdown verification table to stdout + data/media_backfill_report.md.
 """
+import argparse
 import json
 import time
 from pathlib import Path
@@ -12,16 +13,21 @@ import media_engine
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--only-graphics", action="store_true", help="Only regenerate fallback editorial graphic cards")
+    args = parser.parse_args()
+
     news_path = Path("data/news.json")
     arts_path = Path("data/articles.json")
     news = json.loads(news_path.read_text(encoding="utf-8"))
     arts = json.loads(arts_path.read_text(encoding="utf-8"))
 
-    # Reset used_media_urls.json for a clean, deduplicated full backfill
-    if media_engine.USED_MEDIA_PATH.exists():
-        media_engine.USED_MEDIA_PATH.unlink()
-    if media_engine.USED_HISTORY_PATH.exists():
-        media_engine.USED_HISTORY_PATH.unlink()
+    # Reset used_media_urls.json only on full backfill
+    if not args.only_graphics:
+        if media_engine.USED_MEDIA_PATH.exists():
+            media_engine.USED_MEDIA_PATH.unlink()
+        if media_engine.USED_HISTORY_PATH.exists():
+            media_engine.USED_HISTORY_PATH.unlink()
 
     rows = [
         "| # | Tiêu đề | Route | Kết quả Gemini Vision duyệt / Lý do | Nguồn ảnh cuối cùng |",
@@ -36,6 +42,14 @@ def main():
     for item in news.get("articles", []):
         u = item.get("url", "")
         if u in arts:
+            if args.only_graphics:
+                is_gfx = (
+                    arts[u].get("image_credit") == "Graphic: MWN Editorial Desk"
+                    or item.get("image_credit") == "Graphic: MWN Editorial Desk"
+                    or str(arts[u].get("image", "")).endswith("mwn-cover.jpg")
+                )
+                if not is_gfx:
+                    continue
             processed += 1
             t0 = time.time()
             pub_url, credit, info = media_engine.ensure_clean_image(item, force=True)
