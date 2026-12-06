@@ -52,8 +52,11 @@ def main():
             line = f"| {processed} | {title_short} | `{route}` | {vision} | {src} |"
             rows.append(line)
             print(line, flush=True)
-            # Polite delay to respect Gemini RPM and Pollinations.ai rate limits
-            time.sleep(1.5)
+            # Polite delay to respect Gemini RPM and stock API limits
+            time.sleep(0.4)
+            if processed % 15 == 0:
+                news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
+                arts_path.write_text(json.dumps(arts, indent=2, ensure_ascii=False), encoding="utf-8")
         else:
             cur_img = str(item.get("image") or "")
             if cur_img and not cur_img.startswith("https://mwnwire.live/"):

@@ -230,7 +230,7 @@ def step1_plan_media(title: str, summary: str, category: str) -> dict:
         "2. NEVER choose 'ai_illustration' for real politicians or elections — use 'wikipedia_person' (or 'stock_photo' with White House / US Capitol).\n"
         "3. If the story is abstract policy, economy, jobs/unemployment, Medicare/insurance, retirement, tariffs, AI law/ethics, software/app trends, or corporate strategy (without a single main person) -> route = 'ai_illustration'.\n"
         "4. If the story is severe weather, storms, floods, wildfires, power grids, infrastructure, disasters, wildlife, science, military hardware, or concrete real-world scenes -> route = 'stock_photo'.\n"
-        "5. 'search_queries': 2-3 clean, short (2-4 words) visual English search phrases for Pexels/Wikimedia (concrete physical subjects, NEVER full headlines).\n"
+        "5. 'search_queries': 3 clean, short (2-4 words) visual English search phrases for stock/Openverse/Wikimedia: make query 1 the specific concrete subject, and queries 2-3 slightly broader photogenic editorial scenes/settings (e.g. 'winter power lines', 'NFL stadium crowd', 'semiconductor cleanroom'). NEVER use full headlines.\n"
         "6. 'ai_prompt': conceptual editorial illustration in the style of The Economist and Bloomberg, NO text, NO words, NO letters, NO logos, NO watermarks.\n"
         "Return ONLY valid JSON:\n"
         '{"route": "wikipedia_person"|"stock_photo"|"ai_illustration", "person_name": string|null, '
@@ -385,23 +385,92 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
     return out
 
 
-def step2_vision_select(title: str, summary: str, candidates: list[dict]) -> tuple[int, str]:
+_OPENVERSE_DOWN = [False]
+_POLLINATIONS_FAILS = [0]
+
+
+def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 2) -> list[dict]:
+    out = []
+    if _OPENVERSE_DOWN[0] or not query:
+        return out
+    try:
+        api = "https://api.openverse.org/v1/images/?" + urllib.parse.urlencode({
+            "q": query,
+            "license_type": "commercial",
+            "page_size": 8,
+        })
+        req = urllib.request.Request(api, headers={"User-Agent": "mwn-newsroom/1.0 (+https://mwnwire.live)"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            data = json.loads(r.read().decode("utf-8"))
+        bad_tokens = (
+            "logo", "icon", "map", "chart", "diagram", "screenshot", "flag",
+            "vector", "clipart", "infographic", "poster", "coat_of_arms",
+        )
+        for res in data.get("results", []):
+            title_l = (res.get("title") or "").lower()
+            full_u = res.get("url") or ""
+            thumb_u = res.get("thumbnail") or full_u
+            if not full_u or full_u in used:
+                continue
+            low_u = full_u.lower()
+            if low_u.endswith((".svg", ".gif")) or any(bt in title_l or bt in low_u for bt in bad_tokens):
+                continue
+            w = int(res.get("width") or 0)
+            h = int(res.get("height") or 0)
+            if w and h and (w < 550 or w < h * 1.1):
+                continue
+            raw = _download_bytes(thumb_u, timeout=10) or _download_bytes(full_u, timeout=10)
+            b64 = _make_thumb_b64(raw) if raw else None
+            if b64:
+                lic = (res.get("license") or "by").upper()
+                creator = (res.get("creator") or "Openverse Contributor").strip()
+                cred = "Photo: Openverse (Public Domain)" if lic in ("CC0", "PDM") else f"Photo: {creator} / Openverse (CC-{lic})"
+                out.append({
+                    "full_url": full_u,
+                    "fallback_url": thumb_u,
+                    "thumb_b64": b64,
+                    "credit": cred[:90],
+                    "source_type": "openverse",
+                    "is_person": False,
+                })
+                if len(out) >= limit:
+                    break
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            _OPENVERSE_DOWN[0] = True
+    except Exception:
+        pass
+    return out
+
+
+def step2_vision_select(title: str, summary: str, candidates: list[dict], is_landmark_fallback: bool = False) -> tuple[int, str]:
     if not candidates:
         return -1, "No candidates found"
     if not GEMINI_KEYS:
         return -1, "No Gemini key for Vision QC"
 
-    sys_prompt = (
-        "You are a strict Senior Photo Editor at an American newspaper (The New York Times / Wall Street Journal).\n"
-        "Review the candidate images (indexed 0 to N-1) for the news article below and pick the ONE image that genuinely fits.\n"
-        "STRICT REJECTION RULES — Return selected_index = -1 if ALL candidates have ANY of these defects:\n"
-        "- Wrong person, wrong country, wrong topic, or unrelated setting.\n"
-        "- Unrelated historical archival photos or unrelated tragedies (e.g., 9/11, vintage B&W photos).\n"
-        "- Charts, maps, diagrams, PDFs, screenshots, or documents.\n"
-        "- Heavy text overlays, red-carpet sponsor logo walls, watermarks, or blurry/badly-cropped faces.\n"
-        "Be honest: if a clean, modern portrait of the named person or a genuinely relevant real photo is present, select it; otherwise return -1.\n"
-        'Return ONLY valid JSON: {"selected_index": <int -1..N-1>, "reason": "short 5-12 word reason"}'
-    )
+    if is_landmark_fallback:
+        sys_prompt = (
+            "You are a Senior Photo Editor at an American newspaper selecting a U.S. government landmark fallback photo.\n"
+            "Pick the cleanest, high-resolution architectural photograph (White House, U.S. Capitol, Supreme Court, Pentagon, Treasury) fitting this U.S. political article.\n"
+            "REJECT (-1) only if ALL candidates are maps, diagrams, blurry images, watermarks, or completely unrelated interiors/text.\n"
+            'Return ONLY valid JSON: {"selected_index": <int -1..N-1>, "reason": "short 5-12 word reason"}'
+        )
+    else:
+        sys_prompt = (
+            "You are a strict Senior Photo Editor at an American newspaper (The New York Times / Wall Street Journal).\n"
+            "Review the candidate images (indexed 0 to N-1) for the news article below and pick the ONE photo that genuinely fits.\n"
+            "ACCEPTED EDITORIAL STANDARD:\n"
+            "- For a named person story, ONLY accept an authentic photo of that named person OR their real institution/venue (never a different person's face).\n"
+            "- For events/policies/science/weather/sports/business where an exact breaking photo isn't in free archives, clean modern THEMATIC editorial photos "
+            "depicting the real subject, venue, or setting (e.g., ocean coast for coastal incident, NFL stadium for NFL spending, power grid/storm for blackout prep, chip cleanroom/servers for AI race, UK Parliament for BBC debate) ARE good fits.\n"
+            "STRICT REJECTION RULES — Return selected_index = -1 if ALL candidates have ANY of these defects:\n"
+            "- Wrong person's portrait or wrong country completely unrelated to the story.\n"
+            "- Unrelated historical archival photos or unrelated tragedies (e.g., 9/11, vintage B&W photos).\n"
+            "- Charts, maps, diagrams, PDFs, screenshots, clip-art, or documents.\n"
+            "- Heavy text overlays, red-carpet sponsor logo walls, watermarks, or blurry/badly-cropped faces.\n"
+            'Return ONLY valid JSON: {"selected_index": <int -1..N-1>, "reason": "short 5-12 word reason"}'
+        )
     parts: list[dict] = [{"text": f"Article Title: {title}\nSummary: {(summary or '')[:260]}\nCandidates count: {len(candidates)}"}]
     for i, c in enumerate(candidates):
         parts.append({"text": f"Candidate [{i}] ({c['source_type']}):"})
@@ -409,7 +478,7 @@ def step2_vision_select(title: str, summary: str, candidates: list[dict]) -> tup
 
     res = _gemini_json_call(sys_prompt, parts, max_tokens=1024, temperature=0.1)
     if res is None:
-        time.sleep(4.0)
+        time.sleep(3.5)
         res = _gemini_json_call(sys_prompt, parts, max_tokens=1024, temperature=0.1)
     if res is not None:
         idx = int(res.get("selected_index", -1))
@@ -442,7 +511,7 @@ def _vision_qc_ai_image(title: str, raw: bytes) -> tuple[bool, str]:
     ]
     res = _gemini_json_call(sys_prompt, parts, max_tokens=1024, temperature=0.1)
     if res is None:
-        time.sleep(4.0)
+        time.sleep(3.5)
         res = _gemini_json_call(sys_prompt, parts, max_tokens=1024, temperature=0.1)
     if res is not None:
         return bool(res.get("ok", False)), str(res.get("reason", "checked"))[:70]
@@ -450,6 +519,8 @@ def _vision_qc_ai_image(title: str, raw: bytes) -> tuple[bool, str]:
 
 
 def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, base_seed: int) -> tuple[bool, str]:
+    if _POLLINATIONS_FAILS[0] >= 3:
+        return False, "Pollinations paused (rate-limited on runner)"
     prompt = (ai_prompt or "").strip()
     if "no text" not in prompt.lower():
         prompt = (
@@ -458,9 +529,8 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
             "dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos"
         )
     attempts_cfg = [
-        ("flux", 2.5),
-        ("turbo", 7.0),
-        ("flux", 11.0),
+        ("flux", 1.5),
+        ("turbo", 3.5),
     ]
     for attempt, (model_tag, wait_s) in enumerate(attempts_cfg):
         time.sleep(wait_s)
@@ -471,17 +541,18 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
             + urllib.parse.quote(prompt[:300])
             + f"?width=1200&height=675&nologo=true&seed={seed}{model_q}"
         )
-        raw = _download_bytes(url, timeout=28)
+        raw = _download_bytes(url, timeout=16)
         if not raw or len(raw) < 12_000:
-            time.sleep(4.0)
             continue
         ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
         if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False):
+            _POLLINATIONS_FAILS[0] = 0
             return True, f"AI QC PASS ({qc_reason})"
+    _POLLINATIONS_FAILS[0] += 1
     return False, "Pollinations rejected by QC or rate-limited"
 
 
-def _gather_stock_candidates(queries: list[str], route: str, person_name: str | None, used: set[str], max_cands: int = 5) -> list[dict]:
+def _gather_stock_candidates(queries: list[str], route: str, person_name: str | None, used: set[str], max_cands: int = 6) -> list[dict]:
     cands: list[dict] = []
     if route == "wikipedia_person" and person_name:
         cands.extend(_fetch_wikipedia_candidates(person_name, used, limit=2, is_person=True))
@@ -490,6 +561,8 @@ def _gather_stock_candidates(queries: list[str], route: str, person_name: str | 
         if len(cands) >= max_cands + 2:
             break
         cands.extend(_fetch_pexels_candidates(q, used, limit=2))
+        if len(cands) < max_cands + 2:
+            cands.extend(_fetch_openverse_candidates(q, used, limit=2))
         if len(cands) < max_cands + 2:
             cands.extend(_fetch_wikipedia_candidates(q, used, limit=2, is_person=False))
         if len(cands) < max_cands + 2:
@@ -502,13 +575,15 @@ def _gather_stock_candidates(queries: list[str], route: str, person_name: str | 
     return dedup[:max_cands]
 
 
-def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out_path: Path) -> tuple[str | None, str]:
+def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out_path: Path, is_landmark_fallback: bool = False) -> tuple[str | None, str]:
     if not candidates:
         return None, "REJECTED ALL (No candidates found)"
-    sel_idx, reason = step2_vision_select(title, summary, candidates)
+    sel_idx, reason = step2_vision_select(title, summary, candidates, is_landmark_fallback=is_landmark_fallback)
     if sel_idx >= 0:
         win = candidates[sel_idx]
-        raw_hi = _download_bytes(win["full_url"], timeout=20)
+        raw_hi = _download_bytes(win["full_url"], timeout=18)
+        if (not raw_hi or len(raw_hi) < 12_000) and win.get("fallback_url"):
+            raw_hi = _download_bytes(win["fallback_url"], timeout=16)
         if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=win["is_person"]):
             _save_used_url(win["full_url"])
             return win["credit"], f"PASS [{sel_idx}] ({reason})"
@@ -565,12 +640,21 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
             credit = "Illustration: MWN Graphics"
             vision_note = ai_note
         else:
-            cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=5)
+            cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=6)
             credit, stock_note = _try_stock_with_vision(title, summary, cands, out_path)
             vision_note = f"{ai_note} -> {stock_note}".strip(" ->")
     else:
-        cands = _gather_stock_candidates(queries, route, person_name, used, max_cands=5)
+        cands = _gather_stock_candidates(queries, route, person_name, used, max_cands=6)
         credit, vision_note = _try_stock_with_vision(title, summary, cands, out_path)
+
+        # If person lookup failed, try thematic stock queries (Openverse + Commons + Wikipedia) before fallback
+        if not credit and route == "wikipedia_person" and queries:
+            theme_cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=6)
+            seen_u = {c["full_url"] for c in cands}
+            theme_cands = [c for c in theme_cands if c["full_url"] not in seen_u]
+            if theme_cands:
+                credit, theme_note = _try_stock_with_vision(title, summary, theme_cands, out_path)
+                vision_note = f"{vision_note} -> Theme {theme_note}".strip(" ->")
 
         if not credit:
             if us_political:
@@ -583,7 +667,7 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
                         break
                 if not lm_cands:
                     lm_cands = _fetch_commons_candidates(ordered_lm[0], set(), limit=3, allow_portrait=False)
-                credit, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path)
+                credit, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
                 vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
             else:
                 ok_ai, ai_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
