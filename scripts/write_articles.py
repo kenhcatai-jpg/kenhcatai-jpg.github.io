@@ -166,6 +166,14 @@ def main():
     if written:
         # Permanent archive: never drop older published SEO articles
         art_path.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
+        # Immediately bubble newly written articles to the top of news.json sorted newest-first
+        all_items = news.get("articles", [])
+        written_items = [x for x in all_items if x.get("url") in articles_map]
+        fresh_items = [x for x in all_items if x.get("url") not in articles_map]
+        written_items.sort(key=lambda x: x.get("published_at") or "", reverse=True)
+        fresh_items.sort(key=lambda x: (1 if x.get("image") else 0, x.get("published_at") or ""), reverse=True)
+        news["articles"] = written_items + fresh_items
+        Path("data/news.json").write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Auto-writer finished: wrote {written} new full report(s) | Total archive: {len(articles_map)}.")
 
 
