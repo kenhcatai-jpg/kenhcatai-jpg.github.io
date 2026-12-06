@@ -192,7 +192,7 @@ def main():
         "published_at": now_iso,
         "image": "",
     }
-    pub_img, credit = media_engine.ensure_clean_image(new_entry)
+    pub_img, credit, _ = media_engine.ensure_clean_image(new_entry)
 
     # Insert near top of news.json (after lead story so homepage keeps breaking lead fresh)
     arr = news.get("articles", [])
