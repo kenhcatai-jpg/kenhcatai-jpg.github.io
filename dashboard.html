@@ -168,7 +168,7 @@
             <span>Biểu đồ cột: Tổng Reach &amp; Traffic Web theo ngày</span>
             <span class="chart-legend">
               <span class="legend-item"><span class="legend-dot purple"></span>Cột tím = Reach</span>
-              <span class="legend-item"><span class="legend-dot green"></span>Cột xanh = Traffic Web</span>
+              <span class="legend-item"><span class="legend-dot green"></span>Cột xanh = Kéo từ Facebook về Web</span>
             </span>
           </h2>
           <div id="daily-chart" class="bar-chart dual-chart"></div>
@@ -349,7 +349,7 @@
       document.getElementById("k-fol").textContent = fmt(latest.followers || 0);
 
       const webDailyMap = {};
-      ((webData && webData.traffic && webData.traffic.daily) || []).forEach(d => {
+      ((webData && webData.traffic && webData.traffic.fb_daily) || []).forEach(d => {
         if (d && d.date) webDailyMap[d.date] = (webDailyMap[d.date] || 0) + Number(d.visits || 0);
       });
       const maxR = Math.max(1, ...slice.map(d => Number(d.reach || 0)));
@@ -365,7 +365,7 @@
               <div class="bar-val reach-val">${fmt(reach)}</div>
               <div class="bar-rect" style="height:${reachPct}%"></div>
             </div>
-            <div class="bar-sub" title="${esc(d.date)} · Traffic Web: ${fmt(webVisits)}">
+            <div class="bar-sub" title="${esc(d.date)} · Kéo từ Facebook về Web: ${fmt(webVisits)}">
               <div class="bar-val web-val">${fmt(webVisits)}</div>
               <div class="bar-rect green" style="height:${webPct}%"></div>
             </div>
