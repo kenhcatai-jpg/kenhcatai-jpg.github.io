@@ -12,6 +12,30 @@ from pathlib import Path
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
+STUB_TITLE_RE = re.compile(
+    r"^(?:"
+    r"here['’]?s\s+the\s+latest\.?|"
+    r"the\s+latest\.?|"
+    r"live\s+updates?:?|"
+    r"what\s+to\s+know\.?|"
+    r"(?:morning|evening)\s+briefing\.?|"
+    r"(?:watch|listen|video|audio|podcast|photos?|in\s+pictures|gallery)\s*:.*"
+    r")$",
+    re.I,
+)
+
+
+def is_stub_title(title: str) -> bool:
+    t = re.sub(r"\s+", " ", (title or "").replace("’", "'")).strip()
+    if not t:
+        return True
+    if STUB_TITLE_RE.match(t):
+        return True
+    words = re.findall(r"[A-Za-z0-9']+", t)
+    if len(words) < 4 and len(t) < 22:
+        return True
+    return False
+
 FEEDS = [
     {"category": "US & Canada", "source": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"},
     {"category": "US & Canada", "source": "CBS News", "url": "https://www.cbsnews.com/latest/rss/us"},
@@ -101,7 +125,7 @@ def fetch_feed(feed: dict) -> list[dict]:
         desc = clean_text(item.findtext("description") or "", 155)
         pub = parse_date(item.findtext("pubDate") or "")
         img = extract_image(item)
-        if title and link.startswith("http"):
+        if title and not is_stub_title(title) and link.startswith("http"):
             items.append({
                 "title": title, "url": link, "summary": desc, "image": img,
                 "source": feed["source"], "category": feed["category"], "published_at": pub,
@@ -117,7 +141,7 @@ def fetch_feed(feed: dict) -> list[dict]:
             desc = clean_text(entry.findtext("atom:summary", "", ns) or entry.findtext("atom:content", "", ns), 155)
             pub = parse_date(entry.findtext("atom:published", "", ns) or entry.findtext("atom:updated", "", ns))
             img = extract_image(entry)
-            if title and link.startswith("http"):
+            if title and not is_stub_title(title) and link.startswith("http"):
                 items.append({
                     "title": title, "url": link, "summary": desc, "image": img,
                     "source": feed["source"], "category": feed["category"], "published_at": pub,

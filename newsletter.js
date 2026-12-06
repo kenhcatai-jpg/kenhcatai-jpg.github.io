@@ -147,6 +147,10 @@
           })
         });
         if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json().catch(() => ({}));
+        if (!(data && (data.success === "true" || data.success === true))) {
+          throw new Error((data && data.message) || "Signup not confirmed");
+        }
         localStorage.setItem("mwn_newsletter_subscribed", email);
         emailEl.value = "";
         msgEl.className = "mwn-nl-msg ok";

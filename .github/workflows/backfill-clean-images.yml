@@ -49,6 +49,15 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "chore(media): Gemini Vision vetted 1200x675 local images across mwnwire.live"
-            git pull --rebase -X ours origin main || true
-            git push origin main
+            for i in 1 2 3 4 5; do
+              if git pull --rebase --autostash -X ours origin main && git push origin main; then
+                break
+              fi
+              git rebase --abort 2>/dev/null || true
+              if [ "$i" -eq 5 ]; then
+                echo "Failed to rebase/push after 5 attempts" >&2
+                exit 1
+              fi
+              sleep $((i * 5))
+            done
           fi

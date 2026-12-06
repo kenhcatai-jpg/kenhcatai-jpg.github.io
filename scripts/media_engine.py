@@ -467,6 +467,66 @@ def _is_acceptable_editorial_photo(raw: bytes, allow_portrait: bool = False) -> 
         return False
 
 
+def _compute_portrait_crop_y0(im: Image.Image, new_h: int, is_portrait_bias: bool = False) -> int:
+    iw, ih = im.size
+    if ih <= new_h:
+        return 0
+    is_portrait = is_portrait_bias or (iw / max(ih, 1) < 0.95)
+    if not is_portrait:
+        return max(0, min(ih - new_h, int(ih * 0.44 - new_h * 0.5)))
+
+    try:
+        sw = 120
+        sh = max(1, int(ih * sw / iw))
+        small = im.resize((sw, sh), Image.BILINEAR).convert("YCbCr")
+        px = small.load()
+        x0, x1 = int(sw * 0.20), int(sw * 0.80)
+        band_w = max(1, x1 - x0)
+        max_scan_y = int(sh * 0.80)
+        row_hits = []
+        thresh = max(3, int(band_w * 0.12))
+        for y in range(max_scan_y):
+            cnt = 0
+            for x in range(x0, x1):
+                yy, cb, cr = px[x, y]
+                if yy >= 60 and 77 <= cb <= 127 and 133 <= cr <= 173:
+                    cnt += 1
+            if cnt >= thresh:
+                row_hits.append(y)
+
+        if row_hits:
+            clusters = []
+            cur_start = cur_end = row_hits[0]
+            for r in row_hits[1:]:
+                if r - cur_end <= 3:
+                    cur_end = r
+                else:
+                    clusters.append((cur_start, cur_end))
+                    cur_start = cur_end = r
+            clusters.append((cur_start, cur_end))
+
+            upper_clusters = [c for c in clusters if c[0] <= int(sh * 0.60)]
+            if upper_clusters:
+                r_top, r_bot = max(upper_clusters, key=lambda c: c[1] - c[0])
+                face_top = r_top * ih / sh
+                face_bot = (r_bot + 1) * ih / sh
+                face_h = face_bot - face_top
+                if 0.08 * ih <= face_h <= 0.65 * ih and face_top <= 0.55 * ih:
+                    head_pad = new_h * 0.16
+                    chin_pad = new_h * 0.10
+                    if face_h + head_pad + chin_pad <= new_h:
+                        y0 = face_top - head_pad
+                        if y0 + new_h < face_bot + chin_pad:
+                            y0 = (face_bot + chin_pad) - new_h
+                    else:
+                        y0 = (face_top + face_bot) * 0.5 - new_h * 0.48
+                    return max(0, min(ih - new_h, int(round(y0))))
+    except Exception:
+        pass
+
+    return max(0, min(ih - new_h, int(ih * 0.35 - new_h * 0.5)))
+
+
 def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False, apply_grade: bool = True) -> bool:
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
@@ -481,8 +541,7 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
             im = im.crop((x0, 0, x0 + new_w, ih))
         else:
             new_h = int(iw / target_ratio)
-            cy_frac = 0.36 if is_portrait_bias else 0.44
-            y0 = max(0, min(ih - new_h, int(ih * cy_frac - new_h * 0.5)))
+            y0 = _compute_portrait_crop_y0(im, new_h, is_portrait_bias)
             im = im.crop((0, y0, iw, y0 + new_h))
         im = im.resize((TARGET_W, TARGET_H), Image.LANCZOS)
         if apply_grade:
@@ -496,11 +555,14 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
             im = ImageEnhance.Sharpness(im).enhance(1.08)
 
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        for q in (84, 78, 72, 66, 58):
+        for q in (84, 78, 72, 66, 58, 52, 46, 40, 34):
             buf = io.BytesIO()
-            im.save(buf, format="JPEG", quality=q, optimize=True, progressive=True)
+            save_kw = {"format": "JPEG", "quality": q, "optimize": True, "progressive": True}
+            if q <= 66:
+                save_kw["subsampling"] = "4:2:0"
+            im.save(buf, **save_kw)
             data = buf.getvalue()
-            if len(data) <= MAX_BYTES or q == 58:
+            if len(data) <= MAX_BYTES or q == 34:
                 out_path.write_bytes(data)
                 return True
     except Exception:
