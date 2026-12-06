@@ -14,6 +14,7 @@ Gemini Vision-Driven 3-Step DMCA-Free Editorial Media Engine for mwnwire.live (v
   * Politician guard: Political figures NEVER go to AI illustration (fallback to diverse vetted U.S. landmarks).
 """
 import base64
+import concurrent.futures
 import hashlib
 import io
 import json
@@ -36,12 +37,13 @@ MAX_BYTES = 195_000
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 GEMINI_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
 GEMINI_MODELS = [
-    os.environ.get("GEMINI_VISION_MODEL", "gemini-3-flash-preview"),
-    "gemini-3.5-flash-lite",
-    "gemini-3.6-flash",
+    os.environ.get("GEMINI_VISION_MODEL", "gemini-3.5-flash-lite"),
     "gemini-2.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3-flash-preview",
 ]
 KEY_IDX = [0]
+_MODEL_COOLDOWN: dict[str, float] = {}
 
 POLITICIAN_TERMS = (
     "trump", "biden", "vance", "obama", "harris", "pelosi", "mcconnell", "schumer",
@@ -106,7 +108,10 @@ def _extract_json_obj(raw_txt: str) -> dict | None:
 def _gemini_json_call(system_prompt: str, parts: list[dict], max_tokens: int = 1536, temperature: float = 0.15) -> dict | None:
     if not GEMINI_KEYS:
         return None
+    now = time.time()
     for model_name in GEMINI_MODELS:
+        if now < _MODEL_COOLDOWN.get(model_name, 0.0):
+            continue
         gen_cfg: dict = {
             "temperature": temperature,
             "responseMimeType": "application/json",
@@ -119,8 +124,9 @@ def _gemini_json_call(system_prompt: str, parts: list[dict], max_tokens: int = 1
             "generationConfig": gen_cfg,
         }).encode("utf-8")
 
-        max_attempts = max(2, len(GEMINI_KEYS) * 2)
+        max_attempts = max(1, len(GEMINI_KEYS))
         attempts = 0
+        rate_limited = True
         while attempts < max_attempts:
             idx = KEY_IDX[0] % len(GEMINI_KEYS)
             key = GEMINI_KEYS[idx]
@@ -133,24 +139,29 @@ def _gemini_json_call(system_prompt: str, parts: list[dict], max_tokens: int = 1
                 headers={"Content-Type": "application/json", "User-Agent": UA},
             )
             try:
-                with urllib.request.urlopen(req, timeout=40) as r:
+                with urllib.request.urlopen(req, timeout=25) as r:
                     data = json.loads(r.read().decode("utf-8"))
                 txt = data["candidates"][0]["content"]["parts"][0]["text"]
                 parsed = _extract_json_obj(txt)
                 if parsed is not None:
                     return parsed
+                rate_limited = False
                 attempts += 1
             except urllib.error.HTTPError as e:
                 if e.code in (400, 404):
+                    rate_limited = False
                     break  # Model retired or rejects schema -> try next model
                 if e.code in (429, 403, 500, 503):
                     attempts += 1
-                    wait_s = 2.0 if attempts < len(GEMINI_KEYS) else 5.0
-                    time.sleep(wait_s)
+                    time.sleep(0.35)
                     continue
+                rate_limited = False
                 attempts += 1
             except Exception:
+                rate_limited = False
                 attempts += 1
+        if rate_limited:
+            _MODEL_COOLDOWN[model_name] = time.time() + 60.0
     return None
 
 
@@ -270,7 +281,7 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2, is_p
             "&generator=search&gsrlimit=5&prop=pageimages&pithumbsize=1200&pilicense=free&gsrsearch="
             + urllib.parse.quote(query)
         )
-        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=12).read().decode("utf-8"))
+        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=6).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         for pg in pages:
             src = pg.get("thumbnail", {}).get("source", "")
@@ -278,7 +289,7 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2, is_p
             if not src or src in used or low.endswith((".svg", ".gif")) or any(bt in low for bt in ("logo", "flag_of", "coat_of_arms", "seal_of", "map", "chart", "diagram", "locator")):
                 continue
             thumb_url = re.sub(r"/\d+px-", "/512px-", src)
-            raw = _download_bytes(thumb_url, timeout=12) or _download_bytes(src, timeout=12)
+            raw = _download_bytes(thumb_url, timeout=6) or _download_bytes(src, timeout=6)
             b64 = _make_thumb_b64(raw) if raw else None
             if b64:
                 out.append({
@@ -304,14 +315,14 @@ def _fetch_pexels_candidates(query: str, used: set[str], limit: int = 3) -> list
         url = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode({
             "query": query, "orientation": "landscape", "per_page": 6, "size": "large"
         })
-        data = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": api_key, "User-Agent": UA}), timeout=12).read().decode("utf-8"))
+        data = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": api_key, "User-Agent": UA}), timeout=6).read().decode("utf-8"))
         for ph in data.get("photos", []):
             src_obj = ph.get("src") or {}
             full_u = src_obj.get("landscape") or src_obj.get("large2x") or ""
             thumb_u = src_obj.get("medium") or full_u
             if not full_u or full_u in used:
                 continue
-            raw = _download_bytes(thumb_u, timeout=12)
+            raw = _download_bytes(thumb_u, timeout=6)
             b64 = _make_thumb_b64(raw) if raw else None
             if b64:
                 author = (ph.get("photographer") or "Pexels Contributor").strip()
@@ -340,7 +351,7 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
             "&iiprop=url|mime|size|extmetadata&iiurlwidth=1280&gsrsearch="
             + urllib.parse.quote(query)
         )
-        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=14).read().decode("utf-8"))
+        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=6).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         bad_tokens = (
             "satellite", "earth_from_space", "blue_marble", "map", "flag_of", "logo",
@@ -367,7 +378,7 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
             if not full_u or full_u in used:
                 continue
             thumb_u = re.sub(r"/\d+px-", "/512px-", full_u)
-            raw = _download_bytes(thumb_u, timeout=12) or _download_bytes(full_u, timeout=12)
+            raw = _download_bytes(thumb_u, timeout=6) or _download_bytes(full_u, timeout=6)
             b64 = _make_thumb_b64(raw) if raw else None
             if b64:
                 is_pd = ("public domain" in lic or "pd" in lic or "cc0" in lic or not lic)
@@ -400,7 +411,7 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 2) -> l
             "page_size": 8,
         })
         req = urllib.request.Request(api, headers={"User-Agent": "mwn-newsroom/1.0 (+https://mwnwire.live)"})
-        with urllib.request.urlopen(req, timeout=10) as r:
+        with urllib.request.urlopen(req, timeout=6) as r:
             data = json.loads(r.read().decode("utf-8"))
         bad_tokens = (
             "logo", "icon", "map", "chart", "diagram", "screenshot", "flag",
@@ -419,7 +430,7 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 2) -> l
             h = int(res.get("height") or 0)
             if w and h and (w < 550 or w < h * 1.1):
                 continue
-            raw = _download_bytes(thumb_u, timeout=10) or _download_bytes(full_u, timeout=10)
+            raw = _download_bytes(thumb_u, timeout=6) or _download_bytes(full_u, timeout=6)
             b64 = _make_thumb_b64(raw) if raw else None
             if b64:
                 lic = (res.get("license") or "by").upper()
@@ -552,21 +563,32 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
     return False, "Pollinations rejected by QC or rate-limited"
 
 
-def _gather_stock_candidates(queries: list[str], route: str, person_name: str | None, used: set[str], max_cands: int = 6) -> list[dict]:
+def _gather_stock_candidates(queries: list[str], route: str, person_name: str | None, used: set[str], max_cands: int = 4) -> list[dict]:
     cands: list[dict] = []
     if route == "wikipedia_person" and person_name:
-        cands.extend(_fetch_wikipedia_candidates(person_name, used, limit=2, is_person=True))
-        cands.extend(_fetch_commons_candidates(person_name, used, limit=2, allow_portrait=True))
-    for q in queries:
-        if len(cands) >= max_cands + 2:
-            break
-        cands.extend(_fetch_pexels_candidates(q, used, limit=2))
-        if len(cands) < max_cands + 2:
-            cands.extend(_fetch_openverse_candidates(q, used, limit=2))
-        if len(cands) < max_cands + 2:
-            cands.extend(_fetch_wikipedia_candidates(q, used, limit=2, is_person=False))
-        if len(cands) < max_cands + 2:
-            cands.extend(_fetch_commons_candidates(q, used, limit=2, allow_portrait=False))
+        with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+            f_wiki = pool.submit(_fetch_wikipedia_candidates, person_name, used, 2, True)
+            f_comm = pool.submit(_fetch_commons_candidates, person_name, used, 2, True)
+            for fut in (f_wiki, f_comm):
+                try:
+                    cands.extend(fut.result())
+                except Exception:
+                    pass
+    if len(cands) < 2 and queries:
+        tasks = []
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            for q in queries[:3]:
+                tasks.append(pool.submit(_fetch_pexels_candidates, q, used, 2))
+                tasks.append(pool.submit(_fetch_openverse_candidates, q, used, 2))
+                tasks.append(pool.submit(_fetch_wikipedia_candidates, q, used, 2, False))
+                tasks.append(pool.submit(_fetch_commons_candidates, q, used, 2, False))
+            for fut in concurrent.futures.as_completed(tasks):
+                try:
+                    cands.extend(fut.result())
+                except Exception:
+                    pass
+                if len(cands) >= max_cands + 4:
+                    break
     dedup, seen = [], set()
     for c in cands:
         if c["full_url"] not in seen:
@@ -581,9 +603,9 @@ def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out
     sel_idx, reason = step2_vision_select(title, summary, candidates, is_landmark_fallback=is_landmark_fallback)
     if sel_idx >= 0:
         win = candidates[sel_idx]
-        raw_hi = _download_bytes(win["full_url"], timeout=18)
+        raw_hi = _download_bytes(win["full_url"], timeout=12)
         if (not raw_hi or len(raw_hi) < 12_000) and win.get("fallback_url"):
-            raw_hi = _download_bytes(win["fallback_url"], timeout=16)
+            raw_hi = _download_bytes(win["fallback_url"], timeout=12)
         if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=win["is_person"]):
             _save_used_url(win["full_url"])
             return win["credit"], f"PASS [{sel_idx}] ({reason})"
@@ -640,16 +662,16 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
             credit = "Illustration: MWN Graphics"
             vision_note = ai_note
         else:
-            cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=6)
+            cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=4)
             credit, stock_note = _try_stock_with_vision(title, summary, cands, out_path)
             vision_note = f"{ai_note} -> {stock_note}".strip(" ->")
     else:
-        cands = _gather_stock_candidates(queries, route, person_name, used, max_cands=6)
+        cands = _gather_stock_candidates(queries, route, person_name, used, max_cands=4)
         credit, vision_note = _try_stock_with_vision(title, summary, cands, out_path)
 
         # If person lookup failed, try thematic stock queries (Openverse + Commons + Wikipedia) before fallback
         if not credit and route == "wikipedia_person" and queries:
-            theme_cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=6)
+            theme_cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=4)
             seen_u = {c["full_url"] for c in cands}
             theme_cands = [c for c in theme_cands if c["full_url"] not in seen_u]
             if theme_cands:

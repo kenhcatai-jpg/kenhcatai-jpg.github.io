@@ -35,7 +35,9 @@ def main():
         u = item.get("url", "")
         if u in arts:
             processed += 1
+            t0 = time.time()
             pub_url, credit, info = media_engine.ensure_clean_image(item, force=True)
+            dt = time.time() - t0
             arts[u]["image"] = pub_url
             arts[u]["image_credit"] = credit
             title_short = (item.get("title") or "").replace("|", "-")[:58]
@@ -51,9 +53,9 @@ def main():
                 cover_fb += 1
             line = f"| {processed} | {title_short} | `{route}` | {vision} | {src} |"
             rows.append(line)
-            print(line, flush=True)
+            print(f"{line} ({dt:.1f}s)", flush=True)
             # Polite delay to respect Gemini RPM and stock API limits
-            time.sleep(0.4)
+            time.sleep(0.1)
             if processed % 15 == 0:
                 news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
                 arts_path.write_text(json.dumps(arts, indent=2, ensure_ascii=False), encoding="utf-8")
