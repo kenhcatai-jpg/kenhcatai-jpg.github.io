@@ -396,6 +396,8 @@ def _is_acceptable_editorial_photo(raw: bytes, allow_portrait: bool = False) -> 
         im = Image.open(io.BytesIO(raw)).convert("RGB")
         if im.width < 260 or im.height < 160:
             return False
+        if not allow_portrait and im.height > im.width * 1.1:
+            return False
         stat = ImageStat.Stat(im.convert("L"))
         mean_l = stat.mean[0]
         std_l = stat.stddev[0]
@@ -420,7 +422,7 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
             im = im.crop((x0, 0, x0 + new_w, ih))
         else:
             new_h = int(iw / target_ratio)
-            cy_frac = 0.28 if is_portrait_bias else 0.44
+            cy_frac = 0.36 if is_portrait_bias else 0.44
             y0 = max(0, min(ih - new_h, int(ih * cy_frac - new_h * 0.5)))
             im = im.crop((0, y0, iw, y0 + new_h))
         im = im.resize((TARGET_W, TARGET_H), Image.LANCZOS)
@@ -503,6 +505,12 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2, is_p
         )
         data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": COMMONS_UA}), timeout=6).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        if allow_portrait:
+            def _is_landscape(pg_obj):
+                ii_obj = (pg_obj.get("imageinfo") or [{}])[0]
+                pw, ph = int(ii_obj.get("width") or 0), int(ii_obj.get("height") or 0)
+                return 0 if (pw >= ph * 1.15) else 1
+            pages = sorted(pages, key=lambda p: (_is_landscape(p), p.get("index", 99)))
         for pg in pages:
             src = pg.get("thumbnail", {}).get("source", "")
             low = src.lower()
@@ -575,6 +583,12 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
         )
         data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": COMMONS_UA}), timeout=6).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        if allow_portrait:
+            def _is_landscape(pg_obj):
+                ii_obj = (pg_obj.get("imageinfo") or [{}])[0]
+                pw, ph = int(ii_obj.get("width") or 0), int(ii_obj.get("height") or 0)
+                return 0 if (pw >= ph * 1.15) else 1
+            pages = sorted(pages, key=lambda p: (_is_landscape(p), p.get("index", 99)))
         bad_tokens = (
             "satellite", "earth_from_space", "blue_marble", "map", "flag_of", "logo",
             "icon", "diagram", "chart", "coat_of_arms", "seal_of", "signature", "svg", "locator",

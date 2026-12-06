@@ -74,6 +74,20 @@ def extract_image(el) -> str:
             best = m.group(0)
     return upgrade_img(best)
 
+def _is_low_quality_headline(title: str) -> bool:
+    t = re.sub(r"[\u2018\u2019`]", "'", (title or "").strip()).lower().rstrip(".!?")
+    if len(t) < 15 or len(t.split()) < 3:
+        return True
+    return t in {
+        "here's the latest",
+        "live updates",
+        "latest updates",
+        "what to know",
+        "what we know",
+        "breaking news",
+    }
+
+
 def fetch_feed(feed: dict) -> list[dict]:
     req = urllib.request.Request(feed["url"], headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=15) as resp:
@@ -81,6 +95,8 @@ def fetch_feed(feed: dict) -> list[dict]:
     items = []
     for item in root.findall(".//item")[:10]:
         title = clean_text(item.findtext("title") or "", 135)
+        if _is_low_quality_headline(title):
+            continue
         link = (item.findtext("link") or "").strip()
         desc = clean_text(item.findtext("description") or "", 155)
         pub = parse_date(item.findtext("pubDate") or "")
@@ -94,6 +110,8 @@ def fetch_feed(feed: dict) -> list[dict]:
         ns = {"atom": "http://www.w3.org/2005/Atom"}
         for entry in root.findall(".//atom:entry", ns)[:10]:
             title = clean_text(entry.findtext("atom:title", "", ns), 135)
+            if _is_low_quality_headline(title):
+                continue
             link_el = entry.find("atom:link[@rel='alternate']", ns) or entry.find("atom:link", ns)
             link = (link_el.attrib.get("href", "") if link_el is not None else "").strip()
             desc = clean_text(entry.findtext("atom:summary", "", ns) or entry.findtext("atom:content", "", ns), 155)
