@@ -50,9 +50,15 @@ GEMINI_IMAGE_MODELS = [
     "gemini-3.1-flash-image",
     "gemini-2.5-flash-image",
 ]
+HF_TOKEN = os.environ.get("HF_TOKEN", "").strip()
+HF_IMAGE_MODELS = [
+    "black-forest-labs/FLUX.1-schnell",
+    "stabilityai/stable-diffusion-xl-base-1.0",
+]
 KEY_IDX = [0]
 _MODEL_COOLDOWN: dict[str, float] = {}
 _GEMINI_IMG_DEAD = [False]
+_HF_IMG_DEAD = [False]
 
 POLITICIAN_TERMS = (
     "trump", "biden", "vance", "obama", "harris", "pelosi", "mcconnell", "schumer",
@@ -753,6 +759,86 @@ def _generate_gemini_editorial_image(title: str, ai_prompt: str, category: str, 
     return False, f"Gemini image failed ({last_err[:90]})" if last_err else "Gemini image failed"
 
 
+def _generate_hf_editorial_image(title: str, ai_prompt: str, category: str, out_path: Path) -> tuple[bool, str]:
+    if not HF_TOKEN or _HF_IMG_DEAD[0]:
+        return False, "HF_TOKEN not configured"
+    topic_desc = (ai_prompt or title or "").strip()
+    prompt = (
+        "Editorial journalism illustration in the signature style of The Economist, "
+        "The New Yorker, and Wall Street Journal weekend magazine. "
+        f"Conceptual visual metaphor for: {topic_desc}. Section: {category}. "
+        "Tactile gouache and crisp ink editorial artwork, rich atmospheric lighting, "
+        "refined muted editorial color palette, strong widescreen 16:9 composition, "
+        "no text, no words, no letters, no numbers, no logos, no watermarks, no borders, no real politicians."
+    )
+    last_err = ""
+    for model_name in HF_IMAGE_MODELS:
+        if _HF_IMG_DEAD[0]:
+            break
+        url = f"https://router.huggingface.co/hf-inference/models/{model_name}"
+        hdrs = {
+            "Authorization": f"Bearer {HF_TOKEN}",
+            "Content-Type": "application/json",
+            "Accept": "image/jpeg",
+            "User-Agent": UA,
+        }
+        payloads = [
+            json.dumps({"inputs": prompt, "parameters": {"width": 1024, "height": 576}}).encode("utf-8"),
+            json.dumps({"inputs": prompt}).encode("utf-8"),
+        ]
+        for idx, payload in enumerate(payloads):
+            req = urllib.request.Request(url, data=payload, method="POST", headers=hdrs)
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    raw = r.read()
+                if not raw or len(raw) < 12_000:
+                    last_err = f"{model_name} empty image"
+                    break
+                if _is_duplicate_media(f"hf://{out_path.stem}", raw, _load_used_history(), _load_used_urls()):
+                    last_err = f"{model_name} duplicate dhash"
+                    break
+                ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
+                if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False):
+                    _record_used_media(f"hf://{out_path.stem}", raw, out_path.stem)
+                    return True, f"AI QC PASS [HF {model_name.split('/')[-1]}] ({qc_reason})"
+                last_err = f"{model_name} QC reject ({qc_reason})"
+                break
+            except urllib.error.HTTPError as e:
+                err_body = ""
+                try:
+                    err_body = e.read().decode("utf-8", errors="ignore")[:200].replace("\n", " ")
+                except Exception:
+                    pass
+                last_err = f"{model_name} HTTP {e.code}: {err_body}"
+                if e.code in (400, 422) and idx == 0:
+                    continue
+                if e.code == 503:
+                    time.sleep(5.0)
+                    continue
+                if e.code in (401, 402):
+                    _HF_IMG_DEAD[0] = True
+                break
+            except Exception as e:
+                last_err = f"{model_name} ERR: {str(e)[:120]}"
+                break
+    if last_err:
+        print(f"  [HF Image] failed: {last_err}", flush=True)
+    return False, f"HF image failed ({last_err[:80]})" if last_err else "HF image failed"
+
+
+def _generate_ai_editorial_with_fallback(title: str, ai_prompt: str, category: str, out_path: Path, base_seed: int) -> tuple[bool, str, str]:
+    ok_hf, hf_note = _generate_hf_editorial_image(title, ai_prompt, category, out_path)
+    if ok_hf:
+        return True, "Illustration: MWN Editorial AI", hf_note
+    ok_gem, gem_note = _generate_gemini_editorial_image(title, ai_prompt, category, out_path)
+    if ok_gem:
+        return True, "Illustration: MWN Editorial AI", f"{hf_note} -> {gem_note}"
+    ok_pol, pol_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
+    if ok_pol:
+        return True, "Illustration: MWN Graphics", f"{hf_note} -> {gem_note} -> {pol_note}"
+    return False, "", f"{hf_note} -> {gem_note} -> {pol_note}".strip(" ->")
+
+
 def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, base_seed: int) -> tuple[bool, str]:
     if _POLLINATIONS_FAILS[0] >= 3:
         return False, "Pollinations paused (rate-limited on runner)"
@@ -940,19 +1026,24 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
 
     # STEP 2 / 3: Strictly Vision-Gated Selection
     if route == "ai_illustration":
-        ok_ai, ai_note = _generate_gemini_editorial_image(title, ai_prompt, cat, out_path)
-        if ok_ai:
+        ok_hf, hf_note = _generate_hf_editorial_image(title, ai_prompt, cat, out_path)
+        if ok_hf:
             credit = "Illustration: MWN Editorial AI"
-            vision_note = ai_note
+            vision_note = hf_note
         else:
-            cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=4)
-            credit, stock_note = _try_stock_with_vision(title, summary, cands, out_path)
-            vision_note = f"{ai_note} -> {stock_note}".strip(" ->")
-            if not credit:
-                ok_pol, pol_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
-                if ok_pol:
-                    credit = "Illustration: MWN Graphics"
-                    vision_note = f"{vision_note} -> {pol_note}".strip(" ->")
+            ok_ai, ai_note = _generate_gemini_editorial_image(title, ai_prompt, cat, out_path)
+            if ok_ai:
+                credit = "Illustration: MWN Editorial AI"
+                vision_note = f"{hf_note} -> {ai_note}"
+            else:
+                cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=4)
+                credit, stock_note = _try_stock_with_vision(title, summary, cands, out_path)
+                vision_note = f"{hf_note} -> {ai_note} -> {stock_note}".strip(" ->")
+                if not credit:
+                    ok_pol, pol_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
+                    if ok_pol:
+                        credit = "Illustration: MWN Graphics"
+                        vision_note = f"{vision_note} -> {pol_note}".strip(" ->")
     else:
         cands = _gather_stock_candidates(queries, route, person_name, used, max_cands=4)
         credit, vision_note = _try_stock_with_vision(title, summary, cands, out_path)
@@ -980,17 +1071,12 @@ def ensure_clean_image(item: dict, force: bool = False) -> tuple[str, str, dict]
                 credit, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
                 vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
             else:
-                ok_ai, ai_note = _generate_gemini_editorial_image(title, ai_prompt, cat, out_path)
+                ok_ai, ai_credit, ai_note = _generate_ai_editorial_with_fallback(title, ai_prompt, cat, out_path, base_seed)
                 if ok_ai:
-                    credit = "Illustration: MWN Editorial AI"
+                    credit = ai_credit
                     vision_note = f"{vision_note} -> {ai_note}".strip(" ->")
                 else:
-                    ok_pol, pol_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
-                    if ok_pol:
-                        credit = "Illustration: MWN Graphics"
-                        vision_note = f"{vision_note} -> {ai_note} -> {pol_note}".strip(" ->")
-                    else:
-                        vision_note = f"{vision_note} -> {ai_note} -> {pol_note}".strip(" ->")
+                    vision_note = f"{vision_note} -> {ai_note}".strip(" ->")
 
     if credit and out_path.exists() and out_path.stat().st_size > 10_000:
         item["image"] = pub_url
