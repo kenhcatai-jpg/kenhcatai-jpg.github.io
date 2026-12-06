@@ -55,7 +55,12 @@
     .charts-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; margin-bottom: 22px; }
     .charts-grid.even { grid-template-columns: 1fr 1fr; }
     .panel { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 0; }
-    .panel h2 { margin: 0 0 18px; font-size: 16px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .panel h2 { margin: 0 0 18px; font-size: 16px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .chart-legend { display: inline-flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; color: var(--muted); }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+    .legend-dot.purple { background: var(--purple); }
+    .legend-dot.green { background: var(--green); }
     .badge { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: rgba(34,197,94,0.16); color: #4ade80; }
     .badge.warn { background: rgba(245,158,11,0.16); color: #fbbf24; }
     .badge.err { background: rgba(244,63,94,0.16); color: #fb7185; }
@@ -73,8 +78,15 @@
     .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; min-width: 18px; }
     .bar-rect { width: 100%; max-width: 34px; background: var(--purple); border-radius: 5px 5px 0 0; min-height: 4px; transition: height 0.3s; }
     .bar-rect.sky { background: var(--sky); }
+    .bar-rect.green { background: var(--green); }
     .bar-val { font-size: 11px; color: #cbd5e1; margin-bottom: 5px; font-weight: 600; }
+    .bar-val.reach-val { color: #d8b4fe; font-size: 10.5px; }
+    .bar-val.web-val { color: #4ade80; font-size: 10.5px; }
     .bar-lbl { font-size: 10.5px; color: var(--muted); margin-top: 8px; }
+    .bar-chart.dual-chart { overflow-x: auto; padding-bottom: 4px; }
+    .bar-col.dual { min-width: 52px; }
+    .bar-pair { flex: 1; width: 100%; display: flex; align-items: flex-end; justify-content: center; gap: 4px; min-height: 0; }
+    .bar-sub { flex: 1; max-width: 26px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
 
     /* Horizontal Bar Chart */
     .h-list { display: flex; flex-direction: column; gap: 14px; }
@@ -152,8 +164,14 @@
 
       <div class="charts-grid">
         <div class="panel">
-          <h2>Biểu đồ cột: Tổng Reach theo ngày</h2>
-          <div id="daily-chart" class="bar-chart"></div>
+          <h2>
+            <span>Biểu đồ cột: Tổng Reach &amp; Traffic Web theo ngày</span>
+            <span class="chart-legend">
+              <span class="legend-item"><span class="legend-dot purple"></span>Cột tím = Reach</span>
+              <span class="legend-item"><span class="legend-dot green"></span>Cột xanh = Traffic Web</span>
+            </span>
+          </h2>
+          <div id="daily-chart" class="bar-chart dual-chart"></div>
         </div>
         <div class="panel">
           <h2>Top Fanpage có Reach tốt nhất (bấm tên để mở Page)</h2>
@@ -173,6 +191,7 @@
               <th class="num">Lượt xem</th>
               <th class="num">Tương tác</th>
               <th class="num">Follower</th>
+              <th class="num">Kéo về Web</th>
               <th class="num">Xem Page</th>
             </tr>
           </thead>
@@ -267,6 +286,28 @@
 
     const fmt = n => Number(n || 0).toLocaleString("vi-VN");
     const pctStr = (v, tot) => tot > 0 ? `${Math.round((v / tot) * 100)}%` : "0%";
+    const PAGE_ID_TO_REF = {
+      "1531460410046280": "fb_mwn",
+      "1484406524758332": "fb_usfd",
+      "1375529128986682": "fb_agw",
+      "1489084377623417": "fb_atw",
+      "1382397188299767": "fb_mwnd"
+    };
+    function mergeReferrers(refs) {
+      const map = new Map();
+      (refs || []).forEach(r => {
+        const rawSource = String((r && r.source) || "").trim();
+        const key = rawSource.toLowerCase();
+        if (!key) return;
+        const visits = Number((r && r.visits) || 0);
+        if (map.has(key)) {
+          map.get(key).visits += visits;
+        } else {
+          map.set(key, { source: rawSource, channel: (r && r.channel) || "", visits });
+        }
+      });
+      return Array.from(map.values()).sort((a, b) => b.visits - a.visits);
+    }
 
     function switchTab(tab) {
       const isWeb = tab === "web";
@@ -307,13 +348,29 @@
       document.getElementById("k-eng").textContent = fmt(totEng);
       document.getElementById("k-fol").textContent = fmt(latest.followers || 0);
 
-      const maxR = Math.max(1, ...slice.map(d => d.reach || 0));
+      const webDailyMap = {};
+      ((webData && webData.traffic && webData.traffic.daily) || []).forEach(d => {
+        if (d && d.date) webDailyMap[d.date] = (webDailyMap[d.date] || 0) + Number(d.visits || 0);
+      });
+      const maxR = Math.max(1, ...slice.map(d => Number(d.reach || 0)));
+      const maxW = Math.max(1, ...slice.map(d => webDailyMap[d.date] || 0));
       document.getElementById("daily-chart").innerHTML = slice.map(d => {
-        const pct = Math.max(3, Math.round(((d.reach || 0) / maxR) * 100));
-        return `<div class="bar-col">
-          <div class="bar-val">${fmt(d.reach)}</div>
-          <div class="bar-rect" style="height:${pct}%"></div>
-          <div class="bar-lbl">${d.date.slice(5)}</div>
+        const reach = Number(d.reach || 0);
+        const webVisits = webDailyMap[d.date] || 0;
+        const reachPct = reach > 0 ? Math.max(6, Math.round((reach / maxR) * 82)) : 2;
+        const webPct = webVisits > 0 ? Math.max(6, Math.round((webVisits / maxW) * 82)) : 2;
+        return `<div class="bar-col dual">
+          <div class="bar-pair">
+            <div class="bar-sub" title="${esc(d.date)} · Reach: ${fmt(reach)}">
+              <div class="bar-val reach-val">${fmt(reach)}</div>
+              <div class="bar-rect" style="height:${reachPct}%"></div>
+            </div>
+            <div class="bar-sub" title="${esc(d.date)} · Traffic Web: ${fmt(webVisits)}">
+              <div class="bar-val web-val">${fmt(webVisits)}</div>
+              <div class="bar-rect green" style="height:${webPct}%"></div>
+            </div>
+          </div>
+          <div class="bar-lbl">${esc(d.date.slice(5))}</div>
         </div>`;
       }).join("");
 
@@ -342,7 +399,15 @@
         </div>`;
       }).join("");
 
-      document.getElementById("pages-tbody").innerHTML = ranked.map((p, i) => `
+      const refVisitsBySource = {};
+      mergeReferrers((webData && webData.traffic && webData.traffic.referrers) || []).forEach(r => {
+        refVisitsBySource[r.source.trim().toLowerCase()] = r.visits;
+      });
+
+      document.getElementById("pages-tbody").innerHTML = ranked.map((p, i) => {
+        const refKey = p.channel ? "fb_" + String(p.channel).trim().toLowerCase() : (PAGE_ID_TO_REF[String(p.page_id)] || "");
+        const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
+        return `
         <tr>
           <td>${i + 1}</td>
           <td><a class="page-link" href="${p.url}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a></td>
@@ -351,9 +416,11 @@
           <td class="num">${fmt(p.views)}</td>
           <td class="num">${fmt(p.engagement)}</td>
           <td class="num">${fmt(p.followers)}</td>
+          <td class="num" style="color:${webClicks > 0 ? 'var(--green)' : 'var(--muted)'}">${fmt(webClicks)}</td>
           <td class="num"><a class="open-btn" href="${p.url}" target="_blank" rel="noopener noreferrer">Mở Fanpage ↗</a></td>
         </tr>
-      `).join("");
+      `;
+      }).join("");
     }
 
     /* -------- TAB 2: WEBSITE HEALTH & TRAFFIC -------- */
@@ -455,13 +522,13 @@
 
       const topRows = [
         ...(tr.top_pages || []).slice(0, 6).map(p => ({ label: p.title || p.path, url: p.url, type: "Bài viết", count: p.views })),
-        ...(tr.referrers || []).slice(0, 6).map(r => ({ label: r.source, url: null, type: r.channel, count: r.visits })),
+        ...mergeReferrers(tr.referrers || []).slice(0, 6).map(r => ({ label: r.source, url: null, type: r.channel, count: r.visits })),
       ];
       document.getElementById("w-top-tbody").innerHTML = topRows.length
         ? topRows.map(r => `
             <tr>
-              <td>${r.url ? `<a class="page-link" href="${r.url}" target="_blank" rel="noopener noreferrer">${r.label} ↗</a>` : r.label}</td>
-              <td class="mono">${r.type}</td>
+              <td>${r.url ? `<a class="page-link" href="${r.url}" target="_blank" rel="noopener noreferrer">${esc(r.label)} ↗</a>` : esc(r.label)}</td>
+              <td class="mono">${esc(r.type)}</td>
               <td class="num">${fmt(r.count)}</td>
             </tr>`).join("")
         : `<tr><td colspan="3" style="color:var(--muted);text-align:center;padding:24px;">Dữ liệu nguồn Referrer &amp; Top bài viết sẽ tự hiện ngay khi kết nối GA4 hoặc GoatCounter.</td></tr>`;
@@ -488,7 +555,7 @@
     const ts = "?v=" + Date.now();
     fetch(FB_DATA_URL + ts).then(r => r.json()).then(d => { fbData = d; renderFB(); })
       .catch(() => { document.getElementById("meta-line").textContent = "Chưa tải được dữ liệu Fanpage — vui lòng tải lại sau 30 giây."; });
-    fetch(WEB_DATA_URL + ts).then(r => r.json()).then(d => { webData = d; renderWeb(); })
+    fetch(WEB_DATA_URL + ts).then(r => r.json()).then(d => { webData = d; renderWeb(); if (fbData) renderFB(); })
       .catch(() => { document.getElementById("web-meta-line").textContent = "Chưa tải được dữ liệu sức khỏe Website — vui lòng tải lại sau 30 giây."; });
   </script>
 </body>
