@@ -25,7 +25,8 @@ def main():
 
     raw = src_path.read_bytes()
     out_path = Path(f"assets/images/{args.img_id}.jpg")
-    if not media_engine._process_and_save(raw, out_path, is_portrait_bias=False):
+    is_photo = not args.credit.strip().lower().startswith("illustration:")
+    if not media_engine._process_and_save(raw, out_path, is_portrait_bias=False, apply_grade=is_photo):
         raise SystemExit(f"Failed to process image: {src_path}")
 
     saved_bytes = out_path.read_bytes()

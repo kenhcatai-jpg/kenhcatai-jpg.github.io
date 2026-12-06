@@ -16,6 +16,7 @@ Gemini Vision-Driven 3-Step DMCA-Free Editorial Media Engine for mwnwire.live (v
 import base64
 import concurrent.futures
 import hashlib
+import html
 import io
 import json
 import os
@@ -25,7 +26,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageEnhance, ImageOps, ImageStat
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 SITE_BASE = "https://mwnwire.live"
@@ -329,7 +330,82 @@ def _make_thumb_b64(raw: bytes, max_w: int = 512) -> str | None:
         return None
 
 
-def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False) -> bool:
+COMMONS_UA = "MWNWireEditorialBot/1.0 (https://mwnwire.live)"
+
+
+def _clean_html_text(val: str) -> str:
+    txt = html.unescape(re.sub(r"<[^>]+>", " ", val or ""))
+    txt = re.sub(r"\s+", " ", txt).strip()
+    return txt.strip(" ,;:-|/")
+
+
+def _format_wikimedia_credit(meta: dict) -> str:
+    lic_clean = _clean_html_text((meta.get("LicenseShortName") or {}).get("value") or "")
+    artist_raw = _clean_html_text((meta.get("Artist") or {}).get("value") or "")
+    artist = ""
+    if artist_raw:
+        seg = re.split(r"[\r\n|]+", artist_raw)[0].strip()
+        seg = re.sub(r"^(?:User:|Original uploader was\s+)", "", seg, flags=re.IGNORECASE)
+        seg = re.sub(r"\s*\((?:talk|Own work)\)\s*", " ", seg, flags=re.IGNORECASE)
+        seg = re.sub(r"\s+", " ", seg).strip(" ,;:-|/")
+        if seg and seg.lower() not in ("unknown", "anonymous", "none", "n/a", "see below", "various", "not provided"):
+            artist = seg[:42].rstrip()
+
+    low_lic = lic_clean.lower()
+    is_pd = (not lic_clean) or any(k in low_lic for k in ("public domain", "cc0", "pd-", "pd ")) or low_lic == "pd"
+    if is_pd:
+        return (f"Photo: {artist} / Wikimedia Commons (Public Domain)" if artist else "Photo: Wikimedia Commons (Public Domain)")[:100]
+    return (f"Photo: {artist} / Wikimedia Commons ({lic_clean})" if artist else f"Photo: Wikimedia Commons ({lic_clean})")[:100]
+
+
+def _lookup_commons_file_credit(image_url: str) -> str:
+    try:
+        path = urllib.parse.urlparse(image_url).path
+        parts = [p for p in path.split("/") if p]
+        fname = ""
+        if "thumb" in parts:
+            idx = parts.index("thumb")
+            if idx + 3 < len(parts):
+                fname = parts[idx + 3]
+        elif parts:
+            fname = parts[-1]
+        fname = urllib.parse.unquote(fname).strip()
+        if not fname:
+            return "Photo: Wikimedia Commons (CC BY-SA)"
+        api = (
+            "https://commons.wikimedia.org/w/api.php?action=query&format=json"
+            "&prop=imageinfo&iiprop=extmetadata&titles="
+            + urllib.parse.quote(f"File:{fname}")
+        )
+        req = urllib.request.Request(api, headers={"User-Agent": COMMONS_UA})
+        with urllib.request.urlopen(req, timeout=5) as r:
+            data = json.loads(r.read().decode("utf-8"))
+        for pg in (data.get("query", {}).get("pages", {}) or {}).values():
+            ii = (pg.get("imageinfo") or [{}])[0]
+            meta = ii.get("extmetadata") or {}
+            if meta:
+                return _format_wikimedia_credit(meta)
+    except Exception:
+        pass
+    return "Photo: Wikimedia Commons (CC BY-SA)"
+
+
+def _is_acceptable_editorial_photo(raw: bytes, allow_portrait: bool = False) -> bool:
+    try:
+        im = Image.open(io.BytesIO(raw)).convert("RGB")
+        if im.width < 260 or im.height < 160:
+            return False
+        stat = ImageStat.Stat(im.convert("L"))
+        mean_l = stat.mean[0]
+        std_l = stat.stddev[0]
+        if mean_l < 42.0 or mean_l > 238.0 or std_l < 18.0:
+            return False
+        return True
+    except Exception:
+        return False
+
+
+def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False, apply_grade: bool = True) -> bool:
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
         iw, ih = im.size
@@ -347,6 +423,15 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
             y0 = max(0, min(ih - new_h, int(ih * cy_frac - new_h * 0.5)))
             im = im.crop((0, y0, iw, y0 + new_h))
         im = im.resize((TARGET_W, TARGET_H), Image.LANCZOS)
+        if apply_grade:
+            mean_l = ImageStat.Stat(im.convert("L")).mean[0]
+            im = ImageOps.autocontrast(im, cutoff=0.5)
+            if mean_l < 95.0:
+                lift = min(1.22, 1.0 + (95.0 - mean_l) / 220.0)
+                im = ImageEnhance.Brightness(im).enhance(lift)
+            im = ImageEnhance.Contrast(im).enhance(1.06)
+            im = ImageEnhance.Color(im).enhance(1.05)
+            im = ImageEnhance.Sharpness(im).enhance(1.08)
 
         out_path.parent.mkdir(parents=True, exist_ok=True)
         for q in (84, 78, 72, 66, 58):
@@ -415,7 +500,7 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2, is_p
             "&generator=search&gsrlimit=5&prop=pageimages&pithumbsize=1200&pilicense=free&gsrsearch="
             + urllib.parse.quote(query)
         )
-        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=6).read().decode("utf-8"))
+        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": COMMONS_UA}), timeout=6).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         for pg in pages:
             src = pg.get("thumbnail", {}).get("source", "")
@@ -424,12 +509,14 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2, is_p
                 continue
             thumb_url = re.sub(r"/\d+px-", "/512px-", src)
             raw = _download_bytes(thumb_url, timeout=6) or _download_bytes(src, timeout=6)
-            b64 = _make_thumb_b64(raw) if raw else None
+            if not raw or not _is_acceptable_editorial_photo(raw, allow_portrait=is_person):
+                continue
+            b64 = _make_thumb_b64(raw)
             if b64:
                 out.append({
                     "full_url": src,
                     "thumb_b64": b64,
-                    "credit": "Photo: Wikimedia Commons (Public Domain)",
+                    "credit": _lookup_commons_file_credit(src),
                     "source_type": "wikipedia",
                     "is_person": is_person,
                 })
@@ -485,7 +572,7 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
             "&iiprop=url|mime|size|extmetadata&iiurlwidth=1280&gsrsearch="
             + urllib.parse.quote(query)
         )
-        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": UA}), timeout=6).read().decode("utf-8"))
+        data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": COMMONS_UA}), timeout=6).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
         bad_tokens = (
             "satellite", "earth_from_space", "blue_marble", "map", "flag_of", "logo",
@@ -502,7 +589,10 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
             if mime not in ("image/jpeg", "image/png"):
                 continue
             w, h = int(ii.get("width") or 0), int(ii.get("height") or 0)
-            if w < 550 or (not allow_portrait and w < h * 1.1):
+            if allow_portrait:
+                if w < 600 or h < 400:
+                    continue
+            elif w < 1000 or h < 560 or w < h * 1.2:
                 continue
             meta = ii.get("extmetadata") or {}
             lic = ((meta.get("LicenseShortName") or {}).get("value") or "").lower()
@@ -513,13 +603,14 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
                 continue
             thumb_u = re.sub(r"/\d+px-", "/512px-", full_u)
             raw = _download_bytes(thumb_u, timeout=6) or _download_bytes(full_u, timeout=6)
-            b64 = _make_thumb_b64(raw) if raw else None
+            if not raw or not _is_acceptable_editorial_photo(raw, allow_portrait=allow_portrait):
+                continue
+            b64 = _make_thumb_b64(raw)
             if b64:
-                is_pd = ("public domain" in lic or "pd" in lic or "cc0" in lic or not lic)
                 out.append({
                     "full_url": full_u,
                     "thumb_b64": b64,
-                    "credit": "Photo: Wikimedia Commons (Public Domain)" if is_pd else "Photo: Wikimedia Commons (CC-BY)",
+                    "credit": _format_wikimedia_credit(meta),
                     "source_type": "wikimedia",
                     "is_person": allow_portrait,
                 })
@@ -562,10 +653,12 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 2) -> l
                 continue
             w = int(res.get("width") or 0)
             h = int(res.get("height") or 0)
-            if w and h and (w < 550 or w < h * 1.1):
+            if w and h and (w < 900 or w < h * 1.2):
                 continue
             raw = _download_bytes(thumb_u, timeout=6) or _download_bytes(full_u, timeout=6)
-            b64 = _make_thumb_b64(raw) if raw else None
+            if not raw or not _is_acceptable_editorial_photo(raw, allow_portrait=False):
+                continue
+            b64 = _make_thumb_b64(raw)
             if b64:
                 lic = (res.get("license") or "by").upper()
                 creator = (res.get("creator") or "Openverse Contributor").strip()
@@ -614,6 +707,7 @@ def step2_vision_select(title: str, summary: str, candidates: list[dict], is_lan
             "- Unrelated historical archival photos or unrelated tragedies (e.g., 9/11, vintage B&W photos).\n"
             "- Charts, maps, diagrams, PDFs, screenshots, clip-art, or documents.\n"
             "- Heavy text overlays, red-carpet sponsor logo walls, watermarks, or blurry/badly-cropped faces.\n"
+            "- Raw, amateur, dark/underexposed night snapshots, messy everyday phone photos, or clinical/gloved-hand macro close-ups that lack polished U.S. newspaper photojournalism quality.\n"
             'Return ONLY valid JSON: {"selected_index": <int -1..N-1>, "reason": "short 5-12 word reason"}'
         )
     parts: list[dict] = [{"text": f"Article Title: {title}\nSummary: {(summary or '')[:260]}\nCandidates count: {len(candidates)}"}]
@@ -766,7 +860,7 @@ def _generate_gemini_editorial_image(title: str, ai_prompt: str, category: str, 
                     if _is_duplicate_media(f"gemini://{out_path.stem}", raw, _load_used_history(), _load_used_urls()):
                         break
                     ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
-                    if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False):
+                    if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False, apply_grade=False):
                         _record_used_media(f"gemini://{out_path.stem}", raw, out_path.stem)
                         return True, f"AI QC PASS [Gemini {model_name}] ({qc_reason})"
                     break
@@ -912,7 +1006,7 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
         if not raw or len(raw) < 12_000:
             continue
         ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
-        if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False):
+        if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False, apply_grade=False):
             _POLLINATIONS_FAILS[0] = 0
             return True, f"AI QC PASS ({qc_reason})"
     _POLLINATIONS_FAILS[0] += 1
