@@ -43,7 +43,7 @@ def main():
             rows.append(line)
             print(line, flush=True)
             # Polite delay to respect Gemini RPM and Pollinations.ai rate limits
-            time.sleep(2.5)
+            time.sleep(1.0)
         else:
             cur_img = str(item.get("image") or "")
             if cur_img and not cur_img.startswith("https://mwnwire.live/"):
