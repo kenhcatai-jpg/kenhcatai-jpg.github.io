@@ -307,8 +307,11 @@ _ABSTRACT_OR_ENTERTAINMENT_RE = re.compile(
 
 
 def requires_real_photo(title: str, summary: str = "", category: str = "") -> bool:
-    """Strictly True for politics and real-world weather, disasters, accidents, rescue, and infrastructure."""
+    """Strictly True for politics, Earth/Readiness/Sport, and real-world weather, disasters, accidents, rescue, urban streets, and infrastructure."""
     if is_political_story(title, summary):
+        return True
+    cat_l = (category or "").strip().lower()
+    if cat_l in ("earth", "readiness", "sport", "sports", "weather"):
         return True
     blob = f"{title} {summary}"
     return bool(_REAL_PHOTO_REQUIRED_RE.search(blob))
