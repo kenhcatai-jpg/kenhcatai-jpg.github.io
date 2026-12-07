@@ -1,5 +1,10 @@
 /* Plug-and-play lightweight analytics loader (supports GA4 & GoatCounter) */
 (function () {
+  if (window.__mwnAnalyticsLoaded) return;
+  window.__mwnAnalyticsLoaded = true;
+
+  var GA4_MEASUREMENT_ID = "G-F5M4BLSZRD";
+
   var hash = window.location.hash || "";
   if (hash !== "#toggle-goatcounter") {
     try {
@@ -21,6 +26,25 @@
     }
   } catch (e) {}
 
+  function initGa4(id) {
+    if (!id || !/^G-[A-Z0-9]+$/i.test(id)) return;
+    if (window.__mwnGa4Initialized) return;
+    window.__mwnGa4Initialized = true;
+
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+    document.head.appendChild(s);
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    window.gtag = window.gtag || gtag;
+    window.gtag("js", new Date());
+    window.gtag("config", id);
+  }
+
+  initGa4(GA4_MEASUREMENT_ID);
+
   var isSub = window.location.pathname.indexOf("/articles/") !== -1;
   var cfgUrl = (isSub ? "../" : "./") + "data/analytics_config.json";
   fetch(cfgUrl)
@@ -28,18 +52,11 @@
     .then(function (cfg) {
       if (!cfg) return;
       if (cfg.ga4_id && /^G-[A-Z0-9]+$/i.test(cfg.ga4_id.trim())) {
-        var id = cfg.ga4_id.trim();
-        var s = document.createElement("script");
-        s.async = true;
-        s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
-        document.head.appendChild(s);
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { window.dataLayer.push(arguments); }
-        window.gtag = gtag;
-        gtag("js", new Date());
-        gtag("config", id);
+        initGa4(cfg.ga4_id.trim());
       }
       if (cfg.goatcounter_site && /^[a-z0-9-]+$/i.test(cfg.goatcounter_site.trim())) {
+        if (window.__mwnGoatCounterInitialized) return;
+        window.__mwnGoatCounterInitialized = true;
         var site = cfg.goatcounter_site.trim().toLowerCase();
         var g = document.createElement("script");
         g.async = true;
