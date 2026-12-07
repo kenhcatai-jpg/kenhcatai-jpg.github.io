@@ -1619,6 +1619,7 @@ def _fetch_nasa_candidates(query: str, used: set[str], limit: int = 3) -> list[d
         api = "https://images-api.nasa.gov/search?" + urllib.parse.urlencode({
             "q": query.strip()[:100],
             "media_type": "image",
+            "year_start": "2015",
             "page_size": "10",
         })
         req = urllib.request.Request(api, headers={"User-Agent": "mwn-newsroom/1.0 (+https://mwnwire.live)"})
@@ -1642,11 +1643,13 @@ def _fetch_nasa_candidates(query: str, used: set[str], limit: int = 3) -> list[d
                 if href.startswith("http://"):
                     href = "https://" + href[7:]
                 low_h = href.lower()
+                if "~thumb." in low_h:
+                    continue
                 if not low_h.endswith((".jpg", ".jpeg", ".png")):
                     continue
                 w = int(lk.get("width") or 0)
                 h = int(lk.get("height") or 0)
-                if w >= 900 and h >= 500 and w > h:
+                if w >= 800 and h >= 450 and w > h:
                     land_links.append({
                         "href": href,
                         "w": w,
@@ -1660,6 +1663,8 @@ def _fetch_nasa_candidates(query: str, used: set[str], limit: int = 3) -> list[d
             medium = [x for x in land_links if "~medium." in x["href"].lower()]
             if large:
                 best = large[0]
+            elif medium:
+                best = medium[0]
             else:
                 under_limit = [x for x in land_links if x["size"] == 0 or x["size"] <= 8_000_000]
                 pool_links = under_limit or land_links
