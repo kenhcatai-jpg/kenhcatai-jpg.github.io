@@ -8,6 +8,17 @@ function esc(s) {
   return (s || "").replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
 }
 
+function cardSummary(a) {
+  if (a.card_summary) return a.card_summary;
+  const rep = fullReports[a.url];
+  if (rep && rep.card_summary) return rep.card_summary;
+  if (rep && Array.isArray(rep.paragraphs) && rep.paragraphs.length) {
+    const first = String(rep.paragraphs[0] || "").trim();
+    if (first) return first.length > 190 ? first.slice(0, 189).replace(/\s+\S*$/, "") + "…" : first;
+  }
+  return a.summary || "";
+}
+
 function timeAgo(iso) {
   const mins = Math.max(1, Math.floor((Date.now() - new Date(iso).getTime()) / 60000));
   if (mins < 60) return `${mins} ${mins === 1 ? "min" : "mins"} ago`;
@@ -41,7 +52,7 @@ function cardHtml(a, idx, showSummary = true) {
       ${imgBlock}
       ${hasFull ? `<span class="orig-tag">MWN REPORT</span>` : ""}
       <h3><a href="${href}" ${staticPath ? "" : `onclick="openStory(event, ${idx})"`}>${esc(a.title)}</a></h3>
-      ${showSummary && a.summary ? `<p>${esc(a.summary)}</p>` : ""}
+      ${showSummary && cardSummary(a) ? `<p>${esc(cardSummary(a))}</p>` : ""}
       <div class="meta-row">
         <span>${timeAgo(a.published_at)}</span>
         <span class="meta-sep">|</span>
@@ -166,7 +177,7 @@ function renderHome() {
         </a>
         ${fullReports[lead.a.url] ? `<span class="orig-tag">MWN REPORT</span>` : ""}
         <h1><a ${storyAttr(lead.a, lead.i)}>${esc(lead.a.title)}</a></h1>
-        <p class="lead-desc">${esc(lead.a.summary)}</p>
+        <p class="lead-desc">${esc(cardSummary(lead.a))}</p>
         <div class="meta-row">
           <span>${timeAgo(lead.a.published_at)}</span>
           <span class="meta-sep">|</span>
@@ -181,7 +192,7 @@ function renderHome() {
       ${rightFour.map((x) => `
         <article class="text-story">
           <h3><a ${storyAttr(x.a, x.i)}>${esc(x.a.title)}</a></h3>
-          <p>${esc(x.a.summary)}</p>
+          <p>${esc(cardSummary(x.a))}</p>
           <div class="meta-row">
             <span>${timeAgo(x.a.published_at)}</span>
             <span class="meta-sep">|</span>

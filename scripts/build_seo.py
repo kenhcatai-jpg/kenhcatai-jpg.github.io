@@ -15,6 +15,7 @@ import re
 import shutil
 from datetime import datetime, timezone
 from pathlib import Path
+import editorial_guard as eg
 
 BASE_URL = "https://mwnwire.live"
 DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk", "Readiness": "readiness-desk"}
@@ -302,6 +303,13 @@ def main():
     for a in articles:
         if a.get("image"):
             a["image"] = version_local_image(a["image"])
+        rep = reports.get(a.get("url", ""))
+        if isinstance(rep, dict):
+            cs = eg.make_card_summary(rep.get("paragraphs") or [], a.get("summary", ""), a.get("title", ""))
+            if cs:
+                a["card_summary"] = cs
+                a["summary"] = cs
+                rep["card_summary"] = cs
     for r in reports.values():
         if isinstance(r, dict) and r.get("image"):
             r["image"] = version_local_image(r["image"])

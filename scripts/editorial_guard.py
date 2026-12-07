@@ -277,3 +277,61 @@ def call_gemini_json(
         if state[0] < len(models):
             print(f"[{pfx}MODEL-FALLBACK] Exhausted keys on {model}, switching to {models[state[0]]}...")
     return None
+
+
+_CARD_LEAK_RE = re.compile(
+    r"\s*(?:"
+    r"This is The Stepback\b|"
+    r"a weekly newsletter\b|"
+    r"PLUS:\s*|"
+    r"follow [A-Z][a-z]+ [A-Z][a-z]+\b|"
+    r"Get our breaking news email\b|"
+    r"Sign up (?:for|to)\b|"
+    r"Continue reading\b|"
+    r"Subscribe (?:to|for|now)\b"
+    r").*$",
+    re.I,
+)
+
+
+def sanitize_card_summary(text: str) -> str:
+    s = strip_markdown(text or "")
+    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\btells The Reg\b", "reported", s, flags=re.I)
+    s = _CARD_LEAK_RE.sub("", s).strip(" ,;|-–—")
+    s = re.sub(r"([.!?])\s*\.", r"\1", s)
+    return s
+
+
+def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = "", max_len: int = 190) -> str:
+    lead = ""
+    for p in paragraphs or []:
+        t = sanitize_card_summary(str(p or ""))
+        if t and not t.startswith("## ") and len(t) >= 35:
+            lead = t
+            break
+    if not lead:
+        lead = sanitize_card_summary(fallback) or sanitize_card_summary(title)
+    if not lead:
+        return ""
+    sents = re.split(r"(?<=[.!?])\s+", lead)
+    out = ""
+    for sent in sents:
+        sent = sent.strip()
+        if not sent:
+            continue
+        cand = f"{out} {sent}".strip() if out else sent
+        if len(cand) <= max_len:
+            out = cand
+            if len(out) >= 105:
+                break
+        else:
+            break
+    if not out:
+        if len(lead) <= max_len:
+            out = lead
+        else:
+            out = lead[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+    if out and out[-1] not in ".!?…":
+        out += "."
+    return out

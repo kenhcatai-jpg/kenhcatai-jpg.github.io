@@ -24,7 +24,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageEnhance, ImageOps, ImageStat
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps, ImageStat
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 SITE_BASE = "https://mwnwire.live"
@@ -78,6 +78,34 @@ US_LANDMARK_QUERIES = [
 ]
 
 
+_ASSET_HASH_CACHE: tuple[set[str], list[int]] | None = None
+
+
+def _compute_sha256(raw: bytes) -> str:
+    return hashlib.sha256(raw).hexdigest()
+
+
+def _scan_asset_hashes(exclude_id: str = "") -> tuple[set[str], list[int]]:
+    global _ASSET_HASH_CACHE
+    if _ASSET_HASH_CACHE is None:
+        sha_set: set[str] = set()
+        dhash_list: list[int] = []
+        if ASSETS_DIR.exists():
+            for fp in ASSETS_DIR.glob("*.jpg"):
+                if exclude_id and fp.stem == exclude_id:
+                    continue
+                try:
+                    data = fp.read_bytes()
+                    sha_set.add(_compute_sha256(data))
+                    dh = _compute_dhash(data)
+                    if dh is not None:
+                        dhash_list.append(dh)
+                except Exception:
+                    pass
+        _ASSET_HASH_CACHE = (sha_set, dhash_list)
+    return _ASSET_HASH_CACHE
+
+
 def _canonical_media_key(url: str) -> str:
     if not url:
         return ""
@@ -117,32 +145,56 @@ def _load_used_history() -> list[dict]:
         return []
 
 
-def _is_duplicate_media(url: str, raw: bytes | None, history: list[dict], used_urls: set[str]) -> bool:
-    if url in used_urls:
+def _is_duplicate_media(url: str, raw: bytes | None, history: list[dict], used_urls: set[str], exclude_id: str = "") -> bool:
+    if url and url in used_urls:
         return True
     ckey = _canonical_media_key(url)
     if ckey and any(e.get("key") == ckey for e in history):
         return True
     if raw:
+        sha = _compute_sha256(raw)
+        if any(e.get("sha256") == sha or e.get("out_sha256") == sha for e in history):
+            return True
+        disk_shas, disk_dhashes = _scan_asset_hashes(exclude_id=exclude_id)
+        if sha in disk_shas:
+            return True
         dh = _compute_dhash(raw)
         if dh is not None:
             for e in history:
                 ed = e.get("dhash")
-                if ed is not None and _hamming_dist(dh, int(ed)) <= 6:
+                if ed is not None and _hamming_dist(dh, int(ed)) <= 8:
+                    return True
+            for dd in disk_dhashes:
+                if _hamming_dist(dh, dd) <= 8:
                     return True
     return False
 
 
-def _record_used_media(url: str, raw: bytes | None, article_id: str = ""):
+def _record_used_media(url: str, raw: bytes | None, article_id: str = "", out_raw: bytes | None = None):
     if not url:
         return
+    global _ASSET_HASH_CACHE
     history = _load_used_history()
     ckey = _canonical_media_key(url)
     dh = _compute_dhash(raw) if raw else None
+    sha = _compute_sha256(raw) if raw else ""
+    out_sha = _compute_sha256(out_raw) if out_raw else ""
+    out_dh = _compute_dhash(out_raw) if out_raw else None
+    if _ASSET_HASH_CACHE is not None:
+        if sha:
+            _ASSET_HASH_CACHE[0].add(sha)
+        if out_sha:
+            _ASSET_HASH_CACHE[0].add(out_sha)
+        if dh is not None:
+            _ASSET_HASH_CACHE[1].append(dh)
+        if out_dh is not None:
+            _ASSET_HASH_CACHE[1].append(out_dh)
     history = [e for e in history if e.get("key") != ckey]
     history.append({
         "url": url,
         "key": ckey,
+        "sha256": sha,
+        "out_sha256": out_sha,
         "dhash": dh,
         "ts": int(time.time()),
         "article_id": article_id,
@@ -313,7 +365,7 @@ def _download_bytes(url: str, headers: dict | None = None, timeout: int = 18) ->
         return None
 
 
-def _make_thumb_b64(raw: bytes, max_w: int = 512) -> str | None:
+def _make_thumb_b64(raw: bytes, max_w: int = 768) -> str | None:
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
         if im.width < 260 or im.height < 160:
@@ -509,14 +561,14 @@ def _compute_portrait_crop_y0(im: Image.Image, new_h: int, is_portrait_bias: boo
                 face_bot = (r_bot + 1) * ih / sh
                 face_h = face_bot - face_top
                 if 0.08 * ih <= face_h <= 0.65 * ih and face_top <= 0.55 * ih:
-                    head_pad = new_h * 0.16
-                    chin_pad = new_h * 0.10
+                    head_pad = max(new_h * 0.28, face_h * 0.45)
+                    chin_pad = max(new_h * 0.14, face_h * 0.20)
                     if face_h + head_pad + chin_pad <= new_h:
                         y0 = face_top - head_pad
                         if y0 + new_h < face_bot + chin_pad:
                             y0 = (face_bot + chin_pad) - new_h
                     else:
-                        y0 = (face_top + face_bot) * 0.5 - new_h * 0.48
+                        return -1
                     return max(0, min(ih - new_h, int(round(y0))))
     except Exception:
         pass
@@ -625,6 +677,21 @@ def _trim_solid_borders(im: Image.Image) -> Image.Image:
     return im.crop((cl, ct, iw - cr, ih - cb))
 
 
+def _frame_portrait_on_blur(im: Image.Image) -> Image.Image:
+    iw, ih = im.size
+    bg = im.resize((TARGET_W, TARGET_H), Image.BILINEAR)
+    bg = bg.filter(ImageFilter.GaussianBlur(radius=28))
+    bg = ImageEnhance.Brightness(bg).enhance(0.45)
+    scale = min((TARGET_H * 0.94) / max(ih, 1), (TARGET_W * 0.72) / max(iw, 1))
+    pw = max(1, int(round(iw * scale)))
+    ph = max(1, int(round(ih * scale)))
+    fg = im.resize((pw, ph), Image.LANCZOS)
+    x0 = (TARGET_W - pw) // 2
+    y0 = max(0, (TARGET_H - ph) // 2)
+    bg.paste(fg, (x0, y0))
+    return bg
+
+
 def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False, apply_grade: bool = True) -> bool:
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
@@ -638,11 +705,16 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
             new_w = int(ih * target_ratio)
             x0 = (iw - new_w) // 2
             im = im.crop((x0, 0, x0 + new_w, ih))
+            im = im.resize((TARGET_W, TARGET_H), Image.LANCZOS)
         else:
             new_h = int(iw / target_ratio)
             y0 = _compute_portrait_crop_y0(im, new_h, is_portrait_bias)
-            im = im.crop((0, y0, iw, y0 + new_h))
-        im = im.resize((TARGET_W, TARGET_H), Image.LANCZOS)
+            if (is_portrait_bias or cur_ratio < 1.15) and (cur_ratio < 1.05 or y0 < 0):
+                im = _frame_portrait_on_blur(im)
+            else:
+                y0 = max(0, min(ih - new_h, y0))
+                im = im.crop((0, y0, iw, y0 + new_h))
+                im = im.resize((TARGET_W, TARGET_H), Image.LANCZOS)
         if apply_grade:
             mean_l = ImageStat.Stat(im.convert("L")).mean[0]
             im = ImageOps.autocontrast(im, cutoff=0.5)
@@ -1006,7 +1078,8 @@ def step2_vision_select(title: str, summary: str, candidates: list[dict], is_lan
             "- Wrong person's portrait or wrong country completely unrelated to the story.\n"
             "- Unrelated historical archival photos or unrelated tragedies (e.g., 9/11, vintage B&W photos).\n"
             "- Charts, maps, diagrams, PDFs, screenshots, clip-art, or documents.\n"
-            "- Heavy text overlays, red-carpet sponsor logo walls, watermarks, or blurry/badly-cropped faces.\n"
+            "- Heavy text overlays, ANY red-carpet / press-wall / step-and-repeat background with sponsor logos, brand names, festival text, letters, or numbers behind the subject (even if it is the only candidate showing that celebrity), watermarks, or blurry/badly-cropped faces.\n"
+            "- Tight headshots, passport/ID photos, or close-ups where cropping to 16:9 would cut off hair, forehead, or chin.\n"
             "- Raw, amateur, dark/underexposed night snapshots, messy everyday phone photos, or clinical/gloved-hand macro close-ups that lack polished U.S. newspaper photojournalism quality.\n"
             'Return ONLY valid JSON: {"selected_index": <int -1..N-1>, "reason": "short 5-12 word reason"}'
         )
@@ -1453,19 +1526,29 @@ def _generate_unique_editorial_card(title: str, category: str, img_id: str, out_
 def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out_path: Path, is_landmark_fallback: bool = False) -> tuple[str | None, dict, str]:
     if not candidates:
         return None, {}, "REJECTED ALL (No candidates found)"
-    sel_idx, reason = step2_vision_select(title, summary, candidates, is_landmark_fallback=is_landmark_fallback)
-    if sel_idx >= 0:
-        win = candidates[sel_idx]
+    remaining = list(candidates)
+    last_reason = "REJECTED ALL"
+    for _attempt in range(3):
+        if not remaining:
+            break
+        sel_idx, reason = step2_vision_select(title, summary, remaining, is_landmark_fallback=is_landmark_fallback)
+        last_reason = reason
+        if sel_idx < 0:
+            break
+        win = remaining[sel_idx]
         raw_hi = _download_bytes(win["full_url"], timeout=12)
         if (not raw_hi or len(raw_hi) < 12_000) and win.get("fallback_url"):
             raw_hi = _download_bytes(win["fallback_url"], timeout=12)
         history = _load_used_history()
         used = _load_used_urls()
         dedup_url = (win.get("dedup_key") or win["full_url"]).strip()
-        if raw_hi and (_is_duplicate_media(dedup_url, raw_hi, history, used) or _is_duplicate_media(win["full_url"], raw_hi, history, used)):
-            return None, {}, f"REJECTED DUPLICATE [{sel_idx}]"
+        if raw_hi and (_is_duplicate_media(dedup_url, raw_hi, history, used, exclude_id=out_path.stem) or _is_duplicate_media(win["full_url"], raw_hi, history, used, exclude_id=out_path.stem)):
+            remaining.pop(sel_idx)
+            last_reason = f"skipped duplicate [{sel_idx}]"
+            continue
         if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=win["is_person"]):
-            _record_used_media(dedup_url, raw_hi, out_path.stem)
+            out_bytes = out_path.read_bytes() if out_path.exists() else None
+            _record_used_media(dedup_url, raw_hi, out_path.stem, out_raw=out_bytes)
             if win["full_url"] != dedup_url:
                 _save_used_url(win["full_url"])
             credit_meta = {
@@ -1474,11 +1557,12 @@ def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out
                 "image_license_url": (win.get("license_url") or "").strip(),
             }
             return win["credit"], credit_meta, f"PASS [{sel_idx}] ({reason})"
-        return None, {}, f"Download fail [{sel_idx}]"
-    return None, {}, f"REJECTED ALL ({reason})"
+        remaining.pop(sel_idx)
+        last_reason = f"Download/process fail [{sel_idx}]"
+    return None, {}, f"REJECTED ALL ({last_reason})"
 
 
-def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: bool = True) -> tuple[str, str, dict]:
+def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: bool = False) -> tuple[str, str, dict]:
     """
     Executes the full 3-step Gemini Vision DMCA-Free image pipeline.
     Returns (public_https_url, credit_string, audit_info_dict).
@@ -1572,18 +1656,5 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
         audit_info.update({k: v for k, v in (credit_meta or {}).items() if v})
         return pub_url, credit, audit_info
 
-    if not allow_fallback_card:
-        _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "held awaiting image")
-        return "", "", {"route": route, "vision": vision_note or "held awaiting image", "final_source": "HELD_PENDING_IMAGE", "is_fallback": True, "img_id": img_id}
-
-    if _generate_unique_editorial_card(title, cat, img_id, out_path):
-        _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "fallback graphic")
-        item["image"] = pub_url
-        item["image_credit"] = "Graphic: MWN Editorial Desk"
-        _record_used_media(pub_url, out_path.read_bytes(), img_id)
-        return pub_url, item["image_credit"], {"route": route, "vision": vision_note or "unique editorial graphic", "final_source": "MWN Editorial Graphic", "is_fallback": True, "img_id": img_id}
-
-    _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "fallback cover")
-    item["image"] = f"{SITE_BASE}/brand/mwn-cover.jpg"
-    item["image_credit"] = "Illustration: MWN Graphics"
-    return item["image"], item["image_credit"], {"route": route, "vision": vision_note or "fallback cover", "final_source": "MWN Cover", "is_fallback": True, "img_id": img_id}
+    _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "held awaiting image")
+    return "", "", {"route": route, "vision": vision_note or "held awaiting image", "final_source": "HELD_PENDING_IMAGE", "is_fallback": True, "img_id": img_id}

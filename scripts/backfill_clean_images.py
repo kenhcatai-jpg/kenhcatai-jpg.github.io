@@ -6,6 +6,7 @@ Re-processes ALL published articles in data/news.json & data/articles.json throu
 and outputs a clean Markdown verification table to stdout + data/media_backfill_report.md.
 """
 import argparse
+import hashlib
 import json
 import time
 from pathlib import Path
@@ -15,19 +16,16 @@ import media_engine
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--only-graphics", action="store_true", help="Only regenerate fallback editorial graphic cards")
+    parser.add_argument("--ids", default="", help="Comma-separated 10-char image IDs to force-regenerate")
     args = parser.parse_args()
+    target_ids = {x.strip().lower() for x in (args.ids or "").split(",") if x.strip()}
 
     news_path = Path("data/news.json")
     arts_path = Path("data/articles.json")
     news = json.loads(news_path.read_text(encoding="utf-8"))
     arts = json.loads(arts_path.read_text(encoding="utf-8"))
 
-    # Reset used_media_urls.json only on full backfill
-    if not args.only_graphics:
-        if media_engine.USED_MEDIA_PATH.exists():
-            media_engine.USED_MEDIA_PATH.unlink()
-        if media_engine.USED_HISTORY_PATH.exists():
-            media_engine.USED_HISTORY_PATH.unlink()
+    # Preserve used_media_history.json and used_media_urls.json to prevent cross-run duplicates
 
     rows = [
         "| # | Tiêu đề | Route | Kết quả Gemini Vision duyệt / Lý do | Nguồn ảnh cuối cùng |",
@@ -42,20 +40,28 @@ def main():
     for item in news.get("articles", []):
         u = item.get("url", "")
         if u in arts:
+            img_id = hashlib.md5(u.encode("utf-8")).hexdigest()[:10]
             if args.only_graphics:
                 is_gfx = (
                     arts[u].get("image_credit") == "Graphic: MWN Editorial Desk"
                     or item.get("image_credit") == "Graphic: MWN Editorial Desk"
                     or str(arts[u].get("image", "")).endswith("mwn-cover.jpg")
+                    or (img_id.lower() in target_ids)
                 )
                 if not is_gfx:
                     continue
             processed += 1
             t0 = time.time()
-            pub_url, credit, info = media_engine.ensure_clean_image(item, force=True)
+            pub_url, credit, info = media_engine.ensure_clean_image(item, force=True, allow_fallback_card=False)
             dt = time.time() - t0
-            arts[u]["image"] = pub_url
-            arts[u]["image_credit"] = credit
+            if pub_url and not info.get("is_fallback"):
+                arts[u]["image"] = pub_url
+                arts[u]["image_credit"] = credit
+                for k in ("image_source_url", "image_license_name", "image_license_url"):
+                    if item.get(k):
+                        arts[u][k] = item[k]
+                    else:
+                        arts[u].pop(k, None)
             title_short = (item.get("title") or "").replace("|", "-")[:58]
             route = info.get("route", "")
             vision_raw = info.get("vision") or ""

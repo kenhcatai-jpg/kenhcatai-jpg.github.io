@@ -450,6 +450,11 @@ def main():
                         if s.get("url")
                     ]
                 pub_img, credit, info = media_engine.ensure_clean_image(item, allow_fallback_card=False)
+                cs = eg.make_card_summary(rep.get("paragraphs") or [], item.get("summary", ""), item.get("title", ""))
+                if cs:
+                    rep["card_summary"] = cs
+                    item["card_summary"] = cs
+                    item["summary"] = cs
                 if info.get("is_fallback") or not pub_img:
                     img_id = info.get("img_id") or ""
                     if img_id:

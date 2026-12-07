@@ -70,7 +70,11 @@ RSS_BOILERPLATE_RE = re.compile(
     r"Read more\s*:|"
     r"Subscribe (?:to|for|now)\b|"
     r"Follow our\b|"
-    r"Download (?:the|our) (?:free )?app\b"
+    r"Download (?:the|our) (?:free )?app\b|"
+    r"This is The Stepback\b|"
+    r"a weekly newsletter\b|"
+    r"PLUS:\s*|"
+    r"follow [A-Z][a-z]+ [A-Z][a-z]+\b"
     r").*$",
     re.I,
 )
@@ -79,12 +83,60 @@ RSS_BOILERPLATE_RE = re.compile(
 def clean_text(raw: str, max_len: int = 155) -> str:
     if not raw:
         return ""
-    text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+    s = re.sub(r"(?<![.!?…:])\s*</(?:p|div|li|h[1-6])>", ". ", raw, flags=re.I)
+    s = re.sub(r"(?<![.!?…:])\s*<br\s*/?>", ". ", s, flags=re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", s))
     text = re.sub(r"\s+", " ", text).strip()
+    text = re.sub(r"([.!?])\s*\.", r"\1", text)
+    text = re.sub(r"\btells The Reg\b", "reported", text, flags=re.I)
     text = RSS_BOILERPLATE_RE.sub("", text).rstrip(" ,;|-–—")
     if len(text) > max_len:
         text = text[: max_len - 1].rsplit(" ", 1)[0] + "…"
     return text
+
+
+_EVENT_STOPWORDS = {
+    "the", "and", "for", "that", "with", "from", "this", "are", "was", "were",
+    "has", "have", "had", "will", "would", "could", "should", "into", "over",
+    "after", "about", "amid", "says", "said", "new", "more", "than", "its",
+    "who", "what", "when", "where", "why", "how", "as", "to", "in", "on", "of", "at", "by",
+}
+
+
+def _event_tokens(title: str) -> tuple[set[str], set[str]]:
+    words = re.findall(r"[A-Za-z0-9]+", title or "")
+    content = {w.lower() for w in words if len(w) >= 3 and w.lower() not in _EVENT_STOPWORDS}
+    entities = {w.lower() for w in words if (any(c.isdigit() for c in w) and len(w) >= 3) or (w[:1].isupper() and len(w) >= 4)}
+    return content, entities
+
+
+def _dedup_same_event(items: list[dict], written_urls: set[str], window_hours: int = 48) -> list[dict]:
+    kept: list[dict] = []
+    kept_meta: list[tuple[set[str], set[str], float]] = []
+    ordered = sorted(items, key=lambda x: (1 if x.get("url") in written_urls else 0, x.get("published_at", "")), reverse=True)
+    for it in ordered:
+        c_tok, e_tok = _event_tokens(it.get("title", ""))
+        try:
+            ts = datetime.fromisoformat(str(it.get("published_at", "")).replace("Z", "+00:00")).timestamp()
+        except Exception:
+            ts = 0.0
+        is_dup = False
+        for kc, ke, kts in kept_meta:
+            if ts and kts and abs(ts - kts) > window_hours * 3600:
+                continue
+            shared_c = len(c_tok & kc)
+            union_c = len(c_tok | kc)
+            min_c = min(len(c_tok), len(kc))
+            shared_e = e_tok & ke
+            jacc = (shared_c / union_c) if union_c else 0.0
+            overlap = (shared_c / min_c) if min_c else 0.0
+            if jacc >= 0.45 or (overlap >= 0.65 and shared_c >= 3) or (len(shared_e) >= 1 and shared_c >= 3 and any(any(ch.isdigit() for ch in e) for e in shared_e)):
+                is_dup = True
+                break
+        if not is_dup:
+            kept.append(it)
+            kept_meta.append((c_tok, e_tok, ts))
+    return kept
 
 def parse_date(raw: str) -> str:
     if not raw:
@@ -210,6 +262,9 @@ def main():
     for it in all_items:
         u = it.get("url")
         prev = prev_by_url.get(u)
+        if prev and prev.get("card_summary"):
+            it["card_summary"] = prev["card_summary"]
+            it["summary"] = prev["card_summary"]
         if prev and str(prev.get("image", "")).startswith("https://mwnwire.live/"):
             it["image"] = prev["image"]
             for k in ("image_credit", "image_source_url", "image_license_name", "image_license_url"):
@@ -222,6 +277,8 @@ def main():
         if u in written_urls and u not in seen and u not in held_urls:
             seen.add(u)
             all_items.append(old_it)
+
+    all_items = _dedup_same_event(all_items, written_urls, window_hours=48)
 
     written_items = [x for x in all_items if x["url"] in written_urls]
     fresh_items = [x for x in all_items if x["url"] not in written_urls]
