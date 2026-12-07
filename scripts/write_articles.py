@@ -20,8 +20,9 @@ import editorial_guard as eg
 import media_engine
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
-API_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
+API_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
+MODEL_CHAIN = eg.build_model_chain(MODEL)
 MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "6"))
 MAX_SECONDARY_PER_RUN = int(os.environ.get("MAX_SECONDARY_ARTICLES", "1"))
 CORE_CATEGORIES = ("Earth", "Innovation", "US & Canada", "Business", "World")
@@ -279,35 +280,11 @@ def generate_article(
             "generationConfig": {"temperature": 0.72, "responseMimeType": "application/json"},
         }).encode("utf-8")
 
-        parsed = None
-        while key_idx[0] < len(API_KEYS):
-            key = API_KEYS[key_idx[0]]
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key}"
-            req = urllib.request.Request(
-                url,
-                data=payload,
-                method="POST",
-                headers={
-                    "Content-Type": "application/json",
-                    "User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)",
-                },
-            )
-            try:
-                with urllib.request.urlopen(req, timeout=30) as resp:
-                    data = json.loads(resp.read().decode("utf-8"))
-                raw = data["candidates"][0]["content"]["parts"][0]["text"]
-                parsed = json.loads(raw)
-                break
-            except urllib.error.HTTPError as e:
-                if e.code in (429, 403):
-                    print(f"[ROTATE] Key #{key_idx[0] + 1} hit HTTP {e.code}, switching to next key...")
-                    key_idx[0] += 1
-                    continue
-                raise
+        parsed = eg.call_gemini_json(payload, API_KEYS, MODEL_CHAIN, key_idx, timeout=30)
 
         if not parsed or not isinstance(parsed.get("paragraphs"), list):
             if status_out is not None:
-                status_out["reason"] = "quota_exhausted" if key_idx[0] >= len(API_KEYS) else "empty_or_invalid_json"
+                status_out["reason"] = "quota_exhausted" if key_idx[0] >= len(MODEL_CHAIN) else "empty_or_invalid_json"
             return None
 
         paras = [eg.strip_markdown(str(p)) for p in parsed["paragraphs"] if str(p).strip()]
@@ -403,7 +380,7 @@ def main():
     reels_signals = fetch_reels_winning_signals()
     if reels_signals.get("top_hooks"):
         print(f"[FEEDBACK] Loaded {len(reels_signals['top_hooks'])} Reels winning hooks.")
-    key_idx = [0]
+    key_idx = [0, 0]
     written = 0
     held_count = 0
     secondary_written = 0
@@ -430,8 +407,8 @@ def main():
     for item in unwritten:
         if written >= MAX_NEW_PER_RUN:
             break
-        if key_idx[0] >= len(API_KEYS):
-            print(f"[QUOTA-EXHAUSTED] All {len(API_KEYS)} Gemini API key(s) hit quota/403 limits.")
+        if key_idx[0] >= len(MODEL_CHAIN):
+            print(f"[QUOTA-EXHAUSTED] All {len(API_KEYS)} Gemini API key(s) exhausted across {len(MODEL_CHAIN)} models.")
             break
         if item["url"] in covered_urls:
             continue
@@ -528,7 +505,7 @@ def main():
         f"[SUMMARY] wrote={written} held={held_count} skip_stub={skipped_stub} "
         f"skip_dup72h={skipped_dup_72h} skip_sec_cap={skipped_secondary_cap} "
         f"quality_reject={quality_rejected} api_err={api_errors} "
-        f"quota_exhausted={key_idx[0] >= len(API_KEYS)} | "
+        f"quota_exhausted={key_idx[0] >= len(MODEL_CHAIN)} | "
         f"archive={len(articles_map)} drafts={len(drafts)}"
     )
     if written == 0 and held_count == 0 and len(unwritten) > 0:

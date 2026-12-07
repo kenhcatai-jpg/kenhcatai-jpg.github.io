@@ -21,8 +21,9 @@ import media_engine
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
-API_KEYS = [k.strip() for k in RAW_KEYS.split(",") if k.strip()]
+API_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
+MODEL_CHAIN = eg.build_model_chain(MODEL)
 
 BANNED_AI_PHRASES = (
     "delve", "tapestry", "pivotal", "underscore", "landscape", "game-changer",
@@ -133,27 +134,14 @@ def generate_niche_article(event: dict, full_report: dict | None, key_idx: list[
             "generationConfig": {"temperature": 0.68, "responseMimeType": "application/json", "maxOutputTokens": 3200},
         }).encode("utf-8")
 
-        parsed = None
-        while key_idx[0] < len(API_KEYS):
-            key = API_KEYS[key_idx[0]]
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={key}"
-            req = urllib.request.Request(url, data=payload, method="POST", headers={"Content-Type": "application/json", "User-Agent": UA})
-            try:
-                with urllib.request.urlopen(req, timeout=40) as r:
-                    data = json.loads(r.read().decode("utf-8"))
-                txt = data["candidates"][0]["content"]["parts"][0]["text"]
-                parsed = json.loads(txt)
-                break
-            except urllib.error.HTTPError as e:
-                if e.code in (429, 403):
-                    print(f"[NICHE SEO ROTATE] Key #{key_idx[0] + 1} hit HTTP {e.code}, switching...")
-                    key_idx[0] += 1
-                    continue
-                print(f"[NICHE SEO ERR] HTTP {e.code}")
-                return None
-            except Exception as e:
-                print(f"[NICHE SEO ERR] {e}")
-                return None
+        try:
+            parsed = eg.call_gemini_json(payload, API_KEYS, MODEL_CHAIN, key_idx, timeout=40, log_prefix="NICHE SEO")
+        except urllib.error.HTTPError as e:
+            print(f"[NICHE SEO ERR] HTTP {e.code}")
+            return None
+        except Exception as e:
+            print(f"[NICHE SEO ERR] {e}")
+            return None
 
         if not parsed or not parsed.get("headline"):
             return None
@@ -229,7 +217,7 @@ def main():
         return
 
     print(f"[NICHE SEO] Selected real event: ({event.get('category')}) {event.get('title', '')[:75]}")
-    key_idx = [0]
+    key_idx = [0, 0]
     res = generate_niche_article(event, articles_map.get(event["url"]), key_idx)
     if not res:
         print("[NICHE SEO] Generation failed or skipped.")

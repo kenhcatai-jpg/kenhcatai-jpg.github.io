@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
-"""Shared editorial quality gate, anti-AI-slop filter, and 72-hour topic dedup."""
+"""Shared editorial quality gate, anti-AI-slop filter, 72-hour topic dedup, and Gemini JSON rotation."""
+import json
 import re
+import urllib.error
+import urllib.request
 from datetime import datetime
 
 BANNED_AI_PHRASES = (
@@ -223,3 +226,54 @@ def is_duplicate_topic(
             return True, ex_title
 
     return False, ""
+
+
+DEFAULT_GEMINI_MODELS = ("gemini-3-flash-preview", "gemini-2.5-flash", "gemini-2.5-flash-lite")
+
+
+def build_model_chain(primary_model: str) -> list[str]:
+    """Return deduplicated Gemini model fallback chain starting with primary_model."""
+    return list(dict.fromkeys([m for m in (primary_model, *DEFAULT_GEMINI_MODELS) if m]))
+
+
+def call_gemini_json(
+    payload_bytes: bytes,
+    api_keys: list[str],
+    models: list[str],
+    state: list[int],
+    timeout: int = 35,
+    log_prefix: str = "",
+) -> dict | None:
+    """Call Gemini generateContent rotating across keys and falling back across models on 429/403/404."""
+    ua = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
+    pfx = f"{log_prefix} " if log_prefix else ""
+    while state[0] < len(models):
+        model = models[state[0]]
+        while state[1] < len(api_keys):
+            key = api_keys[state[1]]
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
+            req = urllib.request.Request(
+                url,
+                data=payload_bytes,
+                method="POST",
+                headers={"Content-Type": "application/json", "User-Agent": ua},
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                raw = data["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(raw)
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 403):
+                    print(f"[{pfx}ROTATE] {model} Key #{state[1] + 1} hit HTTP {e.code}, switching to next key...")
+                    state[1] += 1
+                    continue
+                if e.code in (400, 404):
+                    print(f"[{pfx}MODEL-SKIP] {model} returned HTTP {e.code}, falling back...")
+                    break
+                raise
+        state[0] += 1
+        state[1] = 0
+        if state[0] < len(models):
+            print(f"[{pfx}MODEL-FALLBACK] Exhausted keys on {model}, switching to {models[state[0]]}...")
+    return None
