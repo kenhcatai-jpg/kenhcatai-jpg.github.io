@@ -210,21 +210,38 @@ def _save_used_url(url: str):
     _record_used_media(url, None)
 
 
-def _enqueue_image_request(item: dict, img_id: str, rel_path: str, ai_prompt: str, reason: str):
+def _enqueue_image_request(
+    item: dict,
+    img_id: str,
+    rel_path: str,
+    ai_prompt: str,
+    reason: str,
+    search_queries: list[str] | None = None,
+    context_queries: list[str] | None = None,
+):
     try:
         items = []
         if IMAGE_REQUESTS_PATH.exists():
             loaded = json.loads(IMAGE_REQUESTS_PATH.read_text(encoding="utf-8"))
             if isinstance(loaded, list):
                 items = loaded
+        title = item.get("title", "")
+        summary = item.get("summary") or ""
+        category = item.get("category", "World")
+        must_real = requires_real_photo(title, summary, category)
+        ai_ok = allows_ai_illustration(title, summary, category)
         items = [e for e in items if isinstance(e, dict) and e.get("img_id") != img_id]
         items.append({
             "img_id": img_id,
             "url": item.get("url", ""),
-            "title": item.get("title", ""),
-            "category": item.get("category", "World"),
-            "summary": (item.get("summary") or "")[:240],
-            "ai_prompt": ai_prompt,
+            "title": title,
+            "category": category,
+            "summary": summary[:240],
+            "requires_real_photo": must_real,
+            "allows_ai_illustration": ai_ok,
+            "search_queries": list(search_queries or [])[:3],
+            "context_queries": list(context_queries or [])[:3],
+            "ai_prompt": ai_prompt if ai_ok else "",
             "target_path": rel_path,
             "status": "pending",
             "reason": (reason or "")[:140],
@@ -258,6 +275,81 @@ def _mark_image_request_resolved(img_id: str):
 def is_political_story(title: str, summary: str = "") -> bool:
     blob = f" {title} {summary} ".lower()
     return any(k in blob for k in POLITICIAN_TERMS)
+
+
+_REAL_PHOTO_REQUIRED_RE = re.compile(
+    r"\b(?:"
+    r"flood\w*|flash\s+flood\w*|floodwater\w*|storm\w*|hurricane\w*|tornado\w*|cyclone\w*|typhoon\w*|"
+    r"blizzard\w*|wildfire\w*|earthquake\w*|tsunami\w*|landslide\w*|mudslide\w*|avalanche\w*|"
+    r"drought\w*|heat\s*wave\w*|hailstorm\w*|snowstorm\w*|ice\s+storm\w*|monsoon\w*|volcan\w*|eruption\w*|"
+    r"severe\s+weather|extreme\s+weather|weather\s+(?:alert|warning|watch)|"
+    r"rescu\w*|evacuat\w*|crash\w*|derail\w*|collision\w*|pileup\w*|shipwreck\w*|capsiz\w*|"
+    r"firefighter\w*|house\s+fire|building\s+collapse|bridge\s+collapse|search\s+and\s+rescue|"
+    r"emergency\s+(?:crew|crews|responders?)|coast\s+guard|paramedic\w*|"
+    r"power\s+outage\w*|blackout\w*|power\s+grid|electrical\s+grid|grid\s+failure|"
+    r"water\s+main|highway\s+closure|bridge\s+closure|levee\w*|pipeline\w*|substation\w*|sinkhole\w*|roadway\w*|infrastructure"
+    r")\b",
+    re.IGNORECASE,
+)
+
+_ABSTRACT_OR_ENTERTAINMENT_RE = re.compile(
+    r"\b(?:"
+    r"economy|economic|inflation|recession|tariff\w*|interest\s+rate\w*|federal\s+reserve|wall\s+street|"
+    r"stock\s+market|gdp|policy|policies|regulation\w*|antitrust|ai\s+(?:law|bill|act|rule|rules)|"
+    r"legislation|insurance|mortgage\w*|banking|finance|financial|crypto\w*|bitcoin|tax(?:es)?|budget|"
+    r"startup\w*|valuation|software|algorithm\w*|cybersecurity|privacy|copyright|lawsuit\w*|"
+    r"actor|actress|star|singer|movie|film|trailer|series|celebrity|musician|album|box\s+office|tv\s+show"
+    r")\b",
+    re.IGNORECASE,
+)
+
+
+def requires_real_photo(title: str, summary: str = "", category: str = "") -> bool:
+    """Strictly True for politics and real-world weather, disasters, accidents, rescue, and infrastructure."""
+    if is_political_story(title, summary):
+        return True
+    blob = f"{title} {summary}"
+    return bool(_REAL_PHOTO_REQUIRED_RE.search(blob))
+
+
+def allows_ai_illustration(title: str, summary: str = "", category: str = "") -> bool:
+    """Allow AI editorial art ONLY for abstract/policy/finance/tech or entertainment topics, never real-world disasters/weather."""
+    if requires_real_photo(title, summary, category):
+        return False
+    cat_l = (category or "").strip().lower()
+    if cat_l in ("business", "economy", "finance", "innovation", "tech", "technology", "culture", "entertainment", "arts"):
+        return True
+    return bool(_ABSTRACT_OR_ENTERTAINMENT_RE.search(f"{title} {summary}"))
+
+
+def _build_fallback_context_queries(title: str, summary: str, category: str) -> list[str]:
+    blob = f" {title} {summary} ".lower()
+    if any(k in blob for k in ("flood", "floodwater", "flash flood")):
+        return ["flash flood roadway", "flood water street", "heavy rain storm road"]
+    if any(k in blob for k in ("hurricane", "tornado", "storm", "blizzard", "snowstorm", "ice storm", "weather")):
+        return ["severe storm clouds", "heavy rain street", "winter storm road"]
+    if any(k in blob for k in ("wildfire", "firefighter", "house fire")):
+        return ["wildfire smoke forest", "firefighter emergency truck"]
+    if any(k in blob for k in ("rescue", "crash", "accident", "derail", "collision")):
+        return ["emergency rescue vehicle", "ambulance fire truck"]
+    if any(k in blob for k in ("power outage", "blackout", "power grid", "electrical grid", "substation")):
+        return ["electrical power lines", "power substation utility"]
+    if any(k in blob for k in ("shortage", "supermarket", "grocery", "uncrustables", "food", "retail")):
+        return ["supermarket freezer aisle", "grocery store shelves", "retail food aisle"]
+    if any(k in blob for k in ("airport", "flight", "plane", "airline")):
+        return ["commercial airport terminal", "airplane runway tarmac"]
+    if any(k in blob for k in ("ai ", "chip", "tech", "startup", "cyber", "software")):
+        return ["data center servers", "modern tech office"]
+    if any(k in blob for k in ("economy", "finance", "insurance", "market", "bank", "fed ")):
+        return ["financial district skyline", "modern office building"]
+    cat_map = {
+        "earth": ["nature landscape weather", "coastal ocean storm"],
+        "business": ["modern business office", "retail store interior"],
+        "us & canada": ["american city street", "highway traffic bridge"],
+        "innovation": ["modern technology lab", "server room computers"],
+        "culture": ["cinema theater stage", "concert spotlight stage"],
+    }
+    return cat_map.get((category or "").strip().lower(), ["city skyline architecture", "urban street scene"])
 
 
 def _extract_json_obj(raw_txt: str) -> dict | None:
@@ -735,6 +827,8 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
 # =====================================================================
 def step1_plan_media(title: str, summary: str, category: str) -> dict:
     political = is_political_story(title, summary)
+    must_real = requires_real_photo(title, summary, category)
+    fb_context = _build_fallback_context_queries(title, summary, category)
     sys_prompt = (
         "You are the Photo Director at an elite American digital newsroom (The Economist / Wall Street Journal).\n"
         "Analyze the article title, summary, and category, then choose the best DMCA-free 3-tier visual strategy.\n"
@@ -744,22 +838,33 @@ def step1_plan_media(title: str, summary: str, category: str) -> dict:
         "route = 'wikipedia_person' and set exact full Wikipedia name in 'person_name' (e.g., 'Chuck Schumer', 'Donald Trump', 'Jensen Huang', 'Rory McIlroy').\n"
         "   - If the story focuses on a specific named landmark, place, or concrete institution/agency (e.g., White House, Pentagon, US Capitol, NASA, UN, Supreme Court, specific named city/venue) -> "
         "route = 'wikimedia_entity'.\n"
-        "2. TIER 2 (Pixabay Photo API): For all other topics (tech, startups, AI, cybersecurity, business, economy, finance, jobs, healthcare, weather, energy, infrastructure, consumer tech, culture, sport) -> route = 'stock_photo'.\n"
-        "3. POLITICIAN GUARD: NEVER choose AI illustration for real politicians or elections — use 'wikipedia_person' or 'wikimedia_entity' (or 'stock_photo' with White House / US Capitol).\n"
-        "4. 'search_queries': Always return 2-3 clean, concrete, photogenic English real-world photography search phrases (2-4 words each) for Pixabay "
-        "(e.g., 'modern startup office laptop', 'server room data center', 'cybersecurity code monitor', 'winter power lines', 'container ship port'). "
+        "2. REAL-WORLD NEWS GUARD: Weather, storms, floods, disasters, accidents, rescues, and physical infrastructure MUST use real photos ('stock_photo' or 'wikimedia_entity'), NEVER AI illustration.\n"
+        "3. TIER 2 (Pixabay / Unsplash / Openverse / Wikimedia): For all other topics (tech, startups, AI, cybersecurity, business, economy, finance, jobs, healthcare, weather, energy, infrastructure, consumer tech, culture, sport) -> route = 'stock_photo'.\n"
+        "4. POLITICIAN GUARD: NEVER choose AI illustration for real politicians or elections — use 'wikipedia_person' or 'wikimedia_entity' (or 'stock_photo' with White House / US Capitol).\n"
+        "5. 'search_queries' (Round 1 - specific): 2-3 concrete English photography search phrases (2-4 words each) for the specific event/location/subject.\n"
+        "6. 'context_queries' (Round 2 - broader visual context): 2-3 short (2-3 word) concrete visual-context noun phrases if Round 1 fails Vision QC or returns 0 results "
+        "(e.g., Arizona flood -> 'flash flood roadway', 'flood water street'; Uncrustables shortage -> 'supermarket freezer aisle', 'grocery store shelves'). "
         "NEVER use abstract buzzwords, brand names, or full headlines.\n"
-        "5. 'ai_prompt': Fallback conceptual editorial illustration prompt for Antigravity pending fulfillment only if real photo search fails — "
+        "7. 'ai_prompt': Fallback conceptual editorial illustration prompt for Antigravity pending fulfillment ONLY for abstract/entertainment topics when real photo search fails — "
         "in the style of The Economist and Bloomberg, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, NO text, NO words, NO letters, NO logos, NO watermarks.\n"
         "Return ONLY valid JSON:\n"
         '{"route": "wikipedia_person"|"wikimedia_entity"|"stock_photo", "person_name": string|null, '
-        '"search_queries": ["query 1", "query 2", "query 3"], "ai_prompt": "..."}'
+        '"search_queries": ["query 1", "query 2", "query 3"], "context_queries": ["context 1", "context 2"], "ai_prompt": "..."}'
     )
     user_txt = f"Title: {title}\nCategory: {category}\nSummary: {(summary or '')[:300]}"
     plan = _gemini_json_call(sys_prompt, [{"text": user_txt}], max_tokens=1024, temperature=0.1)
     if plan and plan.get("route") in ("wikipedia_person", "wikimedia_entity", "stock_photo", "ai_illustration"):
-        if political and plan["route"] == "ai_illustration":
-            plan["route"] = "wikipedia_person" if plan.get("person_name") else "wikimedia_entity"
+        if (political or must_real) and plan["route"] == "ai_illustration":
+            plan["route"] = "wikipedia_person" if plan.get("person_name") else ("wikimedia_entity" if political else "stock_photo")
+        raw_ctx = [q.strip() for q in (plan.get("context_queries") or []) if isinstance(q, str) and q.strip()]
+        merged_ctx: list[str] = []
+        seen_ctx: set[str] = set()
+        for q in raw_ctx + fb_context:
+            ql = q.lower()
+            if ql not in seen_ctx:
+                seen_ctx.add(ql)
+                merged_ctx.append(q)
+        plan["context_queries"] = merged_ctx[:3]
         return plan
 
     clean_topic = re.sub(r"[^A-Za-z0-9\s,'-]", " ", title or "").strip()[:100]
@@ -767,6 +872,7 @@ def step1_plan_media(title: str, summary: str, category: str) -> dict:
         "route": "stock_photo",
         "person_name": None,
         "search_queries": [clean_topic[:35], f"{category} photography"],
+        "context_queries": fb_context[:3],
         "ai_prompt": (
             "Modern editorial journalism illustration in the style of The Economist and Bloomberg, "
             f"clean conceptual visual metaphor for {clean_topic}, sophisticated color palette, "
@@ -1356,40 +1462,36 @@ def _gather_tier1_wikimedia_candidates(
     return _dedup_candidates(cands, effective_max)
 
 
-def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_cands: int = 6) -> list[dict]:
+def _gather_4source_real_candidates(
+    queries: list[str], used: set[str], max_cands: int = 8, allow_portrait: bool = False
+) -> list[dict]:
     if not queries:
         return []
-    un_cands: list[dict] = []
     px_cands: list[dict] = []
+    un_cands: list[dict] = []
     ov_cands: list[dict] = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        un_futs = [pool.submit(_fetch_unsplash_candidates, q, used, 2) for q in queries[:2]]
+    wm_cands: list[dict] = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         px_futs = [pool.submit(_fetch_pixabay_candidates, q, used, 2) for q in queries[:2]]
+        un_futs = [pool.submit(_fetch_unsplash_candidates, q, used, 2) for q in queries[:2]]
         ov_futs = [pool.submit(_fetch_openverse_candidates, q, used, 2) for q in queries[:2]]
-        for fut in un_futs:
-            try:
-                un_cands.extend(fut.result())
-            except Exception:
-                pass
-        for fut in px_futs:
-            try:
-                px_cands.extend(fut.result())
-            except Exception:
-                pass
-        for fut in ov_futs:
-            try:
-                ov_cands.extend(fut.result())
-            except Exception:
-                pass
+        wm_futs = [pool.submit(_fetch_commons_candidates, q, used, 2, allow_portrait) for q in queries[:2]]
+        for futs, bucket in ((px_futs, px_cands), (un_futs, un_cands), (ov_futs, ov_cands), (wm_futs, wm_cands)):
+            for fut in futs:
+                try:
+                    bucket.extend(fut.result())
+                except Exception:
+                    pass
     interleaved: list[dict] = []
-    for i in range(max(len(un_cands), len(px_cands), len(ov_cands))):
-        if i < len(un_cands):
-            interleaved.append(un_cands[i])
-        if i < len(px_cands):
-            interleaved.append(px_cands[i])
-        if i < len(ov_cands):
-            interleaved.append(ov_cands[i])
+    for i in range(max(len(px_cands), len(un_cands), len(ov_cands), len(wm_cands))):
+        for bucket in (px_cands, un_cands, ov_cands, wm_cands):
+            if i < len(bucket):
+                interleaved.append(bucket[i])
     return _dedup_candidates(interleaved, max_cands)
+
+
+def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_cands: int = 6) -> list[dict]:
+    return _gather_4source_real_candidates(queries, used, max_cands=max_cands, allow_portrait=False)
 
 
 def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out_path: Path, is_landmark_fallback: bool = False) -> tuple[str | None, dict, str]:
@@ -1433,9 +1535,88 @@ def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out
     return None, {}, f"REJECTED ALL ({last_reason})"
 
 
+def search_real_photo_2_rounds(
+    title: str,
+    summary: str,
+    category: str,
+    out_path: Path,
+    plan: dict | None = None,
+    used: set[str] | None = None,
+) -> tuple[str | None, dict, str, dict]:
+    """
+    2-round real-photo search across Pixabay, Unsplash, Openverse (cc0,pdm,by,by-sa), and Wikimedia Commons:
+      - Round 1: Specific event/location/person queries
+      - Round 2: Broader 2-3 word visual-context noun queries (if Round 1 fails Vision QC or returns 0)
+    Returns (credit_or_none, credit_meta, vision_note, plan).
+    """
+    if used is None:
+        used = _load_used_urls()
+    if plan is None:
+        plan = step1_plan_media(title, summary, category)
+
+    route = plan.get("route", "stock_photo")
+    person_name = plan.get("person_name")
+    queries = [q for q in (plan.get("search_queries") or []) if isinstance(q, str) and q.strip()][:3]
+    context_queries = [q for q in (plan.get("context_queries") or []) if isinstance(q, str) and q.strip()][:3]
+    if not context_queries:
+        context_queries = _build_fallback_context_queries(title, summary, category)
+
+    political = is_political_story(title, summary)
+    us_blob = f" {title} {summary} {category} ".lower()
+    us_political = political and any(
+        k in us_blob for k in (
+            "u.s.", "us ", "united states", "america", "american", "trump", "biden",
+            "congress", "senate", "white house", "washington", "pentagon", "supreme court",
+            "federal", "usaid", "ice ", "capitol",
+        )
+    )
+
+    vision_note = ""
+    credit = None
+    credit_meta: dict = {}
+
+    # ROUND 1: Specific queries (Tier 1 person/entity -> 4-source real photo pool)
+    if route in ("wikipedia_person", "wikimedia_entity"):
+        t1_cands = _gather_tier1_wikimedia_candidates(queries, route, person_name, used, max_cands=6)
+        if t1_cands:
+            credit, credit_meta, vision_note = _try_stock_with_vision(title, summary, t1_cands, out_path)
+            vision_note = f"Round1-Tier1 {vision_note}"
+
+    if not credit and queries:
+        r1_cands = _gather_4source_real_candidates(queries, used, max_cands=8, allow_portrait=False)
+        if r1_cands:
+            credit, credit_meta, r1_note = _try_stock_with_vision(title, summary, r1_cands, out_path)
+            vision_note = f"{vision_note} -> Round1-4Src {r1_note}".strip(" ->")
+
+    # ROUND 2: Broader 2-3 word visual context queries across all 4 sources
+    if not credit and context_queries:
+        q1_low = {q.lower() for q in queries}
+        r2_queries = [q for q in context_queries if q.lower() not in q1_low] or context_queries
+        r2_cands = _gather_4source_real_candidates(r2_queries, used, max_cands=8, allow_portrait=False)
+        if r2_cands:
+            credit, credit_meta, r2_note = _try_stock_with_vision(title, summary, r2_cands, out_path)
+            vision_note = f"{vision_note} -> Round2-Context-4Src {r2_note}".strip(" ->")
+
+    if not credit and us_political:
+        base_seed = int(hashlib.md5((title or "story").encode("utf-8")).hexdigest()[:6], 16) % 999999
+        lm_idx = base_seed % len(US_LANDMARK_QUERIES)
+        ordered_lm = US_LANDMARK_QUERIES[lm_idx:] + US_LANDMARK_QUERIES[:lm_idx]
+        lm_cands: list[dict] = []
+        for lm_q in ordered_lm[:3]:
+            lm_cands.extend(_fetch_commons_candidates(lm_q, used, limit=2, allow_portrait=False))
+            if len(lm_cands) >= 4:
+                break
+        if not lm_cands:
+            lm_cands = _fetch_commons_candidates(ordered_lm[0], set(), limit=3, allow_portrait=False)
+        credit, credit_meta, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
+        vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
+
+    return credit, credit_meta, vision_note, plan
+
+
 def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: bool = False) -> tuple[str, str, dict]:
     """
-    Executes the full 3-step Gemini Vision DMCA-Free image pipeline.
+    Executes the full 2-round 4-source Gemini Vision DMCA-Free image pipeline.
     Returns (public_https_url, credit_string, audit_info_dict).
     NEVER saves an unverified Wikimedia Commons or un-QC'd AI fallback.
     """
@@ -1453,63 +1634,20 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
     title = item.get("title", "")
     summary = item.get("summary", "")
     cat = item.get("category", "World")
-    political = is_political_story(title, summary)
     used = _load_used_urls()
-    base_seed = int(img_id[:6], 16) % 999999
 
-    # STEP 1: Gemini Context Router
-    plan = step1_plan_media(title, summary, cat)
-    route = plan.get("route", "stock_photo")
-    person_name = plan.get("person_name")
-    queries = [q for q in (plan.get("search_queries") or []) if isinstance(q, str) and q.strip()][:3]
-    ai_prompt = plan.get("ai_prompt") or title
-
-    us_blob = f" {title} {summary} {cat} ".lower()
-    us_political = political and any(
-        k in us_blob for k in (
-            "u.s.", "us ", "united states", "america", "american", "trump", "biden",
-            "congress", "senate", "white house", "washington", "pentagon", "supreme court",
-            "federal", "usaid", "ice ", "capitol",
-        )
+    credit, credit_meta, vision_note, plan = search_real_photo_2_rounds(
+        title, summary, cat, out_path, plan=None, used=used
     )
-
-    vision_note = ""
-    credit = None
-    credit_meta: dict = {}
-
-    # STEP 2: Strict 2-Tier Real-Photo Waterfall (Tier 1 Wikimedia+Openverse -> Tier 2 Pixabay+Openverse)
-    if route in ("wikipedia_person", "wikimedia_entity"):
-        t1_cands = _gather_tier1_wikimedia_candidates(queries, route, person_name, used, max_cands=6)
-        if t1_cands:
-            credit, credit_meta, vision_note = _try_stock_with_vision(title, summary, t1_cands, out_path)
-            vision_note = f"Tier1 (Wikimedia+Openverse) {vision_note}"
-
-    if not credit and queries:
-        t2_cands = _gather_tier2_pixabay_candidates(queries, used, max_cands=6)
-        if t2_cands:
-            credit, credit_meta, t2_note = _try_stock_with_vision(title, summary, t2_cands, out_path)
-            vision_note = f"{vision_note} -> Tier2 (Pixabay+Openverse) {t2_note}".strip(" ->")
-        elif route not in ("wikipedia_person", "wikimedia_entity"):
-            t1_fallback = _fetch_commons_candidates(queries[0], used, limit=3, allow_portrait=False)
-            if t1_fallback:
-                credit, credit_meta, fb_note = _try_stock_with_vision(title, summary, t1_fallback, out_path)
-                vision_note = f"{vision_note} -> Tier1b Commons {fb_note}".strip(" ->")
-
-    if not credit and us_political:
-        lm_idx = base_seed % len(US_LANDMARK_QUERIES)
-        ordered_lm = US_LANDMARK_QUERIES[lm_idx:] + US_LANDMARK_QUERIES[:lm_idx]
-        lm_cands: list[dict] = []
-        for lm_q in ordered_lm[:3]:
-            lm_cands.extend(_fetch_commons_candidates(lm_q, used, limit=2, allow_portrait=False))
-            if len(lm_cands) >= 4:
-                break
-        if not lm_cands:
-            lm_cands = _fetch_commons_candidates(ordered_lm[0], set(), limit=3, allow_portrait=False)
-        credit, credit_meta, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
-        vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
+    route = plan.get("route", "stock_photo")
+    queries = [q for q in (plan.get("search_queries") or []) if isinstance(q, str) and q.strip()][:3]
+    context_queries = [q for q in (plan.get("context_queries") or []) if isinstance(q, str) and q.strip()][:3]
+    ai_prompt = plan.get("ai_prompt") or title
 
     if credit and out_path.exists() and out_path.stat().st_size > 10_000:
         _mark_image_request_resolved(img_id)
+        v_hash = hashlib.md5(out_path.read_bytes()).hexdigest()[:8]
+        pub_url = f"{SITE_BASE}/{rel_path}?v={v_hash}"
         item["image"] = pub_url
         item["image_credit"] = credit
         for k in ("image_source_url", "image_license_name", "image_license_url"):
@@ -1522,5 +1660,13 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
         audit_info.update({k: v for k, v in (credit_meta or {}).items() if v})
         return pub_url, credit, audit_info
 
-    _enqueue_image_request(item, img_id, rel_path, ai_prompt, vision_note or "held awaiting image")
+    _enqueue_image_request(
+        item,
+        img_id,
+        rel_path,
+        ai_prompt,
+        vision_note or "held awaiting image",
+        search_queries=queries,
+        context_queries=context_queries,
+    )
     return "", "", {"route": route, "vision": vision_note or "held awaiting image", "final_source": "HELD_PENDING_IMAGE", "is_fallback": True, "img_id": img_id}

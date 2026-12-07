@@ -41,12 +41,14 @@ def main():
         u = item.get("url", "")
         if u in arts:
             img_id = hashlib.md5(u.encode("utf-8")).hexdigest()[:10]
-            if args.only_graphics:
+            if target_ids:
+                if img_id.lower() not in target_ids:
+                    continue
+            elif args.only_graphics:
                 is_gfx = (
                     arts[u].get("image_credit") == "Graphic: MWN Editorial Desk"
                     or item.get("image_credit") == "Graphic: MWN Editorial Desk"
                     or str(arts[u].get("image", "")).endswith("mwn-cover.jpg")
-                    or (img_id.lower() in target_ids)
                 )
                 if not is_gfx:
                     continue
