@@ -159,6 +159,7 @@ a { color: inherit; text-decoration: none; }
   .grid-4, .most-read-grid { grid-template-columns: 1fr; }
   .comment-row { flex-direction: column; }
   .es-mob-sticky { padding: 6px 8px; gap: 8px; }
+  .art-body .lead-p { font-size: 1.14rem; line-height: 1.58; }
 }
 
 

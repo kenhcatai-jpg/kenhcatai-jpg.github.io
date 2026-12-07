@@ -104,6 +104,47 @@ def sanitize_credit_html(raw: str) -> str:
     return "".join(out)
 
 
+_ABBREV_RE = re.compile(
+    r"\b(?:U\.S|U\.K|U\.N|Mr|Mrs|Ms|Dr|Jr|Sr|St|Gov|Sen|Rep|Gen|Lt|Col|Prof|Inc|Corp|Ltd|Co|vs|No|Jan|Feb|Mar|Apr|Aug|Sep|Sept|Oct|Nov|Dec|[A-Z])\."
+    r"|\b[ap]\.m\.",
+    re.I,
+)
+
+
+def _split_lead_paragraph(text: str, max_sentences: int = 2, max_words: int = 50) -> tuple[str, str]:
+    txt = (text or "").strip()
+    if not txt:
+        return ("", "")
+    DOT = "\x00"
+    protected = _ABBREV_RE.sub(lambda m: m.group(0).replace(".", DOT), txt)
+    protected = re.sub(r"(?<=\d)\.(?=\d)", DOT, protected)
+    sentences = [
+        s.replace(DOT, ".").strip()
+        for s in re.split(r'(?:(?<=[.!?])|(?<=[.!?]["”’\)\]]))\s+(?=[A-Z0-9"“‘\(])', protected)
+        if s.strip()
+    ]
+    if len(sentences) <= 1:
+        return (txt, "")
+    if len(sentences) == 2:
+        if len(txt.split()) > 55 and len(sentences[0].split()) >= 18:
+            return (sentences[0], sentences[1])
+        return (txt, "")
+    cand = " ".join(sentences[:max_sentences])
+    if len(cand.split()) <= max_words or len(sentences[0].split()) < 18:
+        return (cand, " ".join(sentences[max_sentences:]))
+    return (sentences[0], " ".join(sentences[1:]))
+
+
+def _credit_has_license(cred_text: str, lic_name: str) -> bool:
+    cred_low = (cred_text or "").lower()
+    lic_low = (lic_name or "").strip().lower()
+    if lic_low and lic_low in cred_low:
+        return True
+    if re.search(r"\((?:cc\s*by(?:-[a-z]+)*(?:\s+\d+(?:\.\d+)?)?|cc0(?:\s+\d+(?:\.\d+)?)?|public\s+domain)\)", cred_low):
+        return True
+    return False
+
+
 def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple[dict, str]]) -> str:
     url = f"{BASE_URL}/articles/{slug}.html"
     byline = rep.get("byline", "MWN News Desk") if rep else "MWN News Desk"
@@ -133,8 +174,13 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             if in_ul:
                 chunks.append("</ul>")
                 in_ul = False
-            cls = ' class="lead-p"' if p_idx == 0 else ""
-            chunks.append(f"<p{cls}>{esc(p)}</p>")
+            if p_idx == 0:
+                lead_txt, rest_txt = _split_lead_paragraph(p)
+                chunks.append(f'<p class="lead-p">{esc(lead_txt)}</p>')
+                if rest_txt:
+                    chunks.append(f"<p>{esc(rest_txt)}</p>")
+            else:
+                chunks.append(f"<p>{esc(p)}</p>")
             p_idx += 1
     if in_ul:
         chunks.append("</ul>")
@@ -149,7 +195,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         if "<a " not in cred_text.lower():
             if src_u.startswith("https://"):
                 cap_parts.append(f'<a href="{esc(src_u)}" target="_blank" rel="nofollow noopener">Source</a>')
-            if lic_u.startswith("https://"):
+            if lic_u.startswith("https://") and not _credit_has_license(cred_text, lic_n):
                 cap_parts.append(f'<a href="{esc(lic_u)}" target="_blank" rel="nofollow noopener">{esc(lic_n or "License")}</a>')
         img_alt = make_image_alt(a, rep)
         fig_html = (
@@ -261,7 +307,6 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         <div class="art-body">{body_html}</div>
 
         <div class="source-attribution-box">
-          <span>Source attribution: {esc(a["source"])}</span>
           <a href="{esc((rep or {}).get("niche_source_url") or a["url"])}" target="_blank" rel="nofollow noopener">Source: {esc(a["source"].split("· via ")[-1].strip())} ↗</a>
           {"".join(f' <a href="{esc(cs["url"])}" target="_blank" rel="nofollow noopener">Corroborating: {esc(cs["source"])} ↗</a>' for cs in ((rep or {}).get("corroborating_sources") or []) if isinstance(cs, dict) and cs.get("url") and cs.get("source"))}
         </div>
