@@ -96,7 +96,7 @@
     "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's…",
     "ai_prompt": "Editorial conceptual illustration in the style of The Economist, featuring a vibrant multi-dimensional animation concept with glowing digital art lines and artistic creativity, minimalist composition, full-bleed edge-to-edge canvas, no borders, no text",
     "target_path": "assets/images/7607d4462f.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "Tier2 Pixabay REJECTED ALL (All candidates are generic stock photos completely unrelated to Spider-Verse.) -> Tier3 HF image failed (black-f",
     "requested_at": 1796642560
   },
@@ -212,9 +212,10 @@
     "summary": "Los Angeles has become the primary testing ground for a fleet of autonomous food delivery robots, sparking a heated debate over urban space and the future of low-wage labor.",
     "ai_prompt": "An editorial photograph in the style of The Economist, capturing an autonomous food delivery robot navigating a bustling sidewalk in Los Angeles. The image features realistic urban lighting, natural shadows, and sharp focus on the metallic delivery pod against the backdrop of an American city street, full-bleed edge-to-edge composition, zero borders, no text.",
     "target_path": "assets/images/7c73fc0363.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "Tier2 (Pixabay+Openverse) REJECTED ALL (No photos depict autonomous delivery robots in Los Angeles.) -> Tier3 HF image failed (black-forest-",
-    "requested_at": 1796644362
+    "requested_at": 1796644362,
+    "fulfilled_at": 1796645124
   },
   {
     "img_id": "71184f1e1f",
@@ -224,9 +225,10 @@
     "summary": "Marlyne Barrett, a veteran of American television known for her roles in Chicago Med and The Wire, has died at the age of 48.",
     "ai_prompt": "Chicago Med star Marlyne Barrett dies aged 48",
     "target_path": "assets/images/71184f1e1f.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "Tier2 (Pixabay+Openverse) REJECTED ALL (none of the candidates depict Marlyne Barrett accurately) -> Tier3 HF_TOKEN not configured -> Gemini",
-    "requested_at": 1796644372
+    "requested_at": 1796644372,
+    "fulfilled_at": 1796645124
   },
   {
     "img_id": "d457707e09",
@@ -236,9 +238,10 @@
     "summary": "J.M. Smucker Co. is signaling a production crunch for its high-demand Uncrustables brand, warning that supply is failing to keep pace with a massive surge in consumer appetite.",
     "ai_prompt": "Editorial illustration style of The Economist, a sleek conceptual visual representing supply chain strain in food manufacturing, full-bleed edge-to-edge composition, no borders, no text.",
     "target_path": "assets/images/d457707e09.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "Tier2 (Pixabay+Openverse) REJECTED ALL (No direct candidate shows Uncrustables product packaging or shortage context.) -> Tier3 HF_TOKEN not",
-    "requested_at": 1796644409
+    "requested_at": 1796644409,
+    "fulfilled_at": 1796645125
   },
   {
     "img_id": "eaf59f1ba8",
@@ -260,8 +263,9 @@
     "summary": "Emergency crews in Arizona pulled two people and a dog to safety after their vehicle became trapped in fast-moving floodwaters sweeping across a roadway.",
     "ai_prompt": "An editorial photo of emergency rescue workers wading through fast-moving floodwaters on a submerged desert highway in Arizona, dramatic overcast lighting, photojournalism style, 16:9 aspect ratio.",
     "target_path": "assets/images/1f891c2a69.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "Tier2 (Pixabay+Openverse) REJECTED ALL (No candidate shows an Arizona flood rescue; all are unrelated or international.) -> Tier3 HF_TOKEN n",
-    "requested_at": 1796644442
+    "requested_at": 1796644442,
+    "fulfilled_at": 1796645125
   }
 ]

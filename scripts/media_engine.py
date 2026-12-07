@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """
-Gemini Vision-Driven 3-Tier DMCA-Free Editorial Media Engine for mwnwire.live (v2.2).
+Gemini Vision-Driven 2-Tier DMCA-Free Editorial Media Engine for mwnwire.live (v2.3).
 - Step 1 (Gemini Flash JSON): Analyzes article context -> selects route
   ("wikipedia_person" | "wikimedia_entity" | "stock_photo"), exact person_name,
   2-3 concrete English photography search_queries, and fallback ai_prompt.
 - Tier 1 (Wikimedia Commons / Wikipedia + Openverse API): For real named persons, landmarks, places, or agencies.
 - Tier 2 (Pixabay Photo API + Openverse API): Real horizontal photos only (Pixabay: image_type=photo&orientation=horizontal&safesearch=true&min_width=1200; Openverse: license_type=commercial&aspect_ratio=wide&page_size=6)
   with Gemini Vision QC and deduplication against recently used media.
-- Tier 3 (AI Editorial Art - FLUX.1-schnell): Final fallback only when both Tier 1 and Tier 2
-  have no suitable photo, with strict full-bleed edge-to-edge prompts + auto-border crop.
+- Hold-Until-Image: If no clean real photo passes Vision QC, enqueue in data/image_requests.json (pending)
+  so the 6x/day Antigravity schedule fulfills it via scripts/fulfill_image_request.py and promotes the draft.
 """
 import base64
 import concurrent.futures
@@ -46,20 +46,8 @@ GEMINI_MODELS = [
     "gemini-3.6-flash",
     "gemini-3-flash-preview",
 ]
-GEMINI_IMAGE_MODELS = [
-    os.environ.get("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-lite-image"),
-    "gemini-nano-banana-2.1",
-    "gemini-3.1-flash-image",
-    "gemini-2.5-flash-image",
-]
-HF_TOKEN = os.environ.get("HF_TOKEN", "").strip()
-HF_IMAGE_MODELS = [
-    "black-forest-labs/FLUX.1-schnell",
-]
 KEY_IDX = [0]
 _MODEL_COOLDOWN: dict[str, float] = {}
-_GEMINI_IMG_DEAD = [False]
-_HF_IMG_DEAD = [False]
 
 POLITICIAN_TERMS = (
     "trump", "biden", "vance", "obama", "harris", "pelosi", "mcconnell", "schumer",
@@ -761,7 +749,7 @@ def step1_plan_media(title: str, summary: str, category: str) -> dict:
         "4. 'search_queries': Always return 2-3 clean, concrete, photogenic English real-world photography search phrases (2-4 words each) for Pixabay "
         "(e.g., 'modern startup office laptop', 'server room data center', 'cybersecurity code monitor', 'winter power lines', 'container ship port'). "
         "NEVER use abstract buzzwords, brand names, or full headlines.\n"
-        "5. 'ai_prompt': Fallback conceptual editorial illustration prompt for Tier 3 (FLUX.1-schnell) only if both Wikimedia and Pixabay fail — "
+        "5. 'ai_prompt': Fallback conceptual editorial illustration prompt for Antigravity pending fulfillment only if real photo search fails — "
         "in the style of The Economist and Bloomberg, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, NO text, NO words, NO letters, NO logos, NO watermarks.\n"
         "Return ONLY valid JSON:\n"
         '{"route": "wikipedia_person"|"wikimedia_entity"|"stock_photo", "person_name": string|null, '
@@ -1318,238 +1306,6 @@ def _extract_image_bytes(data: dict) -> bytes | None:
     return None
 
 
-def _generate_gemini_editorial_image(title: str, ai_prompt: str, category: str, out_path: Path) -> tuple[bool, str]:
-    if not GEMINI_KEYS or _GEMINI_IMG_DEAD[0]:
-        return False, "Gemini image gen unavailable"
-    topic_desc = (ai_prompt or title or "").strip()
-    prompt = (
-        "Create a museum-grade editorial journalism illustration in the signature style of "
-        "The Economist, The New Yorker, and Wall Street Journal weekend magazine. "
-        f"Subject/metaphor: {topic_desc}. News desk section: {category}. "
-        "Style: tactile gouache and crisp ink editorial artwork, rich atmospheric lighting, "
-        "refined muted editorial color palette, full-bleed edge-to-edge composition filling the entire 16:9 canvas, "
-        "intelligent visual storytelling. "
-        "STRICT RULES: strictly NO borders, NO frames, NO margins, NO paper edges, "
-        "ZERO text, ZERO letters, ZERO words, ZERO numbers, ZERO headlines, "
-        "ZERO logos, ZERO watermarks, and NO recognizable real-world politicians."
-    )
-    last_err = ""
-    all_billing_or_forbidden = True
-    for model_name in GEMINI_IMAGE_MODELS:
-        if time.time() < _MODEL_COOLDOWN.get(f"img:{model_name}", 0.0):
-            continue
-        max_attempts = max(1, len(GEMINI_KEYS))
-        rate_limited = True
-        for attempt in range(max_attempts):
-            idx = KEY_IDX[0] % len(GEMINI_KEYS)
-            key = GEMINI_KEYS[idx]
-            KEY_IDX[0] = (idx + 1) % len(GEMINI_KEYS)
-            use_interactions = model_name != "gemini-2.5-flash-image"
-            endpoints = (
-                [
-                    (
-                        "https://generativelanguage.googleapis.com/v1beta/interactions",
-                        {"Content-Type": "application/json", "x-goog-api-key": key, "Api-Revision": "2026-05-20", "User-Agent": UA},
-                        json.dumps({
-                            "model": model_name,
-                            "input": prompt,
-                            "response_format": {"type": "image", "aspect_ratio": "16:9", "image_size": "1K"},
-                        }).encode("utf-8"),
-                    ),
-                    (
-                        f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={key}",
-                        {"Content-Type": "application/json", "User-Agent": UA},
-                        json.dumps({
-                            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "16:9"}},
-                        }).encode("utf-8"),
-                    ),
-                ]
-                if use_interactions
-                else [
-                    (
-                        f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={key}",
-                        {"Content-Type": "application/json", "User-Agent": UA},
-                        json.dumps({
-                            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "16:9"}},
-                        }).encode("utf-8"),
-                    )
-                ]
-            )
-            break_model = False
-            for url, hdrs, payload in endpoints:
-                req = urllib.request.Request(url, data=payload, method="POST", headers=hdrs)
-                try:
-                    with urllib.request.urlopen(req, timeout=45) as r:
-                        data = json.loads(r.read().decode("utf-8"))
-                    all_billing_or_forbidden = False
-                    rate_limited = False
-                    raw = _extract_image_bytes(data)
-                    if not raw:
-                        break
-                    if _is_duplicate_media(f"gemini://{out_path.stem}", raw, _load_used_history(), _load_used_urls()):
-                        break
-                    ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
-                    if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False, apply_grade=False):
-                        _record_used_media(f"gemini://{out_path.stem}", raw, out_path.stem)
-                        return True, f"AI QC PASS [Gemini {model_name}] ({qc_reason})"
-                    break
-                except urllib.error.HTTPError as e:
-                    err_body = ""
-                    try:
-                        err_body = e.read().decode("utf-8", errors="ignore")[:240].replace("\n", " ")
-                    except Exception:
-                        pass
-                    last_err = f"{model_name} HTTP {e.code}: {err_body}"
-                    if e.code in (400, 404):
-                        rate_limited = False
-                        all_billing_or_forbidden = False
-                        continue
-                    if e.code in (403, 429, 500, 503):
-                        time.sleep(0.5)
-                        break_model = False
-                        break
-                    rate_limited = False
-                    all_billing_or_forbidden = False
-                    break
-                except Exception as e:
-                    last_err = f"{model_name} ERR: {str(e)[:120]}"
-                    rate_limited = False
-                    all_billing_or_forbidden = False
-                    break
-            else:
-                if not rate_limited:
-                    break_model = True
-            if break_model:
-                break
-        if rate_limited:
-            _MODEL_COOLDOWN[f"img:{model_name}"] = time.time() + 120.0
-    if last_err:
-        print(f"  [Gemini Image] failed: {last_err}", flush=True)
-    return False, f"Gemini image failed ({last_err[:90]})" if last_err else "Gemini image failed"
-
-
-def _generate_hf_editorial_image(title: str, ai_prompt: str, category: str, out_path: Path) -> tuple[bool, str]:
-    if not HF_TOKEN or _HF_IMG_DEAD[0]:
-        return False, "HF_TOKEN not configured"
-    topic_desc = (ai_prompt or title or "").strip()
-    prompt = (
-        "Editorial journalism illustration in the signature style of The Economist, "
-        "The New Yorker, and Wall Street Journal weekend magazine. "
-        f"Conceptual visual metaphor for: {topic_desc}. Section: {category}. "
-        "Tactile gouache and crisp ink editorial artwork, rich atmospheric lighting, "
-        "refined muted editorial color palette, full-bleed edge-to-edge composition filling the entire 16:9 canvas, "
-        "strictly NO borders, NO frames, NO margins, NO paper edges, "
-        "no text, no words, no letters, no numbers, no logos, no watermarks, no real politicians."
-    )
-    last_err = ""
-    for model_name in HF_IMAGE_MODELS:
-        if _HF_IMG_DEAD[0]:
-            break
-        url = f"https://router.huggingface.co/hf-inference/models/{model_name}"
-        hdrs = {
-            "Authorization": f"Bearer {HF_TOKEN}",
-            "Content-Type": "application/json",
-            "Accept": "image/jpeg",
-            "User-Agent": UA,
-        }
-        payloads = [
-            json.dumps({"inputs": prompt, "parameters": {"width": 1024, "height": 576}}).encode("utf-8"),
-            json.dumps({"inputs": prompt}).encode("utf-8"),
-        ]
-        for idx, payload in enumerate(payloads):
-            req = urllib.request.Request(url, data=payload, method="POST", headers=hdrs)
-            try:
-                with urllib.request.urlopen(req, timeout=60) as r:
-                    raw = r.read()
-                if not raw or len(raw) < 12_000:
-                    last_err = f"{model_name} empty image"
-                    break
-                if _is_duplicate_media(f"hf://{out_path.stem}", raw, _load_used_history(), _load_used_urls()):
-                    last_err = f"{model_name} duplicate dhash"
-                    break
-                ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
-                if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False):
-                    _record_used_media(f"hf://{out_path.stem}", raw, out_path.stem)
-                    return True, f"AI QC PASS [HF {model_name.split('/')[-1]}] ({qc_reason})"
-                last_err = f"{model_name} QC reject ({qc_reason})"
-                break
-            except urllib.error.HTTPError as e:
-                err_body = ""
-                try:
-                    err_body = e.read().decode("utf-8", errors="ignore")[:200].replace("\n", " ")
-                except Exception:
-                    pass
-                last_err = f"{model_name} HTTP {e.code}: {err_body}"
-                if e.code in (400, 422) and idx == 0:
-                    continue
-                if e.code == 503:
-                    time.sleep(5.0)
-                    continue
-                if e.code in (401, 402, 410):
-                    _HF_IMG_DEAD[0] = True
-                break
-            except Exception as e:
-                last_err = f"{model_name} ERR: {str(e)[:120]}"
-                break
-    if last_err:
-        print(f"  [HF Image] failed: {last_err}", flush=True)
-    return False, f"HF image failed ({last_err[:80]})" if last_err else "HF image failed"
-
-
-def _generate_ai_editorial_with_fallback(title: str, ai_prompt: str, category: str, out_path: Path, base_seed: int) -> tuple[bool, str, str]:
-    ok_hf, hf_note = _generate_hf_editorial_image(title, ai_prompt, category, out_path)
-    if ok_hf:
-        return True, "Illustration: MWN Editorial AI", hf_note
-    ok_gem, gem_note = _generate_gemini_editorial_image(title, ai_prompt, category, out_path)
-    if ok_gem:
-        return True, "Illustration: MWN Editorial AI", f"{hf_note} -> {gem_note}"
-    ok_pol, pol_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
-    if ok_pol:
-        return True, "Illustration: MWN Graphics", f"{hf_note} -> {gem_note} -> {pol_note}"
-    return False, "", f"{hf_note} -> {gem_note} -> {pol_note}".strip(" ->")
-
-
-def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, base_seed: int) -> tuple[bool, str]:
-    if _POLLINATIONS_FAILS[0] >= 3:
-        return False, "Pollinations paused (rate-limited on runner)"
-    prompt = (ai_prompt or "").strip()
-    if "no text" not in prompt.lower():
-        prompt = (
-            "Editorial illustration (Economist/Bloomberg style), "
-            f"{prompt or title}, full-bleed edge-to-edge 16:9 canvas, "
-            "NO borders, NO frames, NO margins, NO paper edges, NO text, NO logos"
-        )
-    elif "full-bleed" not in prompt.lower():
-        prompt = (
-            f"{prompt}, full-bleed edge-to-edge 16:9 canvas, "
-            "strictly NO borders, NO frames, NO margins, NO paper edges"
-        )
-    attempts_cfg = [
-        ("flux", 1.5),
-        ("turbo", 3.5),
-    ]
-    for attempt, (model_tag, wait_s) in enumerate(attempts_cfg):
-        time.sleep(wait_s)
-        seed = base_seed + attempt * 7919
-        model_q = f"&model={model_tag}" if model_tag else ""
-        url = (
-            "https://image.pollinations.ai/prompt/"
-            + urllib.parse.quote(prompt[:300])
-            + f"?width=1200&height=675&nologo=true&seed={seed}{model_q}"
-        )
-        raw = _download_bytes(url, timeout=16)
-        if not raw or len(raw) < 12_000:
-            continue
-        ok_qc, qc_reason = _vision_qc_ai_image(title, raw)
-        if ok_qc and _process_and_save(raw, out_path, is_portrait_bias=False, apply_grade=False):
-            _POLLINATIONS_FAILS[0] = 0
-            return True, f"AI QC PASS ({qc_reason})"
-    _POLLINATIONS_FAILS[0] += 1
-    return False, "Pollinations rejected by QC or rate-limited"
-
-
 def _dedup_candidates(cands: list[dict], max_cands: int) -> list[dict]:
     dedup, seen = [], set()
     for c in cands:
@@ -1636,61 +1392,6 @@ def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_can
     return _dedup_candidates(interleaved, max_cands)
 
 
-def _generate_unique_editorial_card(title: str, category: str, img_id: str, out_path: Path) -> bool:
-    """Generates a clean, unique 1200x675 geometric editorial graphic seeded by img_id."""
-    try:
-        seed = int(hashlib.md5(f"{img_id}:{title}".encode("utf-8")).hexdigest()[:12], 16)
-        palettes = {
-            "Business": ((13, 27, 42), (27, 58, 75), (212, 163, 115)),
-            "Innovation": ((18, 22, 48), (44, 54, 110), (72, 202, 228)),
-            "World": ((24, 30, 38), (52, 66, 84), (200, 75, 49)),
-            "US & Canada": ((16, 32, 58), (38, 68, 112), (184, 0, 0)),
-            "Earth": ((18, 42, 36), (38, 84, 68), (116, 198, 157)),
-            "Readiness": ((34, 24, 18), (78, 52, 34), (244, 162, 97)),
-            "Sport": ((16, 38, 28), (32, 82, 58), (82, 183, 136)),
-            "Culture": ((38, 20, 42), (76, 38, 84), (229, 152, 155)),
-        }
-        c_bg1, c_bg2, c_acc = palettes.get(category, ((18, 24, 36), (38, 52, 74), (184, 0, 0)))
-
-        im = Image.new("RGB", (TARGET_W, TARGET_H), c_bg1)
-        draw = ImageDraw.Draw(im, "RGBA")
-
-        # Subtle vertical gradient
-        for y in range(0, TARGET_H, 3):
-            t = y / TARGET_H
-            r = int(c_bg1[0] * (1 - t) + c_bg2[0] * t)
-            g = int(c_bg1[1] * (1 - t) + c_bg2[1] * t)
-            b = int(c_bg1[2] * (1 - t) + c_bg2[2] * t)
-            draw.line([(0, y), (TARGET_W, y)], fill=(r, g, b, 255), width=3)
-
-        # Architectural grid lines
-        step = 60 + (seed % 3) * 15
-        for x in range(0, TARGET_W, step):
-            draw.line([(x, 0), (x, TARGET_H)], fill=(255, 255, 255, 14), width=1)
-        for y in range(0, TARGET_H, step):
-            draw.line([(0, y), (TARGET_W, y)], fill=(255, 255, 255, 14), width=1)
-
-        # Seeded geometric shapes unique to this article
-        for i in range(4):
-            s = (seed >> (i * 7)) & 0xFF
-            cx = 160 + ((s * 97 + i * 240) % (TARGET_W - 320))
-            cy = 120 + ((s * 53 + i * 130) % (TARGET_H - 240))
-            rad = 90 + (s % 140)
-            alpha = 28 + (i * 12)
-            if (seed + i) % 2 == 0:
-                draw.ellipse([cx - rad, cy - rad, cx + rad, cy + rad], fill=(c_acc[0], c_acc[1], c_acc[2], alpha))
-            else:
-                draw.rectangle([cx - rad, cy - rad // 2, cx + rad, cy + rad // 2], outline=(c_acc[0], c_acc[1], c_acc[2], alpha + 35), width=3)
-
-        # Clean editorial accent bar
-        draw.rectangle([0, TARGET_H - 10, TARGET_W, TARGET_H], fill=(c_acc[0], c_acc[1], c_acc[2], 230))
-        out_path.parent.mkdir(parents=True, exist_ok=True)
-        im.save(out_path, format="JPEG", quality=84, optimize=True, progressive=True)
-        return True
-    except Exception:
-        return False
-
-
 def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out_path: Path, is_landmark_fallback: bool = False) -> tuple[str | None, dict, str]:
     if not candidates:
         return None, {}, "REJECTED ALL (No candidates found)"
@@ -1744,9 +1445,10 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
     out_path = Path(rel_path)
     pub_url = f"{SITE_BASE}/{rel_path}"
 
-    if not force and out_path.exists() and out_path.stat().st_size > 12_000 and str(item.get("image", "")).startswith(f"{SITE_BASE}/assets/images/"):
-        cred = item.get("image_credit") or "Photo: Wikimedia Commons (Public Domain)"
-        return pub_url, cred, {"route": "cached", "vision": "reused local", "final_source": cred, "is_fallback": False, "img_id": img_id}
+    cred = (item.get("image_credit") or "").strip()
+    is_graphic_cred = "graphic:" in cred.lower() or "mwn editorial desk" in cred.lower()
+    if not force and not is_graphic_cred and out_path.exists() and out_path.stat().st_size > 12_000 and str(item.get("image", "")).startswith(f"{SITE_BASE}/assets/images/"):
+        return pub_url, cred or "Photo: Wikimedia Commons (Public Domain)", {"route": "cached", "vision": "reused local", "final_source": cred or "Photo: Wikimedia Commons (Public Domain)", "is_fallback": False, "img_id": img_id}
 
     title = item.get("title", "")
     summary = item.get("summary", "")
@@ -1775,7 +1477,7 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
     credit = None
     credit_meta: dict = {}
 
-    # STEP 2 / 3: Strict 3-Tier Waterfall (Tier 1 Wikimedia+Openverse -> Tier 2 Pixabay+Openverse -> Tier 3 FLUX.1-schnell)
+    # STEP 2: Strict 2-Tier Real-Photo Waterfall (Tier 1 Wikimedia+Openverse -> Tier 2 Pixabay+Openverse)
     if route in ("wikipedia_person", "wikimedia_entity"):
         t1_cands = _gather_tier1_wikimedia_candidates(queries, route, person_name, used, max_cands=6)
         if t1_cands:
@@ -1793,24 +1495,18 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
                 credit, credit_meta, fb_note = _try_stock_with_vision(title, summary, t1_fallback, out_path)
                 vision_note = f"{vision_note} -> Tier1b Commons {fb_note}".strip(" ->")
 
-    if not credit:
-        if us_political:
-            lm_idx = base_seed % len(US_LANDMARK_QUERIES)
-            ordered_lm = US_LANDMARK_QUERIES[lm_idx:] + US_LANDMARK_QUERIES[:lm_idx]
-            lm_cands: list[dict] = []
-            for lm_q in ordered_lm[:3]:
-                lm_cands.extend(_fetch_commons_candidates(lm_q, used, limit=2, allow_portrait=False))
-                if len(lm_cands) >= 4:
-                    break
-            if not lm_cands:
-                lm_cands = _fetch_commons_candidates(ordered_lm[0], set(), limit=3, allow_portrait=False)
-            credit, credit_meta, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
-            vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
-        else:
-            ok_ai, ai_credit, ai_note = _generate_ai_editorial_with_fallback(title, ai_prompt, cat, out_path, base_seed)
-            if ok_ai:
-                credit = ai_credit
-            vision_note = f"{vision_note} -> Tier3 {ai_note}".strip(" ->")
+    if not credit and us_political:
+        lm_idx = base_seed % len(US_LANDMARK_QUERIES)
+        ordered_lm = US_LANDMARK_QUERIES[lm_idx:] + US_LANDMARK_QUERIES[:lm_idx]
+        lm_cands: list[dict] = []
+        for lm_q in ordered_lm[:3]:
+            lm_cands.extend(_fetch_commons_candidates(lm_q, used, limit=2, allow_portrait=False))
+            if len(lm_cands) >= 4:
+                break
+        if not lm_cands:
+            lm_cands = _fetch_commons_candidates(ordered_lm[0], set(), limit=3, allow_portrait=False)
+        credit, credit_meta, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
+        vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
 
     if credit and out_path.exists() and out_path.stat().st_size > 10_000:
         _mark_image_request_resolved(img_id)

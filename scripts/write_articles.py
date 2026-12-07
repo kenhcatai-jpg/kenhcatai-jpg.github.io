@@ -455,7 +455,7 @@ def main():
                     rep["card_summary"] = cs
                     item["card_summary"] = cs
                     item["summary"] = cs
-                if info.get("is_fallback") or not pub_img:
+                if info.get("is_fallback") or not pub_img or "graphic:" in (credit or "").lower() or "mwn editorial desk" in (credit or "").lower():
                     img_id = info.get("img_id") or ""
                     if img_id:
                         drafts[img_id] = {

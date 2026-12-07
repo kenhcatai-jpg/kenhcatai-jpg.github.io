@@ -260,7 +260,7 @@ def main():
         "event_title": event.get("title", ""),
     }
 
-    if info.get("is_fallback") or not pub_img:
+    if info.get("is_fallback") or not pub_img or "graphic:" in (credit or "").lower() or "mwn editorial desk" in (credit or "").lower():
         img_id = info.get("img_id") or uid
         drafts[img_id] = {
             "img_id": img_id,
