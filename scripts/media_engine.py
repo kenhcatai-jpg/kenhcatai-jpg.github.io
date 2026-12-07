@@ -4,8 +4,8 @@ Gemini Vision-Driven 3-Tier DMCA-Free Editorial Media Engine for mwnwire.live (v
 - Step 1 (Gemini Flash JSON): Analyzes article context -> selects route
   ("wikipedia_person" | "wikimedia_entity" | "stock_photo"), exact person_name,
   2-3 concrete English photography search_queries, and fallback ai_prompt.
-- Tier 1 (Wikimedia Commons / Wikipedia): For real named persons, landmarks, places, or agencies.
-- Tier 2 (Pixabay Photo API): Real horizontal photos only (image_type=photo&orientation=horizontal&safesearch=true&min_width=1200)
+- Tier 1 (Wikimedia Commons / Wikipedia + Openverse API): For real named persons, landmarks, places, or agencies.
+- Tier 2 (Pixabay Photo API + Openverse API): Real horizontal photos only (Pixabay: image_type=photo&orientation=horizontal&safesearch=true&min_width=1200; Openverse: license_type=commercial&aspect_ratio=wide&page_size=6)
   with Gemini Vision QC and deduplication against recently used media.
 - Tier 3 (AI Editorial Art - FLUX.1-schnell): Final fallback only when both Tier 1 and Tier 2
   have no suitable photo, with strict full-bleed edge-to-edge prompts + auto-border crop.
@@ -905,45 +905,53 @@ _OPENVERSE_DOWN = [False]
 _POLLINATIONS_FAILS = [0]
 
 
-def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 2) -> list[dict]:
+def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 3) -> list[dict]:
     out = []
     if _OPENVERSE_DOWN[0] or not query:
         return out
     try:
         api = "https://api.openverse.org/v1/images/?" + urllib.parse.urlencode({
-            "q": query,
-            "license_type": "commercial,modification",
-            "page_size": 8,
+            "q": query.strip()[:100],
+            "license_type": "commercial",
+            "aspect_ratio": "wide",
+            "page_size": 6,
         })
         req = urllib.request.Request(api, headers={"User-Agent": "mwn-newsroom/1.0 (+https://mwnwire.live)"})
-        with urllib.request.urlopen(req, timeout=6) as r:
+        with urllib.request.urlopen(req, timeout=8) as r:
             data = json.loads(r.read().decode("utf-8"))
         bad_tokens = (
             "logo", "icon", "map", "chart", "diagram", "screenshot", "flag",
             "vector", "clipart", "infographic", "poster", "coat_of_arms",
         )
+        history = _load_used_history()
         for res in data.get("results", []):
             title_l = (res.get("title") or "").lower()
-            full_u = res.get("url") or ""
-            thumb_u = res.get("thumbnail") or full_u
-            if not full_u or full_u in used:
+            full_u = (res.get("url") or "").strip()
+            thumb_u = (res.get("thumbnail") or full_u).strip()
+            landing_u = (res.get("foreign_landing_url") or full_u).strip()
+            dedup_key = landing_u or full_u
+            if not full_u or full_u in used or landing_u in used:
+                continue
+            if _is_duplicate_media(dedup_key, None, history, used) or _is_duplicate_media(full_u, None, history, used):
                 continue
             low_u = full_u.lower()
             if low_u.endswith((".svg", ".gif")) or any(bt in title_l or bt in low_u for bt in bad_tokens):
                 continue
             w = int(res.get("width") or 0)
             h = int(res.get("height") or 0)
-            if w and h and (w < 900 or w < h * 1.2):
+            if w and h and (w < 800 or h < 420 or w <= h):
+                continue
+            lic_raw = (res.get("license") or "").strip().lower()
+            lic_check = lic_raw if lic_raw in ("cc0", "pdm") else f"cc-{lic_raw}"
+            if not _is_commercial_derivative_license(lic_check):
                 continue
             raw = _download_bytes(thumb_u, timeout=6) or _download_bytes(full_u, timeout=6)
             if not raw or not _is_acceptable_editorial_photo(raw, allow_portrait=False):
                 continue
+            if _is_duplicate_media(dedup_key, raw, history, used):
+                continue
             b64 = _make_thumb_b64(raw)
             if b64:
-                lic_raw = (res.get("license") or "").strip().lower()
-                lic_check = lic_raw if lic_raw in ("cc0", "pdm") else f"cc-{lic_raw}"
-                if not _is_commercial_derivative_license(lic_check):
-                    continue
                 lic = lic_raw.upper() or "BY"
                 creator = (res.get("creator") or "Openverse Contributor").strip()
                 cred = "Photo: Openverse (Public Domain)" if lic in ("CC0", "PDM") else f"Photo: {creator} / Openverse (CC-{lic})"
@@ -952,9 +960,10 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 2) -> l
                 out.append({
                     "full_url": full_u,
                     "fallback_url": thumb_u,
+                    "dedup_key": dedup_key,
                     "thumb_b64": b64,
                     "credit": cred[:90],
-                    "source_url": (res.get("foreign_landing_url") or full_u).strip(),
+                    "source_url": landing_u,
                     "license_name": lic_name,
                     "license_url": lic_url,
                     "source_type": "openverse",
@@ -965,8 +974,9 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 2) -> l
     except urllib.error.HTTPError as e:
         if e.code in (403, 429):
             _OPENVERSE_DOWN[0] = True
-    except Exception:
-        pass
+        print(f"  [media_engine] _fetch_openverse_candidates HTTP {e.code}", file=sys.stderr)
+    except Exception as exc:
+        print(f"  [media_engine] _fetch_openverse_candidates error: {type(exc).__name__}", file=sys.stderr)
     return out
 
 
@@ -1310,62 +1320,79 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
     return False, "Pollinations rejected by QC or rate-limited"
 
 
+def _dedup_candidates(cands: list[dict], max_cands: int) -> list[dict]:
+    dedup, seen = [], set()
+    for c in cands:
+        key = c.get("dedup_key") or c["full_url"]
+        ckey = _canonical_media_key(c["full_url"])
+        if key in seen or (ckey and ckey in seen):
+            continue
+        seen.add(key)
+        if ckey:
+            seen.add(ckey)
+        dedup.append(c)
+        if len(dedup) >= max_cands:
+            break
+    return dedup
+
+
 def _gather_tier1_wikimedia_candidates(
     queries: list[str], route: str, person_name: str | None, used: set[str], max_cands: int = 4
 ) -> list[dict]:
     cands: list[dict] = []
-    effective_max = max(max_cands, 6) if route == "wikipedia_person" else max_cands
+    effective_max = max(max_cands, 6)
     if route == "wikipedia_person" and person_name:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
             f_wiki = pool.submit(_fetch_wikipedia_candidates, person_name, used, 3, True)
             f_comm = pool.submit(_fetch_commons_candidates, person_name, used, 3, True)
-            for fut in (f_wiki, f_comm):
+            f_open = pool.submit(_fetch_openverse_candidates, person_name, used, 2)
+            for fut in (f_wiki, f_comm, f_open):
                 try:
                     cands.extend(fut.result())
                 except Exception:
                     pass
     elif route == "wikimedia_entity" and queries:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
             tasks = []
             for q in queries[:2]:
                 tasks.append(pool.submit(_fetch_commons_candidates, q, used, 2, False))
                 tasks.append(pool.submit(_fetch_wikipedia_candidates, q, used, 2, False))
+                tasks.append(pool.submit(_fetch_openverse_candidates, q, used, 2))
             for fut in concurrent.futures.as_completed(tasks):
                 try:
                     cands.extend(fut.result())
                 except Exception:
                     pass
-                if len(cands) >= effective_max:
+                if len(cands) >= effective_max + 2:
                     break
-    dedup, seen = [], set()
-    for c in cands:
-        key = c.get("dedup_key") or c["full_url"]
-        if key not in seen:
-            seen.add(key)
-            dedup.append(c)
-    return dedup[:effective_max]
+    return _dedup_candidates(cands, effective_max)
 
 
-def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_cands: int = 4) -> list[dict]:
-    cands: list[dict] = []
+def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_cands: int = 6) -> list[dict]:
     if not queries:
-        return cands
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        tasks = [pool.submit(_fetch_pixabay_candidates, q, used, 3) for q in queries[:3]]
-        for fut in concurrent.futures.as_completed(tasks):
+        return []
+    px_cands: list[dict] = []
+    ov_cands: list[dict] = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+        px_futs = [pool.submit(_fetch_pixabay_candidates, q, used, 3) for q in queries[:3]]
+        ov_futs = [pool.submit(_fetch_openverse_candidates, q, used, 2) for q in queries[:2]]
+        for fut in px_futs:
             try:
-                cands.extend(fut.result())
+                px_cands.extend(fut.result())
             except Exception:
                 pass
-            if len(cands) >= max_cands + 3:
-                break
-    dedup, seen = [], set()
-    for c in cands:
-        key = c.get("dedup_key") or c["full_url"]
-        if key not in seen:
-            seen.add(key)
-            dedup.append(c)
-    return dedup[:max_cands]
+        for fut in ov_futs:
+            try:
+                ov_cands.extend(fut.result())
+            except Exception:
+                pass
+    interleaved: list[dict] = []
+    for i in range(max(len(px_cands), len(ov_cands))):
+        if i < len(px_cands):
+            interleaved.append(px_cands[i])
+        if i < len(ov_cands):
+            interleaved.append(ov_cands[i])
+    return _dedup_candidates(interleaved, max_cands)
 
 
 def _generate_unique_editorial_card(title: str, category: str, img_id: str, out_path: Path) -> bool:
@@ -1494,19 +1521,18 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
     credit = None
     credit_meta: dict = {}
 
-    # STEP 2 / 3: Strict 3-Tier Waterfall (Tier 1 Wikimedia -> Tier 2 Pixabay -> Tier 3 FLUX.1-schnell)
+    # STEP 2 / 3: Strict 3-Tier Waterfall (Tier 1 Wikimedia+Openverse -> Tier 2 Pixabay+Openverse -> Tier 3 FLUX.1-schnell)
     if route in ("wikipedia_person", "wikimedia_entity"):
-        t1_max = 6 if route == "wikipedia_person" else 4
-        t1_cands = _gather_tier1_wikimedia_candidates(queries, route, person_name, used, max_cands=t1_max)
+        t1_cands = _gather_tier1_wikimedia_candidates(queries, route, person_name, used, max_cands=6)
         if t1_cands:
             credit, credit_meta, vision_note = _try_stock_with_vision(title, summary, t1_cands, out_path)
-            vision_note = f"Tier1 {vision_note}"
+            vision_note = f"Tier1 (Wikimedia+Openverse) {vision_note}"
 
     if not credit and queries:
-        t2_cands = _gather_tier2_pixabay_candidates(queries, used, max_cands=4)
+        t2_cands = _gather_tier2_pixabay_candidates(queries, used, max_cands=6)
         if t2_cands:
             credit, credit_meta, t2_note = _try_stock_with_vision(title, summary, t2_cands, out_path)
-            vision_note = f"{vision_note} -> Tier2 Pixabay {t2_note}".strip(" ->")
+            vision_note = f"{vision_note} -> Tier2 (Pixabay+Openverse) {t2_note}".strip(" ->")
         elif route not in ("wikipedia_person", "wikimedia_entity"):
             t1_fallback = _fetch_commons_candidates(queries[0], used, limit=3, allow_portrait=False)
             if t1_fallback:
