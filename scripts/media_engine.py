@@ -526,9 +526,111 @@ def _compute_portrait_crop_y0(im: Image.Image, new_h: int, is_portrait_bias: boo
     return max(0, min(ih - new_h, int(ih * 0.35 - new_h * 0.5)))
 
 
+def _is_solid_border_color(rgb: tuple[int, int, int]) -> bool:
+    r, g, b = rgb
+    mn, mx = min(r, g, b), max(r, g, b)
+    # Cream / white / off-white / paper
+    if mn >= 195 and (mx - mn) <= 45:
+        return True
+    # Black / near-black
+    if mx <= 38 and (mx - mn) <= 25:
+        return True
+    return False
+
+
+def _colors_close(c1: tuple[int, int, int], c2: tuple[int, int, int], tol: int = 35) -> bool:
+    return max(abs(a - b) for a, b in zip(c1, c2)) <= tol
+
+
+def _scan_edge_trim(
+    px, iw: int, ih: int, edge: str, max_trim: int, tol: int = 24, match_ratio: float = 0.92
+) -> tuple[int, tuple[int, int, int] | None]:
+    samples = 64
+    if edge in ("top", "bottom"):
+        coords = [min(iw - 1, (i * iw) // samples) for i in range(samples)]
+        y0 = 0 if edge == "top" else ih - 1
+        line = [px[x, y0] for x in coords]
+    else:
+        coords = [min(ih - 1, (i * ih) // samples) for i in range(samples)]
+        x0 = 0 if edge == "left" else iw - 1
+        line = [px[x0, y] for y in coords]
+
+    rs = sorted(c[0] for c in line)
+    gs = sorted(c[1] for c in line)
+    bs = sorted(c[2] for c in line)
+    mid = len(line) // 2
+    med = (rs[mid], gs[mid], bs[mid])
+    if not _is_solid_border_color(med):
+        return 0, None
+
+    mr, mg, mb = med
+    trim = 0
+    for offset in range(max_trim):
+        if edge == "top":
+            pts = (px[x, offset] for x in coords)
+        elif edge == "bottom":
+            pts = (px[x, ih - 1 - offset] for x in coords)
+        elif edge == "left":
+            pts = (px[offset, y] for y in coords)
+        else:
+            pts = (px[iw - 1 - offset, y] for y in coords)
+        matches = sum(1 for r, g, b in pts if max(abs(r - mr), abs(g - mg), abs(b - mb)) <= tol)
+        if matches / len(coords) >= match_ratio:
+            trim = offset + 1
+        else:
+            break
+    return trim, med
+
+
+def _trim_solid_borders(im: Image.Image) -> Image.Image:
+    iw, ih = im.size
+    if iw < 380 or ih < 220:
+        return im
+    px = im.load()
+    max_x = int(iw * 0.20)
+    max_y = int(ih * 0.20)
+
+    top, c_top = _scan_edge_trim(px, iw, ih, "top", max_y)
+    bottom, c_bot = _scan_edge_trim(px, iw, ih, "bottom", max_y)
+    left, c_left = _scan_edge_trim(px, iw, ih, "left", max_x)
+    right, c_right = _scan_edge_trim(px, iw, ih, "right", max_x)
+
+    ct = cb = cl = cr = 0
+    if (
+        top >= 2
+        and bottom >= 2
+        and left >= 2
+        and right >= 2
+        and c_top
+        and c_bot
+        and c_left
+        and c_right
+        and _colors_close(c_top, c_bot)
+        and _colors_close(c_top, c_left)
+        and _colors_close(c_top, c_right)
+    ):
+        shave = 2
+        ct, cb, cl, cr = top + shave, bottom + shave, left + shave, right + shave
+    else:
+        if top >= 4 and bottom >= 4 and c_top and c_bot and _colors_close(c_top, c_bot):
+            ct, cb = top + 2, bottom + 2
+        if left >= 4 and right >= 4 and c_left and c_right and _colors_close(c_left, c_right):
+            cl, cr = left + 2, right + 2
+
+    if ct == cb == cl == cr == 0:
+        return im
+
+    new_w = iw - cl - cr
+    new_h = ih - ct - cb
+    if new_w < max(380, int(iw * 0.60)) or new_h < max(220, int(ih * 0.60)):
+        return im
+    return im.crop((cl, ct, iw - cr, ih - cb))
+
+
 def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False, apply_grade: bool = True) -> bool:
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
+        im = _trim_solid_borders(im)
         iw, ih = im.size
         if iw < 380 or ih < 220:
             return False
@@ -584,7 +686,7 @@ def step1_plan_media(title: str, summary: str, category: str) -> dict:
         "3. If the story is abstract policy, economy, jobs/unemployment, Medicare/insurance, retirement, tariffs, AI law/ethics, software/app trends, or corporate strategy (without a single main person) -> route = 'ai_illustration'.\n"
         "4. If the story is severe weather, storms, floods, wildfires, power grids, infrastructure, disasters, wildlife, science, military hardware, or concrete real-world scenes -> route = 'stock_photo'.\n"
         "5. 'search_queries': 3 clean, short (2-4 words) visual English search phrases for stock/Openverse/Wikimedia: make query 1 the specific concrete subject, and queries 2-3 slightly broader photogenic editorial scenes/settings (e.g. 'winter power lines', 'NFL stadium crowd', 'semiconductor cleanroom'). NEVER use full headlines.\n"
-        "6. 'ai_prompt': conceptual editorial illustration in the style of The Economist and Bloomberg, NO text, NO words, NO letters, NO logos, NO watermarks.\n"
+        "6. 'ai_prompt': conceptual editorial illustration in the style of The Economist and Bloomberg, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, NO text, NO words, NO letters, NO logos, NO watermarks.\n"
         "Return ONLY valid JSON:\n"
         '{"route": "wikipedia_person"|"stock_photo"|"ai_illustration", "person_name": string|null, '
         '"search_queries": ["query 1", "query 2"], "ai_prompt": "..."}'
@@ -605,6 +707,8 @@ def step1_plan_media(title: str, summary: str, category: str) -> dict:
         "ai_prompt": (
             "Modern editorial journalism illustration in the style of The Economist and Bloomberg, "
             f"clean conceptual visual metaphor for {clean_topic}, sophisticated color palette, "
+            "full-bleed edge-to-edge composition filling the entire 16:9 canvas, "
+            "strictly NO borders, NO frames, NO margins, NO paper edges, "
             "dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos"
         ),
     }
@@ -956,10 +1060,11 @@ def _generate_gemini_editorial_image(title: str, ai_prompt: str, category: str, 
         "The Economist, The New Yorker, and Wall Street Journal weekend magazine. "
         f"Subject/metaphor: {topic_desc}. News desk section: {category}. "
         "Style: tactile gouache and crisp ink editorial artwork, rich atmospheric lighting, "
-        "refined muted editorial color palette, strong focal composition in 16:9 widescreen framing, "
+        "refined muted editorial color palette, full-bleed edge-to-edge composition filling the entire 16:9 canvas, "
         "intelligent visual storytelling. "
-        "STRICT RULES: ZERO text, ZERO letters, ZERO words, ZERO numbers, ZERO headlines, "
-        "ZERO logos, ZERO watermarks, ZERO UI borders, and NO recognizable real-world politicians."
+        "STRICT RULES: strictly NO borders, NO frames, NO margins, NO paper edges, "
+        "ZERO text, ZERO letters, ZERO words, ZERO numbers, ZERO headlines, "
+        "ZERO logos, ZERO watermarks, and NO recognizable real-world politicians."
     )
     last_err = ""
     all_billing_or_forbidden = True
@@ -1067,8 +1172,9 @@ def _generate_hf_editorial_image(title: str, ai_prompt: str, category: str, out_
         "The New Yorker, and Wall Street Journal weekend magazine. "
         f"Conceptual visual metaphor for: {topic_desc}. Section: {category}. "
         "Tactile gouache and crisp ink editorial artwork, rich atmospheric lighting, "
-        "refined muted editorial color palette, strong widescreen 16:9 composition, "
-        "no text, no words, no letters, no numbers, no logos, no watermarks, no borders, no real politicians."
+        "refined muted editorial color palette, full-bleed edge-to-edge composition filling the entire 16:9 canvas, "
+        "strictly NO borders, NO frames, NO margins, NO paper edges, "
+        "no text, no words, no letters, no numbers, no logos, no watermarks, no real politicians."
     )
     last_err = ""
     for model_name in HF_IMAGE_MODELS:
@@ -1144,9 +1250,14 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
     prompt = (ai_prompt or "").strip()
     if "no text" not in prompt.lower():
         prompt = (
-            "Modern editorial journalism illustration in the style of The Economist and Bloomberg, "
-            f"clean conceptual visual metaphor for {prompt or title}, sophisticated color palette, "
-            "dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos"
+            "Editorial illustration (Economist/Bloomberg style), "
+            f"{prompt or title}, full-bleed edge-to-edge 16:9 canvas, "
+            "NO borders, NO frames, NO margins, NO paper edges, NO text, NO logos"
+        )
+    elif "full-bleed" not in prompt.lower():
+        prompt = (
+            f"{prompt}, full-bleed edge-to-edge 16:9 canvas, "
+            "strictly NO borders, NO frames, NO margins, NO paper edges"
         )
     attempts_cfg = [
         ("flux", 1.5),
