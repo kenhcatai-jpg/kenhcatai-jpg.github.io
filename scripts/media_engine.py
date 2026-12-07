@@ -1,17 +1,14 @@
 #!/usr/bin/env python3
 """
-Gemini Vision-Driven 3-Step DMCA-Free Editorial Media Engine for mwnwire.live (v2.1).
-- Step 1 (Gemini 2.5 Flash JSON, thinkingBudget=0): Analyzes article context -> selects route
-  ("wikipedia_person" | "stock_photo" | "ai_illustration"), exact person_name,
-  2-3 targeted English search_queries, and The Economist/Bloomberg ai_prompt.
-- Step 2 (Multimodal Gemini Vision): Fetches up to 4 candidate thumbnails (~512px,
-  deduplicated against data/used_media_urls.json) from Wikipedia / Pexels / Wikimedia Commons
-  and sends all candidates in ONE multimodal request to Gemini Vision as a Senior U.S. Photo Editor.
-- Step 3 (High-Res Local Save or AI Editorial Illustration + Vision QC):
-  * Winner selected -> downloads full-res, crops 1200x675px (<200KB) into assets/images/<id>.jpg.
-  * Rejected (-1) or route == "ai_illustration" (non-politician) -> generates editorial illustration via
-    Pollinations.ai (model fallback flux -> turbo -> default with exponential backoff), runs Gemini Vision QC.
-  * Politician guard: Political figures NEVER go to AI illustration (fallback to diverse vetted U.S. landmarks).
+Gemini Vision-Driven 3-Tier DMCA-Free Editorial Media Engine for mwnwire.live (v2.2).
+- Step 1 (Gemini Flash JSON): Analyzes article context -> selects route
+  ("wikipedia_person" | "wikimedia_entity" | "stock_photo"), exact person_name,
+  2-3 concrete English photography search_queries, and fallback ai_prompt.
+- Tier 1 (Wikimedia Commons / Wikipedia): For real named persons, landmarks, places, or agencies.
+- Tier 2 (Pixabay Photo API): Real horizontal photos only (image_type=photo&orientation=horizontal&safesearch=true&min_width=1200)
+  with Gemini Vision QC and deduplication against recently used media.
+- Tier 3 (AI Editorial Art - FLUX.1-schnell): Final fallback only when both Tier 1 and Tier 2
+  have no suitable photo, with strict full-bleed edge-to-edge prompts + auto-border crop.
 """
 import base64
 import concurrent.futures
@@ -21,6 +18,7 @@ import io
 import json
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -678,30 +676,34 @@ def step1_plan_media(title: str, summary: str, category: str) -> dict:
     political = is_political_story(title, summary)
     sys_prompt = (
         "You are the Photo Director at an elite American digital newsroom (The Economist / Wall Street Journal).\n"
-        "Analyze the article title, summary, and category, then choose the best DMCA-free visual strategy.\n"
+        "Analyze the article title, summary, and category, then choose the best DMCA-free 3-tier visual strategy.\n"
         "STRICT ROUTING RULES:\n"
-        "1. If the story focuses on a specific well-known real person (politician, CEO, athlete, actor, public figure) -> "
-        "route = 'wikipedia_person' and set exact full Wikipedia name in 'person_name' (e.g., 'Chuck Schumer', 'Donald Trump', 'Jensen Huang', 'Rory McIlroy', 'Maxine Waters', 'John Bolton', 'Michael Caine').\n"
-        "2. NEVER choose 'ai_illustration' for real politicians or elections — use 'wikipedia_person' (or 'stock_photo' with White House / US Capitol).\n"
-        "3. If the story is abstract policy, economy, jobs/unemployment, Medicare/insurance, retirement, tariffs, AI law/ethics, software/app trends, or corporate strategy (without a single main person) -> route = 'ai_illustration'.\n"
-        "4. If the story is severe weather, storms, floods, wildfires, power grids, infrastructure, disasters, wildlife, science, military hardware, or concrete real-world scenes -> route = 'stock_photo'.\n"
-        "5. 'search_queries': 3 clean, short (2-4 words) visual English search phrases for stock/Openverse/Wikimedia: make query 1 the specific concrete subject, and queries 2-3 slightly broader photogenic editorial scenes/settings (e.g. 'winter power lines', 'NFL stadium crowd', 'semiconductor cleanroom'). NEVER use full headlines.\n"
-        "6. 'ai_prompt': conceptual editorial illustration in the style of The Economist and Bloomberg, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, NO text, NO words, NO letters, NO logos, NO watermarks.\n"
+        "1. TIER 1 (Wikimedia Commons / Wikipedia):\n"
+        "   - If the story focuses on a specific well-known real person (politician, CEO, athlete, actor, public figure) -> "
+        "route = 'wikipedia_person' and set exact full Wikipedia name in 'person_name' (e.g., 'Chuck Schumer', 'Donald Trump', 'Jensen Huang', 'Rory McIlroy').\n"
+        "   - If the story focuses on a specific named landmark, place, or concrete institution/agency (e.g., White House, Pentagon, US Capitol, NASA, UN, Supreme Court, specific named city/venue) -> "
+        "route = 'wikimedia_entity'.\n"
+        "2. TIER 2 (Pixabay Photo API): For all other topics (tech, startups, AI, cybersecurity, business, economy, finance, jobs, healthcare, weather, energy, infrastructure, consumer tech, culture, sport) -> route = 'stock_photo'.\n"
+        "3. POLITICIAN GUARD: NEVER choose AI illustration for real politicians or elections — use 'wikipedia_person' or 'wikimedia_entity' (or 'stock_photo' with White House / US Capitol).\n"
+        "4. 'search_queries': Always return 2-3 clean, concrete, photogenic English real-world photography search phrases (2-4 words each) for Pixabay "
+        "(e.g., 'modern startup office laptop', 'server room data center', 'cybersecurity code monitor', 'winter power lines', 'container ship port'). "
+        "NEVER use abstract buzzwords, brand names, or full headlines.\n"
+        "5. 'ai_prompt': Fallback conceptual editorial illustration prompt for Tier 3 (FLUX.1-schnell) only if both Wikimedia and Pixabay fail — "
+        "in the style of The Economist and Bloomberg, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, NO text, NO words, NO letters, NO logos, NO watermarks.\n"
         "Return ONLY valid JSON:\n"
-        '{"route": "wikipedia_person"|"stock_photo"|"ai_illustration", "person_name": string|null, '
-        '"search_queries": ["query 1", "query 2"], "ai_prompt": "..."}'
+        '{"route": "wikipedia_person"|"wikimedia_entity"|"stock_photo", "person_name": string|null, '
+        '"search_queries": ["query 1", "query 2", "query 3"], "ai_prompt": "..."}'
     )
     user_txt = f"Title: {title}\nCategory: {category}\nSummary: {(summary or '')[:300]}"
     plan = _gemini_json_call(sys_prompt, [{"text": user_txt}], max_tokens=1024, temperature=0.1)
-    if plan and plan.get("route") in ("wikipedia_person", "stock_photo", "ai_illustration"):
+    if plan and plan.get("route") in ("wikipedia_person", "wikimedia_entity", "stock_photo", "ai_illustration"):
         if political and plan["route"] == "ai_illustration":
-            plan["route"] = "wikipedia_person" if plan.get("person_name") else "stock_photo"
+            plan["route"] = "wikipedia_person" if plan.get("person_name") else "wikimedia_entity"
         return plan
 
     clean_topic = re.sub(r"[^A-Za-z0-9\s,'-]", " ", title or "").strip()[:100]
-    fallback_route = "stock_photo" if (political or category in ("Earth", "Readiness", "Sport")) else "ai_illustration"
     return {
-        "route": fallback_route,
+        "route": "stock_photo",
         "person_name": None,
         "search_queries": [clean_topic[:35], f"{category} photography"],
         "ai_prompt": (
@@ -760,40 +762,65 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2, is_p
     return out
 
 
-def _fetch_pexels_candidates(query: str, used: set[str], limit: int = 3) -> list[dict]:
-    api_key = os.environ.get("PEXELS_API_KEY", "").strip()
+def _fetch_pixabay_candidates(query: str, used: set[str], limit: int = 3) -> list[dict]:
+    api_key = os.environ.get("PIXABAY_API_KEY", "").strip()
     out = []
     if not api_key or not query:
         return out
     try:
-        url = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode({
-            "query": query, "orientation": "landscape", "per_page": 6, "size": "large"
+        url = "https://pixabay.com/api/?" + urllib.parse.urlencode({
+            "key": api_key,
+            "q": query.strip()[:100],
+            "image_type": "photo",
+            "orientation": "horizontal",
+            "safesearch": "true",
+            "min_width": 1200,
+            "per_page": 10,
         })
-        data = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": api_key, "User-Agent": UA}), timeout=6).read().decode("utf-8"))
-        for ph in data.get("photos", []):
-            src_obj = ph.get("src") or {}
-            full_u = src_obj.get("landscape") or src_obj.get("large2x") or ""
-            thumb_u = src_obj.get("medium") or full_u
-            if not full_u or full_u in used:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            data = json.loads(r.read().decode("utf-8"))
+        history = _load_used_history()
+        for hit in data.get("hits", []):
+            if (hit.get("type") or "").strip().lower() != "photo":
+                continue
+            iw = int(hit.get("imageWidth") or 0)
+            ih = int(hit.get("imageHeight") or 0)
+            if iw < 1200 or ih < 600 or iw <= ih:
+                continue
+            hit_id = hit.get("id")
+            page_url = (hit.get("pageURL") or "").strip()
+            full_u = (hit.get("largeImageURL") or hit.get("webformatURL") or "").strip()
+            thumb_u = (hit.get("webformatURL") or hit.get("previewURL") or full_u).strip()
+            dedup_key = page_url or (f"pixabay:{hit_id}" if hit_id else full_u)
+            if not full_u or full_u in used or (page_url and page_url in used) or (hit_id and f"pixabay:{hit_id}" in used):
+                continue
+            if _is_duplicate_media(dedup_key, None, history, used):
                 continue
             raw = _download_bytes(thumb_u, timeout=6)
-            b64 = _make_thumb_b64(raw) if raw else None
+            if not raw or not _is_acceptable_editorial_photo(raw, allow_portrait=False):
+                continue
+            if _is_duplicate_media(dedup_key, raw, history, used):
+                continue
+            b64 = _make_thumb_b64(raw)
             if b64:
-                author = (ph.get("photographer") or "Pexels Contributor").strip()
+                author = (hit.get("user") or "Pixabay Contributor").strip()
                 out.append({
                     "full_url": full_u,
+                    "fallback_url": thumb_u,
+                    "dedup_key": dedup_key,
                     "thumb_b64": b64,
-                    "credit": f"Photo: {author} / Pexels",
-                    "source_url": ph.get("url") or "",
-                    "license_name": "Pexels License",
-                    "license_url": "https://www.pexels.com/license/",
-                    "source_type": "pexels",
+                    "credit": f"Photo: {author} / Pixabay",
+                    "source_url": page_url,
+                    "license_name": "Pixabay Content License",
+                    "license_url": "https://pixabay.com/service/license-summary/",
+                    "source_type": "pixabay",
                     "is_person": False,
                 })
                 if len(out) >= limit:
                     break
     except Exception as exc:
-        print(f"  [media_engine] _fetch_wikipedia_candidates error: {exc}", file=sys.stderr)
+        print(f"  [media_engine] _fetch_pixabay_candidates error: {type(exc).__name__}", file=sys.stderr)
     return out
 
 
@@ -1283,7 +1310,9 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
     return False, "Pollinations rejected by QC or rate-limited"
 
 
-def _gather_stock_candidates(queries: list[str], route: str, person_name: str | None, used: set[str], max_cands: int = 4) -> list[dict]:
+def _gather_tier1_wikimedia_candidates(
+    queries: list[str], route: str, person_name: str | None, used: set[str], max_cands: int = 4
+) -> list[dict]:
     cands: list[dict] = []
     effective_max = max(max_cands, 6) if route == "wikipedia_person" else max_cands
     if route == "wikipedia_person" and person_name:
@@ -1295,27 +1324,48 @@ def _gather_stock_candidates(queries: list[str], route: str, person_name: str | 
                     cands.extend(fut.result())
                 except Exception:
                     pass
-    if len(cands) < 2 and queries:
-        tasks = []
+    elif route == "wikimedia_entity" and queries:
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-            for q in queries[:3]:
-                tasks.append(pool.submit(_fetch_pexels_candidates, q, used, 2))
-                tasks.append(pool.submit(_fetch_openverse_candidates, q, used, 2))
-                tasks.append(pool.submit(_fetch_wikipedia_candidates, q, used, 2, False))
+            tasks = []
+            for q in queries[:2]:
                 tasks.append(pool.submit(_fetch_commons_candidates, q, used, 2, False))
+                tasks.append(pool.submit(_fetch_wikipedia_candidates, q, used, 2, False))
             for fut in concurrent.futures.as_completed(tasks):
                 try:
                     cands.extend(fut.result())
                 except Exception:
                     pass
-                if len(cands) >= max_cands + 4:
+                if len(cands) >= effective_max:
                     break
     dedup, seen = [], set()
     for c in cands:
-        if c["full_url"] not in seen:
-            seen.add(c["full_url"])
+        key = c.get("dedup_key") or c["full_url"]
+        if key not in seen:
+            seen.add(key)
             dedup.append(c)
     return dedup[:effective_max]
+
+
+def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_cands: int = 4) -> list[dict]:
+    cands: list[dict] = []
+    if not queries:
+        return cands
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        tasks = [pool.submit(_fetch_pixabay_candidates, q, used, 3) for q in queries[:3]]
+        for fut in concurrent.futures.as_completed(tasks):
+            try:
+                cands.extend(fut.result())
+            except Exception:
+                pass
+            if len(cands) >= max_cands + 3:
+                break
+    dedup, seen = [], set()
+    for c in cands:
+        key = c.get("dedup_key") or c["full_url"]
+        if key not in seen:
+            seen.add(key)
+            dedup.append(c)
+    return dedup[:max_cands]
 
 
 def _generate_unique_editorial_card(title: str, category: str, img_id: str, out_path: Path) -> bool:
@@ -1384,10 +1434,13 @@ def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out
             raw_hi = _download_bytes(win["fallback_url"], timeout=12)
         history = _load_used_history()
         used = _load_used_urls()
-        if raw_hi and _is_duplicate_media(win["full_url"], raw_hi, history, used):
+        dedup_url = (win.get("dedup_key") or win["full_url"]).strip()
+        if raw_hi and (_is_duplicate_media(dedup_url, raw_hi, history, used) or _is_duplicate_media(win["full_url"], raw_hi, history, used)):
             return None, {}, f"REJECTED DUPLICATE [{sel_idx}]"
         if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=win["is_person"]):
-            _record_used_media(win["full_url"], raw_hi, out_path.stem)
+            _record_used_media(dedup_url, raw_hi, out_path.stem)
+            if win["full_url"] != dedup_url:
+                _save_used_url(win["full_url"])
             credit_meta = {
                 "image_source_url": (win.get("source_url") or "").strip(),
                 "image_license_name": (win.get("license_name") or "").strip(),
@@ -1441,59 +1494,43 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
     credit = None
     credit_meta: dict = {}
 
-    # STEP 2 / 3: Strictly Vision-Gated Selection
-    if route == "ai_illustration":
-        ok_hf, hf_note = _generate_hf_editorial_image(title, ai_prompt, cat, out_path)
-        if ok_hf:
-            credit = "Illustration: MWN Editorial AI"
-            vision_note = hf_note
+    # STEP 2 / 3: Strict 3-Tier Waterfall (Tier 1 Wikimedia -> Tier 2 Pixabay -> Tier 3 FLUX.1-schnell)
+    if route in ("wikipedia_person", "wikimedia_entity"):
+        t1_max = 6 if route == "wikipedia_person" else 4
+        t1_cands = _gather_tier1_wikimedia_candidates(queries, route, person_name, used, max_cands=t1_max)
+        if t1_cands:
+            credit, credit_meta, vision_note = _try_stock_with_vision(title, summary, t1_cands, out_path)
+            vision_note = f"Tier1 {vision_note}"
+
+    if not credit and queries:
+        t2_cands = _gather_tier2_pixabay_candidates(queries, used, max_cands=4)
+        if t2_cands:
+            credit, credit_meta, t2_note = _try_stock_with_vision(title, summary, t2_cands, out_path)
+            vision_note = f"{vision_note} -> Tier2 Pixabay {t2_note}".strip(" ->")
+        elif route not in ("wikipedia_person", "wikimedia_entity"):
+            t1_fallback = _fetch_commons_candidates(queries[0], used, limit=3, allow_portrait=False)
+            if t1_fallback:
+                credit, credit_meta, fb_note = _try_stock_with_vision(title, summary, t1_fallback, out_path)
+                vision_note = f"{vision_note} -> Tier1b Commons {fb_note}".strip(" ->")
+
+    if not credit:
+        if us_political:
+            lm_idx = base_seed % len(US_LANDMARK_QUERIES)
+            ordered_lm = US_LANDMARK_QUERIES[lm_idx:] + US_LANDMARK_QUERIES[:lm_idx]
+            lm_cands: list[dict] = []
+            for lm_q in ordered_lm[:3]:
+                lm_cands.extend(_fetch_commons_candidates(lm_q, used, limit=2, allow_portrait=False))
+                if len(lm_cands) >= 4:
+                    break
+            if not lm_cands:
+                lm_cands = _fetch_commons_candidates(ordered_lm[0], set(), limit=3, allow_portrait=False)
+            credit, credit_meta, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
+            vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
         else:
-            ok_ai, ai_note = _generate_gemini_editorial_image(title, ai_prompt, cat, out_path)
+            ok_ai, ai_credit, ai_note = _generate_ai_editorial_with_fallback(title, ai_prompt, cat, out_path, base_seed)
             if ok_ai:
-                credit = "Illustration: MWN Editorial AI"
-                vision_note = f"{hf_note} -> {ai_note}"
-            else:
-                cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=4)
-                credit, credit_meta, stock_note = _try_stock_with_vision(title, summary, cands, out_path)
-                vision_note = f"{hf_note} -> {ai_note} -> {stock_note}".strip(" ->")
-                if not credit:
-                    ok_pol, pol_note = _generate_pollinations_with_qc(title, ai_prompt, out_path, base_seed)
-                    if ok_pol:
-                        credit = "Illustration: MWN Graphics"
-                        vision_note = f"{vision_note} -> {pol_note}".strip(" ->")
-    else:
-        cands = _gather_stock_candidates(queries, route, person_name, used, max_cands=4)
-        credit, credit_meta, vision_note = _try_stock_with_vision(title, summary, cands, out_path)
-
-        # If person lookup failed, try thematic stock queries (Openverse + Commons + Wikipedia) before fallback
-        if not credit and route == "wikipedia_person" and queries:
-            theme_cands = _gather_stock_candidates(queries, "stock_photo", None, used, max_cands=4)
-            seen_u = {c["full_url"] for c in cands}
-            theme_cands = [c for c in theme_cands if c["full_url"] not in seen_u]
-            if theme_cands:
-                credit, credit_meta, theme_note = _try_stock_with_vision(title, summary, theme_cands, out_path)
-                vision_note = f"{vision_note} -> Theme {theme_note}".strip(" ->")
-
-        if not credit:
-            if us_political:
-                lm_idx = base_seed % len(US_LANDMARK_QUERIES)
-                ordered_lm = US_LANDMARK_QUERIES[lm_idx:] + US_LANDMARK_QUERIES[:lm_idx]
-                lm_cands: list[dict] = []
-                for lm_q in ordered_lm[:3]:
-                    lm_cands.extend(_fetch_commons_candidates(lm_q, used, limit=2, allow_portrait=False))
-                    if len(lm_cands) >= 4:
-                        break
-                if not lm_cands:
-                    lm_cands = _fetch_commons_candidates(ordered_lm[0], set(), limit=3, allow_portrait=False)
-                credit, credit_meta, lm_note = _try_stock_with_vision(title, summary, lm_cands[:4], out_path, is_landmark_fallback=True)
-                vision_note = f"{vision_note} -> Landmark {lm_note}".strip(" ->")
-            else:
-                ok_ai, ai_credit, ai_note = _generate_ai_editorial_with_fallback(title, ai_prompt, cat, out_path, base_seed)
-                if ok_ai:
-                    credit = ai_credit
-                    vision_note = f"{vision_note} -> {ai_note}".strip(" ->")
-                else:
-                    vision_note = f"{vision_note} -> {ai_note}".strip(" ->")
+                credit = ai_credit
+            vision_note = f"{vision_note} -> Tier3 {ai_note}".strip(" ->")
 
     if credit and out_path.exists() and out_path.stat().st_size > 10_000:
         _mark_image_request_resolved(img_id)
