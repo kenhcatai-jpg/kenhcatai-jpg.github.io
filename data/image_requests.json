@@ -251,9 +251,10 @@
     "summary": "The U.S. military is scheduled to execute the Fort Hood attacker by firing squad this Saturday, marking the first time the armed forces have used this method since 1945.",
     "ai_prompt": "Editorial illustration in the style of The Economist, conceptual legal execution, solemn atmosphere, full bleed 16:9 canvas, no text, no borders",
     "target_path": "assets/images/eaf59f1ba8.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "Tier1 (Wikimedia+Openverse) REJECTED ALL (No appropriate historical or contemporary photo available for execution story.) -> Tier2 (Pixabay+",
-    "requested_at": 1796644419
+    "requested_at": 1796644419,
+    "fulfilled_at": 1796654126
   },
   {
     "img_id": "1f891c2a69",
@@ -267,5 +268,10 @@
     "reason": "Tier2 (Pixabay+Openverse) REJECTED ALL (No candidate shows an Arizona flood rescue; all are unrelated or international.) -> Tier3 HF_TOKEN n",
     "requested_at": 1796644442,
     "fulfilled_at": 1796645125
+  },
+  {
+    "img_id": "6e148a74ac",
+    "status": "done",
+    "fulfilled_at": 1796654126
   }
 ]
