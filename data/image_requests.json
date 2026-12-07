@@ -10,19 +10,9 @@
     "fulfilled_at": 1796580429
   },
   {
-    "img_id": "a1230d8380",
-    "status": "done",
-    "fulfilled_at": 1796580429
-  },
-  {
     "img_id": "ad5fff230a",
     "status": "done",
     "fulfilled_at": 1796580430
-  },
-  {
-    "img_id": "71184f1e1f",
-    "status": "done",
-    "fulfilled_at": 1796580431
   },
   {
     "img_id": "792d6264b1",
@@ -89,19 +79,6 @@
     "fulfilled_at": 1796635912
   },
   {
-    "img_id": "7607d4462f",
-    "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
-    "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
-    "category": "Innovation",
-    "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's…",
-    "ai_prompt": "Conceptual editorial illustration in the style of The Economist and Bloomberg about multiverse animation and storytelling, sophisticated flat vector art, minimalist composition, muted color palette, NO text, NO words, NO letters, NO logos, NO watermarks",
-    "target_path": "assets/images/7607d4462f.jpg",
-    "status": "done",
-    "reason": "HF image failed (black-forest-labs/FLUX.1-schnell HTTP 410: {\"error\":\"The requested model is depr) -> Gemini image failed (gemini-2.5-flash-",
-    "requested_at": 1796638115,
-    "fulfilled_at": 1796639666
-  },
-  {
     "img_id": "4571121e8b",
     "status": "done",
     "fulfilled_at": 1796639666
@@ -110,5 +87,173 @@
     "img_id": "495150d705",
     "status": "done",
     "fulfilled_at": 1796639666
+  },
+  {
+    "img_id": "7607d4462f",
+    "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+    "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+    "category": "Innovation",
+    "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's…",
+    "ai_prompt": "Editorial conceptual illustration in the style of The Economist, featuring a vibrant multi-dimensional animation concept with glowing digital art lines and artistic creativity, minimalist composition, full-bleed edge-to-edge canvas, no borders, no text",
+    "target_path": "assets/images/7607d4462f.jpg",
+    "status": "pending",
+    "reason": "Tier2 Pixabay REJECTED ALL (All candidates are generic stock photos completely unrelated to Spider-Verse.) -> Tier3 HF image failed (black-f",
+    "requested_at": 1796642560
+  },
+  {
+    "img_id": "2b086eb23f",
+    "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+    "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+    "category": "World",
+    "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+    "ai_prompt": "Editorial illustration in the style of The Economist, conceptual aerial view of a vast empty ocean with dramatic clouds, minimal composition, muted professional color palette, full-bleed edge-to-edge 16:9 composition, no text, no borders, no watermarks.",
+    "target_path": "assets/images/2b086eb23f.jpg",
+    "status": "pending",
+    "reason": "Tier1 REJECTED ALL (None of the candidates depict the MH370 search or aircraft properly.) -> Tier2 Pixabay REJECTED ALL (None of the candida",
+    "requested_at": 1796642615
+  },
+  {
+    "img_id": "85b4c59a26",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
+    "title": "Shark bite that killed surfer on NSW coast believed to be from juvenile great white",
+    "category": "Earth",
+    "summary": "It’s the sixth fatal shark attack in Australia this year but the first serious bite ever recorded in the Narooma area",
+    "ai_prompt": "Cinematic editorial photography of an Australian coastline with dramatic waves breaking on a remote sandy beach, overcast sky, moody atmosphere, professional photojournalism style, edge to edge composition, no text.",
+    "target_path": "assets/images/85b4c59a26.jpg",
+    "status": "pending",
+    "reason": "Tier2 Pixabay REJECTED ALL (None of the candidates depict an appropriate coastal or shark attack scene; they show wild) -> Tier3 HF_TOKEN no",
+    "requested_at": 1796642635
+  },
+  {
+    "img_id": "7c73fc0363",
+    "url": "https://www.cbsnews.com/video/controversial-robots-delivering-food-across-los-angeles/",
+    "title": "Controversial robots delivering food across Los Angeles",
+    "category": "US & Canada",
+    "summary": "More than half a million delivery robots are expected to be deployed across American cities in the next decade, with AI supercharging the growth. Akiko…",
+    "ai_prompt": "Editorial photograph of an autonomous delivery robot navigating a sunny Los Angeles sidewalk, sleek modern machine with sensor suite, urban street background with palm trees, natural lighting, documentary style, 16:9 aspect ratio.",
+    "target_path": "assets/images/7c73fc0363.jpg",
+    "status": "pending",
+    "reason": "Tier2 Pixabay REJECTED ALL (none of the candidates show delivery robots or AI automated delivery) -> Tier3 HF_TOKEN not configured -> Gemini",
+    "requested_at": 1796642660
+  },
+  {
+    "img_id": "71184f1e1f",
+    "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+    "title": "Chicago Med star Marlyne Barrett dies aged 48",
+    "category": "Culture",
+    "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+    "ai_prompt": "Editorial portrait of a television actress in sophisticated attire, dramatic studio lighting, professional photography style of The Economist, neutral dark background, 16:9 aspect ratio, full-bleed composition.",
+    "target_path": "assets/images/71184f1e1f.jpg",
+    "status": "pending",
+    "reason": "Tier2 Pixabay REJECTED ALL (None of the candidates depict Marlyne Barrett.) -> Tier3 HF_TOKEN not configured -> Gemini image failed (gemini-",
+    "requested_at": 1796642753
+  },
+  {
+    "img_id": "3a689093b1",
+    "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+    "title": "Two British men freed after 18 years in Dubai prison",
+    "category": "Business",
+    "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+    "ai_prompt": "Editorial illustration in the style of The Economist, conceptual representation of long detention and legal struggle, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, NO text, NO words, NO letters, NO logos, NO watermarks.",
+    "target_path": "assets/images/3a689093b1.jpg",
+    "status": "pending",
+    "reason": "Tier2 Pixabay REJECTED ALL (All candidates are generic stock photos or clip art lacking editorial value.) -> Tier3 HF_TOKEN not configured -",
+    "requested_at": 1796642774
+  },
+  {
+    "img_id": "882b3cff54",
+    "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+    "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+    "category": "Business",
+    "summary": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their…",
+    "ai_prompt": "Editorial illustration in the style of The Economist, depicting elderly healthcare insurance concept with subtle financial charts and medical documents, minimalist style, muted professional color palette, full-bleed 16:9 composition, no text, no borders.",
+    "target_path": "assets/images/882b3cff54.jpg",
+    "status": "pending",
+    "reason": "Tier2 Pixabay REJECTED ALL (All candidates are stock photos or lack proper U.S. newspaper photojournalism standards fo) -> Tier3 HF_TOKEN no",
+    "requested_at": 1796642782
+  },
+  {
+    "img_id": "92dd8d3e5c",
+    "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+    "title": "Army Set to Execute Nidal Hasan by Firing Squad",
+    "category": "US & Canada",
+    "summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The…",
+    "ai_prompt": "Editorial newsroom illustration of military justice and the Supreme Court in the style of The Economist, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, NO text, NO words, NO letters, NO logos, NO watermarks",
+    "target_path": "assets/images/92dd8d3e5c.jpg",
+    "status": "pending",
+    "reason": "Tier1 REJECTED ALL (No candidate accurately depicts Nidal Hasan or the specific event.) -> Tier2 Pixabay REJECTED ALL (No candidate shows Ni",
+    "requested_at": 1796642797
+  },
+  {
+    "img_id": "e72d52815c",
+    "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+    "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+    "category": "Business",
+    "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+    "ai_prompt": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+    "target_path": "assets/images/e72d52815c.jpg",
+    "status": "pending",
+    "reason": "Tier2 Pixabay REJECTED ALL (All candidates show generic German strip mining equipment, unrelated to Pakistan attack.) -> Tier3 HF_TOKEN not ",
+    "requested_at": 1796642801
+  },
+  {
+    "img_id": "d457707e09",
+    "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
+    "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+    "category": "Business",
+    "summary": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with…",
+    "ai_prompt": "Editorial newsroom style photo of packaged peanut butter and jelly sandwiches on a kitchen counter, clean composition, natural lighting, high-end journalism aesthetic",
+    "target_path": "assets/images/d457707e09.jpg",
+    "status": "pending",
+    "reason": "Tier2 Pixabay REJECTED ALL (No relevant photos depicting Uncrustables or snack food shortages.) -> Tier3 HF_TOKEN not configured -> Gemini i",
+    "requested_at": 1796642808
+  },
+  {
+    "img_id": "eaf59f1ba8",
+    "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+    "category": "World",
+    "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+    "ai_prompt": "Editorial illustration in the style of The Economist, conceptual minimalist imagery representing military justice and history, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, NO text, NO words, NO letters, NO logos, NO watermarks.",
+    "target_path": "assets/images/eaf59f1ba8.jpg",
+    "status": "pending",
+    "reason": "Tier1 REJECTED ALL (None of the candidates depict execution context or the specific subject.) -> Tier2 Pixabay REJECTED ALL (All candidate i",
+    "requested_at": 1796642857
+  },
+  {
+    "img_id": "5f452a5f86",
+    "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+    "title": "Trump Visits TSMC Chip-Making Plant in Phoenix",
+    "category": "Innovation",
+    "summary": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips,…",
+    "ai_prompt": "Editorial news photograph in the style of The Economist, featuring a modern semiconductor manufacturing cleanroom with robotic wafer handlers and advanced microchip production equipment, cinematic lighting, realistic documentary style, 16:9 aspect ratio.",
+    "target_path": "assets/images/5f452a5f86.jpg",
+    "status": "pending",
+    "reason": "Tier1 REJECTED ALL (No photos depict Trump visiting the TSMC plant in Phoenix.) -> Tier2 Pixabay REJECTED ALL (None of the candidates depict",
+    "requested_at": 1796642897
+  },
+  {
+    "img_id": "a1230d8380",
+    "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "title": "Five killed in explosion at Russian nuclear centre, officials say",
+    "category": "World",
+    "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+    "ai_prompt": "Editorial illustration of a high-security research facility in a stark minimalist style, muted industrial tones, subtle conceptual art direction, full-bleed composition filling the entire 16:9 canvas with no borders or frames",
+    "target_path": "assets/images/a1230d8380.jpg",
+    "status": "pending",
+    "reason": "Tier1 REJECTED ALL (All candidates depict unrelated historical disasters or incorrect facilities.) -> Tier2 Pixabay REJECTED ALL (All candid",
+    "requested_at": 1796642910
+  },
+  {
+    "img_id": "1f891c2a69",
+    "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+    "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+    "category": "Earth",
+    "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+    "ai_prompt": "Editorial illustration of a dramatic swift water rescue during a severe flash flood in an arid landscape, emergency responders in high-visibility gear deploying equipment near rushing brown floodwaters, cinematic lighting, photojournalism style, full bleed 16:9",
+    "target_path": "assets/images/1f891c2a69.jpg",
+    "status": "pending",
+    "reason": "Tier2 Pixabay REJECTED ALL (All candidates fail to show Arizona flood rescue.) -> Tier3 HF_TOKEN not configured -> Gemini image failed (gemi",
+    "requested_at": 1796643042
   }
 ]
