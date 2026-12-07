@@ -14,6 +14,7 @@ import json
 import re
 import shutil
 from datetime import datetime, timezone
+from email.utils import format_datetime
 from pathlib import Path
 import editorial_guard as eg
 
@@ -44,6 +45,33 @@ def version_local_image(img_url: str) -> str:
             h = hashlib.md5(rel.read_bytes()).hexdigest()[:8]
             return f"{base}?v={h}"
     return img_url
+
+
+def to_rfc822(iso_str: str | None, fallback_dt: datetime) -> str:
+    """Convert an ISO-8601 timestamp to strict RFC-822 (GMT) format."""
+    dt = fallback_dt
+    if iso_str:
+        try:
+            parsed = datetime.fromisoformat(iso_str.strip().replace("Z", "+00:00"))
+            dt = parsed.astimezone(timezone.utc) if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
+        except Exception:
+            dt = fallback_dt
+    return format_datetime(dt, usegmt=True)
+
+
+def rss_image_meta(img_url: str) -> tuple[str, str, int]:
+    """Return (absolute_url, mime_type, byte_length) for an RSS image."""
+    abs_url = img_url if img_url.startswith(("http://", "https://")) else f"{BASE_URL}/{img_url.lstrip('/')}"
+    clean = abs_url.split("?", 1)[0]
+    ext = Path(clean).suffix.lower()
+    mime = {".png": "image/png", ".webp": "image/webp", ".gif": "image/gif"}.get(ext, "image/jpeg")
+    byte_len = 0
+    prefix = f"{BASE_URL}/assets/images/"
+    if clean.startswith(prefix):
+        rel = Path("assets/images") / clean[len(prefix):]
+        if rel.exists():
+            byte_len = rel.stat().st_size
+    return abs_url, mime, byte_len
 
 
 def clean_inline_md(s: str) -> str:
@@ -465,21 +493,34 @@ def main():
     rss_items = []
     for a, slug in selected[:20]:
         link = f"{BASE_URL}/articles/{slug}.html"
+        pub_date = to_rfc822(a.get("published_at"), now_dt)
+        media_tags = ""
+        if a.get("image"):
+            img_url, img_mime, img_len = rss_image_meta(a["image"])
+            media_tags = (
+                f'      <media:content url="{esc(img_url)}" medium="image" width="1200" height="675"/>\n'
+                f'      <enclosure url="{esc(img_url)}" length="{img_len}" type="{img_mime}"/>\n'
+            )
         rss_items.append(
             f"    <item>\n"
             f"      <title>{esc(a['title'])}</title>\n"
             f"      <link>{esc(link)}</link>\n"
             f"      <guid>{esc(link)}</guid>\n"
+            f"      <pubDate>{pub_date}</pubDate>\n"
+            f"      <dc:creator>MWN News Desk</dc:creator>\n"
             f"      <category>{esc(a['category'])}</category>\n"
             f"      <description>{esc(a.get('summary') or a['title'])}</description>\n"
+            f"{media_tags}"
             f"    </item>"
         )
     feed_xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<rss version="2.0">\n  <channel>\n'
+        '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">\n  <channel>\n'
         f'    <title>Meridian World News (MWN)</title>\n'
         f'    <link>{BASE_URL}/</link>\n'
         f'    <description>Latest U.S. &amp; World news briefings from MWN</description>\n'
+        f'    <language>en-US</language>\n'
+        f'    <lastBuildDate>{format_datetime(now_dt, usegmt=True)}</lastBuildDate>\n'
         + "\n".join(rss_items) + "\n  </channel>\n</rss>\n"
     )
     Path("feed.xml").write_text(feed_xml, encoding="utf-8")
