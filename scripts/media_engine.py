@@ -56,7 +56,6 @@ GEMINI_IMAGE_MODELS = [
 HF_TOKEN = os.environ.get("HF_TOKEN", "").strip()
 HF_IMAGE_MODELS = [
     "black-forest-labs/FLUX.1-schnell",
-    "stabilityai/stable-diffusion-xl-base-1.0",
 ]
 KEY_IDX = [0]
 _MODEL_COOLDOWN: dict[str, float] = {}

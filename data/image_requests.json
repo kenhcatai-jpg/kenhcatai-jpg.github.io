@@ -52,9 +52,10 @@
     "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including…",
     "ai_prompt": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
     "target_path": "assets/images/0cd16ce775.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "REJECTED ALL (Candidates show impersonators or unrelated locations, failing editorial standards.) -> Theme REJECTED ALL (All candidates are ",
-    "requested_at": 1796616355
+    "requested_at": 1796616355,
+    "fulfilled_at": 1796625240
   },
   {
     "img_id": "ff179cccdc",
@@ -64,8 +65,9 @@
     "summary": "PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!",
     "ai_prompt": "A conceptual editorial illustration in the style of The Economist, depicting a stylized digital network of data nodes with a silhouette of a person standing at a crossroads of glowing circuits, symbolizing the impact of artificial intelligence on entry-level careers and corporate strategy, sophisticated color palette, minimalist design, no text, no words, no letters, no logos, no watermarks.",
     "target_path": "assets/images/ff179cccdc.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "HF image failed (stabilityai/stable-diffusion-xl-base-1.0 HTTP 410: {\"error\":\"The requested model) -> Gemini image failed -> REJECTED ALL (A",
-    "requested_at": 1796616416
+    "requested_at": 1796616416,
+    "fulfilled_at": 1796625241
   }
 ]
