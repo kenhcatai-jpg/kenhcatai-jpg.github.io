@@ -625,12 +625,6 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2, is_p
         )
         data = json.loads(urllib.request.urlopen(urllib.request.Request(api, headers={"User-Agent": COMMONS_UA}), timeout=6).read().decode("utf-8"))
         pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
-        if allow_portrait:
-            def _is_landscape(pg_obj):
-                ii_obj = (pg_obj.get("imageinfo") or [{}])[0]
-                pw, ph = int(ii_obj.get("width") or 0), int(ii_obj.get("height") or 0)
-                return 0 if (pw >= ph * 1.15) else 1
-            pages = sorted(pages, key=lambda p: (_is_landscape(p), p.get("index", 99)))
         for pg in pages:
             src = pg.get("thumbnail", {}).get("source", "")
             low = src.lower()
@@ -657,8 +651,8 @@ def _fetch_wikipedia_candidates(query: str, used: set[str], limit: int = 2, is_p
                 })
                 if len(out) >= limit:
                     break
-    except Exception:
-        pass
+    except Exception as exc:
+        print(f"  [media_engine] _fetch_wikipedia_candidates error: {exc}", file=sys.stderr)
     return out
 
 
@@ -694,8 +688,8 @@ def _fetch_pexels_candidates(query: str, used: set[str], limit: int = 3) -> list
                 })
                 if len(out) >= limit:
                     break
-    except Exception:
-        pass
+    except Exception as exc:
+        print(f"  [media_engine] _fetch_wikipedia_candidates error: {exc}", file=sys.stderr)
     return out
 
 
@@ -716,8 +710,16 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
             def _is_landscape(pg_obj):
                 ii_obj = (pg_obj.get("imageinfo") or [{}])[0]
                 pw, ph = int(ii_obj.get("width") or 0), int(ii_obj.get("height") or 0)
-                return 0 if (pw >= ph * 1.15) else 1
-            pages = sorted(pages, key=lambda p: (_is_landscape(p), p.get("index", 99)))
+                return pw >= ph * 1.15
+            landscapes = [p for p in pages if _is_landscape(p)]
+            portraits = [p for p in pages if not _is_landscape(p)]
+            interleaved = []
+            for i in range(max(len(landscapes), len(portraits))):
+                if i < len(landscapes):
+                    interleaved.append(landscapes[i])
+                if i < len(portraits):
+                    interleaved.append(portraits[i])
+            pages = interleaved
         bad_tokens = (
             "satellite", "earth_from_space", "blue_marble", "map", "flag_of", "logo",
             "icon", "diagram", "chart", "coat_of_arms", "seal_of", "signature", "svg", "locator",
@@ -763,8 +765,8 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
                 })
                 if len(out) >= limit:
                     break
-    except Exception:
-        pass
+    except Exception as exc:
+        print(f"  [media_engine] _fetch_wikipedia_candidates error: {exc}", file=sys.stderr)
     return out
 
 
@@ -1172,10 +1174,11 @@ def _generate_pollinations_with_qc(title: str, ai_prompt: str, out_path: Path, b
 
 def _gather_stock_candidates(queries: list[str], route: str, person_name: str | None, used: set[str], max_cands: int = 4) -> list[dict]:
     cands: list[dict] = []
+    effective_max = max(max_cands, 6) if route == "wikipedia_person" else max_cands
     if route == "wikipedia_person" and person_name:
         with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-            f_wiki = pool.submit(_fetch_wikipedia_candidates, person_name, used, 2, True)
-            f_comm = pool.submit(_fetch_commons_candidates, person_name, used, 2, True)
+            f_wiki = pool.submit(_fetch_wikipedia_candidates, person_name, used, 3, True)
+            f_comm = pool.submit(_fetch_commons_candidates, person_name, used, 3, True)
             for fut in (f_wiki, f_comm):
                 try:
                     cands.extend(fut.result())
@@ -1201,7 +1204,7 @@ def _gather_stock_candidates(queries: list[str], route: str, person_name: str | 
         if c["full_url"] not in seen:
             seen.add(c["full_url"])
             dedup.append(c)
-    return dedup[:max_cands]
+    return dedup[:effective_max]
 
 
 def _generate_unique_editorial_card(title: str, category: str, img_id: str, out_path: Path) -> bool:

@@ -81,5 +81,10 @@
     "status": "pending",
     "reason": "HF image failed (black-forest-labs/FLUX.1-schnell HTTP 410: {\"error\":\"The requested model is depr) -> Gemini image failed (gemini-2.5-flash-",
     "requested_at": 1796630780
+  },
+  {
+    "img_id": "3d97a73293",
+    "status": "done",
+    "fulfilled_at": 1796635912
   }
 ]
