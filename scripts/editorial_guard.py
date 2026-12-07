@@ -2,6 +2,7 @@
 """Shared editorial quality gate, anti-AI-slop filter, 72-hour topic dedup, and Gemini JSON rotation."""
 import json
 import re
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime
@@ -244,13 +245,17 @@ def call_gemini_json(
     timeout: int = 35,
     log_prefix: str = "",
 ) -> dict | None:
-    """Call Gemini generateContent rotating across keys and falling back across models on 429/403/404."""
+    """Call Gemini generateContent rotating across keys and falling back across models on 429/403/404, with 5xx backoff."""
     ua = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
     pfx = f"{log_prefix} " if log_prefix else ""
-    while state[0] < len(models):
-        model = models[state[0]]
-        while state[1] < len(api_keys):
-            key = api_keys[state[1]]
+    temp_model_idx = state[0]
+    while temp_model_idx < len(models):
+        model = models[temp_model_idx]
+        start_key = state[1] if temp_model_idx == state[0] else 0
+        key_idx = start_key
+        overloaded_5xx = False
+        while key_idx < len(api_keys):
+            key = api_keys[key_idx]
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
             req = urllib.request.Request(
                 url,
@@ -258,22 +263,43 @@ def call_gemini_json(
                 method="POST",
                 headers={"Content-Type": "application/json", "User-Agent": ua},
             )
-            try:
-                with urllib.request.urlopen(req, timeout=timeout) as resp:
-                    data = json.loads(resp.read().decode("utf-8"))
-                raw = data["candidates"][0]["content"]["parts"][0]["text"]
-                return json.loads(raw)
-            except urllib.error.HTTPError as e:
-                if e.code in (429, 403):
-                    print(f"[{pfx}ROTATE] {model} Key #{state[1] + 1} hit HTTP {e.code}, switching to next key...")
-                    state[1] += 1
-                    continue
-                if e.code in (400, 404):
-                    print(f"[{pfx}MODEL-SKIP] {model} returned HTTP {e.code}, falling back...")
-                    break
-                raise
+            hit_5xx = False
+            for attempt in range(1, 4):
+                try:
+                    with urllib.request.urlopen(req, timeout=timeout) as resp:
+                        data = json.loads(resp.read().decode("utf-8"))
+                    raw = data["candidates"][0]["content"]["parts"][0]["text"]
+                    return json.loads(raw)
+                except urllib.error.HTTPError as e:
+                    if e.code in (500, 502, 503, 504):
+                        if attempt < 3:
+                            wait_s = 3 * attempt
+                            print(f"[{pfx}RETRY-5XX] {model} Key #{key_idx + 1} hit HTTP {e.code}, retrying in {wait_s}s ({attempt}/3)...")
+                            time.sleep(wait_s)
+                            continue
+                        print(f"[{pfx}OVERLOAD-5XX] {model} still HTTP {e.code} after 3 attempts, trying next model...")
+                        hit_5xx = True
+                        overloaded_5xx = True
+                        break
+                    if e.code in (429, 403):
+                        print(f"[{pfx}ROTATE] {model} Key #{key_idx + 1} hit HTTP {e.code}, switching to next key...")
+                        key_idx += 1
+                        if temp_model_idx == state[0]:
+                            state[1] = key_idx
+                        break
+                    if e.code in (400, 404):
+                        print(f"[{pfx}MODEL-SKIP] {model} returned HTTP {e.code}, falling back...")
+                        key_idx = len(api_keys)
+                        break
+                    raise
+            if hit_5xx:
+                break
+        if overloaded_5xx:
+            temp_model_idx += 1
+            continue
         state[0] += 1
         state[1] = 0
+        temp_model_idx = state[0]
         if state[0] < len(models):
             print(f"[{pfx}MODEL-FALLBACK] Exhausted keys on {model}, switching to {models[state[0]]}...")
     return None

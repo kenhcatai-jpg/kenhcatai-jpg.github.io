@@ -167,6 +167,7 @@ def main():
     if not API_KEYS:
         print("[NICHE SEO] No GEMINI_API_KEYS configured — skipping.")
         return
+    print(f"[GEMINI] Loaded {len(API_KEYS)} unique Gemini API key(s) | models={MODEL_CHAIN}")
 
     today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     log_path = Path("data/niche_seo_log.json")

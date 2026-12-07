@@ -348,6 +348,7 @@ def main():
     if not API_KEYS:
         print("No GEMINI_API_KEYS configured — skipping auto-article generation.")
         return
+    print(f"[GEMINI] Loaded {len(API_KEYS)} unique Gemini API key(s) | models={MODEL_CHAIN}")
 
     news = json.loads(Path("data/news.json").read_text(encoding="utf-8"))
     art_path = Path("data/articles.json")
