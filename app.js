@@ -10,10 +10,11 @@ function esc(s) {
 
 function timeAgo(iso) {
   const mins = Math.max(1, Math.floor((Date.now() - new Date(iso).getTime()) / 60000));
-  if (mins < 60) return `${mins} mins ago`;
+  if (mins < 60) return `${mins} ${mins === 1 ? "min" : "mins"} ago`;
   const hrs = Math.floor(mins / 60);
-  if (hrs < 24) return `${hrs} hrs ago`;
-  return `${Math.floor(hrs / 24)} days ago`;
+  if (hrs < 24) return `${hrs} ${hrs === 1 ? "hr" : "hrs"} ago`;
+  const days = Math.floor(hrs / 24);
+  return `${days} ${days === 1 ? "day" : "days"} ago`;
 }
 
 function storyKey(a) {

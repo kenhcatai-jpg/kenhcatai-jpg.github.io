@@ -62,11 +62,26 @@ FEEDS = [
     {"category": "Sport", "source": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml"},
 ]
 
+RSS_BOILERPLATE_RE = re.compile(
+    r"\s*(?:"
+    r"Get our breaking news email|"
+    r"Sign up (?:for|to)\b|"
+    r"Continue reading\b|"
+    r"Read more\s*:|"
+    r"Subscribe (?:to|for|now)\b|"
+    r"Follow our\b|"
+    r"Download (?:the|our) (?:free )?app\b"
+    r").*$",
+    re.I,
+)
+
+
 def clean_text(raw: str, max_len: int = 155) -> str:
     if not raw:
         return ""
     text = html.unescape(re.sub(r"<[^>]+>", " ", raw))
     text = re.sub(r"\s+", " ", text).strip()
+    text = RSS_BOILERPLATE_RE.sub("", text).rstrip(" ,;|-–—")
     if len(text) > max_len:
         text = text[: max_len - 1].rsplit(" ", 1)[0] + "…"
     return text
