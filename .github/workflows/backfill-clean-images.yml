@@ -39,6 +39,7 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }},${{ secrets.GEMINI_API_KEY_4 }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          DVIDS_API_KEY: ${{ secrets.DVIDS_API_KEY }}
         run: |
           if [ "${{ github.event.inputs.only_graphics }}" = "true" ]; then
             python3 scripts/backfill_clean_images.py --only-graphics --ids "${{ github.event.inputs.target_ids }}"

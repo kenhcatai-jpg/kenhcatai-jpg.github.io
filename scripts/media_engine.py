@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Gemini Vision-Driven 2-Tier DMCA-Free Editorial Media Engine for mwnwire.live (v2.3).
+Gemini Vision-Driven 2-Tier DMCA-Free Editorial Media Engine for mwnwire.live (v2.4).
 - Step 1 (Gemini Flash JSON): Analyzes article context -> selects route
   ("wikipedia_person" | "wikimedia_entity" | "stock_photo"), exact person_name,
   2-3 concrete English photography search_queries, and fallback ai_prompt.
 - Tier 1 (Wikimedia Commons / Wikipedia + Openverse API): For real named persons, landmarks, places, or agencies.
-- Tier 2 (Pixabay Photo API + Openverse API): Real horizontal photos only (Pixabay: image_type=photo&orientation=horizontal&safesearch=true&min_width=1200; Openverse: license_type=commercial&aspect_ratio=wide&page_size=6)
-  with Gemini Vision QC and deduplication against recently used media.
+- Tier 2 (6 Real-Photo Sources: Pixabay, Unsplash, Openverse, Wikimedia Commons, DVIDS Public Domain, NASA Image Library):
+  Real horizontal photos only with Gemini Vision QC, category-aware priority routing, and deduplication.
 - Hold-Until-Image: If no clean real photo passes Vision QC, enqueue in data/image_requests.json (pending)
   so the 6x/day Antigravity schedule fulfills it via scripts/fulfill_image_request.py and promotes the draft.
 """
@@ -1492,29 +1492,291 @@ def _gather_tier1_wikimedia_candidates(
     return _dedup_candidates(cands, effective_max)
 
 
+_DVIDS_DOWN = [False]
+_NASA_DOWN = [False]
+
+
+def _fetch_dvids_candidates(query: str, used: set[str], limit: int = 3) -> list[dict]:
+    """Fetch high-res landscape Public Domain photos from DVIDS API (requires DVIDS_API_KEY)."""
+    out: list[dict] = []
+    api_key = (os.environ.get("DVIDS_API_KEY") or "").strip()
+    if not api_key or _DVIDS_DOWN[0] or not query:
+        return out
+    bad_tokens = (
+        "logo", "icon", "graphic", "infographic", "poster", "flyer",
+        "seal", "badge", "chart", "map", "diagram", "patch",
+    )
+    req_headers = {"User-Agent": "mwn-newsroom/1.0 (+https://mwnwire.live)"}
+
+    def _search_dvids(q_str: str) -> list[dict]:
+        api = "https://api.dvidshub.net/search?" + urllib.parse.urlencode([
+            ("api_key", api_key),
+            ("q", q_str.strip()[:100]),
+            ("type[]", "image"),
+            ("max_results", "10"),
+        ])
+        req = urllib.request.Request(api, headers=req_headers)
+        with urllib.request.urlopen(req, timeout=10) as r:
+            return json.loads(r.read().decode("utf-8")).get("results") or []
+
+    try:
+        results = _search_dvids(query)
+        words = query.strip().split()
+        if not results and len(words) > 2:
+            results = _search_dvids(" ".join(words[:2]))
+        if not results:
+            return out
+
+        history = _load_used_history()
+        checked = 0
+        for res in results:
+            if checked >= limit + 4:
+                break
+            if (res.get("aspect_ratio") or "").lower() != "landscape":
+                continue
+            w = int(res.get("width") or 0)
+            h = int(res.get("height") or 0)
+            if w < 1000 or h < 550 or w <= h:
+                continue
+            title_l = (res.get("title") or "").lower()
+            landing_u = (res.get("url") or "").strip()
+            if any(bt in title_l or bt in landing_u.lower() for bt in bad_tokens):
+                continue
+            if landing_u and (landing_u in used or _is_duplicate_media(landing_u, None, history, used)):
+                continue
+
+            aid = (res.get("id") or "").strip()
+            if not aid:
+                continue
+            checked += 1
+            asset_api = "https://api.dvidshub.net/asset?" + urllib.parse.urlencode({
+                "api_key": api_key,
+                "id": aid,
+            })
+            with urllib.request.urlopen(urllib.request.Request(asset_api, headers=req_headers), timeout=8) as ar:
+                asset_res = json.loads(ar.read().decode("utf-8")).get("results") or {}
+            full_u = (asset_res.get("image") or "").strip()
+            if not full_u or full_u in used or _is_duplicate_media(full_u, None, history, used):
+                continue
+
+            raw = _download_bytes(full_u, timeout=10)
+            if not raw or not _is_acceptable_editorial_photo(raw, allow_portrait=False):
+                continue
+            dedup_key = landing_u or full_u
+            if _is_duplicate_media(dedup_key, raw, history, used):
+                continue
+
+            b64 = _make_thumb_b64(raw)
+            if not b64:
+                continue
+
+            author = (res.get("credit") or "").strip()
+            unit_name = (res.get("unit_name") or "").strip()
+            if author:
+                cred = f"Photo: {author} / U.S. DoD / DVIDS"
+            elif unit_name:
+                cred = f"Photo: {unit_name} / U.S. DoD / DVIDS"
+            else:
+                cred = "Photo: U.S. DoD / DVIDS"
+            if len(cred) > 90:
+                cred = f"Photo: {author[:45]} / U.S. DoD / DVIDS" if author else "Photo: U.S. DoD / DVIDS"
+
+            out.append({
+                "full_url": full_u,
+                "fallback_url": (res.get("thumbnail") or full_u).strip(),
+                "dedup_key": dedup_key,
+                "thumb_b64": b64,
+                "credit": cred[:90],
+                "source_url": landing_u or full_u,
+                "license_name": "Public Domain (U.S. DoD)",
+                "license_url": "https://www.dvidshub.net/about/copyright",
+                "source_type": "dvids",
+                "is_person": False,
+                "width": w,
+                "height": h,
+            })
+            if len(out) >= limit:
+                break
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403, 429):
+            _DVIDS_DOWN[0] = True
+        print(f"  [media_engine] _fetch_dvids_candidates HTTP {e.code}", file=sys.stderr)
+    except Exception as exc:
+        print(f"  [media_engine] _fetch_dvids_candidates error: {type(exc).__name__}", file=sys.stderr)
+    return out
+
+
+def _fetch_nasa_candidates(query: str, used: set[str], limit: int = 3) -> list[dict]:
+    """Fetch high-res landscape Public Domain photos from NASA Image & Video Library API."""
+    out: list[dict] = []
+    if _NASA_DOWN[0] or not query:
+        return out
+    bad_tokens = (
+        "logo", "icon", "diagram", "chart", "graph", "infographic",
+        "poster", "patch", "emblem", "insignia", "blueprint", "slide",
+    )
+    try:
+        api = "https://images-api.nasa.gov/search?" + urllib.parse.urlencode({
+            "q": query.strip()[:100],
+            "media_type": "image",
+            "page_size": "10",
+        })
+        req = urllib.request.Request(api, headers={"User-Agent": "mwn-newsroom/1.0 (+https://mwnwire.live)"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            data = json.loads(r.read().decode("utf-8"))
+        items = (data.get("collection") or {}).get("items") or []
+        history = _load_used_history()
+        for item in items:
+            meta = (item.get("data") or [{}])[0] or {}
+            links = item.get("links") or []
+            nasa_id = (meta.get("nasa_id") or "").strip()
+            title_l = (meta.get("title") or "").lower()
+            if any(bt in title_l for bt in bad_tokens):
+                continue
+
+            land_links: list[dict] = []
+            for lk in links:
+                if (lk.get("render") or "").lower() != "image":
+                    continue
+                href = (lk.get("href") or "").strip()
+                if href.startswith("http://"):
+                    href = "https://" + href[7:]
+                low_h = href.lower()
+                if not low_h.endswith((".jpg", ".jpeg", ".png")):
+                    continue
+                w = int(lk.get("width") or 0)
+                h = int(lk.get("height") or 0)
+                if w >= 900 and h >= 500 and w > h:
+                    land_links.append({
+                        "href": href,
+                        "w": w,
+                        "h": h,
+                        "size": int(lk.get("size") or 0),
+                    })
+            if not land_links:
+                continue
+
+            large = [x for x in land_links if "~large." in x["href"].lower()]
+            medium = [x for x in land_links if "~medium." in x["href"].lower()]
+            if large:
+                best = large[0]
+            else:
+                under_limit = [x for x in land_links if x["size"] == 0 or x["size"] <= 8_000_000]
+                pool_links = under_limit or land_links
+                best = max(pool_links, key=lambda x: x["w"])
+            preview = medium[0] if medium else best
+
+            full_u = best["href"]
+            preview_u = preview["href"]
+            source_url = f"https://images.nasa.gov/details/{nasa_id}" if nasa_id else full_u
+            if source_url in used or full_u in used:
+                continue
+            if _is_duplicate_media(source_url, None, history, used) or _is_duplicate_media(full_u, None, history, used):
+                continue
+
+            raw = _download_bytes(preview_u, timeout=10) or _download_bytes(full_u, timeout=10)
+            if not raw or not _is_acceptable_editorial_photo(raw, allow_portrait=False):
+                continue
+            if _is_duplicate_media(source_url, raw, history, used):
+                continue
+
+            b64 = _make_thumb_b64(raw)
+            if not b64:
+                continue
+
+            photographer = (meta.get("photographer") or "").strip()
+            center = (meta.get("center") or "").strip()
+            if photographer and photographer.lower() != "nasa":
+                cred = f"Photo: {photographer} / NASA"
+            elif center:
+                cred = f"Photo: NASA ({center})"
+            else:
+                cred = "Photo: NASA"
+
+            out.append({
+                "full_url": full_u,
+                "fallback_url": preview_u,
+                "dedup_key": source_url,
+                "thumb_b64": b64,
+                "credit": cred[:90],
+                "source_url": source_url,
+                "license_name": "Public Domain (NASA)",
+                "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+                "source_type": "nasa",
+                "is_person": False,
+                "width": best["w"],
+                "height": best["h"],
+            })
+            if len(out) >= limit:
+                break
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            _NASA_DOWN[0] = True
+        print(f"  [media_engine] _fetch_nasa_candidates HTTP {e.code}", file=sys.stderr)
+    except Exception as exc:
+        print(f"  [media_engine] _fetch_nasa_candidates error: {type(exc).__name__}", file=sys.stderr)
+    return out
+
+
 def _gather_4source_real_candidates(
-    queries: list[str], used: set[str], max_cands: int = 8, allow_portrait: bool = False
+    queries: list[str],
+    used: set[str],
+    max_cands: int = 10,
+    allow_portrait: bool = False,
+    category: str = "",
 ) -> list[dict]:
     if not queries:
         return []
+    cat_l = (category or "").strip().lower()
+    dvids_priority = cat_l in ("readiness", "us & canada", "world", "earth")
+    nasa_priority = cat_l in ("earth", "innovation")
+
     px_cands: list[dict] = []
     un_cands: list[dict] = []
     ov_cands: list[dict] = []
     wm_cands: list[dict] = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+    dv_cands: list[dict] = []
+    na_cands: list[dict] = []
+
+    dv_queries = queries[:2] if dvids_priority else queries[:1]
+    dv_lim = 3 if dvids_priority else 2
+    na_queries = queries[:2] if nasa_priority else queries[:1]
+    na_lim = 3 if nasa_priority else 1
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         px_futs = [pool.submit(_fetch_pixabay_candidates, q, used, 2) for q in queries[:2]]
         un_futs = [pool.submit(_fetch_unsplash_candidates, q, used, 2) for q in queries[:2]]
         ov_futs = [pool.submit(_fetch_openverse_candidates, q, used, 2) for q in queries[:2]]
         wm_futs = [pool.submit(_fetch_commons_candidates, q, used, 2, allow_portrait) for q in queries[:2]]
-        for futs, bucket in ((px_futs, px_cands), (un_futs, un_cands), (ov_futs, ov_cands), (wm_futs, wm_cands)):
+        dv_futs = [pool.submit(_fetch_dvids_candidates, q, used, dv_lim) for q in dv_queries]
+        na_futs = [pool.submit(_fetch_nasa_candidates, q, used, na_lim) for q in na_queries]
+        for futs, bucket in (
+            (px_futs, px_cands),
+            (un_futs, un_cands),
+            (ov_futs, ov_cands),
+            (wm_futs, wm_cands),
+            (dv_futs, dv_cands),
+            (na_futs, na_cands),
+        ):
             for fut in futs:
                 try:
                     bucket.extend(fut.result())
                 except Exception:
                     pass
+
+    if cat_l == "earth":
+        order = (na_cands, dv_cands, px_cands, un_cands, ov_cands, wm_cands)
+    elif dvids_priority:
+        order = (dv_cands, px_cands, un_cands, ov_cands, wm_cands, na_cands)
+    elif nasa_priority:
+        order = (na_cands, px_cands, un_cands, ov_cands, wm_cands, dv_cands)
+    else:
+        order = (px_cands, un_cands, ov_cands, wm_cands, dv_cands, na_cands)
+
     interleaved: list[dict] = []
-    for i in range(max(len(px_cands), len(un_cands), len(ov_cands), len(wm_cands))):
-        for bucket in (px_cands, un_cands, ov_cands, wm_cands):
+    max_len = max((len(b) for b in order), default=0)
+    for i in range(max_len):
+        for bucket in order:
             if i < len(bucket):
                 interleaved.append(bucket[i])
     return _dedup_candidates(interleaved, max_cands)
@@ -1626,12 +1888,12 @@ def search_real_photo_2_rounds(
             vision_note = f"Round1-Tier1 {vision_note}"
 
     if not credit and queries:
-        r1_cands = _gather_4source_real_candidates(queries, used, max_cands=8, allow_portrait=False)
+        r1_cands = _gather_4source_real_candidates(queries, used, max_cands=10, allow_portrait=False, category=category)
         if r1_cands:
             credit, credit_meta, r1_note = _try_stock_with_vision(title, summary, r1_cands, out_path)
-            vision_note = f"{vision_note} -> Round1-4Src {r1_note}".strip(" ->")
+            vision_note = f"{vision_note} -> Round1-6Src {r1_note}".strip(" ->")
 
-    # ROUND 2: Broader 2-3 word visual context queries across all 4 sources
+    # ROUND 2: Broader 2-3 word visual context queries across all 6 sources
     if not credit and context_queries:
         q1_low = {q.lower() for q in queries}
         fb_ctx = _build_fallback_context_queries(title, summary, category)
@@ -1643,15 +1905,15 @@ def search_real_photo_2_rounds(
                 seen_r2.add(ql)
                 merged_r2.append(q)
         r2_queries = merged_r2[:3] or context_queries
-        r2_cands = _gather_4source_real_candidates(r2_queries, used, max_cands=8, allow_portrait=False)
+        r2_cands = _gather_4source_real_candidates(r2_queries, used, max_cands=10, allow_portrait=False, category=category)
         if r2_cands:
             credit, credit_meta, r2_note = _try_stock_with_vision(
                 title, summary, r2_cands, out_path, is_context_round=True
             )
-            vision_note = f"{vision_note} -> Round2-Context-4Src {r2_note}".strip(" ->")
+            vision_note = f"{vision_note} -> Round2-Context-6Src {r2_note}".strip(" ->")
         rem_r2 = [q for q in merged_r2[3:6] if q]
         if not credit and rem_r2:
-            r2b_cands = _gather_4source_real_candidates(rem_r2, used, max_cands=8, allow_portrait=False)
+            r2b_cands = _gather_4source_real_candidates(rem_r2, used, max_cands=10, allow_portrait=False, category=category)
             if r2b_cands:
                 credit, credit_meta, r2b_note = _try_stock_with_vision(
                     title, summary, r2b_cands, out_path, is_context_round=True
@@ -1737,3 +1999,40 @@ def ensure_clean_image(
             context_queries=context_queries,
         )
     return "", "", {"route": route, "vision": vision_note or "held awaiting image", "final_source": "HELD_PENDING_IMAGE", "is_fallback": True, "img_id": img_id}
+
+
+if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="MWN Media Engine CLI (--dry-run for safe testing)")
+    parser.add_argument("--dry-run", action="store_true", help="Query sources without writing any files")
+    parser.add_argument("--source", choices=["dvids", "nasa", "all"], default="all", help="Source to query")
+    parser.add_argument("--query", required=True, help="Search query")
+    parser.add_argument("--category", default="Readiness", help="Article category")
+    args = parser.parse_args()
+
+    if not args.dry_run:
+        print("Use --dry-run for standalone CLI testing.", file=sys.stderr)
+        sys.exit(1)
+
+    used_urls = _load_used_urls()
+    if args.source == "dvids":
+        results = _fetch_dvids_candidates(args.query, used_urls, limit=3)
+    elif args.source == "nasa":
+        results = _fetch_nasa_candidates(args.query, used_urls, limit=3)
+    else:
+        results = _gather_4source_real_candidates([args.query], used_urls, max_cands=10, category=args.category)
+
+    summary = [
+        {
+            "source_type": c.get("source_type"),
+            "full_url": c.get("full_url"),
+            "width": c.get("width"),
+            "height": c.get("height"),
+            "credit": c.get("credit"),
+            "license_name": c.get("license_name"),
+            "source_url": c.get("source_url"),
+        }
+        for c in results
+    ]
+    print(json.dumps({"count": len(summary), "candidates": summary}, indent=2))
