@@ -131,7 +131,7 @@
 <body>
   <div class="wrap">
     <div class="top-tabs">
-      <button class="pill active" id="tab-btn-fb" data-tab="fb">Nhóm Báo Mỹ (5 Fanpage)</button>
+      <button class="pill active" id="tab-btn-fb" data-tab="fb">Nhóm Báo Mỹ (6 Fanpage)</button>
       <button class="pill" id="tab-btn-web" data-tab="web">Sức khỏe Website (MWN)</button>
       <span class="spacer"></span>
       <a class="pill" href="https://mwnwire.goatcounter.com/" target="_blank" rel="noopener noreferrer">Xem Live GoatCounter ↗</a>
@@ -143,7 +143,7 @@
     <section id="tab-fb">
       <div class="header-row">
         <div>
-          <h1>Báo cáo tăng trưởng nhóm Báo Mỹ (5 Fanpage)</h1>
+          <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (6 Fanpage)</h1>
           <p id="meta-line" class="sub">Đang tải dữ liệu trực tiếp…</p>
         </div>
         <div class="range-group" id="range-group-fb">
@@ -159,7 +159,7 @@
         <div class="kpi"><div class="kpi-label" id="k-latest-lbl">Reach ngày gần nhất</div><div id="k-latest" class="kpi-val">0</div><div id="k-delta" class="kpi-sub">Cập nhật 3 lần/ngày</div></div>
         <div class="kpi"><div class="kpi-label">Tổng lượt xem</div><div id="k-views" class="kpi-val">0</div><div class="kpi-sub">Tích lũy trong kỳ</div></div>
         <div class="kpi"><div class="kpi-label">Tổng tương tác</div><div id="k-eng" class="kpi-val">0</div><div class="kpi-sub">Like / Comment / Share</div></div>
-        <div class="kpi"><div class="kpi-label">Tổng Follower</div><div id="k-fol" class="kpi-val">0</div><div class="kpi-sub">5 Fanpage</div></div>
+        <div class="kpi"><div class="kpi-label">Tổng Follower</div><div id="k-fol" class="kpi-val">0</div><div id="k-fol-sub" class="kpi-sub">6 Fanpage</div></div>
       </div>
 
       <div class="charts-grid">
@@ -180,7 +180,7 @@
       </div>
 
       <div class="panel">
-        <h2>Chi tiết 5 Fanpage trong kỳ</h2>
+        <h2 id="fb-table-title">Chi tiết 6 Fanpage trong kỳ</h2>
         <table>
           <thead>
             <tr>
@@ -291,7 +291,8 @@
       "1484406524758332": "fb_usfd",
       "1375529128986682": "fb_agw",
       "1489084377623417": "fb_atw",
-      "1382397188299767": "fb_mwnd"
+      "1382397188299767": "fb_mwnd",
+      "1494306517102766": "fb_sd"
     };
     function mergeReferrers(refs) {
       const map = new Map();
@@ -325,6 +326,16 @@
     /* -------- TAB 1: FANPAGE REACH -------- */
     function renderFB() {
       if (!fbData) return;
+      const pageCount = (fbData.pages || []).length;
+      if (pageCount > 0) {
+        document.getElementById("tab-btn-fb").textContent = `Nhóm Báo Mỹ (${pageCount} Fanpage)`;
+        const fbTitle = document.getElementById("fb-title");
+        if (fbTitle) fbTitle.textContent = `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Fanpage)`;
+        const folSub = document.getElementById("k-fol-sub");
+        if (folSub) folSub.textContent = `${pageCount} Fanpage`;
+        const tblTitle = document.getElementById("fb-table-title");
+        if (tblTitle) tblTitle.textContent = `Chi tiết ${pageCount} Fanpage trong kỳ`;
+      }
       const dailyAll = fbData.daily || [];
       const slice = fbDays >= 9999 ? dailyAll : dailyAll.slice(-fbDays);
       const firstD = slice[0]?.date || "-";
