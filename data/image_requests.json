@@ -86,5 +86,17 @@
     "img_id": "3d97a73293",
     "status": "done",
     "fulfilled_at": 1796635912
+  },
+  {
+    "img_id": "7607d4462f",
+    "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+    "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+    "category": "Innovation",
+    "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's…",
+    "ai_prompt": "Conceptual editorial illustration in the style of The Economist and Bloomberg about multiverse animation and storytelling, sophisticated flat vector art, minimalist composition, muted color palette, NO text, NO words, NO letters, NO logos, NO watermarks",
+    "target_path": "assets/images/7607d4462f.jpg",
+    "status": "pending",
+    "reason": "HF image failed (black-forest-labs/FLUX.1-schnell HTTP 410: {\"error\":\"The requested model is depr) -> Gemini image failed (gemini-2.5-flash-",
+    "requested_at": 1796638115
   }
 ]
