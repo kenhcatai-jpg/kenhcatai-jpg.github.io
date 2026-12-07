@@ -588,7 +588,7 @@ def _lookup_commons_file_credit(image_url: str) -> str:
     return tasl["credit"] if tasl else "Photo: Wikimedia Commons (CC BY-SA)"
 
 
-def _is_acceptable_editorial_photo(raw: bytes, allow_portrait: bool = False) -> bool:
+def _is_acceptable_editorial_photo(raw: bytes, allow_portrait: bool = False, allow_monochrome: bool = False) -> bool:
     try:
         im = Image.open(io.BytesIO(raw)).convert("RGB")
         if im.width < 260 or im.height < 160:
@@ -600,6 +600,10 @@ def _is_acceptable_editorial_photo(raw: bytes, allow_portrait: bool = False) -> 
         std_l = stat.stddev[0]
         if mean_l < 42.0 or mean_l > 238.0 or std_l < 18.0:
             return False
+        if not allow_monochrome:
+            sat_mean = ImageStat.Stat(im.convert("HSV")).mean[1]
+            if sat_mean < 10.0:
+                return False
         return True
     except Exception:
         return False
@@ -1333,9 +1337,9 @@ def step2_vision_select(
     else:
         ctx_rule = (
             "- ROUND 2 CONTEXT FALLBACK MODE: Exact breaking/portrait archival photos were unavailable in Round 1. "
-            "ACCEPT a clean, high-resolution, text-free real-world city skyline, street/venue setting, hospital/theater exterior, or industry workspace photograph that fits the article's setting or industry "
-            "(e.g., Chicago skyline or hospital exterior for a Chicago Med TV star story; Los Angeles street/sidewalk for an LA delivery robot story; movie theater auditorium/projector for a film trailer story; coding laptop/tech office/servers for an AI startup story), "
-            "PROVIDED it does NOT feature a different named/identifiable person's portrait face.\n"
+            "ACCEPT a clean, modern, FULL-COLOR, text-free real-world city skyline, street/venue setting, hospital/theater exterior, cinema auditorium, or industry workspace photograph that fits the article's setting "
+            "(e.g., modern color Chicago skyline or hospital exterior for a Chicago Med TV star story; Los Angeles street/sidewalk for an LA delivery robot story; movie theater cinema screen/seats or New York skyline for a film trailer story — NEVER an audio mixing board or music drum studio; coding laptop/tech office/servers for an AI startup story). "
+            "In Round 2 context mode for a named person story, STRICTLY REJECT any photo showing visible human presenters, actors, or people who could be mistaken for the subject, and STRICTLY REJECT any vintage or black-and-white historical photo.\n"
             if is_context_round
             else ""
         )
@@ -1627,19 +1631,24 @@ def search_real_photo_2_rounds(
     # ROUND 2: Broader 2-3 word visual context queries across all 4 sources
     if not credit and context_queries:
         q1_low = {q.lower() for q in queries}
-        r2_queries = [q for q in context_queries if q.lower() not in q1_low] or context_queries
+        fb_ctx = _build_fallback_context_queries(title, summary, category)
+        merged_r2: list[str] = []
+        seen_r2: set[str] = set()
+        for q in fb_ctx + context_queries:
+            ql = q.lower()
+            if ql not in q1_low and ql not in seen_r2:
+                seen_r2.add(ql)
+                merged_r2.append(q)
+        r2_queries = merged_r2[:3] or context_queries
         r2_cands = _gather_4source_real_candidates(r2_queries, used, max_cands=8, allow_portrait=False)
         if r2_cands:
             credit, credit_meta, r2_note = _try_stock_with_vision(
                 title, summary, r2_cands, out_path, is_context_round=True
             )
             vision_note = f"{vision_note} -> Round2-Context-4Src {r2_note}".strip(" ->")
-        fb_extra = [
-            q for q in _build_fallback_context_queries(title, summary, category)
-            if q.lower() not in q1_low and q.lower() not in {x.lower() for x in r2_queries}
-        ]
-        if not credit and fb_extra:
-            r2b_cands = _gather_4source_real_candidates(fb_extra, used, max_cands=8, allow_portrait=False)
+        rem_r2 = [q for q in merged_r2[3:6] if q]
+        if not credit and rem_r2:
+            r2b_cands = _gather_4source_real_candidates(rem_r2, used, max_cands=8, allow_portrait=False)
             if r2b_cands:
                 credit, credit_meta, r2b_note = _try_stock_with_vision(
                     title, summary, r2b_cands, out_path, is_context_round=True
