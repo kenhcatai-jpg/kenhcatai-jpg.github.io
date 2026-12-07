@@ -1114,7 +1114,7 @@ def _generate_hf_editorial_image(title: str, ai_prompt: str, category: str, out_
                 if e.code == 503:
                     time.sleep(5.0)
                     continue
-                if e.code in (401, 402):
+                if e.code in (401, 402, 410):
                     _HF_IMG_DEAD[0] = True
                 break
             except Exception as e:

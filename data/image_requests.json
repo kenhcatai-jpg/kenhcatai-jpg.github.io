@@ -78,9 +78,10 @@
     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
     "ai_prompt": "Conceptual editorial illustration in the style of The Economist and Bloomberg about a failed tech startup, a glowing computer monitor displaying fading application code and an error message on a dark modern desk, minimalist corporate aesthetic, muted tones, sophisticated lighting, NO text, NO words, NO letters, NO logos, NO watermarks",
     "target_path": "assets/images/f8e458ce7b.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "HF image failed (black-forest-labs/FLUX.1-schnell HTTP 410: {\"error\":\"The requested model is depr) -> Gemini image failed (gemini-2.5-flash-",
-    "requested_at": 1796630780
+    "requested_at": 1796630780,
+    "fulfilled_at": 1796639665
   },
   {
     "img_id": "3d97a73293",
@@ -95,8 +96,19 @@
     "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's…",
     "ai_prompt": "Conceptual editorial illustration in the style of The Economist and Bloomberg about multiverse animation and storytelling, sophisticated flat vector art, minimalist composition, muted color palette, NO text, NO words, NO letters, NO logos, NO watermarks",
     "target_path": "assets/images/7607d4462f.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "HF image failed (black-forest-labs/FLUX.1-schnell HTTP 410: {\"error\":\"The requested model is depr) -> Gemini image failed (gemini-2.5-flash-",
-    "requested_at": 1796638115
+    "requested_at": 1796638115,
+    "fulfilled_at": 1796639666
+  },
+  {
+    "img_id": "4571121e8b",
+    "status": "done",
+    "fulfilled_at": 1796639666
+  },
+  {
+    "img_id": "495150d705",
+    "status": "done",
+    "fulfilled_at": 1796639666
   }
 ]
