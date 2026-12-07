@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -975,6 +976,152 @@ def _fetch_commons_candidates(query: str, used: set[str], limit: int = 3, allow_
 
 _OPENVERSE_DOWN = [False]
 _POLLINATIONS_FAILS = [0]
+UNSPLASH_ACCESS_KEY = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
+_UNSPLASH_LOCK = threading.Lock()
+_UNSPLASH_DOWN = [False]
+_UNSPLASH_REQS = [0]
+UNSPLASH_MAX_REQS_PER_RUN = 35
+
+
+def _unsplash_can_request() -> bool:
+    if not UNSPLASH_ACCESS_KEY:
+        return False
+    with _UNSPLASH_LOCK:
+        if _UNSPLASH_DOWN[0] or _UNSPLASH_REQS[0] >= UNSPLASH_MAX_REQS_PER_RUN:
+            return False
+        _UNSPLASH_REQS[0] += 1
+        return True
+
+
+def _unsplash_update_ratelimit(headers) -> None:
+    if not headers:
+        return
+    rem = headers.get("X-Ratelimit-Remaining")
+    if rem is not None:
+        try:
+            if int(rem) <= 5:
+                with _UNSPLASH_LOCK:
+                    _UNSPLASH_DOWN[0] = True
+        except Exception:
+            pass
+
+
+def _trigger_unsplash_download(download_location: str) -> bool:
+    dl = (download_location or "").strip()
+    if not dl or not UNSPLASH_ACCESS_KEY or not dl.startswith("https://api.unsplash.com/"):
+        return False
+    try:
+        req = urllib.request.Request(
+            dl,
+            headers={
+                "Authorization": f"Client-ID {UNSPLASH_ACCESS_KEY}",
+                "Accept-Version": "v1",
+                "User-Agent": "mwn-newsroom/1.0 (+https://mwnwire.live)",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=6) as r:
+            _unsplash_update_ratelimit(r.headers)
+            r.read(256)
+        return True
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            with _UNSPLASH_LOCK:
+                _UNSPLASH_DOWN[0] = True
+        print(f"  [media_engine] _trigger_unsplash_download HTTP {e.code}", file=sys.stderr)
+    except Exception as exc:
+        print(f"  [media_engine] _trigger_unsplash_download error: {type(exc).__name__}", file=sys.stderr)
+    return False
+
+
+def _fetch_unsplash_candidates(query: str, used: set[str], limit: int = 3) -> list[dict]:
+    out: list[dict] = []
+    if not query or not _unsplash_can_request():
+        return out
+    try:
+        api = "https://api.unsplash.com/search/photos?" + urllib.parse.urlencode({
+            "query": query.strip()[:100],
+            "orientation": "landscape",
+            "per_page": 6,
+            "content_filter": "high",
+        })
+        req = urllib.request.Request(
+            api,
+            headers={
+                "Authorization": f"Client-ID {UNSPLASH_ACCESS_KEY}",
+                "Accept-Version": "v1",
+                "User-Agent": "mwn-newsroom/1.0 (+https://mwnwire.live)",
+            },
+        )
+        with urllib.request.urlopen(req, timeout=8) as r:
+            _unsplash_update_ratelimit(r.headers)
+            data = json.loads(r.read().decode("utf-8"))
+        bad_tokens = (
+            "logo", "icon", "mockup", "wireframe", "vector", "clipart",
+            "infographic", "poster", "text overlay", "banner",
+        )
+        history = _load_used_history()
+        for res in data.get("results", []):
+            urls = res.get("urls") or {}
+            links = res.get("links") or {}
+            user = res.get("user") or {}
+            raw_u = (urls.get("raw") or "").strip()
+            reg_u = (urls.get("regular") or "").strip()
+            full_u = f"{raw_u}&w=1400&fit=max&q=85&fm=jpg" if raw_u else reg_u
+            thumb_u = (urls.get("small") or reg_u).strip()
+            dl_loc = (links.get("download_location") or "").strip()
+            html_u = (links.get("html") or full_u).strip()
+            dedup_key = html_u or full_u
+            if not full_u or not thumb_u or not dl_loc:
+                continue
+            if full_u in used or dedup_key in used:
+                continue
+            if _is_duplicate_media(dedup_key, None, history, used) or _is_duplicate_media(full_u, None, history, used):
+                continue
+            desc = f"{res.get('description') or ''} {res.get('alt_description') or ''}".lower()
+            if any(bt in desc for bt in bad_tokens):
+                continue
+            w = int(res.get("width") or 0)
+            h = int(res.get("height") or 0)
+            if w and h and (w < 1000 or h < 560 or w <= h):
+                continue
+            raw = _download_bytes(thumb_u, timeout=6)
+            if not raw or not _is_acceptable_editorial_photo(raw, allow_portrait=False):
+                continue
+            if _is_duplicate_media(dedup_key, raw, history, used):
+                continue
+            b64 = _make_thumb_b64(raw)
+            if b64:
+                u_username = urllib.parse.quote((user.get("username") or "unsplash").strip(), safe="")
+                u_name = html.escape((user.get("name") or u_username or "Unsplash Photographer").strip())
+                cred = (
+                    f'Photo by <a href="https://unsplash.com/@{u_username}?utm_source=mwn_news&utm_medium=referral" '
+                    f'target="_blank" rel="noopener">{u_name}</a> on '
+                    f'<a href="https://unsplash.com/?utm_source=mwn_news&utm_medium=referral" '
+                    f'target="_blank" rel="noopener">Unsplash</a>'
+                )
+                out.append({
+                    "full_url": full_u,
+                    "fallback_url": reg_u or thumb_u,
+                    "dedup_key": dedup_key,
+                    "thumb_b64": b64,
+                    "credit": cred,
+                    "source_url": "",
+                    "license_name": "",
+                    "license_url": "",
+                    "download_location": dl_loc,
+                    "source_type": "unsplash",
+                    "is_person": False,
+                })
+                if len(out) >= limit:
+                    break
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            with _UNSPLASH_LOCK:
+                _UNSPLASH_DOWN[0] = True
+        print(f"  [media_engine] _fetch_unsplash_candidates HTTP {e.code}", file=sys.stderr)
+    except Exception as exc:
+        print(f"  [media_engine] _fetch_unsplash_candidates error: {type(exc).__name__}", file=sys.stderr)
+    return out
 
 
 def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 3) -> list[dict]:
@@ -984,7 +1131,7 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 3) -> l
     try:
         api = "https://api.openverse.org/v1/images/?" + urllib.parse.urlencode({
             "q": query.strip()[:100],
-            "license_type": "commercial",
+            "license": "cc0,pdm,by,by-sa",
             "aspect_ratio": "wide",
             "page_size": 6,
         })
@@ -1014,6 +1161,8 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 3) -> l
             if w and h and (w < 800 or h < 420 or w <= h):
                 continue
             lic_raw = (res.get("license") or "").strip().lower()
+            if lic_raw not in ("cc0", "pdm", "by", "by-sa"):
+                continue
             lic_check = lic_raw if lic_raw in ("cc0", "pdm") else f"cc-{lic_raw}"
             if not _is_commercial_derivative_license(lic_check):
                 continue
@@ -1025,8 +1174,16 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 3) -> l
             b64 = _make_thumb_b64(raw)
             if b64:
                 lic = lic_raw.upper() or "BY"
-                creator = (res.get("creator") or "Openverse Contributor").strip()
-                cred = "Photo: Openverse (Public Domain)" if lic in ("CC0", "PDM") else f"Photo: {creator} / Openverse (CC-{lic})"
+                creator = (res.get("creator") or "").strip()
+                if not creator:
+                    attr_txt = (res.get("attribution") or "").strip()
+                    m_cr = re.search(r"by\s+([^.(]+)", attr_txt, re.I)
+                    creator = m_cr.group(1).strip() if m_cr else "Openverse Contributor"
+                cred = (
+                    f"Photo: {creator} / Openverse ({lic})"
+                    if lic in ("CC0", "PDM")
+                    else f"Photo: {creator} / Openverse (CC {lic})"
+                )
                 lic_name = "Public Domain" if lic in ("CC0", "PDM") else f"CC {lic}"
                 lic_url = (res.get("license_url") or "").strip() or _resolve_license_url(lic_check)
                 out.append({
@@ -1425,12 +1582,14 @@ def _gather_tier1_wikimedia_candidates(
                 except Exception:
                     pass
     elif route == "wikimedia_entity" and queries:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=7) as pool:
             tasks = []
-            for q in queries[:2]:
+            for idx_q, q in enumerate(queries[:2]):
                 tasks.append(pool.submit(_fetch_commons_candidates, q, used, 2, False))
                 tasks.append(pool.submit(_fetch_wikipedia_candidates, q, used, 2, False))
                 tasks.append(pool.submit(_fetch_openverse_candidates, q, used, 2))
+                if idx_q == 0:
+                    tasks.append(pool.submit(_fetch_unsplash_candidates, q, used, 2))
             for fut in concurrent.futures.as_completed(tasks):
                 try:
                     cands.extend(fut.result())
@@ -1444,11 +1603,18 @@ def _gather_tier1_wikimedia_candidates(
 def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_cands: int = 6) -> list[dict]:
     if not queries:
         return []
+    un_cands: list[dict] = []
     px_cands: list[dict] = []
     ov_cands: list[dict] = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        px_futs = [pool.submit(_fetch_pixabay_candidates, q, used, 3) for q in queries[:3]]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        un_futs = [pool.submit(_fetch_unsplash_candidates, q, used, 2) for q in queries[:2]]
+        px_futs = [pool.submit(_fetch_pixabay_candidates, q, used, 2) for q in queries[:2]]
         ov_futs = [pool.submit(_fetch_openverse_candidates, q, used, 2) for q in queries[:2]]
+        for fut in un_futs:
+            try:
+                un_cands.extend(fut.result())
+            except Exception:
+                pass
         for fut in px_futs:
             try:
                 px_cands.extend(fut.result())
@@ -1460,7 +1626,9 @@ def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_can
             except Exception:
                 pass
     interleaved: list[dict] = []
-    for i in range(max(len(px_cands), len(ov_cands))):
+    for i in range(max(len(un_cands), len(px_cands), len(ov_cands))):
+        if i < len(un_cands):
+            interleaved.append(un_cands[i])
         if i < len(px_cands):
             interleaved.append(px_cands[i])
         if i < len(ov_cands):
@@ -1547,6 +1715,8 @@ def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out
             last_reason = f"skipped duplicate [{sel_idx}]"
             continue
         if raw_hi and _process_and_save(raw_hi, out_path, is_portrait_bias=win["is_person"]):
+            if win.get("source_type") == "unsplash" and win.get("download_location"):
+                _trigger_unsplash_download(win["download_location"])
             out_bytes = out_path.read_bytes() if out_path.exists() else None
             _record_used_media(dedup_url, raw_hi, out_path.stem, out_raw=out_bytes)
             if win["full_url"] != dedup_url:

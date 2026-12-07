@@ -76,6 +76,34 @@ def build_related_card(r: dict, rslug: str) -> str:
     )
 
 
+def strip_html_text(s: str) -> str:
+    txt = re.sub(r"<[^>]+>", "", s or "")
+    return html.unescape(txt).strip()
+
+
+_ALLOWED_CREDIT_LINK_RE = re.compile(
+    r'<a\s+href="(https://(?:www\.)?(?:unsplash\.com|commons\.wikimedia\.org|wikimedia\.org|openverse\.org)(?:/[^\s"<>]*)?)"'
+    r'(?:\s+target="_blank")?(?:\s+rel="noopener(?:\s+nofollow)?")?\s*>([^<]+)</a>',
+    re.I,
+)
+
+
+def sanitize_credit_html(raw: str) -> str:
+    txt = raw or ""
+    out: list[str] = []
+    pos = 0
+    for m in _ALLOWED_CREDIT_LINK_RE.finditer(txt):
+        if m.start() > pos:
+            out.append(esc(txt[pos:m.start()]))
+        href = esc(m.group(1))
+        label = esc(html.unescape(m.group(2)))
+        out.append(f'<a href="{href}" target="_blank" rel="noopener">{label}</a>')
+        pos = m.end()
+    if pos < len(txt):
+        out.append(esc(txt[pos:]))
+    return "".join(out)
+
+
 def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple[dict, str]]) -> str:
     url = f"{BASE_URL}/articles/{slug}.html"
     byline = rep.get("byline", "MWN News Desk") if rep else "MWN News Desk"
@@ -117,11 +145,12 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         src_u = (a.get("image_source_url") or (rep or {}).get("image_source_url") or "").strip()
         lic_u = (a.get("image_license_url") or (rep or {}).get("image_license_url") or "").strip()
         lic_n = (a.get("image_license_name") or (rep or {}).get("image_license_name") or "").strip()
-        cap_parts = [esc(cred_text)]
-        if src_u.startswith("https://"):
-            cap_parts.append(f'<a href="{esc(src_u)}" target="_blank" rel="nofollow noopener">Source</a>')
-        if lic_u.startswith("https://"):
-            cap_parts.append(f'<a href="{esc(lic_u)}" target="_blank" rel="nofollow noopener">{esc(lic_n or "License")}</a>')
+        cap_parts = [sanitize_credit_html(cred_text)]
+        if "<a " not in cred_text.lower():
+            if src_u.startswith("https://"):
+                cap_parts.append(f'<a href="{esc(src_u)}" target="_blank" rel="nofollow noopener">Source</a>')
+            if lic_u.startswith("https://"):
+                cap_parts.append(f'<a href="{esc(lic_u)}" target="_blank" rel="nofollow noopener">{esc(lic_n or "License")}</a>')
         img_alt = make_image_alt(a, rep)
         fig_html = (
             f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(img_alt)}" width="1200" height="675" fetchpriority="high" decoding="async" />'
@@ -158,7 +187,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         "inLanguage": "en-US",
         "author": {"@type": "Organization", "name": byline, "url": f"{BASE_URL}/about.html#{DESK_ANCHORS.get(a['category'], 'global-desk')}"},
         "publisher": {
-            "@type": "Organization",
+            "@type": "NewsMediaOrganization",
             "name": "Meridian World News (MWN)",
             "url": f"{BASE_URL}/",
             "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/brand/mwn-avatar.jpg", "width": 800, "height": 800},
