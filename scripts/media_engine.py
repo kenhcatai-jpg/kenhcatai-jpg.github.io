@@ -287,7 +287,9 @@ _REAL_PHOTO_REQUIRED_RE = re.compile(
     r"firefighter\w*|house\s+fire|building\s+collapse|bridge\s+collapse|search\s+and\s+rescue|"
     r"emergency\s+(?:crew|crews|responders?)|coast\s+guard|paramedic\w*|"
     r"power\s+outage\w*|blackout\w*|power\s+grid|electrical\s+grid|grid\s+failure|"
-    r"water\s+main|highway\s+closure|bridge\s+closure|levee\w*|pipeline\w*|substation\w*|sinkhole\w*|roadway\w*|infrastructure"
+    r"water\s+main|highway\s+closure|bridge\s+closure|levee\w*|pipeline\w*|substation\w*|sinkhole\w*|roadway\w*|infrastructure|"
+    r"delivery\s+robot\w*|sidewalk\w*|street\w*|traffic|transit|subway|bus\s+stop\w*|airport\w*|airline\w*|"
+    r"police|arrest\w*|protest\w*|strike\w*"
     r")\b",
     re.IGNORECASE,
 )
@@ -334,12 +336,18 @@ def _build_fallback_context_queries(title: str, summary: str, category: str) -> 
         return ["emergency rescue vehicle", "ambulance fire truck"]
     if any(k in blob for k in ("power outage", "blackout", "power grid", "electrical grid", "substation")):
         return ["electrical power lines", "power substation utility"]
-    if any(k in blob for k in ("shortage", "supermarket", "grocery", "uncrustables", "food", "retail")):
+    if any(k in blob for k in ("delivery robot", "delivering food", "sidewalk", "los angeles")):
+        return ["los angeles street", "urban city sidewalk", "downtown los angeles"]
+    if any(k in blob for k in ("chicago med", "chicago")):
+        return ["chicago skyline river", "chicago downtown buildings", "modern hospital exterior"]
+    if any(k in blob for k in ("shortage", "supermarket", "grocery", "uncrustables", "retail")):
         return ["supermarket freezer aisle", "grocery store shelves", "retail food aisle"]
+    if any(k in blob for k in ("trailer", "movie", "film", "spider-verse", "cinema", "box office")):
+        return ["movie theater cinema", "cinema screen seats", "new york skyline night"]
     if any(k in blob for k in ("airport", "flight", "plane", "airline")):
         return ["commercial airport terminal", "airplane runway tarmac"]
-    if any(k in blob for k in ("ai ", "chip", "tech", "startup", "cyber", "software")):
-        return ["data center servers", "modern tech office"]
+    if any(k in blob for k in ("ai ", "app builder", "coding", "chip", "tech", "startup", "cyber", "software")):
+        return ["software coding laptop", "data center servers", "modern tech office"]
     if any(k in blob for k in ("economy", "finance", "insurance", "market", "bank", "fed ")):
         return ["financial district skyline", "modern office building"]
     cat_map = {
@@ -347,7 +355,7 @@ def _build_fallback_context_queries(title: str, summary: str, category: str) -> 
         "business": ["modern business office", "retail store interior"],
         "us & canada": ["american city street", "highway traffic bridge"],
         "innovation": ["modern technology lab", "server room computers"],
-        "culture": ["cinema theater stage", "concert spotlight stage"],
+        "culture": ["cinema theater stage", "television studio camera"],
     }
     return cat_map.get((category or "").strip().lower(), ["city skyline architecture", "urban street scene"])
 
@@ -1303,7 +1311,13 @@ def _fetch_openverse_candidates(query: str, used: set[str], limit: int = 3) -> l
     return out
 
 
-def step2_vision_select(title: str, summary: str, candidates: list[dict], is_landmark_fallback: bool = False) -> tuple[int, str]:
+def step2_vision_select(
+    title: str,
+    summary: str,
+    candidates: list[dict],
+    is_landmark_fallback: bool = False,
+    is_context_round: bool = False,
+) -> tuple[int, str]:
     if not candidates:
         return -1, "No candidates found"
     if not GEMINI_KEYS:
@@ -1317,14 +1331,23 @@ def step2_vision_select(title: str, summary: str, candidates: list[dict], is_lan
             'Return ONLY valid JSON: {"selected_index": <int -1..N-1>, "reason": "short 5-12 word reason"}'
         )
     else:
+        ctx_rule = (
+            "- ROUND 2 CONTEXT FALLBACK MODE: Exact breaking/portrait archival photos were unavailable in Round 1. "
+            "ACCEPT a clean, high-resolution, text-free real-world city skyline, street/venue setting, hospital/theater exterior, or industry workspace photograph that fits the article's setting or industry "
+            "(e.g., Chicago skyline or hospital exterior for a Chicago Med TV star story; Los Angeles street/sidewalk for an LA delivery robot story; movie theater auditorium/projector for a film trailer story; coding laptop/tech office/servers for an AI startup story), "
+            "PROVIDED it does NOT feature a different named/identifiable person's portrait face.\n"
+            if is_context_round
+            else ""
+        )
         sys_prompt = (
             "You are a strict Senior Photo Editor at an American newspaper (The New York Times / Wall Street Journal).\n"
             "Review the candidate images (indexed 0 to N-1) for the news article below and pick the ONE photo that genuinely fits.\n"
             "ACCEPTED EDITORIAL STANDARD:\n"
-            "- For a named person story, ONLY accept an authentic photo of that named person OR their real institution/venue (never a different person's face).\n"
-            "- DEFAMATION & IDENTITY RULE: For any named real person story, ONLY accept a portrait if you are 100% certain it depicts that exact named individual. If there is ANY doubt about identity, REJECT (-1) so the pipeline falls back to a verified venue/context photo or an AI editorial illustration.\n"
-            "- For events/policies/science/weather/sports/business where an exact breaking photo isn't in free archives, clean modern THEMATIC editorial photos "
-            "depicting the real subject, venue, or setting (e.g., ocean coast for coastal incident, NFL stadium for NFL spending, power grid/storm for blackout prep, chip cleanroom/servers for AI race, UK Parliament for BBC debate) ARE good fits.\n"
+            "- For a named person story, ONLY accept an authentic photo of that named person OR their real city/institution/venue/industry setting (never a different person's portrait face).\n"
+            "- DEFAMATION & IDENTITY RULE: For any named real person story, ONLY accept a human portrait if you are 100% certain it depicts that exact named individual. If a candidate shows a close-up portrait of some other person, REJECT that candidate.\n"
+            + ctx_rule
+            + "- For events/policies/science/weather/sports/business/entertainment where an exact breaking photo isn't in free archives, clean modern THEMATIC editorial photos "
+            "depicting the real subject, city, venue, or setting (e.g., ocean coast for coastal incident, NFL stadium for NFL spending, power grid/storm for blackout prep, chip cleanroom/servers for AI race, cinema auditorium for film trailer) ARE good fits.\n"
             "STRICT REJECTION RULES — Return selected_index = -1 if ALL candidates have ANY of these defects:\n"
             "- Wrong person's portrait or wrong country completely unrelated to the story.\n"
             "- Unrelated historical archival photos or unrelated tragedies (e.g., 9/11, vintage B&W photos).\n"
@@ -1494,7 +1517,14 @@ def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_can
     return _gather_4source_real_candidates(queries, used, max_cands=max_cands, allow_portrait=False)
 
 
-def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out_path: Path, is_landmark_fallback: bool = False) -> tuple[str | None, dict, str]:
+def _try_stock_with_vision(
+    title: str,
+    summary: str,
+    candidates: list[dict],
+    out_path: Path,
+    is_landmark_fallback: bool = False,
+    is_context_round: bool = False,
+) -> tuple[str | None, dict, str]:
     if not candidates:
         return None, {}, "REJECTED ALL (No candidates found)"
     remaining = list(candidates)
@@ -1502,7 +1532,13 @@ def _try_stock_with_vision(title: str, summary: str, candidates: list[dict], out
     for _attempt in range(3):
         if not remaining:
             break
-        sel_idx, reason = step2_vision_select(title, summary, remaining, is_landmark_fallback=is_landmark_fallback)
+        sel_idx, reason = step2_vision_select(
+            title,
+            summary,
+            remaining,
+            is_landmark_fallback=is_landmark_fallback,
+            is_context_round=is_context_round,
+        )
         last_reason = reason
         if sel_idx < 0:
             break
@@ -1594,8 +1630,21 @@ def search_real_photo_2_rounds(
         r2_queries = [q for q in context_queries if q.lower() not in q1_low] or context_queries
         r2_cands = _gather_4source_real_candidates(r2_queries, used, max_cands=8, allow_portrait=False)
         if r2_cands:
-            credit, credit_meta, r2_note = _try_stock_with_vision(title, summary, r2_cands, out_path)
+            credit, credit_meta, r2_note = _try_stock_with_vision(
+                title, summary, r2_cands, out_path, is_context_round=True
+            )
             vision_note = f"{vision_note} -> Round2-Context-4Src {r2_note}".strip(" ->")
+        fb_extra = [
+            q for q in _build_fallback_context_queries(title, summary, category)
+            if q.lower() not in q1_low and q.lower() not in {x.lower() for x in r2_queries}
+        ]
+        if not credit and fb_extra:
+            r2b_cands = _gather_4source_real_candidates(fb_extra, used, max_cands=8, allow_portrait=False)
+            if r2b_cands:
+                credit, credit_meta, r2b_note = _try_stock_with_vision(
+                    title, summary, r2b_cands, out_path, is_context_round=True
+                )
+                vision_note = f"{vision_note} -> Round2B-FallbackCtx {r2b_note}".strip(" ->")
 
     if not credit and us_political:
         base_seed = int(hashlib.md5((title or "story").encode("utf-8")).hexdigest()[:6], 16) % 999999
@@ -1614,7 +1663,12 @@ def search_real_photo_2_rounds(
     return credit, credit_meta, vision_note, plan
 
 
-def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: bool = False) -> tuple[str, str, dict]:
+def ensure_clean_image(
+    item: dict,
+    force: bool = False,
+    allow_fallback_card: bool = False,
+    enqueue_on_miss: bool = True,
+) -> tuple[str, str, dict]:
     """
     Executes the full 2-round 4-source Gemini Vision DMCA-Free image pipeline.
     Returns (public_https_url, credit_string, audit_info_dict).
@@ -1660,13 +1714,14 @@ def ensure_clean_image(item: dict, force: bool = False, allow_fallback_card: boo
         audit_info.update({k: v for k, v in (credit_meta or {}).items() if v})
         return pub_url, credit, audit_info
 
-    _enqueue_image_request(
-        item,
-        img_id,
-        rel_path,
-        ai_prompt,
-        vision_note or "held awaiting image",
-        search_queries=queries,
-        context_queries=context_queries,
-    )
+    if enqueue_on_miss:
+        _enqueue_image_request(
+            item,
+            img_id,
+            rel_path,
+            ai_prompt,
+            vision_note or "held awaiting image",
+            search_queries=queries,
+            context_queries=context_queries,
+        )
     return "", "", {"route": route, "vision": vision_note or "held awaiting image", "final_source": "HELD_PENDING_IMAGE", "is_fallback": True, "img_id": img_id}
