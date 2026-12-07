@@ -288,7 +288,7 @@ _REAL_PHOTO_REQUIRED_RE = re.compile(
     r"emergency\s+(?:crew|crews|responders?)|coast\s+guard|paramedic\w*|"
     r"power\s+outage\w*|blackout\w*|power\s+grid|electrical\s+grid|grid\s+failure|"
     r"water\s+main|highway\s+closure|bridge\s+closure|levee\w*|pipeline\w*|substation\w*|sinkhole\w*|roadway\w*|infrastructure|"
-    r"delivery\s+robot\w*|sidewalk\w*|street\w*|traffic|transit|subway|bus\s+stop\w*|airport\w*|airline\w*|"
+    r"delivery\s+robot\w*|robot\w*\s+deliver\w*|robotaxi\w*|self-driving|sidewalk\w*|street\w*|traffic|transit|subway|bus\s+stop\w*|airport\w*|airline\w*|"
     r"police|arrest\w*|protest\w*|strike\w*"
     r")\b",
     re.IGNORECASE,
