@@ -69,5 +69,17 @@
     "reason": "HF image failed (stabilityai/stable-diffusion-xl-base-1.0 HTTP 410: {\"error\":\"The requested model) -> Gemini image failed -> REJECTED ALL (A",
     "requested_at": 1796616416,
     "fulfilled_at": 1796625241
+  },
+  {
+    "img_id": "f8e458ce7b",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "category": "Innovation",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "ai_prompt": "Conceptual editorial illustration in the style of The Economist and Bloomberg about a failed tech startup, a glowing computer monitor displaying fading application code and an error message on a dark modern desk, minimalist corporate aesthetic, muted tones, sophisticated lighting, NO text, NO words, NO letters, NO logos, NO watermarks",
+    "target_path": "assets/images/f8e458ce7b.jpg",
+    "status": "pending",
+    "reason": "HF image failed (black-forest-labs/FLUX.1-schnell HTTP 410: {\"error\":\"The requested model is depr) -> Gemini image failed (gemini-2.5-flash-",
+    "requested_at": 1796630780
   }
 ]

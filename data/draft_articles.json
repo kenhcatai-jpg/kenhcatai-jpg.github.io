@@ -1,1 +1,28 @@
-{}
+{
+  "f8e458ce7b": {
+    "img_id": "f8e458ce7b",
+    "kind": "news",
+    "item": {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-06T21:42:49+00:00"
+    },
+    "report": {
+      "byline": "MWN Tech & Silicon Valley Desk",
+      "read_time": "2 min read",
+      "paragraphs": [
+        "Anything, the vibe-coding startup that promised to turn simple text prompts into functional software, is shutting down its AI app builder. According to TechCrunch AI, the sudden closure comes just one year after the company hit a $100 million valuation. The startup is now directing its remaining users to migrate their projects to rival platform Replit. This collapse marks a significant retreat for the no-code movement that sought to democratize software development through generative AI.",
+        "The startup gained traction by riding the wave of vibe-coding, a term describing a workflow where users describe an app's look and feel rather than writing formal logic. Investors poured capital into the venture, betting that Anything could bypass traditional integrated development environments. TechCrunch AI reports that the reality of maintaining complex software infrastructure proved difficult to sustain. The platform's exit leaves a gap for non-technical founders who relied on its specific interface to launch minimum viable products without a dedicated engineering team.",
+        "The pivot to Replit suggests that even high-flying AI startups struggle to compete with established developer tools that have deeper feature sets. While Anything focused on the aesthetic and prompt-based side of creation, larger players integrated similar AI capabilities directly into robust coding environments. This consolidation indicates that the market prefers tools that bridge the gap between amateur ideas and professional deployment. Venture capital firms are now scrutinizing whether standalone prompt-to-app tools can survive without their own underlying compute power or massive user bases.",
+        "For the hobbyists who built on Anything, the shutdown triggers a mandatory migration that risks breaking custom integrations or losing specific project histories. Users must now adapt to Replit’s ecosystem or face losing their active applications entirely. This failure serves as a warning for the next batch of AI-first startups aiming for unicorn status on thin technical foundations. Future investment cycles will likely prioritize startups that demonstrate long-term utility over those that simply wrap existing large language models in a slick interface."
+      ],
+      "written_at": "2026-12-07T08:06:02.494150+00:00"
+    },
+    "held_at": 1796630780,
+    "reason": "HF image failed (black-forest-labs/FLUX.1-schnell HTTP 410: {\"error\":\"The requested model is depr) -> Gemini image failed (gemini-2.5-flash-image HTTP 429: {   "
+  }
+}
