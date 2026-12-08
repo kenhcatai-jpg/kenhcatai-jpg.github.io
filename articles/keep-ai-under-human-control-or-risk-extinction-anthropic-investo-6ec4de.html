@@ -30,7 +30,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <meta name="theme-color" content="#b80000" />
+  <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="MWN Wire" />
@@ -42,7 +42,7 @@
 <body>
   <header class="bbc-header">
     <div class="container header-top">
-      <div class="header-left"><a href="../" class="back-btn">← Front Page</a></div>
+      <div class="header-left"></div>
       <a href="../" class="monogram" aria-label="MWN Home"><span>M</span><span>W</span><span>N</span></a>
       <div class="header-right"><span class="sync-pill">BUSINESS</span></div>
     </div>
@@ -76,12 +76,11 @@
         </div>
         
         <section class="mwn-pwa-banner mwn-pwa-banner-news" aria-label="Add MWN Wire to Home Screen" data-pwa-category="Business">
-          <div class="mwn-pwa-kicker">MWN WIRE APP · WORKS OFFLINE</div>
-          <h3>Read MWN Wire Faster — Add to Your Home Screen (Live U.S. Breaking News + Storm Alerts)</h3>
-          <p>Get 1-tap access to live U.S. breaking news, NWS severe weather alerts, and our offline 72-hour blackout tool.</p>
+          <h3>Read MWN Wire Faster — Add to Your Home Screen</h3>
+          <p>Live U.S. breaking news, NWS storm alerts &amp; offline 72-hour blackout tool in 1 tap.</p>
           <div class="mwn-pwa-actions">
             <button type="button" class="mwn-pwa-btn" data-pwa-install-btn data-pwa-category="Business">Add to Home Screen</button>
-            <a class="mwn-pwa-link" href="../alerts.html">Open News &amp; Alerts App →</a>
+            <a class="mwn-pwa-link" href="../alerts.html">Open Tool →</a>
           </div>
           <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
         </section>
@@ -141,6 +140,6 @@
     });
     renderC();
   </script>
-  <script src="../newsletter.js?v=3" defer></script>
+  <script src="../newsletter.js?v=4" defer></script>
 </body>
 </html>

@@ -262,76 +262,91 @@ a { color: inherit; text-decoration: none; }
 
 /* ===== MWN PWA Install Banner & Emergency Utility Page ===== */
 .mwn-pwa-banner {
-  margin: 24px 0;
-  padding: 20px 22px;
-  background: linear-gradient(135deg, #0b1324 0%, #15223b 100%);
-  color: #f8fafc;
-  border-left: 5px solid var(--red);
-  border-radius: 8px;
-  box-shadow: 0 8px 24px rgba(11, 19, 36, 0.14);
+  margin: 18px 0;
+  padding: 12px 16px;
+  background: #f8fafc;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+  border-left: 3px solid #0f172a;
+  border-radius: 6px;
+  box-shadow: none;
 }
 .mwn-pwa-kicker {
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 800;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
-  color: #fde047;
-  margin-bottom: 6px;
+  color: #475569;
+  margin-bottom: 3px;
 }
 .mwn-pwa-banner h3 {
-  margin: 0 0 8px;
+  margin: 0 0 3px;
   font-family: var(--serif);
-  font-size: 1.32rem;
+  font-size: 1.02rem;
   line-height: 1.25;
-  color: #fff;
+  color: #0f172a;
 }
 .mwn-pwa-banner p {
-  margin: 0 0 14px;
-  font-size: 14px;
-  color: #cbd5e1;
-  line-height: 1.5;
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  color: #475569;
+  line-height: 1.4;
 }
 .mwn-pwa-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
   align-items: center;
 }
 .mwn-pwa-btn {
-  background: var(--red);
+  background: #0f172a;
   color: #fff;
   border: none;
-  border-radius: 6px;
-  padding: 11px 18px;
-  font-size: 14px;
-  font-weight: 800;
+  border-radius: 5px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
   cursor: pointer;
 }
-.mwn-pwa-btn:hover { background: #960000; }
+.mwn-pwa-btn:hover { background: #1e293b; }
 .mwn-pwa-btn:disabled { background: #15803d; cursor: default; }
 .mwn-pwa-link {
   display: inline-block;
-  padding: 10px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: 6px;
-  color: #fff;
-  font-size: 13px;
+  padding: 7px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  color: #0f172a;
+  background: #fff;
+  font-size: 12.5px;
   font-weight: 700;
 }
-.mwn-pwa-link:hover { background: rgba(255, 255, 255, 0.1); }
+.mwn-pwa-link:hover { background: #f1f5f9; }
 .mwn-pwa-ios-guide {
-  margin-top: 12px;
-  padding: 12px 14px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(253, 224, 71, 0.45);
-  border-radius: 6px;
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #0f172a;
+}
+.mwn-pwa-banner.is-standalone {
+  padding: 9px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.mwn-pwa-standalone-text {
   font-size: 13px;
-  line-height: 1.55;
-  color: #f8fafc;
+  font-weight: 700;
+  color: #0f172a;
 }
 
 /* Alerts & 72-Hour Utility Tool */
-.alerts-main { padding-top: 20px; padding-bottom: 48px; }
+.alerts-main { padding-top: 20px; padding-bottom: 84px; }
 .alerts-hero {
   border-bottom: 2px solid #000;
   padding-bottom: 16px;
@@ -544,7 +559,12 @@ a { color: inherit; text-decoration: none; }
 }
 
 @media (max-width: 800px) {
-  .calc-inputs, .calc-metrics, .gear-grid { grid-template-columns: 1fr; }
+  .calc-inputs, .gear-grid { grid-template-columns: 1fr; }
+  .calc-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
+  .metric-box { padding: 10px 8px; }
+  .metric-label { font-size: 9.5px; letter-spacing: 0.02em; }
+  .metric-val { font-size: 1.05rem; }
+  .metric-sub { font-size: 10.5px; line-height: 1.25; }
   .tool-section { padding: 14px; }
   .state-select { min-width: 0; flex: 1; }
 }

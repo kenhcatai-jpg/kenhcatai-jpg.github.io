@@ -46,14 +46,21 @@
   function updateButtons() {
     const btns = document.querySelectorAll("[data-pwa-install-btn]");
     const standalone = isStandalone();
+    if (standalone) {
+      const isAlertsPage = window.location.pathname.endsWith("/alerts.html");
+      document.querySelectorAll(".mwn-pwa-banner").forEach((banner) => {
+        banner.classList.add("is-standalone");
+        banner.innerHTML = isAlertsPage
+          ? '<span class="mwn-pwa-standalone-text">✓ Offline Storm &amp; Blackout Tool Ready</span>'
+          : '<span class="mwn-pwa-standalone-text">✓ Offline Storm &amp; Blackout Tool Ready</span><a class="mwn-pwa-link" href="/alerts.html">Open Tool →</a>';
+      });
+      return;
+    }
     btns.forEach((btn) => {
       if (!btn.dataset.defaultLabel) {
         btn.dataset.defaultLabel = (btn.textContent || "").trim() || "Save Tool to Phone";
       }
-      if (standalone) {
-        btn.textContent = "Saved on Your Phone ✓";
-        btn.disabled = true;
-      } else if (deferredPrompt) {
+      if (deferredPrompt) {
         btn.textContent = "Install Free App";
       } else if (isIos()) {
         btn.textContent = "Save to iPhone Home Screen";

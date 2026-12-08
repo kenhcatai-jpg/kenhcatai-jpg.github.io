@@ -32,49 +32,61 @@
     style.id = "mwn-nl-style";
     style.textContent = `
       .mwn-nl-box {
-        margin: 28px 0;
-        padding: 22px 26px 20px 26px;
-        background: #0B1324;
+        margin: 20px 0;
+        padding: 16px 20px;
+        background: #0f172a;
         color: #F8FAFC;
-        border-left: 5px solid #C8102E;
+        border-left: 4px solid #C8102E;
         border-radius: 6px;
         font-family: Inter, system-ui, -apple-system, sans-serif;
-        box-shadow: 0 6px 20px rgba(11, 19, 36, 0.14);
+        box-shadow: 0 4px 14px rgba(15, 23, 42, 0.14);
+      }
+      .mwn-nl-box.mwn-nl-subscribed {
+        padding: 10px 16px;
+        margin: 16px 0;
+        border-left: 4px solid #16a34a;
+        box-shadow: none;
+      }
+      .mwn-nl-subscribed-bar {
+        font-size: 13px;
+        font-weight: 600;
+        color: #86efac;
+        line-height: 1.35;
       }
       .mwn-nl-kicker {
-        font-size: 11px;
+        font-size: 10px;
         font-weight: 800;
-        letter-spacing: 0.1em;
+        letter-spacing: 0.08em;
         text-transform: uppercase;
         color: #FDE047;
-        margin-bottom: 6px;
+        margin-bottom: 4px;
       }
       .mwn-nl-box h3 {
-        margin: 0 0 8px 0;
+        margin: 0 0 4px 0;
         font-family: Newsreader, Georgia, serif;
-        font-size: 22px;
+        font-size: 18px;
         line-height: 1.25;
         color: #FFFFFF;
       }
       .mwn-nl-box p {
-        margin: 0 0 16px 0;
-        font-size: 14px;
-        line-height: 1.5;
+        margin: 0 0 12px 0;
+        font-size: 13px;
+        line-height: 1.4;
         color: #CBD5E1;
       }
       .mwn-nl-form {
         display: flex;
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 8px;
       }
       .mwn-nl-form input[type="email"] {
-        flex: 1 1 240px;
-        padding: 12px 14px;
+        flex: 1 1 200px;
+        padding: 9px 12px;
         border: 1px solid #CBD5E1;
         border-radius: 4px;
         background: #FFFFFF;
         color: #0F172A;
-        font-size: 14px;
+        font-size: 13.5px;
         outline: none;
       }
       .mwn-nl-form input[type="email"]::placeholder {
@@ -86,12 +98,12 @@
         box-shadow: 0 0 0 2px rgba(253, 224, 71, 0.25);
       }
       .mwn-nl-form button {
-        padding: 12px 20px;
+        padding: 9px 16px;
         border: none;
         border-radius: 4px;
         background: #C8102E;
         color: #FFFFFF;
-        font-size: 14px;
+        font-size: 13.5px;
         font-weight: 700;
         cursor: pointer;
         transition: background 0.15s ease;
@@ -199,16 +211,27 @@
       ? (cfg.grid_headline || DEFAULT_CFG.grid_headline)
       : (cfg.headline || DEFAULT_CFG.headline);
 
+    function renderCollapsed() {
+      box.className = "mwn-nl-box mwn-nl-subscribed";
+      box.innerHTML = '<div class="mwn-nl-subscribed-bar">✓ You\'re subscribed to the 7:00 AM U.S. Briefing</div>';
+    }
+
     const already = localStorage.getItem("mwn_newsletter_subscribed");
+    if (already) {
+      renderCollapsed();
+      return box;
+    }
+
+    const compactSubtext = "Free 3-minute U.S. economy, weather & grid briefing — zero spam.";
     box.innerHTML = `
       <div class="mwn-nl-kicker">MERIDIAN WIRE · FREE U.S. BRIEFING</div>
       <h3>${headline}</h3>
-      <p>${cfg.subtext}</p>
+      <p>${compactSubtext}</p>
       <form class="mwn-nl-form" id="mwn-nl-form">
         <input type="email" id="mwn-nl-email" name="email" placeholder="Enter your email address..." required autocomplete="email" />
         <button type="submit" id="mwn-nl-btn">${cfg.cta_text}</button>
       </form>
-      <div class="mwn-nl-msg ${already ? "ok" : ""}" id="mwn-nl-msg">${already ? "You're subscribed to the MWN Daily Briefing." : ""}</div>
+      <div class="mwn-nl-msg" id="mwn-nl-msg"></div>
     `;
 
     const form = box.querySelector("#mwn-nl-form");
@@ -232,12 +255,11 @@
       try {
         await submitEmail(cfg, email, category);
         localStorage.setItem("mwn_newsletter_subscribed", email);
-        emailEl.value = "";
-        msgEl.className = "mwn-nl-msg ok";
-        msgEl.textContent = "Confirmed! Welcome to the MWN 7:00 AM U.S. Briefing.";
         if (window.goatcounter && typeof window.goatcounter.count === "function") {
           window.goatcounter.count({ path: "event/newsletter-signup", title: "Newsletter Signup", event: true });
         }
+        renderCollapsed();
+        return;
       } catch (err) {
         msgEl.className = "mwn-nl-msg err";
         msgEl.textContent = "Could not complete signup right now. Please try again in a moment.";

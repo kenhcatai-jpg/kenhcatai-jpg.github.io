@@ -1,4 +1,4 @@
-const CACHE_VERSION = "mwn-pwa-v2";
+const CACHE_VERSION = "mwn-pwa-v3";
 const PRECACHE_URLS = [
   "/alerts.html",
   "/styles.css",
