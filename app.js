@@ -266,13 +266,24 @@ function selectCategory(cat) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+function resolveCategoryParam(raw) {
+  const target = String(raw || "").trim().toLowerCase();
+  if (!target) return null;
+  const btns = document.querySelectorAll("#category-tabs .nav-link[data-cat]");
+  for (const b of btns) {
+    if (b.dataset.cat.toLowerCase() === target) return b.dataset.cat;
+  }
+  return null;
+}
+
 window.addEventListener("popstate", () => {
   const params = new URLSearchParams(location.search);
   const s = params.get("story");
   if (s !== null && allArticles[Number(s)]) {
     openStory(null, Number(s), false);
   } else {
-    selectCategory("Home");
+    const catParam = resolveCategoryParam(params.get("cat"));
+    selectCategory(catParam || "Home");
   }
 });
 
@@ -280,7 +291,8 @@ async function init() {
   document.querySelectorAll("#category-tabs .nav-link").forEach((b) => {
     b.addEventListener("click", () => {
       if (!b.dataset.cat) return;
-      history.pushState({}, "", "./");
+      const nextUrl = b.dataset.cat === "Home" ? "./" : "?cat=" + encodeURIComponent(b.dataset.cat);
+      history.pushState({ cat: b.dataset.cat }, "", nextUrl);
       selectCategory(b.dataset.cat);
     });
   });
@@ -311,6 +323,11 @@ async function init() {
   const s = params.get("story");
   if (s !== null && allArticles[Number(s)]) {
     openStory(null, Number(s), false);
+  } else {
+    const catParam = resolveCategoryParam(params.get("cat"));
+    if (catParam && catParam !== "Home") {
+      selectCategory(catParam);
+    }
   }
 }
 init();

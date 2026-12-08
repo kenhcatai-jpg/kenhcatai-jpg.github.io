@@ -16,10 +16,12 @@ import shutil
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
+from urllib.parse import quote
 import editorial_guard as eg
 
 BASE_URL = "https://mwnwire.live"
 DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk", "Readiness": "readiness-desk"}
+NAV_CATEGORIES = ["US & Canada", "World", "Business", "Innovation", "Culture", "Earth", "Readiness", "Sport"]
 
 
 def slugify(text: str, url: str) -> str:
@@ -281,7 +283,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     breadcrumb_html = (
         f'<nav class="breadcrumb" aria-label="Breadcrumb">'
         f'<a href="../">Home</a><span aria-hidden="true">›</span>'
-        f'<a href="../">{esc(a["category"])}</a><span aria-hidden="true">›</span>'
+        f'<a href="../?cat={quote(a["category"])}">{esc(a["category"])}</a><span aria-hidden="true">›</span>'
         f'<span aria-current="page">{esc(crumb_title)}</span>'
         f'</nav>'
     )
@@ -310,6 +312,11 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
           </div>
           <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
         </section>"""
+
+    nav_cat_html = "\n        ".join(
+        f'<a class="{"nav-link active" if cat_name.lower() == c.lower() else "nav-link"}" href="../?cat={quote(c)}">{esc(c)}</a>'
+        for c in NAV_CATEGORIES
+    )
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -358,6 +365,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
       <div class="container nav-scroll">
         <a class="nav-link" href="../">Home</a>
         <a class="nav-link" href="../alerts.html" style="color:#b80000;font-weight:800;">Alerts &amp; Tool</a>
+        {nav_cat_html}
         <a class="nav-link" href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer" style="color:#b80000;">Survival Gear ↗</a>
       </div>
     </nav>
