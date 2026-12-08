@@ -363,9 +363,9 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     </div>
     <nav class="bbc-nav" aria-label="Primary sections">
       <div class="container nav-scroll">
-        <a class="nav-link" href="../">Home</a>
-        <a class="nav-link" href="../alerts.html" style="color:#b80000;font-weight:800;">Alerts &amp; Tool</a>
+        <a class="nav-link nav-link-home" href="../">Home</a>
         {nav_cat_html}
+        <a class="nav-link nav-link-alerts" href="../alerts.html" style="color:#b80000;font-weight:800;">Alerts &amp; Tool</a>
         <a class="nav-link" href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer" style="color:#b80000;">Survival Gear ↗</a>
       </div>
     </nav>
