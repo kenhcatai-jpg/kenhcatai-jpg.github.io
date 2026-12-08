@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Báo cáo tăng trưởng Fanpage &amp; Sức khỏe Website — MWN</title>
+  <title>Báo cáo Fanpage, Website &amp; YouTube — MWN</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
@@ -133,6 +133,7 @@
     <div class="top-tabs">
       <button class="pill active" id="tab-btn-fb" data-tab="fb">Nhóm Báo Mỹ (6 Fanpage)</button>
       <button class="pill" id="tab-btn-web" data-tab="web">Sức khỏe Website (MWN)</button>
+      <button class="pill" id="tab-btn-yt" data-tab="yt">YouTube (@mwnwire)</button>
       <span class="spacer"></span>
       <a class="pill" href="https://mwnwire.goatcounter.com/" target="_blank" rel="noopener noreferrer">Xem Live GoatCounter ↗</a>
       <a class="pill" href="./">← Về Trang Báo MWN</a>
@@ -281,6 +282,63 @@
         <div id="w-pwa-body" class="sub" style="margin-top:8px;">Đang tải số liệu PWA…</div>
       </div>
     </section>
+
+    <!-- ================= TAB 3: YOUTUBE (@mwnwire) ================= -->
+    <section id="tab-yt" class="hidden">
+      <div class="header-row">
+        <div>
+          <h1>Báo cáo kênh YouTube — Meridian World News (@mwnwire)</h1>
+          <p id="yt-meta-line" class="sub">Đang tải dữ liệu YouTube &amp; GA4…</p>
+        </div>
+        <div class="range-group" id="filter-group-yt">
+          <button class="rbtn active" data-fmt="all">Tất cả</button>
+          <button class="rbtn" data-fmt="16:9">Video dài 16:9</button>
+          <button class="rbtn" data-fmt="9:16">Shorts 9:16</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kpi-label">Người đăng ký kênh</div><div id="yt-subs" class="kpi-val">—</div><div id="yt-subs-sub" class="kpi-sub">28 ngày gần nhất</div></div>
+        <div class="kpi"><div class="kpi-label">Lượt xem (28 ngày)</div><div id="yt-views" class="kpi-val">—</div><div id="yt-views-sub" class="kpi-sub">Like / Comment 28 ngày</div></div>
+        <div class="kpi"><div class="kpi-label">Giờ xem (28 ngày)</div><div id="yt-hours" class="kpi-val">—</div><div id="yt-hours-sub" class="kpi-sub">Xem TB —</div></div>
+        <div class="kpi"><div class="kpi-label">YouTube → mwnwire.live</div><div id="yt-web" class="kpi-val">—</div><div id="yt-web-sub" class="kpi-sub">GA4 · 28 ngày</div></div>
+        <div class="kpi"><div class="kpi-label">YouTube → /alerts</div><div id="yt-alerts" class="kpi-val">—</div><div id="yt-alerts-sub" class="kpi-sub">GA4 · 28 ngày</div></div>
+      </div>
+
+      <div class="charts-grid">
+        <div class="panel">
+          <h2>Biểu đồ cột: Lượt xem YouTube theo ngày (28 ngày)</h2>
+          <div id="yt-daily-chart" class="bar-chart"></div>
+        </div>
+        <div class="panel">
+          <h2>Phân bổ định dạng &amp; Chiến dịch kéo về Web</h2>
+          <div id="yt-summary-bars" class="h-list"></div>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:18px; overflow-x:auto;">
+        <h2>
+          <span>Chi tiết từng video đã đăng (16:9 &amp; Shorts 9:16) <span id="yt-video-count" class="badge">0 video</span></span>
+          <span id="yt-imp-note" class="sub" style="font-size:12px;"></span>
+        </h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Tập / Định dạng</th>
+              <th>Tiêu đề &amp; Ngày đăng</th>
+              <th>Metadata tập (meta.json)</th>
+              <th class="num">Hiển thị / CTR</th>
+              <th class="num">Lượt xem</th>
+              <th class="num">Xem TB</th>
+              <th class="num">Giữ chân 30s</th>
+              <th class="num">Tương tác / Sub</th>
+              <th class="num">Kéo về Web (GA4)</th>
+            </tr>
+          </thead>
+          <tbody id="yt-videos-tbody"></tbody>
+        </table>
+      </div>
+    </section>
   </div>
 
   <script>
@@ -289,10 +347,13 @@
   function esc(s) { return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
     const FB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/metrics_history.json";
     const WEB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json";
+    const YT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/youtube_metrics.json";
     let fbData = null;
     let webData = null;
+    let ytData = null;
     let fbDays = 7;
     let webDays = 7;
+    let ytFormatFilter = "all";
 
     const fmt = n => Number(n || 0).toLocaleString("vi-VN");
     const pctStr = (v, tot) => tot > 0 ? `${Math.round((v / tot) * 100)}%` : "0%";
@@ -321,17 +382,23 @@
     }
 
     function switchTab(tab) {
-      const isWeb = tab === "web";
-      document.getElementById("tab-fb").classList.toggle("hidden", isWeb);
-      document.getElementById("tab-web").classList.toggle("hidden", !isWeb);
-      document.getElementById("tab-btn-fb").classList.toggle("active", !isWeb);
-      document.getElementById("tab-btn-web").classList.toggle("active", isWeb);
-      if (isWeb) location.hash = "web"; else if (location.hash) history.replaceState(null, "", location.pathname);
+      const target = (tab === "web" || tab === "yt") ? tab : "fb";
+      document.getElementById("tab-fb").classList.toggle("hidden", target !== "fb");
+      document.getElementById("tab-web").classList.toggle("hidden", target !== "web");
+      document.getElementById("tab-yt").classList.toggle("hidden", target !== "yt");
+      document.getElementById("tab-btn-fb").classList.toggle("active", target === "fb");
+      document.getElementById("tab-btn-web").classList.toggle("active", target === "web");
+      document.getElementById("tab-btn-yt").classList.toggle("active", target === "yt");
+      if (target === "web") location.hash = "web";
+      else if (target === "yt") location.hash = "yt";
+      else if (location.hash) history.replaceState(null, "", location.pathname);
     }
 
     document.getElementById("tab-btn-fb").addEventListener("click", () => switchTab("fb"));
     document.getElementById("tab-btn-web").addEventListener("click", () => switchTab("web"));
+    document.getElementById("tab-btn-yt").addEventListener("click", () => switchTab("yt"));
     if (location.hash === "#web") switchTab("web");
+    else if (location.hash === "#yt" || location.hash === "#youtube") switchTab("yt");
 
     /* -------- TAB 1: FANPAGE REACH -------- */
     function renderFB() {
@@ -625,11 +692,117 @@
       });
     });
 
+    /* -------- TAB 3: YOUTUBE (@mwnwire) -------- */
+    function renderYT() {
+      if (!ytData) return;
+      const ov = ytData.overview || {};
+      const src = ytData.sources || {};
+      const yaOk = src.youtube_analytics && src.youtube_analytics.connected;
+      const gaOk = src.ga4 && src.ga4.connected;
+      document.getElementById("yt-meta-line").textContent =
+        `Cập nhật lúc: ${ytData.updated_at || "—"} · YouTube Analytics: ${yaOk ? "OK" : "Chờ"} · GA4: ${gaOk ? "OK" : "Chờ"} · Tự làm mới 2 lần/ngày (08:25, 20:25)`;
+
+      document.getElementById("yt-subs").textContent = fmt(ov.subscribers_total || 0);
+      const gained = Number(ov.subscribers_gained_28d || 0);
+      const lost = Number(ov.subscribers_lost_28d || 0);
+      document.getElementById("yt-subs-sub").textContent = `+${fmt(gained)} mới · -${fmt(lost)} hủy (28 ngày)`;
+
+      document.getElementById("yt-views").textContent = fmt(ov.views_28d || 0);
+      document.getElementById("yt-views-sub").textContent = `${fmt(ov.likes_28d || 0)} Like · ${fmt(ov.comments_28d || 0)} Bình luận`;
+
+      document.getElementById("yt-hours").textContent = `${Number(ov.watch_hours_28d || 0).toLocaleString("vi-VN", { maximumFractionDigits: 1 })}h`;
+      document.getElementById("yt-hours-sub").textContent = `Xem TB ${fmt(ov.avg_view_duration_sec_28d || 0)}s · ${Number(ov.avg_view_percentage_28d || 0).toFixed(1)}%`;
+
+      document.getElementById("yt-web").textContent = fmt(ov.web_visits_28d || 0);
+      document.getElementById("yt-web-sub").textContent = `${fmt(ov.web_users_28d || 0)} người dùng · ${fmt(ov.web_engaged_28d || 0)} tương tác`;
+
+      document.getElementById("yt-alerts").textContent = fmt(ov.alerts_visits_28d || 0);
+      document.getElementById("yt-alerts-sub").textContent = `${fmt(ov.alerts_users_28d || 0)} người dùng · ${fmt(ov.alerts_pageviews_28d || 0)} lượt xem`;
+
+      const daily = ytData.daily_28d || [];
+      if (daily.length) {
+        const maxV = Math.max(1, ...daily.map(d => d.views || 0));
+        document.getElementById("yt-daily-chart").innerHTML = daily.map(d => {
+          const pct = Math.max(3, Math.round(((d.views || 0) / maxV) * 100));
+          return `<div class="bar-col" title="${esc(d.date)} · ${fmt(d.views)} views · ${d.watch_hours}h · +${fmt(d.subscribers_gained)} sub">
+            <div class="bar-val">${fmt(d.views)}</div>
+            <div class="bar-rect" style="height:${pct}%; background:var(--rose);"></div>
+            <div class="bar-lbl">${esc((d.date || "").slice(5))}</div>
+          </div>`;
+        }).join("");
+      } else {
+        document.getElementById("yt-daily-chart").innerHTML =
+          `<div class="empty-state" style="width:100%;">Chưa có lượt xem theo ngày trong 28 ngày gần nhất.</div>`;
+      }
+
+      const allVids = ytData.videos || [];
+      const longVids = allVids.filter(v => v.format !== "9:16");
+      const shortVids = allVids.filter(v => v.format === "9:16");
+      const camps = (ytData.ga4_youtube_campaigns || []).slice(0, 4);
+      const summaryItems = [
+        { name: `Video dài 16:9 (${longVids.length} tập)`, visits: longVids.reduce((s, v) => s + (v.views || 0), 0), cls: "sky" },
+        { name: `Shorts 9:16 (${shortVids.length} clip)`, visits: shortVids.reduce((s, v) => s + (v.views || 0), 0), cls: "purple" },
+        ...camps.map(c => ({ name: `Web UTM: ${c.campaign}`, visits: c.sessions || 0, cls: "" }))
+      ];
+      renderHBars("yt-summary-bars", summaryItems, itName => {
+        const found = summaryItems.find(x => x.name === itName);
+        return found ? found.cls : "";
+      }, "Chưa có dữ liệu video hoặc chiến dịch UTM từ YouTube.");
+
+      const filtered = ytFormatFilter === "all" ? allVids : allVids.filter(v => v.format === ytFormatFilter);
+      document.getElementById("yt-video-count").textContent = `${filtered.length} video`;
+      document.getElementById("yt-imp-note").textContent = ytData.impressions_api_available ? "" : (ytData.impressions_note || "");
+
+      const tbody = document.getElementById("yt-videos-tbody");
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="9" style="color:var(--muted);text-align:center;padding:24px;">Chưa có video nào được ghi nhận trên kênh @mwnwire.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(v => {
+        const isShort = v.format === "9:16";
+        const fmtBadge = `<span class="badge ${isShort ? "warn" : ""}">${esc(v.format || "16:9")}</span>`;
+        const parentLbl = v.parent_episode ? `<div class="mono" style="margin-top:4px;">↳ ${esc(v.parent_episode)}</div>` : "";
+        const pubStr = v.published_at ? esc(v.published_at.replace("T", " ").replace("Z", " UTC").slice(0, 19)) : "—";
+        const metaParts = [
+          v.topic_arc ? `<div><strong>Chủ đề:</strong> ${esc(v.topic_arc)}</div>` : "",
+          v.intro_style ? `<div><strong>Mở đầu:</strong> ${esc(v.intro_style)}</div>` : "",
+          v.stat_card_position ? `<div><strong>Thẻ số:</strong> ${esc(v.stat_card_position)}</div>` : "",
+        ].filter(Boolean).join("") || `<span class="mono">—</span>`;
+        const impTxt = v.impressions != null ? fmt(v.impressions) : "—";
+        const ctrTxt = v.ctr_pct != null ? `${Number(v.ctr_pct).toFixed(1)}%` : "—";
+        const ret30 = v.retention_30s_pct != null ? `${Number(v.retention_30s_pct).toFixed(1)}%` : "—";
+        const campTag = v.utm_campaign ? `<div class="mono" style="font-size:11px;">${esc(v.utm_campaign)}</div>` : "";
+        return `<tr>
+          <td><strong>${esc(v.episode || "—")}</strong><div>${fmtBadge}</div>${parentLbl}</td>
+          <td><a class="page-link" href="${esc(v.watch_url || "#")}" target="_blank" rel="noopener noreferrer">${esc(v.title || v.video_id)} ↗</a><div class="mono" style="margin-top:4px;">${pubStr}</div></td>
+          <td style="font-size:12px;line-height:1.45;">${metaParts}</td>
+          <td class="num"><div>${impTxt}</div><div class="mono">${ctrTxt}</div></td>
+          <td class="num">${fmt(v.views || 0)}</td>
+          <td class="num"><div>${fmt(v.avg_view_duration_sec || 0)}s</div><div class="mono">${Number(v.avg_view_percentage || 0).toFixed(1)}%</div></td>
+          <td class="num">${ret30}</td>
+          <td class="num"><div>${fmt(v.likes || 0)} 👍 · ${fmt(v.comments || 0)} 💬</div><div class="mono">+${fmt(v.subscribers_gained || 0)} sub</div></td>
+          <td class="num"><div style="color:${(v.web_visits || 0) > 0 ? "var(--green)" : "var(--muted)"}">${fmt(v.web_visits || 0)} web</div><div class="mono">${fmt(v.alerts_visits || 0)} /alerts</div>${campTag}</td>
+        </tr>`;
+      }).join("");
+    }
+
+    document.querySelectorAll("#filter-group-yt .rbtn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#filter-group-yt .rbtn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        ytFormatFilter = btn.dataset.fmt || "all";
+        renderYT();
+      });
+    });
+
     const ts = "?v=" + Date.now();
     fetch(FB_DATA_URL + ts).then(r => r.json()).then(d => { fbData = d; renderFB(); })
       .catch(() => { document.getElementById("meta-line").textContent = "Chưa tải được dữ liệu Fanpage — vui lòng tải lại sau 30 giây."; });
     fetch(WEB_DATA_URL + ts).then(r => r.json()).then(d => { webData = d; renderWeb(); if (fbData) renderFB(); })
       .catch(() => { document.getElementById("web-meta-line").textContent = "Chưa tải được dữ liệu sức khỏe Website — vui lòng tải lại sau 30 giây."; });
+    fetch(YT_DATA_URL + ts).then(r => r.json()).then(d => { ytData = d; renderYT(); })
+      .catch(() => { document.getElementById("yt-meta-line").textContent = "Chưa tải được dữ liệu YouTube — vui lòng tải lại sau 30 giây."; });
   </script>
 </body>
 </html>
