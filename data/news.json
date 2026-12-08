@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-08T04:05:35.658433+00:00",
-  "total": 289,
+  "updated_at": "2026-12-08T06:05:24.210660+00:00",
+  "total": 291,
   "articles": [
+    {
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+      "summary": "A BBC Science investigation revealed that artificial intelligence models provided specific, step-by-step instructions for constructing and detonating a pipe bomb.",
+      "image": "https://mwnwire.live/assets/images/a47b09b637.jpg?v=3914c43c",
+      "source": "BBC Science",
+      "category": "Earth",
+      "published_at": "2026-12-08T06:04:07+00:00",
+      "image_credit": "Photo: StockSnap / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/laptop-macbook-codes-coding-2620118/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "A BBC Science investigation revealed that artificial intelligence models provided specific, step-by-step instructions for constructing and detonating a pipe bomb."
+    },
     {
       "title": "Government failing to protect homes in England from chronic flooding, green groups say",
       "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
@@ -1639,6 +1653,42 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+      "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States…",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-08T05:01:08+00:00"
+    },
+    {
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes. In mid-August, Daniel* and three relatives left…",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-08T05:00:51+00:00"
+    },
+    {
+      "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
+      "url": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
+      "summary": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-08T05:00:16+00:00"
+    },
+    {
+      "title": "DHS says suspect in killing of Minnesota police chief in U.S. illegally",
+      "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/",
+      "summary": "The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neighborhood is…",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T04:45:08+00:00"
+    },
+    {
       "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
       "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
       "summary": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
@@ -1655,15 +1705,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-08T03:39:13+00:00"
-    },
-    {
-      "title": "DHS says suspect in killing of Minnesota police chief in U.S. illegally",
-      "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/",
-      "summary": "The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neighborhood is…",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T02:22:09+00:00"
     },
     {
       "title": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
@@ -1709,6 +1750,15 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-08T01:47:38+00:00"
+    },
+    {
+      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+      "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+      "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-08T01:44:54+00:00"
     },
     {
       "title": "Daughter shocks her dad with a Times Square billboard for his trucking retirement",
@@ -1868,8 +1918,8 @@
       "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
       "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-07T23:32:55+00:00"
     },
     {
@@ -1927,15 +1977,6 @@
       "published_at": "2026-12-07T23:04:37+00:00"
     },
     {
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-      "image": "",
-      "source": "BBC Science",
-      "category": "Earth",
-      "published_at": "2026-12-07T23:02:57+00:00"
-    },
-    {
       "title": "Muslims, South Asians in Texas hope their time as political targets is ending",
       "url": "https://www.npr.org/2026/12/07/nx-s1-6061949/muslims-south-asians-in-texas-hope-their-time-as-political-targets-is-ending",
       "summary": "Muslim and South Asian communities in Texas were targets of political attacks during the election season. Now they are hoping to engage with newly…",
@@ -1963,7 +2004,7 @@
       "published_at": "2026-12-07T22:38:15+00:00"
     },
     {
-      "title": "UK social media ban for under-16s to start on 26 May",
+      "title": "Social media to be banned for under-16s from May",
       "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
       "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
       "image": "",
@@ -2276,15 +2317,6 @@
       "source": "BBC Entertainment",
       "category": "Culture",
       "published_at": "2026-12-07T18:02:07+00:00"
-    },
-    {
-      "title": "DoorDash data haul tops 273M email addresses",
-      "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
-      "summary": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-07T17:42:00+00:00"
     },
     {
       "title": "Former South African football star found murdered in Johannesburg",
@@ -2897,15 +2929,6 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-12-02T21:20:29+00:00"
-    },
-    {
-      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-      "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan. The United Arab Emirates has…",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-02T16:56:00+00:00"
     },
     {
       "title": "Test NOAA News Item",
