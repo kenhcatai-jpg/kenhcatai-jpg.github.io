@@ -188,13 +188,24 @@ def _record_used_media(url: str, raw: bytes | None, article_id: str = "", out_ra
         "ts": int(time.time()),
         "article_id": article_id,
     })
+    try:
+        from cleanup_storage import prune_id_list, prune_timestamped_records
+        history = prune_timestamped_records(history, ts_keys=("ts",), retention_days=90, max_items=1000)
+    except Exception:
+        history = history[-2500:]
     USED_HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
-    USED_HISTORY_PATH.write_text(json.dumps(history[-2500:], indent=2), encoding="utf-8")
+    USED_HISTORY_PATH.write_text(json.dumps(history, indent=2), encoding="utf-8")
 
     used = _load_used_urls()
     used.add(url)
+    used_list = sorted(used)
+    try:
+        from cleanup_storage import prune_id_list
+        used_list = prune_id_list(used_list, max_items=1000)
+    except Exception:
+        used_list = used_list[-1000:]
     USED_MEDIA_PATH.parent.mkdir(parents=True, exist_ok=True)
-    USED_MEDIA_PATH.write_text(json.dumps(sorted(used)[-2000:], indent=2), encoding="utf-8")
+    USED_MEDIA_PATH.write_text(json.dumps(used_list, indent=2), encoding="utf-8")
 
 
 def _load_used_urls() -> set[str]:
