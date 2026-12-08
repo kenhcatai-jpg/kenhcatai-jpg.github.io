@@ -32,98 +32,96 @@
     style.id = "mwn-nl-style";
     style.textContent = `
       .mwn-nl-box {
-        margin: 20px 0;
-        padding: 16px 20px;
-        background: #0f172a;
-        color: #F8FAFC;
-        border-left: 4px solid #C8102E;
+        margin: 14px 0 20px;
+        padding: 14px 18px;
+        background: #ffffff;
+        color: #0f172a;
+        border: 1px solid #e2e8f0;
         border-radius: 6px;
         font-family: Inter, system-ui, -apple-system, sans-serif;
-        box-shadow: 0 4px 14px rgba(15, 23, 42, 0.14);
+        box-shadow: none;
       }
       .mwn-nl-box.mwn-nl-subscribed {
-        padding: 10px 16px;
-        margin: 16px 0;
-        border-left: 4px solid #16a34a;
+        padding: 10px 14px;
+        margin: 14px 0 18px;
+        background: #f8fafc;
+        border: 1px solid #cbd5e1;
+        border-left: 3px solid #16a34a;
         box-shadow: none;
       }
       .mwn-nl-subscribed-bar {
         font-size: 13px;
         font-weight: 600;
-        color: #86efac;
+        color: #166534;
         line-height: 1.35;
       }
-      .mwn-nl-kicker {
-        font-size: 10px;
-        font-weight: 800;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: #FDE047;
-        margin-bottom: 4px;
-      }
       .mwn-nl-box h3 {
-        margin: 0 0 4px 0;
+        margin: 0 0 3px 0;
         font-family: Newsreader, Georgia, serif;
-        font-size: 18px;
+        font-size: 16.5px;
         line-height: 1.25;
-        color: #FFFFFF;
+        color: #0f172a;
       }
       .mwn-nl-box p {
-        margin: 0 0 12px 0;
-        font-size: 13px;
-        line-height: 1.4;
-        color: #CBD5E1;
+        margin: 0 0 10px 0;
+        font-size: 12.5px;
+        line-height: 1.35;
+        color: #475569;
       }
       .mwn-nl-form {
         display: flex;
-        flex-wrap: wrap;
+        flex-wrap: nowrap;
+        align-items: stretch;
         gap: 8px;
       }
       .mwn-nl-form input[type="email"] {
-        flex: 1 1 200px;
-        padding: 9px 12px;
-        border: 1px solid #CBD5E1;
+        flex: 1 1 auto;
+        min-width: 0;
+        padding: 8px 11px;
+        border: 1px solid #cbd5e1;
         border-radius: 4px;
-        background: #FFFFFF;
-        color: #0F172A;
+        background: #ffffff;
+        color: #0f172a;
         font-size: 13.5px;
         outline: none;
       }
       .mwn-nl-form input[type="email"]::placeholder {
-        color: #64748B;
+        color: #64748b;
         opacity: 1;
       }
       .mwn-nl-form input[type="email"]:focus {
-        border-color: #FDE047;
-        box-shadow: 0 0 0 2px rgba(253, 224, 71, 0.25);
+        border-color: #0f172a;
+        box-shadow: 0 0 0 2px rgba(15, 23, 42, 0.12);
       }
       .mwn-nl-form button {
-        padding: 9px 16px;
+        flex: 0 0 auto;
+        white-space: nowrap;
+        padding: 8px 14px;
         border: none;
         border-radius: 4px;
-        background: #C8102E;
-        color: #FFFFFF;
-        font-size: 13.5px;
+        background: #0f172a;
+        color: #ffffff;
+        font-size: 13px;
         font-weight: 700;
         cursor: pointer;
         transition: background 0.15s ease;
       }
       .mwn-nl-form button:hover {
-        background: #A60D26;
+        background: #1e293b;
       }
       .mwn-nl-form button:disabled {
         opacity: 0.65;
         cursor: wait;
       }
       .mwn-nl-msg {
-        margin-top: 10px;
-        font-size: 13px;
+        margin-top: 8px;
+        font-size: 12.5px;
         font-weight: 600;
         line-height: 1.4;
       }
       .mwn-nl-msg:empty { display: none; }
-      .mwn-nl-msg.ok { color: #4ADE80; }
-      .mwn-nl-msg.err { color: #FCA5A5; }
+      .mwn-nl-msg.ok { color: #15803d; }
+      .mwn-nl-msg.err { color: #b91c1c; }
       .mwn-nl-home-wrap {
         max-width: 1200px;
         margin: 24px auto 0 auto;
@@ -213,7 +211,7 @@
 
     function renderCollapsed() {
       box.className = "mwn-nl-box mwn-nl-subscribed";
-      box.innerHTML = '<div class="mwn-nl-subscribed-bar">✓ You\'re subscribed to the 7:00 AM U.S. Briefing</div>';
+      box.innerHTML = '<div class="mwn-nl-subscribed-bar">✓ Subscribed to the 7:00 AM U.S. Briefing</div>';
     }
 
     const already = localStorage.getItem("mwn_newsletter_subscribed");
@@ -222,14 +220,12 @@
       return box;
     }
 
-    const compactSubtext = "Free 3-minute U.S. economy, weather & grid briefing — zero spam.";
     box.innerHTML = `
-      <div class="mwn-nl-kicker">MERIDIAN WIRE · FREE U.S. BRIEFING</div>
-      <h3>${headline}</h3>
-      <p>${compactSubtext}</p>
+      <h3>Get the 7:00 AM U.S. Briefing</h3>
+      <p>3-minute daily economy &amp; grid alerts. Zero spam.</p>
       <form class="mwn-nl-form" id="mwn-nl-form">
-        <input type="email" id="mwn-nl-email" name="email" placeholder="Enter your email address..." required autocomplete="email" />
-        <button type="submit" id="mwn-nl-btn">${cfg.cta_text}</button>
+        <input type="email" id="mwn-nl-email" name="email" placeholder="Your email address" required autocomplete="email" />
+        <button type="submit" id="mwn-nl-btn">Subscribe</button>
       </form>
       <div class="mwn-nl-msg" id="mwn-nl-msg"></div>
     `;
@@ -265,7 +261,7 @@
         msgEl.textContent = "Could not complete signup right now. Please try again in a moment.";
       } finally {
         btnEl.disabled = false;
-        btnEl.textContent = cfg.cta_text;
+        btnEl.textContent = "Subscribe";
       }
     });
 
@@ -286,6 +282,11 @@
 
     const isSpaHome = !!document.getElementById("home-view");
     if (!isSpaHome) {
+      const pwaBanner = document.querySelector(".article-main .mwn-pwa-banner");
+      if (pwaBanner && pwaBanner.parentNode) {
+        pwaBanner.parentNode.insertBefore(widget, pwaBanner.nextSibling);
+        return;
+      }
       const attrBox = document.querySelector(".article-main .source-attribution-box");
       if (attrBox && attrBox.parentNode) {
         attrBox.parentNode.insertBefore(widget, attrBox.nextSibling);

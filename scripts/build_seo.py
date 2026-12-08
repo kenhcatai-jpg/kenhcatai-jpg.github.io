@@ -290,7 +290,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     is_readiness_or_earth = cat_name.lower() in ("readiness", "earth")
     if is_readiness_or_earth:
         pwa_promo_html = f"""
-        <section class="mwn-pwa-banner" aria-label="Save MWN Emergency Tool" data-pwa-category="{esc(cat_name)}">
+        <section class="mwn-pwa-banner" aria-label="Save MWN Emergency Tool" data-pwa-category="{esc(cat_name)}" data-article-slug="{esc(slug)}" data-article-title="{esc(a["title"])}">
           <h3>Free 72-Hour Storm &amp; Blackout Tool (Works Offline)</h3>
           <p>Live U.S. state weather alerts, 72-hour water &amp; power calculator, and offline checklist.</p>
           <div class="mwn-pwa-actions">
@@ -301,11 +301,11 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         </section>"""
     else:
         pwa_promo_html = f"""
-        <section class="mwn-pwa-banner mwn-pwa-banner-news" aria-label="Add MWN Wire to Home Screen" data-pwa-category="{esc(cat_name)}">
+        <section class="mwn-pwa-banner mwn-pwa-banner-news" aria-label="Add MWN Wire to Home Screen" data-pwa-category="{esc(cat_name)}" data-article-slug="{esc(slug)}" data-article-title="{esc(a["title"])}">
           <h3>Read MWN Wire Faster — Add to Your Home Screen</h3>
           <p>Live U.S. breaking news, NWS storm alerts &amp; offline 72-hour blackout tool in 1 tap.</p>
           <div class="mwn-pwa-actions">
-            <button type="button" class="mwn-pwa-btn" data-pwa-install-btn data-pwa-category="{esc(cat_name)}">Add to Home Screen</button>
+            <button type="button" class="mwn-pwa-btn" data-pwa-install-btn data-pwa-category="{esc(cat_name)}">Save Tool to Phone</button>
             <a class="mwn-pwa-link" href="../alerts.html">Open Tool →</a>
           </div>
           <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
@@ -345,7 +345,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
   <script src="../analytics.js" defer></script>
   <script src="../promo.js" defer></script>
-  <script src="/pwa.js" defer></script>
+  <script src="/pwa.js?v=2" defer></script>
 </head>
 <body>
   <header class="bbc-header">
@@ -431,7 +431,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     }});
     renderC();
   </script>
-  <script src="../newsletter.js?v=4" defer></script>
+  <script src="../newsletter.js?v=5" defer></script>
 </body>
 </html>
 """

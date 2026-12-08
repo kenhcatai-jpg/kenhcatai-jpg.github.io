@@ -275,6 +275,11 @@
         <h2>Chất lượng đọc &amp; Chuyển đổi (GA4) <span id="w-ga4-badge" class="badge">Đang chờ</span></h2>
         <div id="w-ga4-body" class="sub" style="margin-top:8px;">Đang tải dữ liệu GA4…</div>
       </div>
+
+      <div class="panel" style="margin-top:14px;">
+        <h2>Cài đặt Công cụ PWA &amp; Bài viết chuyển đổi cao <span id="w-pwa-badge" class="badge">7 ngày · GA4</span></h2>
+        <div id="w-pwa-body" class="sub" style="margin-top:8px;">Đang tải số liệu PWA…</div>
+      </div>
     </section>
   </div>
 
@@ -571,6 +576,34 @@
       } else {
         ga4Badge.textContent = "Đang chờ dữ liệu mới";
         ga4Body.textContent = "Đang chờ GA4 đổ dữ liệu ngày mới (độ trễ 24–48h) — Hệ thống đang chạy mượt bằng 100% số liệu GoatCounter realtime.";
+      }
+
+      const pwa = ga4.pwa_metrics || {};
+      const pwaBadge = document.getElementById("w-pwa-badge");
+      const pwaBody = document.getElementById("w-pwa-body");
+      if (pwaBadge && pwaBody) {
+        const clicks = Number(pwa.install_clicks ?? ga4.summary?.pwa_install_clicks ?? 0);
+        const installed = Number(pwa.app_installed ?? ga4.summary?.pwa_app_installed ?? 0);
+        const returns = Number(pwa.return_sessions ?? ga4.summary?.pwa_return_sessions ?? 0);
+        const topPwa = Array.isArray(pwa.top_articles) ? pwa.top_articles : [];
+        pwaBadge.textContent = (clicks > 0 || installed > 0 || returns > 0) ? "Đang hoạt động (7 ngày)" : "Chờ lượt cài đặt";
+        const pwaRows = topPwa.slice(0, 10).map(a => `
+          <tr>
+            <td>${a.url ? `<a class="page-link" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title || a.page_path)} ↗</a>` : esc(a.title || a.page_path)}</td>
+            <td class="mono">${esc(a.category || "General")}</td>
+            <td class="mono">${esc(a.desk || "MWN Wire")}</td>
+            <td class="num">${fmt(a.install_clicks || 0)}</td>
+          </tr>`).join("");
+        pwaBody.innerHTML = `
+          <div class="kpi-grid" style="margin-bottom:12px;">
+            <div class="kpi"><div class="kpi-label">Lượt bấm cài Tool</div><div class="kpi-val">${fmt(clicks)}</div></div>
+            <div class="kpi"><div class="kpi-label">App đã cài đặt</div><div class="kpi-val">${fmt(installed)}</div></div>
+            <div class="kpi"><div class="kpi-label">Phiên quay lại từ App (utm_source=pwa)</div><div class="kpi-val">${fmt(returns)}</div></div>
+          </div>
+          <table>
+            <thead><tr><th>Bài viết / Trang kéo cài Tool</th><th>Chuyên mục</th><th>Desk</th><th class="num">Lượt cài Tool</th></tr></thead>
+            <tbody>${pwaRows || '<tr><td colspan="4" style="color:var(--muted);text-align:center;padding:18px;">Chưa ghi nhận lượt bấm cài đặt PWA nào trong 7 ngày gần nhất.</td></tr>'}</tbody>
+          </table>`;
       }
     }
 

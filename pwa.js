@@ -4,6 +4,42 @@
   window.__mwnPwaLoaded = true;
 
   let deferredPrompt = null;
+  let lastClickMeta = null;
+
+  function getPageMeta(el) {
+    const pagePath = window.location.pathname || "/";
+    const slugHost = el && el.closest ? el.closest("[data-article-slug]") : null;
+    const titleHost = el && el.closest ? el.closest("[data-article-title]") : null;
+    const catHost = el && el.closest ? el.closest("[data-pwa-category]") : null;
+    const metaSec = document.querySelector('meta[property="article:section"]');
+    const h1El = document.querySelector(".article-main h1, h1");
+
+    let articleSlug = (slugHost && slugHost.getAttribute("data-article-slug")) || "";
+    if (!articleSlug) {
+      const m = pagePath.match(/^\/articles\/([^/]+?)(?:\.html)?$/);
+      if (m) articleSlug = m[1];
+    }
+
+    const articleTitle = (
+      (titleHost && titleHost.getAttribute("data-article-title")) ||
+      (h1El && h1El.textContent) ||
+      (document.title || "").replace(/\s+[—–-]\s+MWN$/i, "")
+    ).trim();
+
+    const category = (
+      (el && el.getAttribute && el.getAttribute("data-pwa-category")) ||
+      (catHost && catHost.getAttribute("data-pwa-category")) ||
+      (metaSec && metaSec.content) ||
+      "Alerts & Tool"
+    ).trim();
+
+    return {
+      page_path: pagePath,
+      article_slug: articleSlug,
+      article_title: articleTitle,
+      category: category
+    };
+  }
 
   function isIos() {
     const ua = navigator.userAgent || "";
@@ -19,24 +55,27 @@
     );
   }
 
-  function trackInstallClick(platform, category) {
-    const cat = category || "Alerts & Tool";
+  function trackPwaEvent(eventName, platform, meta) {
+    const m = meta || getPageMeta(null);
+    const cat = m.category || "Alerts & Tool";
     const slugCat = cat.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "general";
     try {
       if (typeof window.gtag === "function") {
-        window.gtag("event", "pwa_install_click", {
+        window.gtag("event", eventName, {
           event_category: "pwa",
           event_label: platform,
-          category: cat,
-          page_path: window.location.pathname
+          page_path: m.page_path,
+          article_slug: m.article_slug,
+          article_title: m.article_title,
+          category: cat
         });
       }
     } catch (_) {}
     try {
       if (window.goatcounter && typeof window.goatcounter.count === "function") {
         window.goatcounter.count({
-          path: "pwa_install_click/" + slugCat,
-          title: "PWA Install Click (" + cat + ")",
+          path: eventName + "/" + slugCat,
+          title: eventName + " (" + cat + (m.article_slug ? " · " + m.article_slug : "") + ")",
           event: true
         });
       }
@@ -92,6 +131,8 @@
 
   window.addEventListener("appinstalled", function () {
     deferredPrompt = null;
+    const meta = lastClickMeta || getPageMeta(document.querySelector(".mwn-pwa-banner"));
+    trackPwaEvent("pwa_app_installed", "browser_appinstalled", meta);
     updateButtons();
   });
 
@@ -100,13 +141,9 @@
     if (!btn) return;
 
     const platform = deferredPrompt ? "android_chrome_prompt" : isIos() ? "ios_safari_guide" : "browser_menu_guide";
-    const metaSec = document.querySelector('meta[property="article:section"]');
-    const parentCat = btn.closest("[data-pwa-category]");
-    const category = btn.getAttribute("data-pwa-category") ||
-      (parentCat && parentCat.getAttribute("data-pwa-category")) ||
-      (metaSec && metaSec.content) ||
-      "Alerts & Tool";
-    trackInstallClick(platform, category);
+    const meta = getPageMeta(btn);
+    lastClickMeta = meta;
+    trackPwaEvent("pwa_install_click", platform, meta);
 
     if (isStandalone()) {
       updateButtons();

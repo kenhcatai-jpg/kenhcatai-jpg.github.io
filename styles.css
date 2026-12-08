@@ -262,34 +262,34 @@ a { color: inherit; text-decoration: none; }
 
 /* ===== MWN PWA Install Banner & Emergency Utility Page ===== */
 .mwn-pwa-banner {
-  margin: 18px 0;
-  padding: 12px 16px;
-  background: #f8fafc;
-  color: #0f172a;
-  border: 1px solid #e2e8f0;
-  border-left: 3px solid #0f172a;
+  margin: 18px 0 14px;
+  padding: 14px 18px;
+  background: #0f172a;
+  color: #ffffff;
+  border: 1px solid #1e293b;
+  border-left: 4px solid #dc2626;
   border-radius: 6px;
-  box-shadow: none;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.14);
 }
 .mwn-pwa-kicker {
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.07em;
   text-transform: uppercase;
-  color: #475569;
+  color: #fca5a5;
   margin-bottom: 3px;
 }
 .mwn-pwa-banner h3 {
   margin: 0 0 3px;
   font-family: var(--serif);
-  font-size: 1.02rem;
+  font-size: 1.04rem;
   line-height: 1.25;
-  color: #0f172a;
+  color: #ffffff;
 }
 .mwn-pwa-banner p {
-  margin: 0 0 10px;
-  font-size: 12.5px;
-  color: #475569;
+  margin: 0 0 11px;
+  font-size: 13px;
+  color: #cbd5e1;
   line-height: 1.4;
 }
 .mwn-pwa-actions {
@@ -299,8 +299,8 @@ a { color: inherit; text-decoration: none; }
   align-items: center;
 }
 .mwn-pwa-btn {
-  background: #0f172a;
-  color: #fff;
+  background: #dc2626;
+  color: #ffffff;
   border: none;
   border-radius: 5px;
   padding: 8px 14px;
@@ -308,31 +308,32 @@ a { color: inherit; text-decoration: none; }
   font-weight: 700;
   cursor: pointer;
 }
-.mwn-pwa-btn:hover { background: #1e293b; }
+.mwn-pwa-btn:hover { background: #b91c1c; }
 .mwn-pwa-btn:disabled { background: #15803d; cursor: default; }
 .mwn-pwa-link {
   display: inline-block;
   padding: 7px 12px;
-  border: 1px solid #cbd5e1;
+  border: 1px solid rgba(248, 250, 252, 0.35);
   border-radius: 5px;
-  color: #0f172a;
-  background: #fff;
+  color: #f8fafc;
+  background: rgba(255, 255, 255, 0.06);
   font-size: 12.5px;
   font-weight: 700;
 }
-.mwn-pwa-link:hover { background: #f1f5f9; }
+.mwn-pwa-link:hover { background: rgba(255, 255, 255, 0.14); }
 .mwn-pwa-ios-guide {
   margin-top: 10px;
   padding: 10px 12px;
-  background: #ffffff;
-  border: 1px solid #cbd5e1;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(248, 250, 252, 0.22);
   border-radius: 5px;
   font-size: 12.5px;
   line-height: 1.5;
-  color: #0f172a;
+  color: #f8fafc;
 }
 .mwn-pwa-banner.is-standalone {
   padding: 9px 14px;
+  border-left-color: #16a34a;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -342,7 +343,7 @@ a { color: inherit; text-decoration: none; }
 .mwn-pwa-standalone-text {
   font-size: 13px;
   font-weight: 700;
-  color: #0f172a;
+  color: #86efac;
 }
 
 /* Alerts & 72-Hour Utility Tool */
