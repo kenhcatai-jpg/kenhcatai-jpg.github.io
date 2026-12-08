@@ -5,7 +5,55 @@
 
   var GA4_MEASUREMENT_ID = "G-F5M4BLSZRD";
 
+  if (window.__MWN_SKIP_ANALYTICS === true) {
+    return;
+  }
+
+  // Skip local/preview/non-HTTP(S) environments
+  try {
+    var proto = window.location.protocol || "";
+    var host = (window.location.hostname || "").toLowerCase();
+    if (
+      proto === "file:" ||
+      !host ||
+      host === "localhost" ||
+      host === "127.0.0.1" ||
+      host === "0.0.0.0" ||
+      host === "::1" ||
+      host === "[::1]" ||
+      /\.local$/i.test(host) ||
+      /^10\./.test(host) ||
+      /^192\.168\./.test(host) ||
+      /^172\.(1[6-9]|2\d|3[0-1])\./.test(host)
+    ) {
+      return;
+    }
+  } catch (e) {}
+
   var hash = window.location.hash || "";
+  var search = window.location.search || "";
+  try {
+    var params = new URLSearchParams(search);
+    if (
+      params.get("skip_analytics") === "1" ||
+      params.get("skipgc") === "1" ||
+      hash === "#skip-analytics"
+    ) {
+      try {
+        if (window.localStorage) window.localStorage.setItem("skipgc", "t");
+      } catch (e) {}
+      return;
+    }
+    if (params.get("enable_analytics") === "1" || hash === "#enable-analytics") {
+      try {
+        if (window.localStorage) window.localStorage.removeItem("skipgc");
+      } catch (e) {}
+    }
+    if (params.get("notrack") === "1" || hash === "#notrack") {
+      return;
+    }
+  } catch (e) {}
+
   if (hash !== "#toggle-goatcounter") {
     try {
       if (window.localStorage && window.localStorage.getItem("skipgc") === "t") {
@@ -17,8 +65,31 @@
   // Client-side bot, crawler, and headless browser filter
   try {
     var ua = navigator.userAgent || "";
+    var hasAutomationGlobal = Boolean(
+      window._phantom ||
+      window.callPhantom ||
+      window.__nightmare ||
+      window.Cypress ||
+      window.__playwright__binding__ ||
+      window.__pwInitScripts ||
+      window.domAutomation ||
+      window.domAutomationController ||
+      navigator.headless === true
+    );
+    var hasAutomationDocKey = false;
+    try {
+      var docKeys = Object.keys(document);
+      for (var k = 0; k < docKeys.length; k++) {
+        if (/^(\$cdc_|__webdriver|__selenium|__fxdriver)/.test(docKeys[k])) {
+          hasAutomationDocKey = true;
+          break;
+        }
+      }
+    } catch (e) {}
     if (
       navigator.webdriver === true ||
+      hasAutomationGlobal ||
+      hasAutomationDocKey ||
       document.visibilityState === "prerender" ||
       /(bot|crawl|spider|slurp|mediapartners|adsbot|google-inspectiontool|googleother|google-extended|lighthouse|pagespeed|gtmetrix|pingdom|uptime|headlesschrome|phantomjs|playwright|puppeteer|selenium|curl|wget|python-requests|python-urllib|axios|node-fetch|facebookexternalhit|facebot|twitterbot|linkedinbot|whatsapp|telegrambot|discordbot|applebot|bingbot|duckduckbot|yandexbot|baiduspider|semrush|ahrefs|mj12bot|dotbot|petalbot|bytespider|gptbot|claudebot|ccbot)/i.test(ua)
     ) {
