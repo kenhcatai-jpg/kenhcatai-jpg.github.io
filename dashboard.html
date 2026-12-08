@@ -270,6 +270,11 @@
           </table>
         </div>
       </div>
+
+      <div class="panel" style="margin-top:14px;">
+        <h2>Chất lượng đọc &amp; Chuyển đổi (GA4) <span id="w-ga4-badge" class="badge">Đang chờ</span></h2>
+        <div id="w-ga4-body" class="sub" style="margin-top:8px;">Đang tải dữ liệu GA4…</div>
+      </div>
     </section>
   </div>
 
@@ -543,6 +548,30 @@
               <td class="num">${fmt(r.count)}</td>
             </tr>`).join("")
         : `<tr><td colspan="3" style="color:var(--muted);text-align:center;padding:24px;">Dữ liệu nguồn Referrer &amp; Top bài viết sẽ tự hiện ngay khi kết nối GA4 hoặc GoatCounter.</td></tr>`;
+
+      const ga4 = webData.ga4 || {};
+      const ga4Badge = document.getElementById("w-ga4-badge");
+      const ga4Body = document.getElementById("w-ga4-body");
+      if (ga4.status === "ok" && ga4.has_data && ga4.summary) {
+        const s = ga4.summary;
+        ga4Badge.textContent = "Đang hoạt động (7 ngày)";
+        const utmRows = Object.entries(ga4.utm_channels || {})
+          .filter(([, v]) => (v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0)
+          .map(([ch, v]) => `<tr><td class="mono">${esc(ch)}</td><td class="num">${fmt(v.engaged_sessions || 0)}</td><td class="num">${Math.round(v.avg_duration_sec || 0)}s</td><td class="num">${fmt(v.conversions || v.event_count || 0)}</td></tr>`)
+          .join("");
+        ga4Body.innerHTML = `
+          <div class="kpi-grid" style="margin-bottom:12px;">
+            <div class="kpi"><div class="kpi-label">Engaged Sessions</div><div class="kpi-val">${fmt(s.total_engaged_sessions || 0)}</div></div>
+            <div class="kpi"><div class="kpi-label">Thời gian đọc TB</div><div class="kpi-val">${Math.round(s.avg_session_duration_sec || 0)}s</div></div>
+            <div class="kpi"><div class="kpi-label">Scroll / Đọc sâu</div><div class="kpi-val">${fmt(s.scroll_events || 0)}</div></div>
+            <div class="kpi"><div class="kpi-label">Click EleSurvivor</div><div class="kpi-val">${fmt(s.elesurvivor_clicks || 0)}</div></div>
+            <div class="kpi"><div class="kpi-label">Lead / Newsletter</div><div class="kpi-val">${fmt(s.lead_events || 0)}</div></div>
+          </div>
+          ${utmRows ? `<table><thead><tr><th>Kênh UTM</th><th class="num">Engaged</th><th class="num">Đọc TB</th><th class="num">Chuyển đổi / Events</th></tr></thead><tbody>${utmRows}</tbody></table>` : ""}`;
+      } else {
+        ga4Badge.textContent = "Đang chờ dữ liệu mới";
+        ga4Body.textContent = "Đang chờ GA4 đổ dữ liệu ngày mới (độ trễ 24–48h) — Hệ thống đang chạy mượt bằng 100% số liệu GoatCounter realtime.";
+      }
     }
 
     document.querySelectorAll("#range-group-fb .rbtn").forEach(btn => {
