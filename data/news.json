@@ -1,7 +1,99 @@
 {
-  "updated_at": "2026-12-08T18:06:08.172574+00:00",
-  "total": 313,
+  "updated_at": "2026-12-08T20:05:27.147990+00:00",
+  "total": 316,
   "articles": [
+    {
+      "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+      "summary": "U.S. intelligence officials identified multiple employees at Megaspeed, a customer of chip giant Nvidia, in direct contact with China’s Ministry of State Security.",
+      "image": "https://mwnwire.live/assets/images/4ff50fa005.jpg?v=c1f5a06b",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-08T20:01:34+00:00",
+      "image_credit": "Photo: BrianPenny / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/science-lab-interior-headquarters-7445779/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "U.S. intelligence officials identified multiple employees at Megaspeed, a customer of chip giant Nvidia, in direct contact with China’s Ministry of State Security."
+    },
+    {
+      "title": "Ocasio-Cortez Made a High-Stakes Decision After Sharing Her Ambivalence With the World",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+      "summary": "Representative Alexandria Ocasio-Cortez has resolved a period of public soul-searching regarding her long-term future in Congress, according to The New York Times.",
+      "image": "https://mwnwire.live/assets/images/df0c9dbd35.jpg?v=36d448df",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:58:38+00:00",
+      "image_credit": "Photo: Franmarie Metzler; U.S. House Office of Ph / Wikimedia Commons (Public Domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "card_summary": "Representative Alexandria Ocasio-Cortez has resolved a period of public soul-searching regarding her long-term future in Congress, according to The New York Times."
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "summary": "Anthropic is blocking its Claude AI models from helping users find flaws in standard encryption algorithms, setting a hard boundary on how the tool can be used for cybersecurity research.",
+      "image": "https://mwnwire.live/assets/images/42d6fa384f.jpg?v=c87b9fd2",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-08T19:45:07+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@flyd2069?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">FlyD</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Anthropic is blocking its Claude AI models from helping users find flaws in standard encryption algorithms, setting a hard boundary on how the tool can be used for cybersecurity research."
+    },
+    {
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "summary": "New York Representative Alexandria Ocasio-Cortez will launch a campaign for the U.S. Senate in 2028, according to reports from BBC World.",
+      "image": "https://mwnwire.live/assets/images/b478e62cd8.jpg?v=0a36326f",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-08T19:31:06+00:00",
+      "image_credit": "Photo: US House Office of Photography / Wikimedia Commons (Public Domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez,_official_portrait,_116th_Congress.jpg",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "card_summary": "New York Representative Alexandria Ocasio-Cortez will launch a campaign for the U.S. Senate in 2028, according to reports from BBC World."
+    },
+    {
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Federal prosecutors have charged an executive connected to the Singaporean firm Megaspeed for conspiring to illegally divert advanced Nvidia microchips to China.",
+      "image": "https://mwnwire.live/assets/images/2d6eb49d50.jpg?v=574f2764",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-08T18:58:15+00:00",
+      "card_summary": "Federal prosecutors have charged an executive connected to the Singaporean firm Megaspeed for conspiring to illegally divert advanced Nvidia microchips to China.",
+      "image_credit": "Photo: Diego3336 / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/31018257@N00/27830149309",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "title": "DHS says suspect in killing of Minnesota police chief in U.S. illegally",
+      "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/",
+      "summary": "The Department of Homeland Security confirmed that a suspect arrested for the Friday killing of a Minnesota police chief was residing in the United States illegally, according to CBS News.",
+      "image": "https://mwnwire.live/assets/images/589ee5c508.jpg?v=deee9bfa",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T18:57:04+00:00",
+      "card_summary": "The Department of Homeland Security confirmed that a suspect arrested for the Friday killing of a Minnesota police chief was residing in the United States illegally, according to CBS News.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@jcotten?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Joshua J. Cotten</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Why are data centres such a big deal in Scotland?",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+      "summary": "At least twenty-three massive data centers are currently planned across Scotland, sparking significant concern among local campaigners and environmental groups according to BBC Science.",
+      "image": "https://mwnwire.live/assets/images/d52e7ef04b.jpg?v=7418401e",
+      "source": "BBC Science",
+      "category": "Earth",
+      "published_at": "2026-12-08T18:33:33+00:00",
+      "card_summary": "At least twenty-three massive data centers are currently planned across Scotland, sparking significant concern among local campaigners and environmental groups according to BBC Science.",
+      "image_credit": "Photo: Christopher Bowns / Wikimedia Commons (CC BY-SA 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+      "image_license_name": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
     {
       "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
       "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
@@ -10,8 +102,8 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-08T18:04:02+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@steve_j?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Steve A Johnson</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Quiver launched a new AI-powered newsreader that aggregates articles, podcasts, and social media posts into a single feed, according to TechCrunch AI."
+      "card_summary": "Quiver launched a new AI-powered newsreader that aggregates articles, podcasts, and social media posts into a single feed, according to TechCrunch AI.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@steve_j?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Steve A Johnson</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Canva’s new AI agent can design across its entire platform",
@@ -21,25 +113,22 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-08T18:00:00+00:00",
+      "card_summary": "Canva is launching a new AI agent capable of designing across its entire platform by leveraging a deeper understanding of its specific tools and formats, according to a report from The…",
       "image_credit": "Photo: CyberRabbit / Pixabay",
       "image_source_url": "https://pixabay.com/photos/web-macbook-air-apple-graphics-1738168/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Canva is launching a new AI agent capable of designing across its entire platform by leveraging a deeper understanding of its specific tools and formats, according to a report from The…"
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Federal prosecutors have charged an executive connected to the Singaporean firm Megaspeed for conspiring to illegally divert advanced Nvidia microchips to China.",
-      "image": "https://mwnwire.live/assets/images/2d6eb49d50.jpg?v=574f2764",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-08T17:54:28+00:00",
-      "image_credit": "Photo: Diego3336 / Openverse (CC BY)",
-      "image_source_url": "https://www.flickr.com/photos/31018257@N00/27830149309",
-      "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "card_summary": "Federal prosecutors have charged an executive connected to the Singaporean firm Megaspeed for conspiring to illegally divert advanced Nvidia microchips to China."
+      "title": "TXU Energy taps Enphase for battery-based retail choice plan",
+      "url": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714/",
+      "summary": "TXU Energy is partnering with Enphase Energy to launch a residential battery storage plan, a pilot program designed to integrate home systems into the Texas grid.",
+      "image": "https://mwnwire.live/assets/images/db1db7506b.jpg?v=5e504879",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-08T17:57:28+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@roberto_sorin?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Roberto Sorin</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "TXU Energy is partnering with Enphase Energy to launch a residential battery storage plan, a pilot program designed to integrate home systems into the Texas grid."
     },
     {
       "title": "Is There Life Beyond Earth?",
@@ -91,11 +180,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-08T17:06:06+00:00",
+      "card_summary": "Qatar has formally condemned Iran following an attack on a Qatari gas tanker, a development that risks stalling recent gains in liquefied natural gas exports from the Persian Gulf…",
       "image_credit": "Photo: Gordon Leggett / Wikimedia Commons (CC BY-SA 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:2023-05-20_01_LNG_tanker,_GULF_ENERGY_-_IMO_7390143.jpg",
       "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "Qatar has formally condemned Iran following an attack on a Qatari gas tanker, a development that risks stalling recent gains in liquefied natural gas exports from the Persian Gulf…"
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "Far right takes power in German state for first time since World War Two",
@@ -207,6 +296,20 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
+      "url": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
+      "summary": "The D.C. Circuit Court of Appeals has rejected a Department of Energy attempt to overturn a ruling regarding the J.H.",
+      "image": "https://mwnwire.live/assets/images/a2037f15f2.jpg?v=c288d8bc",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-08T14:38:58+00:00",
+      "image_credit": "Photo: Tim Evanson / Wikimedia Commons (CC BY-SA 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:James_Forrestal_Building_-_Washington_DC.jpg",
+      "image_license_name": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "card_summary": "The D.C. Circuit Court of Appeals has rejected a Department of Energy attempt to overturn a ruling regarding the J.H."
+    },
+    {
       "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
       "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
       "summary": "The U.S. trade deficit surged in October as a massive wave of high-end semiconductor imports outweighed domestic exports, according to reporting from NYT Business.",
@@ -235,6 +338,20 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "summary": "The Pacific Northwest functions as a primary engine for the West Coast fuel supply, anchoring energy security for Washington, Oregon, and neighboring states.",
+      "image": "https://mwnwire.live/assets/images/a799afb609.jpg?v=bb0c16de",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "card_summary": "The Pacific Northwest functions as a primary engine for the West Coast fuel supply, anchoring energy security for Washington, Oregon, and neighboring states.",
+      "image_credit": "Photo: SatyaPrem / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/refinery-oil-industry-gas-3613526/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
       "title": "Roblox’s AI game-making tool is rolling out in the US",
       "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
       "summary": "Roblox is launching its AI-powered Build feature in the United States today, allowing users as young as nine to generate 3D environments on their mobile devices using simple text prompts…",
@@ -255,20 +372,6 @@
       "published_at": "2026-12-08T14:00:00+00:00",
       "card_summary": "Life360 is launching a standalone Apple Watch app in the United States designed to track children who do not yet own a smartphone.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@lukechesser?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Luke Chesser</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
-    },
-    {
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-      "summary": "The Pacific Northwest functions as a primary engine for the West Coast fuel supply, anchoring energy security for Washington, Oregon, and neighboring states.",
-      "image": "https://mwnwire.live/assets/images/a799afb609.jpg?v=bb0c16de",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-12-08T14:00:00+00:00",
-      "card_summary": "The Pacific Northwest functions as a primary engine for the West Coast fuel supply, anchoring energy security for Washington, Oregon, and neighboring states.",
-      "image_credit": "Photo: SatyaPrem / Pixabay",
-      "image_source_url": "https://pixabay.com/photos/refinery-oil-industry-gas-3613526/",
-      "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
@@ -473,22 +576,8 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-08T07:44:51+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@fp4?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Gavin Allanwood</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Traffic to the Australian Bureau of Meteorology website plummeted by half following a $96.5 million redesign, a drop the agency attributes to shifting digital habits and the rise of…"
-    },
-    {
-      "title": "Why are data centres such a big deal in Scotland?",
-      "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-      "summary": "At least twenty-three massive data centers are currently planned across Scotland, sparking significant concern among local campaigners and environmental groups according to BBC Science.",
-      "image": "https://mwnwire.live/assets/images/d52e7ef04b.jpg?v=7418401e",
-      "source": "BBC Science",
-      "category": "Earth",
-      "published_at": "2026-12-08T06:08:56+00:00",
-      "card_summary": "At least twenty-three massive data centers are currently planned across Scotland, sparking significant concern among local campaigners and environmental groups according to BBC Science.",
-      "image_credit": "Photo: Christopher Bowns / Wikimedia Commons (CC BY-SA 2.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
-      "image_license_name": "CC BY-SA 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      "card_summary": "Traffic to the Australian Bureau of Meteorology website plummeted by half following a $96.5 million redesign, a drop the agency attributes to shifting digital habits and the rise of…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@fp4?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Gavin Allanwood</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
@@ -503,17 +592,6 @@
       "image_source_url": "https://pixabay.com/photos/green-forest-nature-floors-ivy-2729562/",
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/"
-    },
-    {
-      "title": "DHS says suspect in killing of Minnesota police chief in U.S. illegally",
-      "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/",
-      "summary": "The Department of Homeland Security confirmed that a suspect arrested for the Friday killing of a Minnesota police chief was residing in the United States illegally, according to CBS News.",
-      "image": "https://mwnwire.live/assets/images/589ee5c508.jpg?v=deee9bfa",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T04:45:08+00:00",
-      "card_summary": "The Department of Homeland Security confirmed that a suspect arrested for the Friday killing of a Minnesota police chief was residing in the United States illegally, according to CBS News.",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@jcotten?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Joshua J. Cotten</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
@@ -2135,13 +2213,238 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
-      "title": "Iran war has cost the typical household $2,340, economist estimates",
-      "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/",
-      "summary": "The Middle East conflict amounts to a \"direct hit\" on household budgets, according to Moody's Analytics chief economist Mark Zandi.",
+      "title": "Sustainable Shopping Tips",
+      "url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
+      "summary": "How to buy greener without breaking your budget.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-08T19:54:36+00:00"
+    },
+    {
+      "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+      "summary": "Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:53:17+00:00"
+    },
+    {
+      "title": "2,215-pound shark named Magnus tracked off North Carolina coast",
+      "url": "https://www.cbsnews.com/news/record-breaking-shark-magnus-north-carolina-ocearch/",
+      "summary": "The shark was named Magnus, which derives from the Latin word for great, as a nod to its massive size, research organization OCEARCH said.",
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-08T18:01:54+00:00"
+      "published_at": "2026-12-08T19:47:03+00:00"
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-08T19:44:47+00:00"
+    },
+    {
+      "title": "Supreme Court to weigh Trump's \"third-country\" deportation policy",
+      "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+      "summary": "The Supreme Court will hear arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:44:24+00:00"
+    },
+    {
+      "title": "Judge tosses murder case for man who spent decades on death row",
+      "url": "https://www.cbsnews.com/news/utah-prosecutors-wont-retry-douglas-carter-decades-death-row/",
+      "summary": "A judge dismissed a murder charge Tuesday against a 71-year-old man who spent decades on death row for a 1985 killing.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:40:48+00:00"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-08T19:40:46+00:00"
+    },
+    {
+      "title": "We Solved a $300 Million Mystery",
+      "url": "https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html",
+      "summary": "The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National…",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:37:43+00:00"
+    },
+    {
+      "title": "Berry crunch cereals sold nationwide recalled due to choking risk",
+      "url": "https://www.cbsnews.com/news/post-berry-crunch-cereal-recall-choking-hazard/",
+      "summary": "Post Consumer Brands is recalling a dozen cereal products after receiving several consumer reports of choking and dental injuries.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:35:16+00:00"
+    },
+    {
+      "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+      "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief…",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-08T19:32:42+00:00"
+    },
+    {
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-08T19:23:46+00:00"
+    },
+    {
+      "title": "Incoming Democrats Flex Their Muscle in Congress, Demanding Changes",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
+      "summary": "Even before they have been sworn in, newly elected House and Senate Democrats are working to put their stamp on an institution that has long been…",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:22:44+00:00"
+    },
+    {
+      "title": "With her Senate bid, Ocasio-Cortez opens the door for her successor.",
+      "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-house-replacement-candidates",
+      "summary": "",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:22:14+00:00"
+    },
+    {
+      "title": "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
+      "url": "https://www.cbsnews.com/news/frank-miller-dies-comic-books-batman-dark-knight-returns-age-69/",
+      "summary": "Miller fell in love with art and comics at a young age. He would end up drastically influencing both Marvel and DC Comics.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:21:14+00:00"
+    },
+    {
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a…",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-08T19:15:56+00:00"
+    },
+    {
+      "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+      "summary": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T19:00:00+00:00"
+    },
+    {
+      "title": "A data center trade group set new standards for companies",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-08T18:46:52+00:00"
+    },
+    {
+      "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
+      "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+      "summary": "Here's hoping you're in a kernel update-level holiday lull right about now",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-08T18:46:00+00:00"
+    },
+    {
+      "title": "New York Democrats Start Clearing the Field for Ocasio-Cortez",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html",
+      "summary": "The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her…",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T18:33:22+00:00"
+    },
+    {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively,…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-08T18:21:20+00:00"
+    },
+    {
+      "title": "Klitschko predicts victory for 'powerhouse' Joshua",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
+      "summary": "Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-anticipated fight in Cardiff on Friday.",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-08T18:20:50+00:00"
+    },
+    {
+      "title": "House unveils bill to avoid shutdown as Senate eyes broader deal",
+      "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
+      "summary": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T18:20:24+00:00"
+    },
+    {
+      "title": "SQLite 3.55.0 ends the database's entirely human-written run",
+      "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
+      "summary": "Creator turns to coding assistants as AI-generated bug reports swamp small team",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-08T18:15:00+00:00"
+    },
+    {
+      "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-08T18:14:38+00:00"
+    },
+    {
+      "title": "AOC’s Senate Run Could Set Up Pricey New York Democratic Primary",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html",
+      "summary": "Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats — or Republicans — go…",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T18:14:17+00:00"
+    },
+    {
+      "title": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
+      "url": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/",
+      "summary": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-08T18:06:33+00:00"
     },
     {
       "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
@@ -2153,15 +2456,6 @@
       "published_at": "2026-12-08T18:00:00+00:00"
     },
     {
-      "title": "N.Y. Democrats begin to clear the field for Ocasio-Cortez’s Senate bid.",
-      "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ny-democrats-race",
-      "summary": "",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T17:53:48+00:00"
-    },
-    {
       "title": "TRNSMT organisers axe Scotland's biggest music festival",
       "url": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
       "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
@@ -2169,24 +2463,6 @@
       "source": "BBC Entertainment",
       "category": "Culture",
       "published_at": "2026-12-08T17:51:37+00:00"
-    },
-    {
-      "title": "Supreme Court hears fight over Arizona voting laws",
-      "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
-      "summary": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of…",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T17:49:39+00:00"
-    },
-    {
-      "title": "We Solved a $300 Million Mystery",
-      "url": "https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html",
-      "summary": "The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National…",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T17:48:17+00:00"
     },
     {
       "title": "World on borrowed time with AI safety, Microsoft warns",
@@ -2205,15 +2481,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-08T17:46:48+00:00"
-    },
-    {
-      "title": "Frank Miller, comic book legend behind Daredevil, Batman and Sin City, dies aged 69",
-      "url": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies",
-      "summary": "The artist and author died Sunday at a New York hospital of atherosclerotic cardiovascular disease. Frank Miller, the prolific comic book author whose…",
-      "image": "",
-      "source": "The Guardian Culture",
-      "category": "Culture",
-      "published_at": "2026-12-08T17:42:13+00:00"
     },
     {
       "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
@@ -2252,15 +2519,6 @@
       "published_at": "2026-12-08T17:18:43+00:00"
     },
     {
-      "title": "Ford sued after 704K vehicles recalled over carbon monoxide leaks",
-      "url": "https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/",
-      "summary": "Two class-action lawsuits allege that Ford concealed a safety defect that could cause carbon monoxide fumes to leak into some of its vehicles.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T17:16:41+00:00"
-    },
-    {
       "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
       "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
       "summary": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
@@ -2268,15 +2526,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-08T17:08:22+00:00"
-    },
-    {
-      "title": "Suspected killer caught with \"blood on his hands,\" DHS says",
-      "url": "https://www.cbsnews.com/news/omaha-murder-childcare-worker-lauren-becker-terry-kanmacher/",
-      "summary": "Terry Kanmacher was arrested at Minneapolis-St. Paul International Airport while attempting to return to France just hours after the murder in Omaha,…",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T17:05:00+00:00"
     },
     {
       "title": "Are A.I. Cameras the Future of Farming?",
@@ -2295,15 +2544,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-08T17:00:38+00:00"
-    },
-    {
-      "title": "Cotton presses Bessent on data center loophole for Chinese firms",
-      "url": "https://www.cbsnews.com/news/tom-cotton-us-data-centers-scott-bessent-china/",
-      "summary": "\"The location of a data center should not determine whether safeguards on advanced American technology apply,\" Sen. Tom Cotton wrote in a letter to…",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T17:00:18+00:00"
     },
     {
       "title": "Could A.I. Help Struggling American Farmers?",
@@ -2333,15 +2573,6 @@
       "published_at": "2026-12-08T17:00:00+00:00"
     },
     {
-      "title": "Man Utd fan group rules out protest before Leipzig game",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will…",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-08T16:59:05+00:00"
-    },
-    {
       "title": "Athletes should not be punished if their country is at war - Coventry",
       "url": "https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss",
       "summary": "International Olympic Committee president Kirsty Coventry says \"athletes should not be punished\" with bans even if their countries are at war.",
@@ -2351,15 +2582,6 @@
       "published_at": "2026-12-08T16:58:49+00:00"
     },
     {
-      "title": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
-      "url": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/",
-      "summary": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T16:56:56+00:00"
-    },
-    {
       "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
       "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
       "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal. Mark Carney ’s Liberal government has…",
@@ -2367,15 +2589,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-08T16:52:36+00:00"
-    },
-    {
-      "title": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
-      "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
-      "summary": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T16:47:26+00:00"
     },
     {
       "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
@@ -2459,15 +2672,6 @@
       "published_at": "2026-12-08T15:47:40+00:00"
     },
     {
-      "title": "Millions nationwide likely don’t have proof of citizenship readily available.",
-      "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/millions-nationwide-likely-dont-have-proof-of-citizenship-readily-available",
-      "summary": "",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T15:43:55+00:00"
-    },
-    {
       "title": "Roblox brings its AI game creation tool Build to the US",
       "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
       "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
@@ -2484,15 +2688,6 @@
       "source": "BBC Entertainment",
       "category": "Culture",
       "published_at": "2026-12-08T15:40:01+00:00"
-    },
-    {
-      "title": "Arizona has a long and complicated history with proof of citizenship.",
-      "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/arizona-history-amendment-proof-of-citizenship",
-      "summary": "",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T15:08:13+00:00"
     },
     {
       "title": "Pride and Prejudice just got given a new ending – and it changes everything",
@@ -2513,33 +2708,6 @@
       "published_at": "2026-12-08T15:01:22+00:00"
     },
     {
-      "title": "Who will argue the Arizona voting case?",
-      "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/who-will-argue-the-arizona-voting-case",
-      "summary": "The justices will hear from three lawyers on whether federal law prohibits state measures requiring voter identification and allowing voter roll purges.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T15:01:04+00:00"
-    },
-    {
-      "title": "Ex-FanDuel VIP host claims betting apps feast on addicts",
-      "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling/",
-      "summary": "FanDuel calls former VIP host disgruntled; says it invests in responsible gaming programs.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T14:50:38+00:00"
-    },
-    {
-      "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-      "summary": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper…",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-08T14:48:19+00:00"
-    },
-    {
       "title": "Oak Ridge motor gives rare earth magnets the brush-off",
       "url": "https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276",
       "summary": "Wireless power system promises a smaller design with fewer parts to wear out",
@@ -2547,42 +2715,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-08T14:45:00+00:00"
-    },
-    {
-      "title": "Boy charged in subway attack \"wasn't being loved enough,\" neighbor says",
-      "url": "https://www.cbsnews.com/news/neighbor-13-year-old-charged-nyc-subway-attack-wasnt-loved-enough/",
-      "summary": "The then-12-year-old, who has since turned 13, is now being charged with second-degree murder in family court.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T14:43:08+00:00"
-    },
-    {
-      "title": "Have an iPhone 15 or 16? File a claim by December 21 for up to $95.",
-      "url": "https://www.cbsnews.com/news/apple-settlement-iphone-siri-claim/",
-      "summary": "Apple agreed to pay $250 million to settle claims that it misled customers about Siri's Apple Intelligence features.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T14:35:34+00:00"
-    },
-    {
-      "title": "Amazon’s testing delivery robots that will carry packages to your door",
-      "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-      "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-08T14:30:34+00:00"
-    },
-    {
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI…",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-08T14:00:00+00:00"
     },
     {
       "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
@@ -2603,15 +2735,6 @@
       "published_at": "2026-12-08T13:37:16+00:00"
     },
     {
-      "title": "The Verge’s 2026 in review",
-      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-08T13:35:49+00:00"
-    },
-    {
       "title": "Raspberry Pi can now enter suspended animation",
       "url": "https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242",
       "summary": "Can we set a wake-up call for when RAM prices go down?",
@@ -2630,13 +2753,13 @@
       "published_at": "2026-12-08T13:12:14+00:00"
     },
     {
-      "title": "The year the techlash came to city council",
-      "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
-      "summary": "In town meetings across the country this year, citizens got angry - and creative. In Huntington, West Virginia, residents appeared to make enough of a…",
+      "title": "Football's hidden climate costs - could clubs go out of business?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
+      "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of…",
       "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-08T13:00:00+00:00"
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-08T12:54:30+00:00"
     },
     {
       "title": "Tories pledge to scrap stamp duty on shares for most companies",
@@ -2756,15 +2879,6 @@
       "published_at": "2026-12-08T10:17:17+00:00"
     },
     {
-      "title": "UK hopes energy storage projects will knock billions off bills",
-      "url": "https://www.theregister.com/on-prem/2026/12/08/uk-hopes-energy-storage-projects-will-knock-billions-off-bills/5315036",
-      "summary": "A mix of schemes will be filled with renewable power, then discharged as needed",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-08T10:15:00+00:00"
-    },
-    {
       "title": "Why China’s Electric Cars Are So Popular in Europe",
       "url": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html",
       "summary": "Italy tells the story: Fiat is 127 years old, but Leapmotor’s tiny T03, which arrived about 27 months ago, has quickly become the country’s best-selling…",
@@ -2837,15 +2951,6 @@
       "published_at": "2026-12-08T08:40:27+00:00"
     },
     {
-      "title": "Speed merchant Mbaye only getting started at Villa",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the…",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-08T08:22:28+00:00"
-    },
-    {
       "title": "‘It’s part of a well-planned strategy to maximise time at the parks!’ Snuggle up for the ultimate festive romance, as Hallmark gets…",
       "url": "https://www.theguardian.com/film/2026/dec/08/hallmark-disney-world-christmas-movie-product-placement-deranged",
       "summary": "In Hallmark’s latest Christmas offering, Holiday Ever After forces Lacey Chabert to profess her love for every last Disney attraction, app and snack. We…",
@@ -2855,13 +2960,13 @@
       "published_at": "2026-12-08T08:18:30+00:00"
     },
     {
-      "title": "Pochettino's attacking tactics need time but early signs impressive",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
+      "title": "Years of internet beef, now it's about to get real - Joshua",
+      "url": "https://www.bbc.co.uk/sport/boxing/videos/cm3rg3y2e7l2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Anthony Joshua tells BBC Sport that after years of internet beef with Tyson Fury, things are \"about to get real\" as they enter fight week for their…",
       "image": "",
       "source": "BBC Sport",
       "category": "Sport",
-      "published_at": "2026-12-08T06:50:32+00:00"
+      "published_at": "2026-12-08T07:05:19+00:00"
     },
     {
       "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
@@ -2873,13 +2978,13 @@
       "published_at": "2026-12-08T06:32:20+00:00"
     },
     {
-      "title": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
-      "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including a successful appearance on I'm a Celebrity..…",
+      "title": "Vote for your Sports Personality Team of the Year",
+      "url": "https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal men, Mercedes F1 and Europe's Solheim Cup team are shortlisted for the BBC Sports Personality Team of the Year award.",
       "image": "",
       "source": "BBC Sport",
       "category": "Sport",
-      "published_at": "2026-12-08T06:21:47+00:00"
+      "published_at": "2026-12-08T06:30:23+00:00"
     },
     {
       "title": "Two years after Assad, optimism gives way to realism in Syria",
@@ -2898,15 +3003,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-08T05:00:51+00:00"
-    },
-    {
-      "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
-      "url": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
-      "summary": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-08T05:00:16+00:00"
     },
     {
       "title": "North Koreans told to use app to donate for warships",
@@ -2997,15 +3093,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-07T22:12:38+00:00"
-    },
-    {
-      "title": "Snow season kicks off well in the Sierra Nevada mountain range",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6058225-e1/snow-season-kicks-off-well-in-the-sierra-nevada-mountain-range",
-      "summary": "After little snow last year, California's Sierra Nevada mountain range has had a solid start to its winter snowfall, giving skiers and ski operators hope…",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-07T22:01:20+00:00"
     },
     {
       "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
@@ -3251,15 +3338,6 @@
       "published_at": "2026-12-03T19:28:02+00:00"
     },
     {
-      "title": "What the permitting reform bill could do for renewable energy",
-      "url": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/",
-      "summary": ". The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump…",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-03T17:58:59+00:00"
-    },
-    {
       "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
       "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
       "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections. The detention under…",
@@ -3267,15 +3345,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-03T16:13:15+00:00"
-    },
-    {
-      "title": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
-      "url": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
-      "summary": ". CEO Scott Strazik said so far, only about 10% of the costs of the company’s 1.2-GW SMR project near Toronto, Canada, are from factory production. If…",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-03T15:29:19+00:00"
     },
     {
       "title": "Natural gas generation set summer record as renewables gained market share",
@@ -3458,15 +3527,6 @@
       "published_at": "2026-11-24T12:30:05+00:00"
     },
     {
-      "title": "Invading armies, subterfuge and conquest: How fire ant wars affect ecosystems",
-      "url": "https://www.npr.org/2026/11/23/nx-s1-6037814/invading-armies-subterfuge-and-conquest-how-fire-ant-wars-affect-ecosystems",
-      "summary": "Ants disperse seeds, scavenge, turn soil and serve as a food source in their ecosystems. If local ants are displaced by invasive ants from elsewhere, the…",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-11-23T23:12:05+00:00"
-    },
-    {
       "title": "American vs. Chinese Mahjong: Why the Rivalry Is Stirring Controversy",
       "url": "https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html",
       "summary": "American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.",
@@ -3537,15 +3597,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-11-19T11:13:01+00:00"
-    },
-    {
-      "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
-      "url": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
-      "summary": "Malware cocktail delivers cryptocurrency theft payloads and iOS exploits, among other things.",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-11-17T22:32:16+00:00"
     }
   ]
 }
