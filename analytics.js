@@ -45,6 +45,127 @@
 
   initGa4(GA4_MEASUREMENT_ID);
 
+  function initBehaviorTracking() {
+    var deepReadSent = false;
+    var scrollTicking = false;
+    var observer = null;
+    var sentinel = null;
+
+    function getScrollPercent() {
+      var docHeight = Math.max(
+        document.documentElement.scrollHeight || 0,
+        document.body ? document.body.scrollHeight || 0 : 0
+      );
+      if (docHeight <= 0) return 0;
+      return Math.min(100, Math.max(0, Math.round(((window.scrollY + window.innerHeight) / docHeight) * 100)));
+    }
+
+    function onScroll() {
+      if (deepReadSent || scrollTicking) return;
+      scrollTicking = true;
+      var schedule = window.requestAnimationFrame || function (cb) { return setTimeout(cb, 100); };
+      schedule(function () {
+        scrollTicking = false;
+        if (!deepReadSent && getScrollPercent() >= 60) {
+          fireDeepRead("scroll_60");
+        }
+      });
+    }
+
+    function fireDeepRead(trigger) {
+      if (deepReadSent) return;
+      deepReadSent = true;
+      window.removeEventListener("scroll", onScroll);
+      if (observer) {
+        observer.disconnect();
+        observer = null;
+      }
+      if (sentinel && sentinel.parentNode) {
+        sentinel.parentNode.removeChild(sentinel);
+        sentinel = null;
+      }
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "deep_read_scroll", {
+          page_path: window.location.pathname || "/",
+          scroll_percent: getScrollPercent(),
+          trigger: trigger
+        });
+      }
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    function setupContentEndObserver() {
+      if (deepReadSent) return;
+      var container =
+        document.querySelector(".art-body") ||
+        document.querySelector("main.alerts-main") ||
+        document.querySelector("article") ||
+        document.querySelector("main");
+
+      if (container && "IntersectionObserver" in window) {
+        sentinel = document.createElement("span");
+        sentinel.setAttribute("aria-hidden", "true");
+        sentinel.style.cssText = "display:block;width:1px;height:1px;pointer-events:none;";
+        container.appendChild(sentinel);
+
+        observer = new IntersectionObserver(function (entries) {
+          for (var i = 0; i < entries.length; i++) {
+            if (entries[i].isIntersecting) {
+              fireDeepRead("content_end");
+              break;
+            }
+          }
+        }, { threshold: 0 });
+        observer.observe(sentinel);
+      } else if (getScrollPercent() >= 60) {
+        fireDeepRead("scroll_60");
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", setupContentEndObserver);
+    } else {
+      setupContentEndObserver();
+    }
+
+    function detectPlacement(link) {
+      if (link.id === "es-d-cta") return "sticky_sidebar";
+      if (link.id === "es-m-cta") return "mobile_in_article";
+      if (link.id === "es-ms-cta") return "mobile_bottom_bar";
+      if ((link.classList && link.classList.contains("gear-cta")) || (link.closest && link.closest("#gear-grid"))) {
+        return "alerts_gear_card";
+      }
+      if (link.closest && link.closest("header, nav.bbc-nav, .nav-links")) return "header_nav";
+      if (link.closest && link.closest("footer")) return "footer_nav";
+      try {
+        var medium = new URL(link.href, window.location.origin).searchParams.get("utm_medium");
+        if (medium) return medium;
+      } catch (e) {}
+      return "inline_link";
+    }
+
+    document.addEventListener("click", function (e) {
+      var target = e.target;
+      if (target && target.nodeType === 3) {
+        target = target.parentElement;
+      }
+      if (!target || typeof target.closest !== "function") return;
+      var link = target.closest('a[href*="elesurvivor.com"]');
+      if (!link) return;
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "elesurvivor_click", {
+          link_url: link.href,
+          placement: detectPlacement(link),
+          page_path: window.location.pathname || "/",
+          transport_type: "beacon"
+        });
+      }
+    }, true);
+  }
+
+  initBehaviorTracking();
+
   var isSub = window.location.pathname.indexOf("/articles/") !== -1;
   var cfgUrl = (isSub ? "../" : "./") + "data/analytics_config.json";
   fetch(cfgUrl)
