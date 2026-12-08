@@ -1,6 +1,5 @@
 | # | Tiêu đề | Route | Kết quả Gemini Vision duyệt / Lý do | Nguồn ảnh cuối cùng |
 |---|---|---|---|---|
-| 1 | Chicago Med star Marlyne Barrett dies aged 48 | `wikipedia_person` | Round1-4Src REJECTED ALL (None of the candidates show Marlyne Barrett.) -> Round | Photo: 12019 / Pixabay |
-| 2 | Beyond the Spider-Verse’s first trailer asks what makes Mi | `stock_photo` | Round1-4Src REJECTED ALL (No appropriate high quality editorial photo available  | Photo: onkelglocke / Pixabay |
+| 1 | Trump Visits TSMC Chip-Making Plant in Phoenix | `wikipedia_person` | Round1-Tier1 REJECTED ALL (No photos depict Trump visiting the TSMC chip-making  | Photo: Tho-Ge / Pixabay |
 
-**Summary:** `2` articles total | `2` Vision-approved stock/Wiki photos | `0` Vision-QC AI illustrations | `0` MWN Cover fallbacks (0 unverified images).
+**Summary:** `1` articles total | `1` Vision-approved stock/Wiki photos | `0` Vision-QC AI illustrations | `0` MWN Cover fallbacks (0 unverified images).
