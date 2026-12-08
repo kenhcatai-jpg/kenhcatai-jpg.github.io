@@ -58,10 +58,37 @@
       <h3>Free 72-Hour Storm &amp; Blackout Tool — Save to Your Phone (Works Offline)</h3>
       <p>Keep live NWS state alerts, your 72-hour water/power calculator, and your saved blackout checklist one tap away on your home screen.</p>
       <div class="mwn-pwa-actions">
-        <button type="button" class="mwn-pwa-btn" data-pwa-install-btn>Save Tool to Phone</button>
+        <button type="button" class="mwn-pwa-btn" data-pwa-install-btn data-pwa-category="Alerts &amp; Tool">Save Tool to Phone</button>
       </div>
       <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
     </section>
+
+    <div class="mwn-mode-switcher" id="mwn-mode-switcher" role="tablist" aria-label="App mode">
+      <div class="mwn-switcher-inner">
+        <button type="button" class="mwn-switch-btn" data-mode="news" role="tab" aria-selected="false">Breaking News</button>
+        <button type="button" class="mwn-switch-btn active" data-mode="tool" role="tab" aria-selected="true">Storm &amp; Blackout Tool</button>
+      </div>
+    </div>
+
+    <div id="mode-news-panel" class="mode-panel" hidden>
+      <!-- Multi-Category Breaking News Reader -->
+      <section class="tool-section" id="breaking-news-section">
+        <div class="tool-section-head">
+          <h2>Breaking News &amp; Desks</h2>
+          <a href="./" class="tool-btn tool-btn-ghost">Full Front Page →</a>
+        </div>
+        <div class="news-filter-tabs" role="tablist" aria-label="News categories">
+          <button type="button" class="news-filter-tab active" data-cat="all">All</button>
+          <button type="button" class="news-filter-tab" data-cat="us_politics">U.S. &amp; Politics</button>
+          <button type="button" class="news-filter-tab" data-cat="economy_world">Economy &amp; World</button>
+          <button type="button" class="news-filter-tab" data-cat="readiness_earth">Readiness &amp; Earth</button>
+        </div>
+        <div id="news-feed-meta" class="news-feed-meta">Loading latest stories…</div>
+        <div id="stories-grid" class="news-feed-grid"></div>
+      </section>
+    </div>
+
+    <div id="mode-tool-panel" class="mode-panel">
 
     <!-- Feature 1: Live U.S. Severe Weather Alerts -->
     <section class="tool-section" id="weather-alerts-section">
@@ -133,14 +160,29 @@
       </div>
       <div id="gear-grid" class="gear-grid"></div>
     </section>
+    </div>
 
-    <!-- Feature 3: Latest Readiness & Breaking Stories -->
-    <section class="tool-section" id="latest-stories-section">
+    <!-- Feedback & Feature Request -->
+    <section class="tool-section feedback-section" id="feedback-section">
       <div class="tool-section-head">
-        <h2>3. Latest Readiness &amp; Breaking Stories</h2>
-        <a href="./" class="tool-btn tool-btn-ghost">All MWN News →</a>
+        <h2>Shape What We Build Next</h2>
       </div>
-      <div id="stories-grid" class="grid-4"></div>
+      <p class="feedback-sub">Tap what you want us to prioritize next, or leave a quick note below.</p>
+      <div class="vote-chips" id="fb-vote-chips" role="group" aria-label="Quick feature votes">
+        <button type="button" class="vote-chip" data-vote="More Weather & Grid Outage Tools" aria-pressed="false">More Weather &amp; Grid Outage Tools</button>
+        <button type="button" class="vote-chip" data-vote="More U.S. Politics & Economy" aria-pressed="false">More U.S. Politics &amp; Economy</button>
+        <button type="button" class="vote-chip" data-vote="Offline First-Aid & Survival Guides" aria-pressed="false">Offline First-Aid &amp; Survival Guides</button>
+        <button type="button" class="vote-chip" data-vote="Emergency Gear Deals & Reviews" aria-pressed="false">Emergency Gear Deals &amp; Reviews</button>
+      </div>
+      <form id="fb-form" class="feedback-form" novalidate>
+        <input type="text" name="website" id="fb-hp" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <textarea id="fb-note" maxlength="500" placeholder="What tool, alert, or news topic should we add next?"></textarea>
+        <div class="feedback-row">
+          <input type="email" id="fb-email" placeholder="Email (optional — get notified when we launch it)" autocomplete="email" />
+          <button type="submit" id="fb-submit" class="feedback-submit">Send Feedback</button>
+        </div>
+        <div id="fb-msg" class="feedback-msg" aria-live="polite"></div>
+      </form>
     </section>
   </main>
 
@@ -151,6 +193,7 @@
         <div class="footer-nav">
           <a href="./">Home</a>
           <a href="alerts.html">Alerts &amp; Tool</a>
+          <a href="#feedback-section">Request a Feature</a>
           <a href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=pwa_footer" target="_blank" rel="noopener noreferrer">Survival Gear (EleSurvivor)</a>
           <a href="about.html">About MWN</a>
           <a href="editorial-policy.html">Editorial Policy</a>
@@ -442,35 +485,248 @@
         .then(function (d) { gearData = d; renderGear(); })
         .catch(function () {});
 
-      // Feature 3: Latest Readiness & Breaking Stories
+      // Mode Switcher (Breaking News vs Storm & Blackout Tool)
+      const switcherEl = document.getElementById("mwn-mode-switcher");
+      const switchBtns = document.querySelectorAll(".mwn-switch-btn");
+      const newsPanel = document.getElementById("mode-news-panel");
+      const toolPanel = document.getElementById("mode-tool-panel");
+
+      function setMode(mode, shouldScroll) {
+        const isNews = mode === "news";
+        newsPanel.hidden = !isNews;
+        toolPanel.hidden = isNews;
+        switchBtns.forEach(function (b) {
+          const active = b.dataset.mode === (isNews ? "news" : "tool");
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        if (shouldScroll && switcherEl) {
+          const rect = switcherEl.getBoundingClientRect();
+          if (rect.top < 0) switcherEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+
+      switchBtns.forEach(function (b) {
+        b.addEventListener("click", function () { setMode(b.dataset.mode, true); });
+      });
+      if (window.location.hash === "#breaking-news-section" || window.location.search.indexOf("mode=news") !== -1) {
+        setMode("news", false);
+      }
+
+      // Feature 3: Multi-Category Breaking News Reader (24-30 stories, offline-capable)
+      let allArticles = [];
+      let slugMap = {};
+      let activeNewsCat = "all";
+      const newsMetaEl = document.getElementById("news-feed-meta");
+      const newsGridEl = document.getElementById("stories-grid");
+      const filterTabs = document.querySelectorAll(".news-filter-tab");
+
+      function matchesNewsTab(catStr, tab) {
+        if (tab === "all") return true;
+        const c = (catStr || "").toLowerCase();
+        if (tab === "us_politics") return /us|u\.s\.|canada|politic|washington|government/.test(c);
+        if (tab === "economy_world") return /business|econom|market|world|global|finance/.test(c);
+        if (tab === "readiness_earth") return /readiness|earth|weather|climate|grid|storm|emergency/.test(c);
+        return true;
+      }
+
+      function renderNewsFeed() {
+        const filtered = allArticles.filter(function (a) { return matchesNewsTab(a.category, activeNewsCat); });
+        const picked = filtered.slice(0, 30);
+        if (newsMetaEl) {
+          newsMetaEl.textContent = "Showing " + picked.length + " stories · Available offline once loaded";
+        }
+        if (!picked.length) {
+          newsGridEl.innerHTML = '<div class="alert-empty">No stories found in this desk yet.</div>';
+          return;
+        }
+        newsGridEl.innerHTML = picked.map(function (a) {
+          const href = slugMap[a.url] ? "/" + slugMap[a.url] : a.url;
+          const dateStr = (a.published_at || "").slice(0, 10);
+          const summary = a.card_summary || a.summary || "";
+          const img = a.image
+            ? '<div class="card-img-wrap"><a href="' + esc(href) + '"><img src="' + esc(a.image) + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.parentNode.parentNode.style.display=\'none\'" /></a></div>'
+            : "";
+          return (
+            '<article class="news-feed-card">' +
+              img +
+              '<div class="news-feed-body">' +
+                '<h3><a href="' + esc(href) + '">' + esc(a.title) + "</a></h3>" +
+                (summary ? "<p>" + esc(summary) + "</p>" : "") +
+                '<div class="meta-row"><span class="meta-cat">' + esc(a.category || "News") + "</span>" + (dateStr ? "<span>" + esc(dateStr) + "</span>" : "") + "</div>" +
+              "</div>" +
+            "</article>"
+          );
+        }).join("");
+      }
+
+      filterTabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          activeNewsCat = tab.dataset.cat || "all";
+          filterTabs.forEach(function (t) { t.classList.toggle("active", t === tab); });
+          renderNewsFeed();
+        });
+      });
+
       Promise.all([
         fetch("/data/news.json").then(function (r) { return r.ok ? r.json() : { articles: [] }; }),
         fetch("/data/slugs.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
       ]).then(function (res) {
-        const articles = (res[0] && res[0].articles) || [];
-        const slugs = res[1] || {};
-        const priorityCats = new Set(["Readiness", "Earth", "US & Canada"]);
-        const preferred = articles.filter(function (a) { return priorityCats.has(a.category); });
-        const picked = preferred.slice(0, 6);
-        if (picked.length < 6) {
-          for (var i = 0; i < articles.length && picked.length < 6; i++) {
-            if (picked.indexOf(articles[i]) === -1) picked.push(articles[i]);
-          }
-        }
-        const grid = document.getElementById("stories-grid");
-        grid.innerHTML = picked.map(function (a) {
-          const href = slugs[a.url] ? "/" + slugs[a.url] : a.url;
-          const img = a.image ? '<div class="card-img-wrap"><a href="' + esc(href) + '"><img src="' + esc(a.image) + '" alt="' + esc(a.title) + '" loading="lazy" /></a></div>' : "";
-          return (
-            '<article class="card">' +
-              img +
-              '<h3><a href="' + esc(href) + '">' + esc(a.title) + "</a></h3>" +
-              '<div class="meta-row"><span class="meta-cat">' + esc(a.category || "News") + "</span></div>" +
-            "</article>"
-          );
-        }).join("");
+        const raw = (res[0] && res[0].articles) || [];
+        slugMap = res[1] || {};
+        allArticles = raw.slice().sort(function (a, b) {
+          return String(b.published_at || "").localeCompare(String(a.published_at || ""));
+        });
+        renderNewsFeed();
       }).catch(function () {
-        document.getElementById("stories-grid").innerHTML = '<div class="alert-empty">Stories will appear when online or cached.</div>';
+        if (newsMetaEl) newsMetaEl.textContent = "Offline — cached stories unavailable.";
+        newsGridEl.innerHTML = '<div class="alert-empty">Stories will appear when online or cached.</div>';
+      });
+
+      // Feature 4: Feedback & Feature Request
+      const voteChips = document.querySelectorAll(".vote-chip");
+      const fbForm = document.getElementById("fb-form");
+      const fbNote = document.getElementById("fb-note");
+      const fbEmail = document.getElementById("fb-email");
+      const fbHp = document.getElementById("fb-hp");
+      const fbSubmit = document.getElementById("fb-submit");
+      const fbMsg = document.getElementById("fb-msg");
+
+      voteChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          const next = !chip.classList.contains("selected");
+          chip.classList.toggle("selected", next);
+          chip.setAttribute("aria-pressed", next ? "true" : "false");
+        });
+      });
+
+      function trackFeedback(votes, hasNote, hasEmail) {
+        const primary = (votes[0] || "general").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+        try {
+          if (typeof window.gtag === "function") {
+            window.gtag("event", "pwa_feedback_submit", {
+              event_category: "pwa",
+              votes: votes.join(", ") || "none",
+              has_note: hasNote,
+              has_email: hasEmail
+            });
+          }
+        } catch (_) {}
+        try {
+          if (window.goatcounter && typeof window.goatcounter.count === "function") {
+            window.goatcounter.count({
+              path: "pwa_feedback_submit/" + primary,
+              title: "PWA Feedback (" + (votes.join(", ") || "Note") + ")",
+              event: true
+            });
+          }
+        } catch (_) {}
+      }
+
+      async function sendFeedbackPayload(payload) {
+        let cfg = { provider: "formsubmit", endpoint: "https://formsubmit.co/ajax/contact@mwnwire.live" };
+        try {
+          const r = await fetch("/data/newsletter_config.json", { cache: "no-cache" });
+          if (r.ok) cfg = Object.assign(cfg, await r.json());
+        } catch (_) {}
+
+        const provider = (cfg.provider || "").toLowerCase();
+        const endpoint = cfg.endpoint || "";
+        if (provider === "apps_script" || endpoint.indexOf("script.google.com") !== -1) {
+          const res = await fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return;
+        }
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(Object.assign({}, payload, {
+            _subject: "MWN PWA Feedback",
+            _captcha: "false",
+            _template: "table"
+          }))
+        });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+      }
+
+      fbForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        if (fbHp && fbHp.value.trim()) {
+          fbMsg.className = "feedback-msg ok";
+          fbMsg.textContent = "Thank you for your feedback!";
+          return;
+        }
+        const votes = Array.from(voteChips)
+          .filter(function (c) { return c.classList.contains("selected"); })
+          .map(function (c) { return c.dataset.vote; });
+        const note = (fbNote.value || "").trim();
+        const email = (fbEmail.value || "").trim();
+
+        if (!votes.length && !note) {
+          fbMsg.className = "feedback-msg err";
+          fbMsg.textContent = "Please tap at least one option or enter a short note.";
+          return;
+        }
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          fbMsg.className = "feedback-msg err";
+          fbMsg.textContent = "Please enter a valid email address or leave it blank.";
+          return;
+        }
+
+        const now = Date.now();
+        let tsList = [];
+        try {
+          tsList = JSON.parse(localStorage.getItem("mwn_feedback_ts") || "[]").filter(function (t) {
+            return now - t < 3600000;
+          });
+        } catch (_) {}
+        if (tsList.length >= 3) {
+          fbMsg.className = "feedback-msg err";
+          fbMsg.textContent = "You've reached the limit of 3 feedback submissions per hour. Thank you!";
+          return;
+        }
+
+        fbSubmit.disabled = true;
+        fbSubmit.textContent = "Sending...";
+        fbMsg.className = "feedback-msg";
+        fbMsg.textContent = "";
+
+        const payload = {
+          type: "pwa_feedback",
+          category: "pwa_feedback",
+          votes: votes.join(" | "),
+          feedback: note,
+          email: email || "",
+          source_page: window.location.href
+        };
+
+        try {
+          if (!navigator.onLine) throw new Error("offline");
+          await sendFeedbackPayload(payload);
+          tsList.push(now);
+          localStorage.setItem("mwn_feedback_ts", JSON.stringify(tsList));
+          trackFeedback(votes, Boolean(note), Boolean(email));
+          fbNote.value = "";
+          fbEmail.value = "";
+          voteChips.forEach(function (c) {
+            c.classList.remove("selected");
+            c.setAttribute("aria-pressed", "false");
+          });
+          fbMsg.className = "feedback-msg ok";
+          fbMsg.textContent = "Thank you! Your feedback has been recorded.";
+        } catch (err) {
+          const mailBody = encodeURIComponent("Votes: " + (votes.join(", ") || "None") + "\n\nFeedback:\n" + note + (email ? "\n\nReply email: " + email : ""));
+          const mailHref = "mailto:contact@mwnwire.live?subject=" + encodeURIComponent("MWN PWA Feature Request") + "&body=" + mailBody;
+          fbMsg.className = "feedback-msg err";
+          fbMsg.innerHTML = 'Could not send right now (offline or network busy). You can <a href="' + mailHref + '" style="text-decoration:underline;color:#b80000;font-weight:700;">send via email</a> instead.';
+        } finally {
+          fbSubmit.disabled = false;
+          fbSubmit.textContent = "Send Feedback";
+        }
       });
     })();
   </script>

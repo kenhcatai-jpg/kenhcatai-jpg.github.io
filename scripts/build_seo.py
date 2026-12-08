@@ -286,18 +286,32 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         f'</nav>'
     )
 
-    is_readiness_or_earth = (a.get("category") or "").strip().lower() in ("readiness", "earth")
-    pwa_promo_html = """
-        <section class="mwn-pwa-banner" aria-label="Save MWN Emergency Tool">
+    cat_name = (a.get("category") or "General").strip()
+    is_readiness_or_earth = cat_name.lower() in ("readiness", "earth")
+    if is_readiness_or_earth:
+        pwa_promo_html = f"""
+        <section class="mwn-pwa-banner" aria-label="Save MWN Emergency Tool" data-pwa-category="{esc(cat_name)}">
           <div class="mwn-pwa-kicker">FREE 72-HOUR EMERGENCY UTILITY</div>
           <h3>Free 72-Hour Storm &amp; Blackout Tool — Save to Your Phone (Works Offline)</h3>
           <p>Check live U.S. state severe weather alerts, calculate 72-hour water, power, and food needs, and save your household blackout checklist offline.</p>
           <div class="mwn-pwa-actions">
-            <button type="button" class="mwn-pwa-btn" data-pwa-install-btn>Save Tool to Phone</button>
+            <button type="button" class="mwn-pwa-btn" data-pwa-install-btn data-pwa-category="{esc(cat_name)}">Save Tool to Phone</button>
             <a class="mwn-pwa-link" href="../alerts.html">Open Tool Now →</a>
           </div>
           <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
-        </section>""" if is_readiness_or_earth else ""
+        </section>"""
+    else:
+        pwa_promo_html = f"""
+        <section class="mwn-pwa-banner mwn-pwa-banner-news" aria-label="Add MWN Wire to Home Screen" data-pwa-category="{esc(cat_name)}">
+          <div class="mwn-pwa-kicker">MWN WIRE APP · WORKS OFFLINE</div>
+          <h3>Read MWN Wire Faster — Add to Your Home Screen (Live U.S. Breaking News + Storm Alerts)</h3>
+          <p>Get 1-tap access to live U.S. breaking news, NWS severe weather alerts, and our offline 72-hour blackout tool.</p>
+          <div class="mwn-pwa-actions">
+            <button type="button" class="mwn-pwa-btn" data-pwa-install-btn data-pwa-category="{esc(cat_name)}">Add to Home Screen</button>
+            <a class="mwn-pwa-link" href="../alerts.html">Open News &amp; Alerts App →</a>
+          </div>
+          <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
+        </section>"""
 
     return f"""<!DOCTYPE html>
 <html lang="en">

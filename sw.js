@@ -1,4 +1,4 @@
-const CACHE_VERSION = "mwn-pwa-v1";
+const CACHE_VERSION = "mwn-pwa-v2";
 const PRECACHE_URLS = [
   "/alerts.html",
   "/styles.css",
@@ -35,7 +35,9 @@ const BYPASS_HOSTS = [
   "googletagmanager.com",
   "goatcounter.com",
   "gc.zgo.at",
-  "formsubmit.co"
+  "formsubmit.co",
+  "script.google.com",
+  "googleusercontent.com"
 ];
 
 function shouldBypass(url) {

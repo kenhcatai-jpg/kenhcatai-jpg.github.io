@@ -19,12 +19,15 @@
     );
   }
 
-  function trackInstallClick(platform) {
+  function trackInstallClick(platform, category) {
+    const cat = category || "Alerts & Tool";
+    const slugCat = cat.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "general";
     try {
       if (typeof window.gtag === "function") {
         window.gtag("event", "pwa_install_click", {
           event_category: "pwa",
           event_label: platform,
+          category: cat,
           page_path: window.location.pathname
         });
       }
@@ -32,8 +35,8 @@
     try {
       if (window.goatcounter && typeof window.goatcounter.count === "function") {
         window.goatcounter.count({
-          path: "pwa_install_click",
-          title: "PWA Install Click",
+          path: "pwa_install_click/" + slugCat,
+          title: "PWA Install Click (" + cat + ")",
           event: true
         });
       }
@@ -44,6 +47,9 @@
     const btns = document.querySelectorAll("[data-pwa-install-btn]");
     const standalone = isStandalone();
     btns.forEach((btn) => {
+      if (!btn.dataset.defaultLabel) {
+        btn.dataset.defaultLabel = (btn.textContent || "").trim() || "Save Tool to Phone";
+      }
       if (standalone) {
         btn.textContent = "Saved on Your Phone ✓";
         btn.disabled = true;
@@ -52,7 +58,7 @@
       } else if (isIos()) {
         btn.textContent = "Save to iPhone Home Screen";
       } else {
-        btn.textContent = "Save Tool to Phone";
+        btn.textContent = btn.dataset.defaultLabel;
       }
     });
   }
@@ -87,7 +93,13 @@
     if (!btn) return;
 
     const platform = deferredPrompt ? "android_chrome_prompt" : isIos() ? "ios_safari_guide" : "browser_menu_guide";
-    trackInstallClick(platform);
+    const metaSec = document.querySelector('meta[property="article:section"]');
+    const parentCat = btn.closest("[data-pwa-category]");
+    const category = btn.getAttribute("data-pwa-category") ||
+      (parentCat && parentCat.getAttribute("data-pwa-category")) ||
+      (metaSec && metaSec.content) ||
+      "Alerts & Tool";
+    trackInstallClick(platform, category);
 
     if (isStandalone()) {
       updateButtons();
