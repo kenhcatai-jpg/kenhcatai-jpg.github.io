@@ -5,6 +5,7 @@
 
   let deferredPrompt = null;
   let lastClickMeta = null;
+  const INSTALLED_KEY = "mwn_pwa_installed";
 
   function getPageMeta(el) {
     const pagePath = window.location.pathname || "/";
@@ -54,6 +55,34 @@
       window.navigator.standalone === true
     );
   }
+
+  function hasInstalledFlag() {
+    try {
+      return localStorage.getItem(INSTALLED_KEY) === "1";
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function setInstalledFlag(val) {
+    try {
+      if (val) {
+        localStorage.setItem(INSTALLED_KEY, "1");
+      } else {
+        localStorage.removeItem(INSTALLED_KEY);
+      }
+    } catch (_) {}
+  }
+
+  function syncInstalledClass() {
+    if (isStandalone()) setInstalledFlag(true);
+    document.documentElement.classList.toggle(
+      "mwn-pwa-installed",
+      isStandalone() || hasInstalledFlag()
+    );
+  }
+
+  syncInstalledClass();
 
   function trackPwaEvent(eventName, platform, meta) {
     const m = meta || getPageMeta(null);
@@ -148,11 +177,15 @@
   window.addEventListener("beforeinstallprompt", function (e) {
     e.preventDefault();
     deferredPrompt = e;
+    setInstalledFlag(false);
+    syncInstalledClass();
     updateButtons();
   });
 
   window.addEventListener("appinstalled", function () {
     deferredPrompt = null;
+    setInstalledFlag(true);
+    syncInstalledClass();
     const meta = lastClickMeta || getPageMeta(document.querySelector(".mwn-pwa-banner"));
     trackPwaEvent("pwa_app_installed", "browser_appinstalled", meta);
     updateButtons();
