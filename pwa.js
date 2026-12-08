@@ -118,8 +118,30 @@
   }
 
   if ("serviceWorker" in navigator) {
+    const hadController = !!navigator.serviceWorker.controller;
+    let refreshing = false;
+
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      if (!hadController || refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    });
+
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(function () {});
+      navigator.serviceWorker
+        .register("/sw.js", { scope: "/", updateViaCache: "none" })
+        .then(function (reg) {
+          let lastCheck = Date.now();
+          const CHECK_INTERVAL_MS = 30 * 60 * 1000;
+          document.addEventListener("visibilitychange", function () {
+            if (document.visibilityState !== "visible") return;
+            const now = Date.now();
+            if (now - lastCheck < CHECK_INTERVAL_MS) return;
+            lastCheck = now;
+            reg.update().catch(function () {});
+          });
+        })
+        .catch(function () {});
     });
   }
 
