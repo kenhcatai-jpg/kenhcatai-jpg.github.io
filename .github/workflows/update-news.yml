@@ -63,7 +63,6 @@ jobs:
         run: |
           python3 scripts/fetch_feeds.py
           python3 scripts/write_articles.py
-          python3 scripts/write_niche_seo.py
           python3 scripts/build_seo.py
 
       - name: Commit updated wire, articles, static HTML, sitemap & RSS

@@ -1,0 +1,250 @@
+#!/usr/bin/env python3
+"""
+Antigravity-driven U.S. Readiness Niche SEO Publisher (1 article per UTC day).
+
+Modes:
+  --status
+      Check if today's UTC Readiness SEO article is already published.
+      If not, print top 8 eligible non-sponsored breaking events from data/news.json.
+
+  --publish --input <article.json> --image <photo_file> --credit <credit_str>
+            [--source-url <url>] [--license-name <name>] [--license-url <url>] [--force]
+      Validate article quality via editorial_guard, process & grade real photo (1200x675),
+      record 7-day dHash, and insert into data/news.json, data/articles.json, data/niche_seo_log.json.
+"""
+import argparse
+import hashlib
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import editorial_guard as eg
+import media_engine
+
+NICHE_WEIGHTS = {
+    "blackout": 6, "outage": 6, "power grid": 6, "grid": 5, "electric": 4,
+    "winter storm": 6, "storm": 5, "hurricane": 6, "wildfire": 6, "flood": 5,
+    "el niño": 5, "el nino": 5, "heat wave": 5, "drought": 4, "freeze": 5,
+    "energy": 4, "data center": 5, "utility": 5, "oil": 4, "gas": 4,
+    "tariff": 5, "shortage": 5, "supply chain": 5, "inflation": 4, "grocery": 5,
+    "water": 4, "evacuation": 6, "emergency": 5, "cyberattack": 5, "strike": 3,
+    "war": 3, "sanction": 3, "earthquake": 6, "infrastructure": 5,
+}
+
+
+def score_story(item: dict) -> int:
+    blob = f"{item.get('title', '')} {item.get('summary', '')} {item.get('category', '')}".lower()
+    score = sum(w for kw, w in NICHE_WEIGHTS.items() if kw in blob)
+    if item.get("image"):
+        score += 3
+    if item.get("category") in ("Earth", "US & Canada", "Business", "Innovation"):
+        score += 2
+    return score
+
+
+def _load_log(log_path: Path) -> list[dict]:
+    if not log_path.exists():
+        return []
+    try:
+        data = json.loads(log_path.read_text(encoding="utf-8"))
+        return data if isinstance(data, list) else []
+    except Exception:
+        return []
+
+
+def _recent_readiness_topics(log: list[dict]) -> list[tuple[str, float | None]]:
+    topics: list[tuple[str, float | None]] = []
+    for x in log:
+        ts = eg.parse_iso_ts(f"{x.get('date', '')}T12:00:00+00:00") if x.get("date") else None
+        for t in (x.get("event_title", ""), x.get("headline", "")):
+            if t:
+                topics.append((t, ts))
+    return topics
+
+
+def cmd_status() -> int:
+    today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    log = _load_log(Path("data/niche_seo_log.json"))
+    for entry in log:
+        if entry.get("date") == today_utc:
+            print(f"ALREADY_PUBLISHED {today_utc} | {entry.get('headline', '')} | {entry.get('url', '')}")
+            return 0
+
+    news_path = Path("data/news.json")
+    if not news_path.exists():
+        print("ERROR data/news.json not found", file=sys.stderr)
+        return 1
+
+    news = json.loads(news_path.read_text(encoding="utf-8"))
+    used_sources = {x.get("source_url") for x in log if x.get("source_url")}
+    recent_topics = _recent_readiness_topics(log)
+
+    candidates = []
+    for a in news.get("articles", []):
+        url = a.get("url", "")
+        title = a.get("title", "")
+        low_url = url.lower()
+        if (
+            not url
+            or url in used_sources
+            or "mwnwire.live" in low_url
+            or "/spons/" in low_url
+            or "/sponsored/" in low_url
+            or a.get("category") == "Readiness"
+        ):
+            continue
+        if eg.is_stub_title(title):
+            continue
+        is_dup, _ = eg.is_duplicate_topic(title, eg.parse_iso_ts(a.get("published_at", "")), recent_topics, window_hours=72.0)
+        if is_dup:
+            continue
+        candidates.append((score_story(a), a))
+
+    candidates.sort(key=lambda x: x[0], reverse=True)
+    print(f"NEEDS_ARTICLE {today_utc}")
+    for idx, (sc, a) in enumerate(candidates[:8], start=1):
+        print(f"{idx}. [score={sc}] ({a.get('category', '')}) [{a.get('source', '')}] {a.get('title', '')}")
+        print(f"   url: {a.get('url', '')}")
+        print(f"   summary: {a.get('summary', '')}")
+    return 0
+
+
+def cmd_publish(args: argparse.Namespace) -> int:
+    today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    log_path = Path("data/niche_seo_log.json")
+    log = _load_log(log_path)
+
+    if not args.force and any(x.get("date") == today_utc for x in log):
+        print(f"[NICHE SEO SKIP] Already published for {today_utc}. Pass --force to override.", file=sys.stderr)
+        return 1
+
+    credit = (args.credit or "").strip()
+    low_credit = credit.lower()
+    if not credit or low_credit.startswith("illustration:") or "graphic:" in low_credit or "mwn editorial desk" in low_credit:
+        print("[NICHE SEO REJECT] Readiness SEO articles require a 100% real photograph credit (no AI illustration/graphic).", file=sys.stderr)
+        return 1
+
+    in_path = Path(args.input)
+    img_in_path = Path(args.image)
+    if not in_path.exists():
+        print(f"[NICHE SEO ERR] Input JSON not found: {in_path}", file=sys.stderr)
+        return 1
+    if not img_in_path.exists():
+        print(f"[NICHE SEO ERR] Image file not found: {img_in_path}", file=sys.stderr)
+        return 1
+
+    payload = json.loads(in_path.read_text(encoding="utf-8"))
+    headline = str(payload.get("headline", "")).strip()
+    summary = str(payload.get("summary", "")).strip()
+    byline = str(payload.get("byline", "MWN U.S. Readiness Desk")).strip() or "MWN U.S. Readiness Desk"
+    source_url = str(payload.get("source_url", "")).strip()
+    event_title = str(payload.get("event_title", "")).strip()
+    wire_source = str(payload.get("source", "MWN Wire")).strip() or "MWN Wire"
+    raw_paras = payload.get("paragraphs") or []
+
+    if not headline or not source_url:
+        print("[NICHE SEO ERR] JSON must include non-empty 'headline' and 'source_url'.", file=sys.stderr)
+        return 1
+
+    paras = [eg.strip_markdown(p) for p in raw_paras if isinstance(p, str) and len(p.strip()) > 10]
+    failures = eg.check_article_quality(paras, min_words=750, min_paragraphs=6)
+    if failures:
+        print(f"[NICHE SEO REJECT] Quality gate failed: {'; '.join(failures)}", file=sys.stderr)
+        return 1
+
+    uid = hashlib.md5(f"{today_utc}:{source_url}".encode("utf-8")).hexdigest()[:8]
+    synthetic_url = f"https://mwnwire.live/readiness/{today_utc}-{uid}"
+    img_id = hashlib.md5(synthetic_url.encode("utf-8")).hexdigest()[:10]
+    out_img_path = Path(f"assets/images/{img_id}.jpg")
+
+    raw_bytes = img_in_path.read_bytes()
+    if not media_engine._process_and_save(raw_bytes, out_img_path, is_portrait_bias=False, apply_grade=True):
+        print(f"[NICHE SEO ERR] Failed to process image: {img_in_path}", file=sys.stderr)
+        return 1
+
+    saved_bytes = out_img_path.read_bytes()
+    media_engine._record_used_media(args.source_url or f"antigravity://{img_id}", saved_bytes, img_id)
+
+    now_iso = datetime.now(timezone.utc).isoformat()
+    pub_img = f"assets/images/{img_id}.jpg"
+    word_cnt = sum(len(p.split()) for p in paras)
+
+    new_entry = {
+        "title": headline[:110],
+        "summary": (summary or paras[0][:155])[:165],
+        "url": synthetic_url,
+        "source": wire_source,
+        "category": "Readiness",
+        "published_at": now_iso,
+        "image": pub_img,
+    }
+    report_obj = {
+        "byline": byline,
+        "read_time": f"{max(2, round(word_cnt / 200))} min read",
+        "paragraphs": paras[:24],
+        "written_at": now_iso,
+        "image": pub_img,
+        "image_credit": credit,
+        "niche_source_url": source_url,
+    }
+    tasl = {
+        "image_source_url": (args.source_url or "").strip(),
+        "image_license_name": (args.license_name or "").strip(),
+        "image_license_url": (args.license_url or "").strip(),
+    }
+    for k, v in tasl.items():
+        if v:
+            new_entry[k] = v
+            report_obj[k] = v
+
+    news_path = Path("data/news.json")
+    arts_path = Path("data/articles.json")
+    news = json.loads(news_path.read_text(encoding="utf-8"))
+    articles_map = json.loads(arts_path.read_text(encoding="utf-8"))
+
+    arr = news.get("articles", [])
+    arr.insert(min(3, len(arr)), new_entry)
+    news["articles"] = arr
+    news_path.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    articles_map[synthetic_url] = report_obj
+    arts_path.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    log_entry = {
+        "date": today_utc,
+        "url": synthetic_url,
+        "source_url": source_url,
+        "headline": headline[:110],
+        "event_title": event_title,
+    }
+    log.append(log_entry)
+    log_path.write_text(json.dumps(log[-365:], indent=2, ensure_ascii=False), encoding="utf-8")
+
+    print(f"[NICHE SEO OK] Published {synthetic_url} | words={word_cnt} | img={pub_img}")
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Antigravity U.S. Readiness SEO Publisher")
+    parser.add_argument("--status", action="store_true", help="Check today's UTC status and list candidates")
+    parser.add_argument("--publish", action="store_true", help="Validate and publish an article JSON + real photo")
+    parser.add_argument("--input", default="", help="Path to article JSON file")
+    parser.add_argument("--image", default="", help="Path to downloaded real photograph")
+    parser.add_argument("--credit", default="", help="Verified photo credit string")
+    parser.add_argument("--source-url", default="", help="Original photo source URL (TASL)")
+    parser.add_argument("--license-name", default="", help="License short name (TASL)")
+    parser.add_argument("--license-url", default="", help="License URL (TASL)")
+    parser.add_argument("--force", action="store_true", help="Allow publishing even if today_utc already exists")
+    args = parser.parse_args()
+
+    if args.status:
+        return cmd_status()
+    if args.publish:
+        return cmd_publish(args)
+    parser.print_help()
+    return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
