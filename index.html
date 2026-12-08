@@ -23,8 +23,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#b80000" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="MWN Wire" />
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
   <script src="analytics.js" defer></script>
   <script src="promo.js" defer></script>
+  <script src="/pwa.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -95,6 +102,7 @@
         <button class="nav-link" data-cat="Earth">Earth</button>
         <button class="nav-link" data-cat="Readiness">Readiness</button>
         <button class="nav-link" data-cat="Sport">Sport</button>
+        <a class="nav-link" href="alerts.html" style="color:#b80000;font-weight:800;">Alerts &amp; Tool</a>
         <a class="nav-link" href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer" style="color:#b80000;">Survival Gear ↗</a>
       </div>
     </nav>
@@ -191,6 +199,7 @@
           <a href="#earth" onclick="selectCategory('Earth'); return false;">Earth</a>
           <a href="#culture" onclick="selectCategory('Culture'); return false;">Culture</a>
           <a href="#sport" onclick="selectCategory('Sport'); return false;">Sport</a>
+          <a href="alerts.html">Alerts &amp; Tool</a>
           <a href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer">Survival Gear (EleSurvivor)</a>
           <a href="about.html">About MWN</a>
           <a href="editorial-policy.html">Editorial Policy</a>

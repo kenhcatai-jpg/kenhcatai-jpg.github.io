@@ -1,0 +1,83 @@
+{
+  "updated_at": "2026-12-08",
+  "scenarios": {
+    "winter_freeze": [
+      {
+        "title": "Avero StormStove",
+        "tag": "HEAT & COOKING",
+        "price": "$59.99",
+        "why": "Compact off-grid stove for boiling water and warming meals during freezing blackouts.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
+        "url": "https://elesurvivor.com/products/avero-stormstove?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=winter_freeze"
+      },
+      {
+        "title": "Auvely® Emergency Power Bank",
+        "tag": "BACKUP POWER",
+        "price": "$49.99",
+        "why": "Keeps phones, NOAA radios, and medical sensors charged when sub-zero storms knock out lines.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+        "url": "https://elesurvivor.com/products/auvely®-emergency-power-bank?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=winter_freeze"
+      },
+      {
+        "title": "VoltSafe 4-in-1 Jump Starter",
+        "tag": "VEHICLE & POWER",
+        "price": "$99.99",
+        "why": "Starts dead car batteries in deep freezes plus portable USB backup power.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
+        "url": "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=winter_freeze"
+      }
+    ],
+    "hurricane": [
+      {
+        "title": "Auvely® Emergency Power Bank",
+        "tag": "STORM POWER",
+        "price": "$49.99",
+        "why": "Essential phone & alert-radio backup during multi-day coastal hurricane outages.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+        "url": "https://elesurvivor.com/products/auvely®-emergency-power-bank?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=hurricane"
+      },
+      {
+        "title": "HIGHCOUNTRY COOK SYSTEM",
+        "tag": "72H MEAL PREP",
+        "price": "$199.00",
+        "why": "All-in-one storm cooking kit for safe hot meals and water purification after flooding.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
+        "url": "https://elesurvivor.com/products/highcountry-cook-system?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=hurricane"
+      },
+      {
+        "title": "VoltSafe 4-in-1 Jump Starter",
+        "tag": "EVACUATION READY",
+        "price": "$99.99",
+        "why": "Keep your evacuation vehicle ready with jump-start, tire inflation, and emergency light.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
+        "url": "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=hurricane"
+      }
+    ],
+    "grid_outage": [
+      {
+        "title": "HIGHCOUNTRY COOK SYSTEM",
+        "tag": "OFF-GRID KITCHEN",
+        "price": "$199.00",
+        "why": "Reliable cooking & boiling setup when electric ranges and gas lines are disrupted.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
+        "url": "https://elesurvivor.com/products/highcountry-cook-system?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=grid_outage"
+      },
+      {
+        "title": "Auvely® Emergency Power Bank",
+        "tag": "PHONE & LIGHT",
+        "price": "$49.99",
+        "why": "Compact reserve power for family communications during rolling blackouts.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+        "url": "https://elesurvivor.com/products/auvely®-emergency-power-bank?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=grid_outage"
+      },
+      {
+        "title": "Avero StormStove",
+        "tag": "COMPACT STOVE",
+        "price": "$59.99",
+        "why": "Lightweight backup stove for 72-hour household blackout readiness.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
+        "url": "https://elesurvivor.com/products/avero-stormstove?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=grid_outage"
+      }
+    ]
+  }
+}

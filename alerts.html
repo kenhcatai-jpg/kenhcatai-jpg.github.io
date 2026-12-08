@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <title>MWN Alerts &amp; 72-Hour Blackout Tool — Live U.S. Weather &amp; Offline Checklist</title>
+  <meta name="description" content="Free U.S. severe weather alerts by state, offline 72-hour blackout water/power/food calculator, preparedness checklist, and MWN readiness briefings." />
+  <link rel="canonical" href="https://mwnwire.live/alerts.html" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#b80000" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="MWN Wire" />
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meridian World News (MWN)" />
+  <meta property="og:title" content="MWN Alerts &amp; 72-Hour Blackout Tool (Works Offline)" />
+  <meta property="og:description" content="Live NWS severe weather alerts for all 50 U.S. states plus an offline 72-hour blackout calculator and checklist." />
+  <meta property="og:url" content="https://mwnwire.live/alerts.html" />
+  <meta property="og:image" content="https://mwnwire.live/brand/mwn-cover.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="analytics.js" defer></script>
+  <script src="promo.js" defer></script>
+  <script src="/pwa.js" defer></script>
+</head>
+<body>
+  <header class="bbc-header">
+    <div class="container header-top">
+      <div class="header-left"><a href="./" class="back-btn">← Front Page</a></div>
+      <a href="./" class="monogram" aria-label="MWN Home"><span>M</span><span>W</span><span>N</span></a>
+      <div class="header-right"><span class="sync-pill">ALERTS &amp; TOOL</span></div>
+    </div>
+    <nav class="bbc-nav" aria-label="Primary sections">
+      <div class="container nav-scroll">
+        <a class="nav-link" href="./">Home</a>
+        <a class="nav-link active" href="alerts.html">Alerts &amp; Tool</a>
+        <a class="nav-link" href="about.html">About MWN</a>
+        <a class="nav-link" href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=pwa_nav" target="_blank" rel="noopener noreferrer" style="color:#b80000;">Survival Gear ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container alerts-main">
+    <div class="alerts-hero">
+      <div>
+        <h1>U.S. Severe Weather Alerts &amp; 72-Hour Blackout Tool</h1>
+        <p>Live National Weather Service alerts, plus an offline-ready water, backup power, and food calculator with a saved household checklist.</p>
+      </div>
+      <span id="net-status-pill" class="net-pill">ONLINE · LIVE</span>
+    </div>
+
+    <section class="mwn-pwa-banner" aria-label="Save MWN Tool to Phone">
+      <div class="mwn-pwa-kicker">FREE EMERGENCY UTILITY · WORKS OFFLINE</div>
+      <h3>Free 72-Hour Storm &amp; Blackout Tool — Save to Your Phone (Works Offline)</h3>
+      <p>Keep live NWS state alerts, your 72-hour water/power calculator, and your saved blackout checklist one tap away on your home screen.</p>
+      <div class="mwn-pwa-actions">
+        <button type="button" class="mwn-pwa-btn" data-pwa-install-btn>Save Tool to Phone</button>
+      </div>
+      <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
+    </section>
+
+    <!-- Feature 1: Live U.S. Severe Weather Alerts -->
+    <section class="tool-section" id="weather-alerts-section">
+      <div class="tool-section-head">
+        <h2>1. Live U.S. Severe Weather Alerts (NWS)</h2>
+        <div class="state-controls">
+          <select id="state-select" class="state-select" aria-label="Select U.S. State"></select>
+          <button type="button" id="refresh-alerts-btn" class="tool-btn">Refresh Alerts</button>
+        </div>
+      </div>
+      <div id="alerts-status" class="alert-meta">Loading official National Weather Service alerts…</div>
+      <div id="alerts-list" class="alert-list"></div>
+    </section>
+
+    <!-- Feature 2: 72-Hour Blackout Calculator & Offline Checklist -->
+    <section class="tool-section" id="blackout-calc-section">
+      <div class="tool-section-head">
+        <h2>2. 72-Hour Blackout Calculator &amp; Offline Checklist</h2>
+        <button type="button" id="reset-checklist-btn" class="tool-btn tool-btn-ghost">Reset Checklist</button>
+      </div>
+
+      <div class="scenario-tabs" role="tablist" aria-label="Emergency scenario">
+        <button type="button" class="scenario-tab active" data-scenario="winter_freeze">Winter Freeze</button>
+        <button type="button" class="scenario-tab" data-scenario="hurricane">Hurricane</button>
+        <button type="button" class="scenario-tab" data-scenario="grid_outage">Grid Outage</button>
+      </div>
+
+      <div class="calc-inputs">
+        <div class="calc-field">
+          <label for="calc-adults">Adults</label>
+          <input id="calc-adults" type="number" min="0" max="20" value="2" />
+        </div>
+        <div class="calc-field">
+          <label for="calc-children">Children</label>
+          <input id="calc-children" type="number" min="0" max="20" value="0" />
+        </div>
+        <div class="calc-field">
+          <label for="calc-pets">Pets</label>
+          <input id="calc-pets" type="number" min="0" max="20" value="0" />
+        </div>
+      </div>
+
+      <div class="calc-metrics" aria-live="polite">
+        <div class="metric-box">
+          <div class="metric-label">72-Hour Water</div>
+          <div class="metric-val" id="res-water">6.0 gal</div>
+          <div class="metric-sub" id="res-water-sub">Drinking + basic sanitation</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-label">Backup Power</div>
+          <div class="metric-val" id="res-power">600 Wh</div>
+          <div class="metric-sub" id="res-power-sub">Phones, radios &amp; essential lights</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-label">72-Hour Food</div>
+          <div class="metric-val" id="res-food">12,000 kcal</div>
+          <div class="metric-sub" id="res-food-sub">18 ready-to-eat meals</div>
+        </div>
+      </div>
+
+      <div class="checklist-head">
+        <strong>72-Hour Action Checklist (Saved Offline)</strong>
+        <span id="checklist-progress" class="alert-meta" style="margin:0;">0 / 0 completed</span>
+      </div>
+      <ul id="checklist-list" class="checklist-list"></ul>
+
+      <div class="strip-head" style="margin-top:8px;">
+        <h2 style="font-size:15px;">Recommended Gear for <span id="gear-scenario-label">Winter Freeze</span></h2>
+      </div>
+      <div id="gear-grid" class="gear-grid"></div>
+    </section>
+
+    <!-- Feature 3: Latest Readiness & Breaking Stories -->
+    <section class="tool-section" id="latest-stories-section">
+      <div class="tool-section-head">
+        <h2>3. Latest Readiness &amp; Breaking Stories</h2>
+        <a href="./" class="tool-btn tool-btn-ghost">All MWN News →</a>
+      </div>
+      <div id="stories-grid" class="grid-4"></div>
+    </section>
+  </main>
+
+  <footer class="bbc-footer">
+    <div class="container">
+      <div class="footer-brand-row">
+        <div class="monogram monogram-sm"><span>M</span><span>W</span><span>N</span></div>
+        <div class="footer-nav">
+          <a href="./">Home</a>
+          <a href="alerts.html">Alerts &amp; Tool</a>
+          <a href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=pwa_footer" target="_blank" rel="noopener noreferrer">Survival Gear (EleSurvivor)</a>
+          <a href="about.html">About MWN</a>
+          <a href="editorial-policy.html">Editorial Policy</a>
+          <a href="dmca.html">DMCA / Copyright</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="feed.xml">RSS</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+      <p class="footer-legal">
+        <strong>Meridian World News (MWN)</strong> — Live U.S. weather alerts powered by the National Weather Service (api.weather.gov). Calculator &amp; checklist run 100% locally in your browser.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const STATES = [
+        ["AL","Alabama"],["AK","Alaska"],["AZ","Arizona"],["AR","Arkansas"],["CA","California"],
+        ["CO","Colorado"],["CT","Connecticut"],["DE","Delaware"],["DC","District of Columbia"],["FL","Florida"],
+        ["GA","Georgia"],["HI","Hawaii"],["ID","Idaho"],["IL","Illinois"],["IN","Indiana"],
+        ["IA","Iowa"],["KS","Kansas"],["KY","Kentucky"],["LA","Louisiana"],["ME","Maine"],
+        ["MD","Maryland"],["MA","Massachusetts"],["MI","Michigan"],["MN","Minnesota"],["MS","Mississippi"],
+        ["MO","Missouri"],["MT","Montana"],["NE","Nebraska"],["NV","Nevada"],["NH","New Hampshire"],
+        ["NJ","New Jersey"],["NM","New Mexico"],["NY","New York"],["NC","North Carolina"],["ND","North Dakota"],
+        ["OH","Ohio"],["OK","Oklahoma"],["OR","Oregon"],["PA","Pennsylvania"],["RI","Rhode Island"],
+        ["SC","South Carolina"],["SD","South Dakota"],["TN","Tennessee"],["TX","Texas"],["UT","Utah"],
+        ["VT","Vermont"],["VA","Virginia"],["WA","Washington"],["WV","West Virginia"],["WI","Wisconsin"],
+        ["WY","Wyoming"]
+      ];
+
+      const SCENARIO_LABELS = {
+        winter_freeze: "Winter Freeze",
+        hurricane: "Hurricane",
+        grid_outage: "Grid Outage"
+      };
+
+      const CHECKLISTS = {
+        winter_freeze: [
+          "Store 1 gallon of water per person per day (3-day minimum)",
+          "Charge phones, power banks, and NOAA weather radio to 100%",
+          "Insulate exposed outdoor pipes & let indoor faucets drip slowly",
+          "Stage sleeping bags, wool blankets, and thermal layers in one room",
+          "Prepare no-cook meals & camp stove fuel (use stoves outdoors only)",
+          "Keep vehicle fuel tank at least half full to prevent line freeze"
+        ],
+        hurricane: [
+          "Store 3-day drinking & sanitation water supply in sealed containers",
+          "Charge all power banks, phones, and backup batteries",
+          "Secure outdoor furniture, trash bins, and loose yard items",
+          "Pack waterproof bag with IDs, cash, meds, and insurance docs",
+          "Fill vehicle tank & check spare tire before storm landfall",
+          "Stock shelf-stable food & manual can opener for 72 hours"
+        ],
+        grid_outage: [
+          "Store 3-day potable water supply for family and pets",
+          "Fully charge backup power banks, flashlights, and headlamps",
+          "Unplug sensitive electronics to protect against restoration surges",
+          "Keep refrigerator/freezer doors closed (food stays safe ~4 hrs / 48 hrs)",
+          "Keep small-bill cash on hand (ATMs & card readers may go down)",
+          "Verify prescription medications & first-aid kit are stocked"
+        ]
+      };
+
+      function esc(s) {
+        return String(s || "").replace(/[&<>"']/g, function (m) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m];
+        });
+      }
+
+      // Online / Offline pill
+      function updateNetStatus() {
+        const pill = document.getElementById("net-status-pill");
+        if (!pill) return;
+        if (navigator.onLine) {
+          pill.textContent = "ONLINE · LIVE";
+          pill.classList.remove("offline");
+        } else {
+          pill.textContent = "OFFLINE MODE · TOOLS READY";
+          pill.classList.add("offline");
+        }
+      }
+      window.addEventListener("online", updateNetStatus);
+      window.addEventListener("offline", updateNetStatus);
+      updateNetStatus();
+
+      // Feature 1: NWS Alerts
+      const stateSelect = document.getElementById("state-select");
+      const alertsStatus = document.getElementById("alerts-status");
+      const alertsList = document.getElementById("alerts-list");
+      const savedState = localStorage.getItem("mwn_alerts_state") || "TX";
+
+      stateSelect.innerHTML = STATES.map(function (st) {
+        return '<option value="' + st[0] + '"' + (st[0] === savedState ? " selected" : "") + ">" + st[1] + " (" + st[0] + ")</option>";
+      }).join("");
+
+      async function loadAlerts() {
+        const st = stateSelect.value || "TX";
+        localStorage.setItem("mwn_alerts_state", st);
+
+        if (!navigator.onLine) {
+          alertsStatus.textContent = "You are currently offline. Live NWS alerts require an internet connection — your 72-Hour Calculator & Checklist below continue to work offline.";
+          alertsList.innerHTML = '<div class="alert-empty"><strong>Offline Mode:</strong> Reconnect to fetch live National Weather Service alerts for ' + esc(st) + ".</div>";
+          return;
+        }
+
+        alertsStatus.textContent = "Fetching live NWS alerts for " + st + "…";
+        alertsList.innerHTML = "";
+
+        try {
+          const res = await fetch("https://api.weather.gov/alerts/active?area=" + encodeURIComponent(st), {
+            headers: { "Accept": "application/geo+json" }
+          });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const data = await res.json();
+          const features = Array.isArray(data.features) ? data.features : [];
+          const nowStr = new Date().toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" });
+
+          if (!features.length) {
+            alertsStatus.textContent = "Updated " + nowStr + " · 0 active NWS alerts for " + st + ".";
+            alertsList.innerHTML = '<div class="alert-empty">No active severe weather alerts for <strong>' + esc(st) + "</strong> right now.</div>";
+            return;
+          }
+
+          alertsStatus.textContent = "Updated " + nowStr + " · " + features.length + " active alert(s) for " + st + ".";
+          alertsList.innerHTML = features.slice(0, 12).map(function (f) {
+            const p = f.properties || {};
+            const sev = (p.severity || "Unknown").toLowerCase();
+            const sevCls = sev === "extreme" ? "sev-extreme" : sev === "severe" ? "sev-severe" : sev === "moderate" ? "sev-moderate" : "";
+            const exp = p.expires ? new Date(p.expires).toLocaleString("en-US", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "Until further notice";
+            const desc = (p.headline || p.description || "").slice(0, 260);
+            return (
+              '<article class="alert-item ' + sevCls + '">' +
+                '<div class="alert-top">' +
+                  '<span class="sev-badge">' + esc(p.severity || "Alert") + "</span>" +
+                  '<span class="alert-meta" style="margin:0;">' + esc(p.urgency || "") + (p.certainty ? " · " + esc(p.certainty) : "") + "</span>" +
+                "</div>" +
+                "<h3>" + esc(p.event || "Weather Alert") + "</h3>" +
+                '<div class="alert-meta"><strong>Areas:</strong> ' + esc(p.areaDesc || st) + "<br><strong>Expires:</strong> " + esc(exp) + "</div>" +
+                '<p class="alert-desc">' + esc(desc) + "</p>" +
+              "</article>"
+            );
+          }).join("");
+        } catch (err) {
+          alertsStatus.textContent = "Unable to reach api.weather.gov right now.";
+          alertsList.innerHTML = '<div class="alert-empty">Could not load live NWS alerts (network offline or NWS API busy). Your 72-Hour Calculator &amp; Checklist below remain 100% functional offline.</div>';
+        }
+      }
+
+      stateSelect.addEventListener("change", loadAlerts);
+      document.getElementById("refresh-alerts-btn").addEventListener("click", loadAlerts);
+      loadAlerts();
+
+      // Feature 2: 72-Hour Calculator, Checklist & Dynamic Gear
+      const adultsEl = document.getElementById("calc-adults");
+      const childrenEl = document.getElementById("calc-children");
+      const petsEl = document.getElementById("calc-pets");
+      const scenarioBtns = document.querySelectorAll(".scenario-tab");
+
+      let calcState = { scenario: "winter_freeze", adults: 2, children: 0, pets: 0 };
+      try {
+        const savedCalc = JSON.parse(localStorage.getItem("mwn_calc_state") || "null");
+        if (savedCalc && SCENARIO_LABELS[savedCalc.scenario]) {
+          calcState = Object.assign(calcState, savedCalc);
+        }
+      } catch (_) {}
+
+      adultsEl.value = calcState.adults;
+      childrenEl.value = calcState.children;
+      petsEl.value = calcState.pets;
+
+      let gearData = null;
+
+      function getCheckedMap() {
+        try { return JSON.parse(localStorage.getItem("mwn_checklist_v1") || "{}"); }
+        catch (_) { return {}; }
+      }
+
+      function renderCalculator() {
+        const adults = Math.max(0, Number(adultsEl.value) || 0);
+        const children = Math.max(0, Number(childrenEl.value) || 0);
+        const pets = Math.max(0, Number(petsEl.value) || 0);
+        calcState.adults = adults;
+        calcState.children = children;
+        calcState.pets = pets;
+        localStorage.setItem("mwn_calc_state", JSON.stringify(calcState));
+
+        const waterGal = (adults * 3 + children * 2.25 + pets * 0.75).toFixed(1);
+        const scenarioMult = calcState.scenario === "winter_freeze" ? 1.25 : calcState.scenario === "hurricane" ? 1.15 : 1.0;
+        const powerWh = Math.round((adults * 250 + children * 120 + 150) * scenarioMult);
+        const kcal = (adults * 2000 + children * 1400) * 3;
+        const meals = (adults + children) * 9;
+
+        document.getElementById("res-water").textContent = waterGal + " gal";
+        document.getElementById("res-water-sub").textContent = (adults + children) + " people" + (pets ? " + " + pets + " pet(s)" : "");
+        document.getElementById("res-power").textContent = powerWh + " Wh";
+        document.getElementById("res-power-sub").textContent = SCENARIO_LABELS[calcState.scenario] + " 72h reserve";
+        document.getElementById("res-food").textContent = kcal.toLocaleString("en-US") + " kcal";
+        document.getElementById("res-food-sub").textContent = meals + " meals" + (pets ? " + " + (pets * 3) + "d pet food" : "");
+      }
+
+      function renderChecklist() {
+        const items = CHECKLISTS[calcState.scenario] || CHECKLISTS.grid_outage;
+        const map = getCheckedMap();
+        let done = 0;
+        const listEl = document.getElementById("checklist-list");
+        listEl.innerHTML = items.map(function (label, i) {
+          const key = calcState.scenario + "_" + i;
+          const isChecked = Boolean(map[key]);
+          if (isChecked) done += 1;
+          return (
+            '<li class="' + (isChecked ? "checked" : "") + '">' +
+              "<label>" +
+                '<input type="checkbox" data-ck="' + key + '"' + (isChecked ? " checked" : "") + " />" +
+                "<span>" + esc(label) + "</span>" +
+              "</label>" +
+            "</li>"
+          );
+        }).join("");
+        document.getElementById("checklist-progress").textContent = done + " / " + items.length + " completed";
+      }
+
+      function renderGear() {
+        const labelEl = document.getElementById("gear-scenario-label");
+        if (labelEl) labelEl.textContent = SCENARIO_LABELS[calcState.scenario] || "Readiness";
+        const grid = document.getElementById("gear-grid");
+        if (!gearData || !gearData.scenarios) {
+          grid.innerHTML = '<div class="alert-empty">Gear recommendations will appear once loaded.</div>';
+          return;
+        }
+        const items = gearData.scenarios[calcState.scenario] || [];
+        grid.innerHTML = items.map(function (g) {
+          return (
+            '<article class="gear-card">' +
+              '<img src="' + esc(g.img) + '" alt="' + esc(g.title) + '" loading="lazy" />' +
+              '<div class="gear-body">' +
+                '<div class="gear-tag">' + esc(g.tag) + "</div>" +
+                "<h3>" + esc(g.title) + "</h3>" +
+                "<p>" + esc(g.why) + "</p>" +
+                '<div class="gear-foot">' +
+                  '<span class="gear-price">' + esc(g.price) + "</span>" +
+                  '<a class="gear-cta" href="' + esc(g.url) + '" target="_blank" rel="noopener noreferrer">View Gear ↗</a>' +
+                "</div>" +
+              "</div>" +
+            "</article>"
+          );
+        }).join("");
+      }
+
+      function setScenario(sc) {
+        calcState.scenario = sc;
+        scenarioBtns.forEach(function (b) {
+          b.classList.toggle("active", b.dataset.scenario === sc);
+        });
+        renderCalculator();
+        renderChecklist();
+        renderGear();
+      }
+
+      scenarioBtns.forEach(function (b) {
+        b.addEventListener("click", function () { setScenario(b.dataset.scenario); });
+      });
+      [adultsEl, childrenEl, petsEl].forEach(function (inp) {
+        inp.addEventListener("input", renderCalculator);
+      });
+
+      document.getElementById("checklist-list").addEventListener("change", function (e) {
+        const cb = e.target;
+        if (!cb || !cb.dataset.ck) return;
+        const map = getCheckedMap();
+        map[cb.dataset.ck] = cb.checked;
+        localStorage.setItem("mwn_checklist_v1", JSON.stringify(map));
+        renderChecklist();
+      });
+
+      document.getElementById("reset-checklist-btn").addEventListener("click", function () {
+        const map = getCheckedMap();
+        Object.keys(map).forEach(function (k) {
+          if (k.indexOf(calcState.scenario + "_") === 0) delete map[k];
+        });
+        localStorage.setItem("mwn_checklist_v1", JSON.stringify(map));
+        renderChecklist();
+      });
+
+      setScenario(calcState.scenario);
+
+      fetch("/data/gear.json")
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) { gearData = d; renderGear(); })
+        .catch(function () {});
+
+      // Feature 3: Latest Readiness & Breaking Stories
+      Promise.all([
+        fetch("/data/news.json").then(function (r) { return r.ok ? r.json() : { articles: [] }; }),
+        fetch("/data/slugs.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+      ]).then(function (res) {
+        const articles = (res[0] && res[0].articles) || [];
+        const slugs = res[1] || {};
+        const priorityCats = new Set(["Readiness", "Earth", "US & Canada"]);
+        const preferred = articles.filter(function (a) { return priorityCats.has(a.category); });
+        const picked = preferred.slice(0, 6);
+        if (picked.length < 6) {
+          for (var i = 0; i < articles.length && picked.length < 6; i++) {
+            if (picked.indexOf(articles[i]) === -1) picked.push(articles[i]);
+          }
+        }
+        const grid = document.getElementById("stories-grid");
+        grid.innerHTML = picked.map(function (a) {
+          const href = slugs[a.url] ? "/" + slugs[a.url] : a.url;
+          const img = a.image ? '<div class="card-img-wrap"><a href="' + esc(href) + '"><img src="' + esc(a.image) + '" alt="' + esc(a.title) + '" loading="lazy" /></a></div>' : "";
+          return (
+            '<article class="card">' +
+              img +
+              '<h3><a href="' + esc(href) + '">' + esc(a.title) + "</a></h3>" +
+              '<div class="meta-row"><span class="meta-cat">' + esc(a.category || "News") + "</span></div>" +
+            "</article>"
+          );
+        }).join("");
+      }).catch(function () {
+        document.getElementById("stories-grid").innerHTML = '<div class="alert-empty">Stories will appear when online or cached.</div>';
+      });
+    })();
+  </script>
+  <script src="newsletter.js?v=3" defer></script>
+</body>
+</html>
