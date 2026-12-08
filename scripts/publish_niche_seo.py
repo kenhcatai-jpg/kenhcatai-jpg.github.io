@@ -167,7 +167,8 @@ def cmd_publish(args: argparse.Namespace) -> int:
     media_engine._record_used_media(args.source_url or f"antigravity://{img_id}", saved_bytes, img_id)
 
     now_iso = datetime.now(timezone.utc).isoformat()
-    pub_img = f"assets/images/{img_id}.jpg"
+    img_ver = hashlib.md5(saved_bytes).hexdigest()[:8]
+    pub_img = f"https://mwnwire.live/assets/images/{img_id}.jpg?v={img_ver}"
     word_cnt = sum(len(p.split()) for p in paras)
 
     new_entry = {
@@ -178,6 +179,7 @@ def cmd_publish(args: argparse.Namespace) -> int:
         "category": "Readiness",
         "published_at": now_iso,
         "image": pub_img,
+        "image_credit": credit,
     }
     report_obj = {
         "byline": byline,
