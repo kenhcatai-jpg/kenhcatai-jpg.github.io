@@ -186,10 +186,11 @@
     "summary": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips,…",
     "ai_prompt": "Editorial news photograph in the style of The Economist, featuring a modern semiconductor manufacturing cleanroom with robotic wafer handlers and advanced microchip production equipment, cinematic lighting, realistic documentary style, 16:9 aspect ratio.",
     "target_path": "assets/images/5f452a5f86.jpg",
-    "status": "resolved",
+    "status": "done",
     "reason": "Tier1 REJECTED ALL (No photos depict Trump visiting the TSMC plant in Phoenix.) -> Tier2 Pixabay REJECTED ALL (None of the candidates depict",
     "requested_at": 1796642897,
-    "resolved_at": 1796644428
+    "resolved_at": 1796644428,
+    "fulfilled_at": 1796697403
   },
   {
     "img_id": "a1230d8380",
