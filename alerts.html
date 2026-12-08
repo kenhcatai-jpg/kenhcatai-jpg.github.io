@@ -8,11 +8,11 @@
   <meta name="description" content="Free U.S. severe weather alerts by state, offline 72-hour blackout water/power/food calculator, preparedness checklist, and MWN readiness briefings." />
   <link rel="canonical" href="https://mwnwire.live/alerts.html" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="theme-color" content="#000000" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="MWN Wire" />
-  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png?v=2" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Meridian World News (MWN)" />
   <meta property="og:title" content="MWN Alerts &amp; 72-Hour Blackout Tool (Works Offline)" />
@@ -539,7 +539,7 @@
           return;
         }
         newsGridEl.innerHTML = picked.map(function (a) {
-          const href = slugMap[a.url] ? "/" + slugMap[a.url] : a.url;
+          const href = slugMap[a.url] ? "/" + slugMap[a.url].replace(/^\/+/, "") : a.url;
           const dateStr = (a.published_at || "").slice(0, 10);
           const summary = a.card_summary || a.summary || "";
           const img = a.image

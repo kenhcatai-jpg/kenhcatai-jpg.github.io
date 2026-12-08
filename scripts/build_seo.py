@@ -338,11 +338,11 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="theme-color" content="#000000" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="MWN Wire" />
-  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png" />
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png?v=2" />
   <script src="../analytics.js" defer></script>
   <script src="../promo.js" defer></script>
   <script src="/pwa.js?v=2" defer></script>

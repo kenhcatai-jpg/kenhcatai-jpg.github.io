@@ -37,12 +37,19 @@ function getComments(key) {
   catch { return []; }
 }
 
-function storyHref(a, idx) { return slugMap[a.url] || `?story=${idx}`; }
-function storyAttr(a, idx) { return slugMap[a.url] ? `href="${slugMap[a.url]}"` : `href="?story=${idx}" onclick="openStory(event, ${idx})"`; }
+function storyHref(a, idx) {
+  const s = slugMap[a.url];
+  return s ? "/" + s.replace(/^\/+/, "") : `?story=${idx}`;
+}
+function storyAttr(a, idx) {
+  const s = slugMap[a.url];
+  return s ? `href="/${s.replace(/^\/+/, "")}"` : `href="?story=${idx}" onclick="openStory(event, ${idx})"`;
+}
 
 function cardHtml(a, idx, showSummary = true) {
   const hasFull = Boolean(fullReports[a.url]);
-  const staticPath = slugMap[a.url];
+  const rawSlug = slugMap[a.url];
+  const staticPath = rawSlug ? "/" + rawSlug.replace(/^\/+/, "") : "";
   const href = staticPath || `?story=${idx}`;
   const imgBlock = a.image
     ? `<div class="card-img-wrap"><a href="${href}" ${staticPath ? "" : `onclick="openStory(event, ${idx})"`}><img src="${esc(a.image)}" alt="${esc(a.title)}" width="1200" height="675" loading="lazy" onerror="this.parentElement.parentElement.style.display='none'" /></a></div>`
@@ -272,6 +279,7 @@ window.addEventListener("popstate", () => {
 async function init() {
   document.querySelectorAll("#category-tabs .nav-link").forEach((b) => {
     b.addEventListener("click", () => {
+      if (!b.dataset.cat) return;
       history.pushState({}, "", "./");
       selectCategory(b.dataset.cat);
     });
