@@ -690,6 +690,7 @@
       color: var(--muted);
       margin-bottom: 8px;
     }
+    .m-card-list { display: none; }
     .hidden { display: none !important; }
 
     /* ===== Tablet (<= 1040px) ===== */
@@ -707,13 +708,17 @@
 
     /* ===== Mobile (<= 640px) ===== */
     @media (max-width: 640px) {
-      body { padding-bottom: 44px; }
-      .topbar-inner { padding: 10px 14px; gap: 8px; }
-      .brand-mark { width: 30px; height: 30px; font-size: 11px; }
-      .brand-title { font-size: 13.5px; }
+      body { padding-bottom: 40px; }
+      .topbar-inner {
+        padding: 8px 12px;
+        gap: 8px;
+      }
+      .brand { gap: 8px; flex: 1; }
+      .brand-mark { width: 26px; height: 26px; font-size: 10px; border-radius: 7px; }
+      .brand-title { font-size: 13px; }
       .brand-sub { display: none; }
       .util-links { gap: 5px; }
-      .util-link { padding: 6px 8px; font-size: 11.5px; }
+      .util-link { padding: 5px 8px; font-size: 11px; border-radius: 7px; }
       .util-hide-xs { display: none; }
 
       .top-tabs {
@@ -721,71 +726,171 @@
         grid-template-columns: repeat(3, minmax(0, 1fr));
         width: 100%;
         padding: 3px;
+        border-radius: 10px;
       }
       .top-tabs .pill {
-        padding: 8px 6px;
+        padding: 7px 4px;
         font-size: 12px;
         text-align: center;
         overflow: hidden;
         text-overflow: ellipsis;
       }
 
-      .wrap { padding: 14px 14px 0; }
-      .ops-bar { margin-bottom: 14px; }
-      .ops-summary { padding: 9px 12px; font-size: 12px; }
-      .ops-pills-wrap { padding: 8px 12px 10px; gap: 6px; }
+      .wrap { padding: 12px 12px 0; }
+      .ops-bar { margin-bottom: 12px; border-radius: 10px; }
+      .ops-summary { padding: 8px 11px; font-size: 11.5px; gap: 6px; }
+      .ops-summary-left { flex-wrap: nowrap; gap: 6px; overflow: hidden; }
+      .ops-bar-title { display: none; }
+      .ops-count { font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .ops-pills-wrap { padding: 8px 11px 10px; gap: 6px; }
       .ops-pill { font-size: 11px; padding: 4px 8px; }
 
-      .header-row { gap: 10px; margin-bottom: 14px; }
-      h1 { font-size: 18px; }
-      .sub { font-size: 12px; }
+      .header-row { gap: 8px; margin-bottom: 12px; }
+      h1 { font-size: 16.5px; margin-bottom: 3px; }
+      .sub { font-size: 11.5px; line-height: 1.4; }
 
-      .controls-wrap { width: 100%; }
-      .range-group { width: 100%; justify-content: space-between; }
-      .range-group .rbtn { flex: 1; text-align: center; padding: 7px 6px; font-size: 12px; }
-      .filter-toggle { width: 100%; text-align: center; font-size: 12px; }
+      .controls-wrap { width: 100%; gap: 6px; }
+      .range-group { width: 100%; justify-content: space-between; padding: 2px; }
+      .range-group .rbtn { flex: 1; text-align: center; padding: 6px 4px; font-size: 11.5px; }
+      .filter-toggle { width: 100%; text-align: center; padding: 6px 10px; font-size: 11.5px; }
 
       .kpi-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-        margin-bottom: 14px;
+        gap: 8px;
+        margin-bottom: 12px;
       }
-      .kpi-grid.cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .kpi-grid > .kpi:first-child { grid-column: 1 / -1; }
-      .kpi { padding: 13px 14px; border-radius: 12px; }
-      .kpi-label { font-size: 10.5px; margin-bottom: 6px; }
-      .kpi-val { font-size: 23px; }
-      .kpi-sub { font-size: 11.5px; margin-top: 5px; }
+      .kpi-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .kpi-grid:not(.cols-3) > .kpi:first-child {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 11px 13px;
+      }
+      .kpi-grid:not(.cols-3) > .kpi:first-child .kpi-hero-main {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+      }
+      .kpi-grid:not(.cols-3) > .kpi:first-child .kpi-label { margin-bottom: 2px; }
+      .kpi-grid:not(.cols-3) > .kpi:first-child .kpi-val { font-size: 24px; }
+      .kpi-grid:not(.cols-3) > .kpi:first-child .kpi-sub {
+        margin-top: 0;
+        text-align: right;
+        font-size: 11.5px;
+        flex-shrink: 0;
+      }
+      .kpi { padding: 10px 12px; border-radius: 11px; }
+      .kpi-label { font-size: 10px; margin-bottom: 4px; }
+      .kpi-val { font-size: 20px; }
+      .kpi-sub { font-size: 11px; margin-top: 4px; }
+      .kpi-grid.cols-3 .kpi { padding: 9px 8px; }
+      .kpi-grid.cols-3 .kpi-val { font-size: 18px; }
 
-      .charts-grid { gap: 12px; margin-bottom: 12px; }
-      .panel { padding: 14px; border-radius: 12px; }
-      .panel-stack { margin-top: 12px; }
-      .panel h2 { font-size: 14px; margin-bottom: 12px; }
+      .charts-grid { gap: 10px; margin-bottom: 10px; }
+      .panel { padding: 12px; border-radius: 11px; }
+      .panel-stack { margin-top: 10px; }
+      .panel h2 { font-size: 13.5px; margin-bottom: 10px; gap: 6px; }
 
-      .bar-chart { height: 205px; gap: 6px; }
+      .bar-chart { height: 185px; gap: 6px; }
       .bar-col { flex: 0 0 32px; min-width: 32px; }
       .bar-col.dual { flex: 0 0 54px; min-width: 54px; }
 
       /* Stacked 2-line horizontal bar rows on mobile for clean readability */
-      .h-list { gap: 12px; }
+      .h-list { gap: 10px; }
       .h-row {
         grid-template-columns: minmax(0, 1fr) auto;
         grid-template-areas:
           "name num"
           "track track";
-        gap: 5px 10px;
+        gap: 4px 8px;
       }
       .h-name { grid-area: name; font-size: 12.5px; }
       .h-num { grid-area: num; font-size: 12px; }
-      .h-track { grid-area: track; height: 8px; }
+      .h-track { grid-area: track; height: 7px; }
+
+      /* Desktop wide tables swap to clean zero-overflow mobile cards */
+      .desktop-table { display: none; }
+      .m-card-list { display: flex; flex-direction: column; gap: 8px; }
+      .m-card {
+        background: var(--bg-elev);
+        border: 1px solid var(--border-soft);
+        border-radius: 10px;
+        padding: 10px 11px;
+      }
+      .m-card-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+      .m-card-title {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--sky);
+        text-decoration: none;
+        line-height: 1.35;
+        min-width: 0;
+        word-break: break-word;
+      }
+      .m-card-rank {
+        color: var(--muted);
+        font-size: 11.5px;
+        font-weight: 700;
+        margin-right: 4px;
+      }
+      .m-card-sub {
+        font-size: 11px;
+        color: var(--muted);
+        margin-top: 2px;
+      }
+      .m-card-metrics {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
+        padding-top: 8px;
+        border-top: 1px solid var(--border-soft);
+      }
+      .m-card-metrics.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .m-card-metrics.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .m-metric {
+        background: rgba(17, 25, 44, 0.7);
+        border-radius: 7px;
+        padding: 6px 8px;
+        min-width: 0;
+      }
+      .m-metric-lbl {
+        font-size: 9.5px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        color: var(--muted);
+        margin-bottom: 2px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .m-metric-val {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--text);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .m-metric-val.green { color: #4ade80; }
+      .m-metric-val.muted { color: var(--muted); }
 
       .col-hide-xs { display: none; }
-      .scroll-hint { display: block; }
-      table { font-size: 12.5px; }
-      thead th { padding: 9px 10px; font-size: 10.5px; }
-      td { padding: 9px 10px; }
-      .cell-title { max-width: 210px; }
-      .cell-meta { max-width: 170px; }
+      .scroll-hint { display: none; }
+      table { font-size: 12px; }
+      thead th { padding: 8px 8px; font-size: 10px; }
+      td { padding: 8px 8px; }
+      .cell-title { max-width: 175px; }
+      .cell-meta { max-width: 150px; }
     }
 
     /* ===== Print / PDF Executive Report Mode ===== */
@@ -855,8 +960,10 @@
 
       <div class="kpi-grid">
         <div class="kpi kpi-hero">
-          <div class="kpi-label">Reach 10 bài gần nhất</div>
-          <div id="k-reach" class="kpi-val">0</div>
+          <div class="kpi-hero-main">
+            <div class="kpi-label">Reach 10 bài gần nhất</div>
+            <div id="k-reach" class="kpi-val">0</div>
+          </div>
           <div id="k-range-lbl" class="kpi-sub">Snapshot mới nhất</div>
         </div>
         <div class="kpi">
@@ -900,8 +1007,7 @@
 
       <div class="panel">
         <h2 id="fb-table-title">Chi tiết 6 Fanpage trong kỳ</h2>
-        <div class="scroll-hint">← Vuốt ngang bảng để xem đầy đủ các cột →</div>
-        <div class="table-wrap">
+        <div class="table-wrap desktop-table">
           <table>
             <thead>
               <tr>
@@ -919,6 +1025,7 @@
             <tbody id="pages-tbody"></tbody>
           </table>
         </div>
+        <div id="pages-mobile-cards" class="m-card-list"></div>
       </div>
     </section>
 
@@ -947,8 +1054,10 @@
 
       <div class="kpi-grid">
         <div class="kpi kpi-hero">
-          <div class="kpi-label">Khách duy nhất (Visits)</div>
-          <div id="w-visits" class="kpi-val">—</div>
+          <div class="kpi-hero-main">
+            <div class="kpi-label">Khách duy nhất (Visits)</div>
+            <div id="w-visits" class="kpi-val">—</div>
+          </div>
           <div id="w-range-lbl" class="kpi-sub">7 ngày</div>
         </div>
         <div class="kpi">
@@ -1075,8 +1184,10 @@
 
       <div class="kpi-grid">
         <div class="kpi kpi-hero">
-          <div class="kpi-label">Người đăng ký kênh</div>
-          <div id="yt-subs" class="kpi-val">—</div>
+          <div class="kpi-hero-main">
+            <div class="kpi-label">Người đăng ký kênh</div>
+            <div id="yt-subs" class="kpi-val">—</div>
+          </div>
           <div id="yt-subs-sub" class="kpi-sub">28 ngày gần nhất</div>
         </div>
         <div class="kpi">
@@ -1123,8 +1234,7 @@
           </span>
           <span id="yt-imp-note" class="sub" style="font-size:11.5px;"></span>
         </h2>
-        <div class="scroll-hint">← Vuốt ngang bảng để xem đầy đủ chỉ số video →</div>
-        <div class="table-wrap">
+        <div class="table-wrap desktop-table">
           <table>
             <thead>
               <tr>
@@ -1142,6 +1252,7 @@
             <tbody id="yt-videos-tbody"></tbody>
           </table>
         </div>
+        <div id="yt-videos-mobile-cards" class="m-card-list"></div>
       </div>
     </section>
   </main>
@@ -1379,6 +1490,27 @@
           <td class="num"><a class="open-btn" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Mở ↗</a></td>
         </tr>`;
       }).join("");
+
+      const fbMobileCards = document.getElementById("pages-mobile-cards");
+      if (fbMobileCards) {
+        fbMobileCards.innerHTML = ranked.map((p, i) => {
+          const refKey = p.channel ? "fb_" + String(p.channel).trim().toLowerCase() : (PAGE_ID_TO_REF[String(p.page_id)] || "");
+          const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
+          return `<div class="m-card">
+            <div class="m-card-head">
+              <a class="m-card-title" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span class="m-card-rank">#${i + 1}</span>${esc(p.name)}</a>
+              <a class="open-btn" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
+            </div>
+            <div class="m-card-metrics">
+              <div class="m-metric"><div class="m-metric-lbl">Reach</div><div class="m-metric-val">${fmt(p.reach)}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Lượt xem</div><div class="m-metric-val">${fmt(p.views)}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Tương tác</div><div class="m-metric-val">${fmt(p.engagement)}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Follower</div><div class="m-metric-val">${fmt(p.followers)}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Kéo về Web</div><div class="m-metric-val ${webClicks > 0 ? "green" : "muted"}">${fmt(webClicks)}</div></div>
+            </div>
+          </div>`;
+        }).join("");
+      }
     }
 
     /* -------- TAB 2: WEBSITE HEALTH & TRAFFIC -------- */
@@ -1534,8 +1666,9 @@
             if (key) reachByUtm[key] = Number((snap ? snap.reach : p.reach) || 0);
           });
         }
-        const utmRows = Object.entries(ga4.utm_channels || {})
-          .filter(([, v]) => (v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0)
+        const utmEntries = Object.entries(ga4.utm_channels || {})
+          .filter(([, v]) => (v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0);
+        const utmRows = utmEntries
           .map(([ch, v]) => {
             const ele = Number(v.elesurvivor_clicks || 0);
             const nl = Number(v.newsletter_signups || 0);
@@ -1554,15 +1687,36 @@
             </tr>`;
           })
           .join("");
+        const utmMobileCards = utmEntries
+          .map(([ch, v]) => {
+            const ele = Number(v.elesurvivor_clicks || 0);
+            const nl = Number(v.newsletter_signups || 0);
+            const pwaC = Number(v.pwa_install_clicks || 0);
+            const convTotal = Math.max(Number(v.conversions || 0), Number(v.custom_conversions || 0), ele + nl + pwaC);
+            const chReach = reachByUtm[ch] || 0;
+            const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
+            return `<div class="m-card">
+              <div class="m-card-head">
+                <span class="mono" style="color:var(--text);font-weight:700;">${esc(ch)}</span>
+                <span class="badge ${convTotal > 0 ? "" : "sky"}">CĐ: ${fmt(convTotal)} (${per1k})</span>
+              </div>
+              <div class="m-card-metrics">
+                <div class="m-metric"><div class="m-metric-lbl">Engaged</div><div class="m-metric-val">${fmt(v.engaged_sessions || 0)}</div></div>
+                <div class="m-metric"><div class="m-metric-lbl">Đọc TB</div><div class="m-metric-val">${Math.round(v.avg_duration_sec || 0)}s</div></div>
+                <div class="m-metric"><div class="m-metric-lbl">Ele / NL / PWA</div><div class="m-metric-val">${fmt(ele)} · ${fmt(nl)} · ${fmt(pwaC)}</div></div>
+              </div>
+            </div>`;
+          })
+          .join("");
         ga4Body.innerHTML = `
-          <div class="kpi-grid" style="margin-bottom:14px;">
-            <div class="kpi"><div class="kpi-label">Engaged Sessions</div><div class="kpi-val">${fmt(s.total_engaged_sessions || 0)}</div></div>
+          <div class="kpi-grid" style="margin-bottom:12px;">
+            <div class="kpi"><div class="kpi-hero-main"><div class="kpi-label">Engaged Sessions</div><div class="kpi-val">${fmt(s.total_engaged_sessions || 0)}</div></div><div class="kpi-sub muted">7 ngày · GA4</div></div>
             <div class="kpi"><div class="kpi-label">Thời gian đọc TB</div><div class="kpi-val">${Math.round(s.avg_session_duration_sec || 0)}s</div></div>
             <div class="kpi"><div class="kpi-label">Scroll / Đọc sâu</div><div class="kpi-val">${fmt(s.scroll_events || 0)}</div></div>
             <div class="kpi"><div class="kpi-label">Click EleSurvivor</div><div class="kpi-val">${fmt(s.elesurvivor_clicks || 0)}</div></div>
             <div class="kpi"><div class="kpi-label">Lead / Newsletter</div><div class="kpi-val">${fmt(s.lead_events || 0)}</div></div>
           </div>
-          ${utmRows ? `<div class="scroll-hint">← Vuốt ngang bảng UTM để xem đầy đủ →</div><div class="table-wrap"><table><thead><tr><th>Kênh UTM</th><th class="num">Engaged</th><th class="num">Đọc TB</th><th class="num">EleSurvivor</th><th class="num">Newsletter</th><th class="num">Cài PWA</th><th class="num">Chuyển đổi (/1k)</th></tr></thead><tbody>${utmRows}</tbody></table></div>` : ""}`;
+          ${utmRows ? `<div class="table-wrap desktop-table"><table><thead><tr><th>Kênh UTM</th><th class="num">Engaged</th><th class="num">Đọc TB</th><th class="num">EleSurvivor</th><th class="num">Newsletter</th><th class="num">Cài PWA</th><th class="num">Chuyển đổi (/1k)</th></tr></thead><tbody>${utmRows}</tbody></table></div><div class="m-card-list">${utmMobileCards}</div>` : ""}`;
       } else {
         ga4Badge.textContent = "Đang chờ dữ liệu";
         ga4Body.textContent = "Đang chờ GA4 đổ dữ liệu ngày mới (độ trễ 24–48h) — Hệ thống đang chạy bằng số liệu GoatCounter realtime.";
@@ -1698,8 +1852,10 @@
       document.getElementById("yt-imp-note").textContent = ytData.impressions_api_available ? "" : (ytData.impressions_note || "");
 
       const tbody = document.getElementById("yt-videos-tbody");
+      const ytMobileCards = document.getElementById("yt-videos-mobile-cards");
       if (!filtered.length) {
         tbody.innerHTML = `<tr><td colspan="9" style="color:var(--muted);text-align:center;padding:24px;">Chưa có video nào được ghi nhận trên kênh @mwnwire.</td></tr>`;
+        if (ytMobileCards) ytMobileCards.innerHTML = `<div class="empty-state">Chưa có video nào được ghi nhận trên kênh @mwnwire.</div>`;
         return;
       }
 
@@ -1729,6 +1885,27 @@
           <td class="num"><div style="color:${(v.web_visits || 0) > 0 ? "var(--green)" : "var(--muted)"}">${fmt(v.web_visits || 0)} web</div><div class="mono">${fmt(v.alerts_visits || 0)} /alerts</div>${campTag}</td>
         </tr>`;
       }).join("");
+
+      if (ytMobileCards) {
+        ytMobileCards.innerHTML = filtered.map(v => {
+          const isShort = v.format === "9:16";
+          const fmtBadge = `<span class="badge ${isShort ? "warn" : "sky"}">${esc(v.format || "16:9")}</span>`;
+          const pubStr = v.published_at ? fmtTimestamp(v.published_at) : "—";
+          return `<div class="m-card">
+            <div class="m-card-head" style="margin-bottom:5px;">
+              <span style="display:inline-flex;align-items:center;gap:6px;"><strong>${esc(v.episode || "—")}</strong>${fmtBadge}</span>
+              <span class="mono" style="font-size:11px;">${esc(pubStr)}</span>
+            </div>
+            <a class="m-card-title" style="display:block;margin-bottom:8px;" href="${esc(v.watch_url || "#")}" target="_blank" rel="noopener noreferrer">${esc(v.title || v.video_id)} ↗</a>
+            <div class="m-card-metrics cols-4">
+              <div class="m-metric"><div class="m-metric-lbl">Lượt xem</div><div class="m-metric-val">${fmt(v.views || 0)}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Xem TB</div><div class="m-metric-val">${fmt(v.avg_view_duration_sec || 0)}s (${Number(v.avg_view_percentage || 0).toFixed(0)}%)</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Tương tác</div><div class="m-metric-val">${fmt(v.likes || 0)} 👍 · +${fmt(v.subscribers_gained || 0)} sub</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Kéo về Web</div><div class="m-metric-val ${(v.web_visits || 0) > 0 ? "green" : "muted"}">${fmt(v.web_visits || 0)} web · ${fmt(v.alerts_visits || 0)} alerts</div></div>
+            </div>
+          </div>`;
+        }).join("");
+      }
     }
 
     document.querySelectorAll("#filter-group-yt .rbtn").forEach(btn => {
