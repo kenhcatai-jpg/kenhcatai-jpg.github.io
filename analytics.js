@@ -1,5 +1,107 @@
 /* Plug-and-play lightweight analytics loader (supports GA4 & GoatCounter) */
 (function () {
+  // Always expose lightweight UTM & US-state attribution helper (first_touch 7d + session_touch)
+  (function initAttribution() {
+    if (window.mwnAttribution) return;
+    var FIRST_KEY = "mwn_first_touch_v1";
+    var SESS_KEY = "mwn_session_touch_v1";
+    var TTL_MS = 7 * 24 * 60 * 60 * 1000;
+
+    function cleanVal(v, maxLen) {
+      return String(v || "").trim().replace(/[^a-zA-Z0-9._:-]+/g, "_").replace(/^_+|_+$/g, "").slice(0, maxLen || 64);
+    }
+
+    function readJson(storage, key) {
+      try {
+        if (!storage) return null;
+        var raw = storage.getItem(key);
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function writeJson(storage, key, obj) {
+      try {
+        if (storage) storage.setItem(key, JSON.stringify(obj));
+      } catch (e) {}
+    }
+
+    function capture() {
+      var now = Date.now();
+      var utm = null;
+      try {
+        var sp = new URLSearchParams(window.location.search || "");
+        var src = cleanVal(sp.get("utm_source"), 48);
+        var med = cleanVal(sp.get("utm_medium"), 48);
+        var camp = cleanVal(sp.get("utm_campaign"), 64);
+        var cont = cleanVal(sp.get("utm_content"), 64);
+        var st = cleanVal(sp.get("state"), 4).toUpperCase();
+        if (/^[A-Z]{2}$/.test(st)) {
+          try { if (window.localStorage) window.localStorage.setItem("mwn_alerts_state", st); } catch (e) {}
+        }
+        if (src || med || camp || cont) {
+          utm = {
+            utm_source: src,
+            utm_medium: med,
+            utm_campaign: camp,
+            utm_content: cont,
+            landing_path: (window.location.pathname || "/").slice(0, 120),
+            ts: now
+          };
+          writeJson(window.sessionStorage, SESS_KEY, utm);
+          var existingFirst = readJson(window.localStorage, FIRST_KEY);
+          if (!existingFirst || !existingFirst.ts || (now - existingFirst.ts) > TTL_MS) {
+            writeJson(window.localStorage, FIRST_KEY, utm);
+          }
+        }
+      } catch (e) {}
+    }
+
+    function get() {
+      var now = Date.now();
+      var sess = readJson(window.sessionStorage, SESS_KEY) || {};
+      var first = readJson(window.localStorage, FIRST_KEY) || {};
+      if (first.ts && (now - first.ts) > TTL_MS) {
+        first = {};
+      }
+      var state = "";
+      try {
+        var sp = new URLSearchParams(window.location.search || "");
+        var qSt = cleanVal(sp.get("state"), 4).toUpperCase();
+        if (/^[A-Z]{2}$/.test(qSt)) state = qSt;
+        else if (window.localStorage) state = cleanVal(window.localStorage.getItem("mwn_alerts_state"), 4).toUpperCase();
+      } catch (e) {}
+      return {
+        utm_source: sess.utm_source || first.utm_source || "",
+        utm_medium: sess.utm_medium || first.utm_medium || "",
+        utm_campaign: sess.utm_campaign || first.utm_campaign || "",
+        utm_content: sess.utm_content || first.utm_content || "",
+        first_source: first.utm_source || "",
+        first_medium: first.utm_medium || "",
+        first_campaign: first.utm_campaign || "",
+        us_state: /^[A-Z]{2}$/.test(state) ? state : ""
+      };
+    }
+
+    function buildContentTag(placement, extra) {
+      var attr = get();
+      var parts = [];
+      if (attr.utm_source) parts.push(attr.utm_source);
+      if (attr.us_state) parts.push(attr.us_state);
+      if (placement) parts.push(cleanVal(placement, 32));
+      if (extra) parts.push(cleanVal(extra, 32));
+      return parts.join("__").slice(0, 96);
+    }
+
+    capture();
+    window.mwnAttribution = {
+      capture: capture,
+      get: get,
+      buildContentTag: buildContentTag
+    };
+  })();
+
   if (window.__mwnAnalyticsLoaded) return;
   window.__mwnAnalyticsLoaded = true;
 
@@ -242,10 +344,19 @@
       var link = target.closest('a[href*="elesurvivor.com"]');
       if (!link) return;
       if (typeof window.gtag === "function") {
+        var attr = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
+          ? window.mwnAttribution.get()
+          : {};
         window.gtag("event", "elesurvivor_click", {
           link_url: link.href,
           placement: detectPlacement(link),
           page_path: window.location.pathname || "/",
+          origin_source: attr.utm_source || "(direct)",
+          origin_medium: attr.utm_medium || "(none)",
+          origin_campaign: attr.utm_campaign || "",
+          origin_content: attr.utm_content || "",
+          first_source: attr.first_source || "",
+          us_state: attr.us_state || "",
           transport_type: "beacon"
         });
       }

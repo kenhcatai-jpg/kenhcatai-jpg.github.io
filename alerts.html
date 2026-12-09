@@ -60,6 +60,17 @@
       <span id="net-status-pill" class="net-pill">ONLINE · LIVE</span>
     </div>
 
+    <section id="mwn-iab-capture" class="mwn-pwa-banner" style="background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #b80000;" hidden aria-label="Email and ZIP Storm Alert Signup">
+      <h3 style="margin-bottom:4px;">Get Free Severe Weather &amp; Blackout Alerts by Email</h3>
+      <p style="margin-bottom:10px;">Opening inside Facebook/Instagram? Save your state &amp; ZIP for our 7:00 AM U.S. Grid &amp; Storm Briefing (no app install needed).</p>
+      <form id="iab-nl-form" style="display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;">
+        <input type="email" id="iab-nl-email" placeholder="Your email address" required autocomplete="email" style="flex:1 1 190px;min-width:0;padding:8px 11px;border:1px solid #cbd5e1;border-radius:4px;font-size:13.5px;" />
+        <input type="text" id="iab-nl-zip" inputmode="numeric" maxlength="5" placeholder="ZIP (opt.)" aria-label="U.S. ZIP code (optional)" style="flex:0 0 104px;min-width:0;padding:8px 10px;border:1px solid #cbd5e1;border-radius:4px;font-size:13px;" />
+        <button type="submit" id="iab-nl-btn" class="mwn-pwa-btn" style="margin:0;">Get Alerts Free</button>
+      </form>
+      <div id="iab-nl-msg" class="alert-meta" style="margin:8px 0 0;font-weight:600;" aria-live="polite"></div>
+    </section>
+
     <section class="mwn-pwa-banner" aria-label="Save MWN Tool to Phone">
       <h3>Free 72-Hour Storm &amp; Blackout Tool — Save to Your Phone</h3>
       <p>Live NWS state alerts, water/power calculator &amp; offline checklist in 1 tap.</p>
@@ -308,11 +319,20 @@
       window.addEventListener("offline", updateNetStatus);
       updateNetStatus();
 
-      // Feature 1: NWS Alerts
+      // Feature 1: NWS Alerts (supports ?state=XX deep-links from social/YouTube)
       const stateSelect = document.getElementById("state-select");
       const alertsStatus = document.getElementById("alerts-status");
       const alertsList = document.getElementById("alerts-list");
-      const savedState = localStorage.getItem("mwn_alerts_state") || "TX";
+      const validStateCodes = new Set(STATES.map(function (st) { return st[0]; }));
+      let initialState = localStorage.getItem("mwn_alerts_state") || "TX";
+      try {
+        const qState = (new URLSearchParams(window.location.search).get("state") || "").trim().toUpperCase();
+        if (validStateCodes.has(qState)) {
+          initialState = qState;
+          localStorage.setItem("mwn_alerts_state", qState);
+        }
+      } catch (_) {}
+      const savedState = validStateCodes.has(initialState) ? initialState : "TX";
 
       stateSelect.innerHTML = STATES.map(function (st) {
         return '<option value="' + st[0] + '"' + (st[0] === savedState ? " selected" : "") + ">" + st[1] + " (" + st[0] + ")</option>";
@@ -464,6 +484,7 @@
       petsEl.value = calcState.pets;
 
       let gearData = null;
+      let lastCalcMetrics = { waterGal: "6.0", powerWh: 600, kcal: 12000, meals: 18, people: 2, pets: 0 };
 
       function getCheckedMap() {
         try { return JSON.parse(localStorage.getItem("mwn_checklist_v1") || "{}"); }
@@ -484,6 +505,14 @@
         const powerWh = Math.round((adults * 250 + children * 120 + 150) * scenarioMult);
         const kcal = (adults * 2000 + children * 1400) * 3;
         const meals = (adults + children) * 9;
+        lastCalcMetrics = {
+          waterGal: waterGal,
+          powerWh: powerWh,
+          kcal: kcal,
+          meals: meals,
+          people: adults + children,
+          pets: pets
+        };
 
         document.getElementById("res-water").textContent = waterGal + " gal";
         document.getElementById("res-water-sub").textContent = (adults + children) + " people" + (pets ? " + " + pets + " pet(s)" : "");
@@ -491,6 +520,7 @@
         document.getElementById("res-power-sub").textContent = SCENARIO_LABELS[calcState.scenario] + " 72h reserve";
         document.getElementById("res-food").textContent = kcal.toLocaleString("en-US") + " kcal";
         document.getElementById("res-food-sub").textContent = meals + " meals" + (pets ? " + " + (pets * 3) + "d pet food" : "");
+        if (gearData) renderGear();
       }
 
       function renderChecklist() {
@@ -514,6 +544,34 @@
         document.getElementById("checklist-progress").textContent = done + " / " + items.length + " completed";
       }
 
+      function buildGearUrl(rawUrl) {
+        try {
+          const u = new URL(rawUrl);
+          if (window.mwnAttribution && typeof window.mwnAttribution.buildContentTag === "function") {
+            const tag = window.mwnAttribution.buildContentTag("alerts_gear_card", calcState.scenario);
+            if (tag) u.searchParams.set("utm_content", tag);
+          }
+          return u.toString();
+        } catch (_) {
+          return rawUrl;
+        }
+      }
+
+      function buildGearRationale(g) {
+        const m = lastCalcMetrics || { waterGal: "6.0", powerWh: 600, meals: 18, people: 2 };
+        const role = String(g.role || "").toLowerCase();
+        if (role === "power") {
+          return "Plan fit: Your household needs ~" + m.powerWh + " Wh for 72h (" + m.people + " people) — essential phone & NOAA alert reserve.";
+        }
+        if (role === "vehicle_power") {
+          return "Plan fit: Protects evacuation vehicle + adds portable USB backup toward your " + m.powerWh + " Wh reserve.";
+        }
+        if (role === "cooking") {
+          return "Plan fit: Boils part of your " + m.waterGal + " gal water supply and heats " + m.meals + " off-grid meals.";
+        }
+        return g.best_for ? ("Plan fit: " + g.best_for + ".") : "";
+      }
+
       function renderGear() {
         const labelEl = document.getElementById("gear-scenario-label");
         if (labelEl) labelEl.textContent = SCENARIO_LABELS[calcState.scenario] || "Readiness";
@@ -523,17 +581,21 @@
           return;
         }
         const items = gearData.scenarios[calcState.scenario] || [];
-        grid.innerHTML = items.map(function (g) {
+        grid.innerHTML = items.map(function (g, i) {
+          const fitNote = buildGearRationale(g);
+          const topBadge = i === 0 ? '<span style="display:inline-block;margin-left:6px;padding:1px 6px;border-radius:3px;background:#b80000;color:#fff;font-size:10px;font-weight:700;vertical-align:middle;">TOP MATCH</span>' : "";
+          const ctaHref = buildGearUrl(g.url);
           return (
             '<article class="gear-card">' +
               '<img src="' + esc(g.img) + '" alt="' + esc(g.title) + '" loading="lazy" />' +
               '<div class="gear-body">' +
-                '<div class="gear-tag">' + esc(g.tag) + "</div>" +
+                '<div class="gear-tag">' + esc(g.tag) + topBadge + "</div>" +
                 "<h3>" + esc(g.title) + "</h3>" +
                 "<p>" + esc(g.why) + "</p>" +
+                (fitNote ? '<p style="font-size:12px;font-weight:600;color:#0f172a;margin-top:4px;">' + esc(fitNote) + "</p>" : "") +
                 '<div class="gear-foot">' +
                   '<span class="gear-price">' + esc(g.price) + "</span>" +
-                  '<a class="gear-cta" href="' + esc(g.url) + '" target="_blank" rel="sponsored noopener noreferrer">View Gear ↗</a>' +
+                  '<a class="gear-cta" href="' + esc(ctaHref) + '" target="_blank" rel="sponsored noopener noreferrer">View Gear ↗</a>' +
                 "</div>" +
               "</div>" +
             "</article>"
@@ -596,6 +658,96 @@
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (d) { gearData = d; renderGear(); })
         .catch(function () {});
+
+      // Facebook / Instagram In-App Browser (IAB) Above-the-Fold Email + ZIP Capture
+      (function initIabCapture() {
+        const box = document.getElementById("mwn-iab-capture");
+        const form = document.getElementById("iab-nl-form");
+        const emailEl = document.getElementById("iab-nl-email");
+        const zipEl = document.getElementById("iab-nl-zip");
+        const btnEl = document.getElementById("iab-nl-btn");
+        const msgEl = document.getElementById("iab-nl-msg");
+        if (!box || !form || !emailEl) return;
+
+        const ua = navigator.userAgent || "";
+        const isIab = /FBAN|FBAV|FB_IAB|FBIOS|Instagram/i.test(ua) || window.location.search.indexOf("preview_iab=1") !== -1;
+        let alreadySub = false;
+        try { alreadySub = Boolean(localStorage.getItem("mwn_newsletter_subscribed")); } catch (_) {}
+        if (!isIab || alreadySub) return;
+
+        box.hidden = false;
+        form.addEventListener("submit", async function (e) {
+          e.preventDefault();
+          const email = (emailEl.value || "").trim();
+          const zip = zipEl ? (zipEl.value || "").replace(/\D+/g, "").slice(0, 5) : "";
+          if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            msgEl.style.color = "#b91c1c";
+            msgEl.textContent = "Please enter a valid email address.";
+            return;
+          }
+          if (zip && zip.length !== 5) {
+            msgEl.style.color = "#b91c1c";
+            msgEl.textContent = "Please enter a 5-digit U.S. ZIP code or leave it blank.";
+            return;
+          }
+          btnEl.disabled = true;
+          btnEl.textContent = "Saving...";
+          msgEl.textContent = "";
+
+          try {
+            let cfg = { provider: "apps_script", endpoint: "" };
+            const rCfg = await fetch("/data/newsletter_config.json", { cache: "no-cache" });
+            if (rCfg.ok) cfg = Object.assign(cfg, await rCfg.json());
+            if (!cfg.endpoint) throw new Error("Missing signup endpoint");
+
+            const attr = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
+              ? window.mwnAttribution.get()
+              : {};
+            const st = (stateSelect && stateSelect.value) || attr.us_state || "";
+            const res = await fetch(cfg.endpoint, {
+              method: "POST",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify({
+                email: email,
+                zip: zip,
+                us_state: st,
+                source_page: window.location.href,
+                article_title: document.title,
+                category: "Alerts IAB",
+                utm_source: attr.utm_source || "",
+                utm_medium: attr.utm_medium || "",
+                utm_campaign: attr.utm_campaign || "",
+                utm_content: attr.utm_content || "",
+                first_source: attr.first_source || ""
+              })
+            });
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            const raw = await res.text();
+            const parsed = raw ? JSON.parse(raw) : null;
+            const ok = parsed && (parsed.ok === true || parsed.success === true || parsed.status === "ok" || parsed.status === "success" || parsed.result === "success");
+            if (!ok) throw new Error("Signup not confirmed");
+
+            try {
+              localStorage.setItem("mwn_newsletter_subscribed", email);
+              if (zip) localStorage.setItem("mwn_alerts_zip", zip);
+            } catch (_) {}
+            trackPwaEvent("newsletter_signup", {
+              category: "Alerts IAB",
+              placement: "alerts_iab_top",
+              origin_source: attr.utm_source || "(direct)",
+              us_state: st,
+              has_zip: Boolean(zip)
+            }, "event/newsletter-signup", "Newsletter Signup (Alerts IAB)");
+
+            box.innerHTML = '<div style="font-size:13.5px;font-weight:700;color:#166534;">✓ Subscribed! Daily U.S. storm &amp; grid alerts will arrive at ' + esc(email) + (st ? " (" + esc(st) + ")" : "") + ".</div>";
+          } catch (_) {
+            msgEl.style.color = "#b91c1c";
+            msgEl.textContent = "Could not complete signup right now. Please try again in a moment.";
+            btnEl.disabled = false;
+            btnEl.textContent = "Get Alerts Free";
+          }
+        });
+      })();
 
       // Mode Switcher (Breaking News vs Storm & Blackout Tool)
       const switcherEl = document.getElementById("mwn-mode-switcher");

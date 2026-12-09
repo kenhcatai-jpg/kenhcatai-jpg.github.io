@@ -3,6 +3,7 @@
   const DEFAULT_CFG = {
     enabled: true,
     provider: "formsubmit",
+    beehiiv_embed_url: "",
     endpoint: "https://formsubmit.co/ajax/contact@mwnwire.live",
     headline: "Get the 7:00 AM U.S. Morning Briefing",
     grid_headline: "Get the 7:00 AM U.S. Morning & Grid Alert Briefing",
@@ -79,12 +80,12 @@
       }
       .mwn-nl-form {
         display: flex;
-        flex-wrap: nowrap;
+        flex-wrap: wrap;
         align-items: stretch;
         gap: 8px;
       }
       .mwn-nl-form input[type="email"] {
-        flex: 1 1 auto;
+        flex: 1 1 200px;
         min-width: 0;
         padding: 8px 11px;
         border: 1px solid #cbd5e1;
@@ -93,6 +94,27 @@
         color: #0f172a;
         font-size: 13.5px;
         outline: none;
+      }
+      .mwn-nl-form input.mwn-nl-zip {
+        flex: 0 0 112px;
+        min-width: 0;
+        padding: 8px 10px;
+        border: 1px solid #cbd5e1;
+        border-radius: 4px;
+        background: #ffffff;
+        color: #0f172a;
+        font-size: 13px;
+        outline: none;
+      }
+      .mwn-nl-form input.mwn-nl-zip:focus {
+        border-color: #0f172a;
+        box-shadow: 0 0 0 2px rgba(15, 23, 42, 0.12);
+      }
+      .mwn-nl-beehiiv-frame {
+        width: 100%;
+        height: 54px;
+        border: 0;
+        background: transparent;
       }
       .mwn-nl-form input[type="email"]::placeholder {
         color: #64748b;
@@ -151,14 +173,34 @@
     }
   }
 
-  async function submitEmail(cfg, email, category) {
+  function getAttributionData() {
+    try {
+      if (window.mwnAttribution && typeof window.mwnAttribution.get === "function") {
+        return window.mwnAttribution.get() || {};
+      }
+    } catch (_) {}
+    return {};
+  }
+
+  async function submitEmail(cfg, email, category, extra) {
     const provider = (cfg.provider || "").toLowerCase();
     const endpoint = cfg.endpoint || "";
+    const attr = getAttributionData();
+    const opts = extra || {};
+    const zipClean = String(opts.zip || "").replace(/\D+/g, "").slice(0, 5);
+    const stateClean = String(opts.us_state || attr.us_state || "").trim().toUpperCase().slice(0, 2);
     const basePayload = {
       email: email,
+      zip: zipClean,
+      us_state: stateClean,
       source_page: window.location.href,
       article_title: document.title,
-      category: category || "General"
+      category: category || "General",
+      utm_source: attr.utm_source || "",
+      utm_medium: attr.utm_medium || "",
+      utm_campaign: attr.utm_campaign || "",
+      utm_content: attr.utm_content || "",
+      first_source: attr.first_source || ""
     };
 
     if (provider === "apps_script" || endpoint.indexOf("script.google.com") !== -1) {
@@ -257,11 +299,23 @@
       return box;
     }
 
+    const beehiivUrl = String(cfg.beehiiv_embed_url || "").trim();
+    if (beehiivUrl && /^https:\/\/embeds\.beehiiv\.com\//i.test(beehiivUrl)) {
+      box.innerHTML = `
+        <h3>${escHtml(headline)}</h3>
+        <p>${subline}</p>
+        <iframe class="mwn-nl-beehiiv-frame" src="${escHtml(beehiivUrl)}" title="Meridian World News Briefing Signup" loading="lazy"></iframe>
+      `;
+      return box;
+    }
+
+    const showZip = gridMode || window.location.pathname.toLowerCase().indexOf("alerts") !== -1;
     box.innerHTML = `
       <h3>${escHtml(headline)}</h3>
       <p>${subline}</p>
       <form class="mwn-nl-form" id="mwn-nl-form">
         <input type="email" id="mwn-nl-email" name="email" placeholder="Your email address" required autocomplete="email" />
+        ${showZip ? '<input type="text" id="mwn-nl-zip" class="mwn-nl-zip" name="zip" inputmode="numeric" maxlength="5" placeholder="ZIP (opt.)" aria-label="U.S. ZIP code (optional)" />' : ""}
         <button type="submit" id="mwn-nl-btn">Subscribe</button>
       </form>
       <div class="mwn-nl-msg" id="mwn-nl-msg"></div>
@@ -269,15 +323,22 @@
 
     const form = box.querySelector("#mwn-nl-form");
     const emailEl = box.querySelector("#mwn-nl-email");
+    const zipEl = box.querySelector("#mwn-nl-zip");
     const btnEl = box.querySelector("#mwn-nl-btn");
     const msgEl = box.querySelector("#mwn-nl-msg");
 
     form.addEventListener("submit", async function (e) {
       e.preventDefault();
       const email = (emailEl.value || "").trim();
+      const zip = zipEl ? (zipEl.value || "").replace(/\D+/g, "").slice(0, 5) : "";
       if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         msgEl.className = "mwn-nl-msg err";
         msgEl.textContent = "Please enter a valid email address.";
+        return;
+      }
+      if (zip && zip.length !== 5) {
+        msgEl.className = "mwn-nl-msg err";
+        msgEl.textContent = "Please enter a 5-digit U.S. ZIP code or leave it blank.";
         return;
       }
       btnEl.disabled = true;
@@ -286,13 +347,20 @@
       msgEl.textContent = "";
 
       try {
-        await submitEmail(cfg, email, category);
+        await submitEmail(cfg, email, category, { zip: zip });
         localStorage.setItem("mwn_newsletter_subscribed", email);
+        if (zip) {
+          try { localStorage.setItem("mwn_alerts_zip", zip); } catch (_) {}
+        }
+        const attr = getAttributionData();
         if (typeof window.gtag === "function") {
           window.gtag("event", "newsletter_signup", {
             page_path: window.location.pathname || "/",
             category: category || "General",
-            placement: gridMode ? "in_article_contextual" : "article_bottom"
+            placement: gridMode ? "in_article_contextual" : "article_bottom",
+            origin_source: attr.utm_source || "(direct)",
+            us_state: attr.us_state || "",
+            has_zip: Boolean(zip)
           });
         }
         if (window.goatcounter && typeof window.goatcounter.count === "function") {
@@ -319,7 +387,7 @@
       const r = await fetch("/data/newsletter_config.json", { cache: "no-cache" });
       if (r.ok) cfg = Object.assign({}, DEFAULT_CFG, await r.json());
     } catch (_) {}
-    if (!cfg.enabled || !cfg.endpoint) return;
+    if (!cfg.enabled || (!cfg.endpoint && !cfg.beehiiv_embed_url)) return;
 
     injectStyles();
     const widget = buildWidget(cfg);

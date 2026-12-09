@@ -143,7 +143,14 @@
   function withUtm(url, medium) {
     const base = cleanBaseUrl(url);
     const camp = getArticleCampaign();
-    return base + "?utm_source=mwnwire&utm_medium=" + encodeURIComponent(medium) + "&utm_campaign=" + encodeURIComponent(camp);
+    let qs = "utm_source=mwnwire&utm_medium=" + encodeURIComponent(medium) + "&utm_campaign=" + encodeURIComponent(camp);
+    try {
+      if (window.mwnAttribution && typeof window.mwnAttribution.buildContentTag === "function") {
+        const tag = window.mwnAttribution.buildContentTag(medium);
+        if (tag) qs += "&utm_content=" + encodeURIComponent(tag);
+      }
+    } catch (_) {}
+    return base + "?" + qs;
   }
 
   function pickProductsFromGear(gearJson) {
@@ -172,10 +179,15 @@
     impressionsSent[placement] = true;
     try {
       if (typeof window.gtag === "function") {
+        const attr = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
+          ? window.mwnAttribution.get()
+          : {};
         window.gtag("event", "elesurvivor_impression", {
           placement: placement,
           product_title: (product && product.title) || "",
           campaign: getArticleCampaign(),
+          origin_source: attr.utm_source || "(direct)",
+          us_state: attr.us_state || "",
           page_path: window.location.pathname || "/"
         });
       }

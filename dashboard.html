@@ -65,6 +65,23 @@
     .badge.warn { background: rgba(245,158,11,0.16); color: #fbbf24; }
     .badge.err { background: rgba(244,63,94,0.16); color: #fb7185; }
 
+    /* Ops Health Lights Bar */
+    .ops-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 10px 14px; margin-bottom: 18px; font-size: 12px;
+    }
+    .ops-bar-title { font-weight: 700; color: #cbd5e1; margin-right: 4px; }
+    .ops-pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px;
+      border-radius: 999px; background: #0f172a; border: 1px solid var(--border);
+      color: #cbd5e1; font-size: 11.5px; font-weight: 600;
+    }
+    .ops-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .ops-dot.ok { background: var(--green); box-shadow: 0 0 6px rgba(34,197,94,0.6); }
+    .ops-dot.warn { background: var(--amber); box-shadow: 0 0 6px rgba(245,158,11,0.6); }
+    .ops-dot.stale, .ops-dot.missing { background: var(--rose); box-shadow: 0 0 6px rgba(244,63,94,0.6); }
+
     /* Notice Banner */
     .notice {
       background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.35);
@@ -139,6 +156,8 @@
       <a class="pill" href="./">← Về Trang Báo MWN</a>
       <a class="pill" href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer">Cửa hàng EleSurvivor ↗</a>
     </div>
+
+    <div id="ops-status-bar" class="ops-bar hidden" aria-label="Trạng thái vận hành hệ thống"></div>
 
     <!-- ================= TAB 1: FANPAGE REACH ================= -->
     <section id="tab-fb">
@@ -279,6 +298,11 @@
       </div>
 
       <div class="panel" style="margin-top:14px;">
+        <h2>Top Bang Mỹ truy cập nhiều nhất (GA4 · 7 ngày) <span id="w-us-states-badge" class="badge">U.S. Geo</span></h2>
+        <div id="w-us-states" class="h-list" style="margin-top:8px;"></div>
+      </div>
+
+      <div class="panel" style="margin-top:14px;">
         <h2>Cài đặt Công cụ PWA &amp; Bài viết chuyển đổi cao <span id="w-pwa-badge" class="badge">7 ngày · GA4</span></h2>
         <div id="w-pwa-body" class="sub" style="margin-top:8px;">Đang tải số liệu PWA…</div>
       </div>
@@ -349,9 +373,11 @@
     const FB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/metrics_history.json";
     const WEB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json";
     const YT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/youtube_metrics.json";
+    const OPS_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/ops_summary.json";
     let fbData = null;
     let webData = null;
     let ytData = null;
+    let opsData = null;
     let fbDays = 7;
     let webDays = 7;
     let ytFormatFilter = "all";
@@ -402,6 +428,23 @@
     document.getElementById("tab-btn-yt").addEventListener("click", () => switchTab("yt"));
     if (location.hash === "#web") switchTab("web");
     else if (location.hash === "#yt" || location.hash === "#youtube") switchTab("yt");
+
+    /* -------- OPS STATUS LIGHTS BAR -------- */
+    function renderOpsBar() {
+      const bar = document.getElementById("ops-status-bar");
+      if (!bar || !opsData || !Array.isArray(opsData.pipelines)) return;
+      const overall = opsData.overall_status || "ok";
+      const overallLbl = overall === "ok" ? "Hệ thống Xanh" : overall === "warn" ? "Cần chú ý" : "Có luồng trễ";
+      const overallCls = overall === "ok" ? "" : overall === "warn" ? "warn" : "err";
+      const pills = opsData.pipelines.map(p => {
+        const st = p.status || "missing";
+        const ageTxt = p.age_hours != null ? `${p.age_hours}h` : "—";
+        const tip = `${p.label}: ${p.detail || st} (cập nhật: ${p.updated_at || "chưa có"})`;
+        return `<span class="ops-pill" title="${esc(tip)}"><span class="ops-dot ${esc(st)}"></span>${esc(p.label)} <span class="mono">${esc(p.detail || ageTxt)}</span></span>`;
+      }).join("");
+      bar.innerHTML = `<span class="ops-bar-title">Đèn vận hành:</span><span class="badge ${overallCls}">${overallLbl}</span>${pills}`;
+      bar.classList.remove("hidden");
+    }
 
     /* -------- TAB 1: FANPAGE REACH -------- */
     function renderFB() {
@@ -656,9 +699,27 @@
       if (ga4.status === "ok" && ga4.has_data && ga4.summary) {
         const s = ga4.summary;
         ga4Badge.textContent = "Đang hoạt động (7 ngày)";
+        const reachByUtm = {};
+        if (fbData && Array.isArray(fbData.pages)) {
+          const latestSnap = (fbData.daily || []).slice(-1)[0] || {};
+          const byPage = latestSnap.by_page || {};
+          fbData.pages.forEach(p => {
+            const key = p.channel ? ("fb_" + String(p.channel).trim().toLowerCase()) : (PAGE_ID_TO_REF[String(p.page_id)] || "");
+            const snap = byPage[p.page_id];
+            if (key) reachByUtm[key] = Number((snap ? snap.reach : p.reach) || 0);
+          });
+        }
         const utmRows = Object.entries(ga4.utm_channels || {})
-          .filter(([, v]) => (v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0)
-          .map(([ch, v]) => `<tr><td class="mono">${esc(ch)}</td><td class="num">${fmt(v.engaged_sessions || 0)}</td><td class="num">${Math.round(v.avg_duration_sec || 0)}s</td><td class="num">${fmt(v.event_count || 0)}</td><td class="num">${fmt(v.conversions || 0)}</td></tr>`)
+          .filter(([, v]) => (v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0)
+          .map(([ch, v]) => {
+            const ele = Number(v.elesurvivor_clicks || 0);
+            const nl = Number(v.newsletter_signups || 0);
+            const pwaC = Number(v.pwa_install_clicks || 0);
+            const convTotal = Math.max(Number(v.conversions || 0), Number(v.custom_conversions || 0), ele + nl + pwaC);
+            const chReach = reachByUtm[ch] || 0;
+            const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
+            return `<tr><td class="mono">${esc(ch)}</td><td class="num">${fmt(v.engaged_sessions || 0)}</td><td class="num">${Math.round(v.avg_duration_sec || 0)}s</td><td class="num">${fmt(ele)}</td><td class="num">${fmt(nl)}</td><td class="num">${fmt(pwaC)}</td><td class="num">${fmt(convTotal)} <span class="mono">(${per1k})</span></td></tr>`;
+          })
           .join("");
         ga4Body.innerHTML = `
           <div class="kpi-grid" style="margin-bottom:12px;">
@@ -668,11 +729,21 @@
             <div class="kpi"><div class="kpi-label">Click EleSurvivor</div><div class="kpi-val">${fmt(s.elesurvivor_clicks || 0)}</div></div>
             <div class="kpi"><div class="kpi-label">Lead / Newsletter</div><div class="kpi-val">${fmt(s.lead_events || 0)}</div></div>
           </div>
-          ${utmRows ? `<table><thead><tr><th>Kênh UTM</th><th class="num">Engaged</th><th class="num">Đọc TB</th><th class="num">Events</th><th class="num">Chuyển đổi</th></tr></thead><tbody>${utmRows}</tbody></table>` : ""}`;
+          ${utmRows ? `<table><thead><tr><th>Kênh UTM</th><th class="num">Engaged</th><th class="num">Đọc TB</th><th class="num">EleSurvivor</th><th class="num">Newsletter</th><th class="num">Cài PWA</th><th class="num">Chuyển đổi (/1k)</th></tr></thead><tbody>${utmRows}</tbody></table>` : ""}`;
       } else {
         ga4Badge.textContent = "Đang chờ dữ liệu mới";
         ga4Body.textContent = "Đang chờ GA4 đổ dữ liệu ngày mới (độ trễ 24–48h) — Hệ thống đang chạy mượt bằng 100% số liệu GoatCounter realtime.";
       }
+
+      const usStates = Array.isArray(ga4.us_states) ? ga4.us_states : [];
+      const usBadge = document.getElementById("w-us-states-badge");
+      if (usBadge) usBadge.textContent = usStates.length ? `${usStates.length} bang Mỹ` : "Chờ dữ liệu GA4";
+      renderHBars(
+        "w-us-states",
+        usStates.slice(0, 10).map(st => ({ name: st.state, visits: Number(st.sessions || 0) })),
+        () => "sky",
+        "Chưa có dữ liệu phân bổ theo bang Mỹ (chờ chu kỳ GA4 kế tiếp)."
+      );
 
       const pwa = ga4.pwa_metrics || {};
       const pwaBadge = document.getElementById("w-pwa-badge");
@@ -841,6 +912,8 @@
       .catch(() => { document.getElementById("web-meta-line").textContent = "Chưa tải được dữ liệu sức khỏe Website — vui lòng tải lại sau 30 giây."; });
     fetch(YT_DATA_URL + ts).then(r => r.json()).then(d => { ytData = d; renderYT(); })
       .catch(() => { document.getElementById("yt-meta-line").textContent = "Chưa tải được dữ liệu YouTube — vui lòng tải lại sau 30 giây."; });
+    fetch(OPS_DATA_URL + ts).then(r => r.ok ? r.json() : null).then(d => { if (d) { opsData = d; renderOpsBar(); } })
+      .catch(() => {});
   </script>
 </body>
 </html>

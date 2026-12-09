@@ -1,6 +1,7 @@
 {
   "enabled": true,
   "provider": "apps_script",
+  "beehiiv_embed_url": "",
   "endpoint": "https://script.google.com/macros/s/AKfycbxMxh-SfHdRQaMrcnCAgXgrZEhBYhOfmdSILhn8Ag_1eEetQNAHvh5AEmDfmvMvJuD8/exec",
   "headline": "Get the 7:00 AM U.S. Morning Briefing",
   "grid_headline": "Get the 7:00 AM U.S. Morning & Grid Alert Briefing",
