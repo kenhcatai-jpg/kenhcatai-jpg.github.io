@@ -314,8 +314,45 @@ def generate_article(
     return None
 
 
-def prioritize_unwritten(unwritten: list[dict]) -> list[dict]:
-    """Interleave core Reels categories round-robin, then append secondary categories."""
+def get_secondary_rotation(news_articles: list[dict], articles_map: dict, drafts: dict) -> tuple[str, ...]:
+    """Alternate between Culture and Sport based on the most recently written/held secondary item."""
+    latest_ts = -1.0
+    latest_cat = ""
+    by_url = {a.get("url"): a for a in news_articles if a.get("url")}
+    for url, rep in articles_map.items():
+        if not isinstance(rep, dict):
+            continue
+        item = by_url.get(url)
+        if not item:
+            continue
+        cat = item.get("category", "")
+        if cat not in SECONDARY_CATEGORIES:
+            continue
+        ts = eg.parse_iso_ts(rep.get("written_at") or item.get("published_at") or "")
+        if ts is not None and ts > latest_ts:
+            latest_ts = ts
+            latest_cat = cat
+    for d in drafts.values():
+        if not isinstance(d, dict) or not isinstance(d.get("item"), dict):
+            continue
+        cat = d["item"].get("category", "")
+        if cat not in SECONDARY_CATEGORIES:
+            continue
+        ts = float(d.get("held_at") or 0)
+        if ts > latest_ts:
+            latest_ts = ts
+            latest_cat = cat
+    if latest_cat == "Culture":
+        return ("Sport", "Culture")
+    return ("Culture", "Sport")
+
+
+def prioritize_unwritten(
+    unwritten: list[dict],
+    secondary_order: tuple[str, ...] = SECONDARY_CATEGORIES,
+    reserve_secondary: int = MAX_SECONDARY_PER_RUN,
+) -> list[dict]:
+    """Put reserved alternating secondary candidates first, then interleave core categories round-robin."""
     buckets: dict[str, list[dict]] = {}
     for item in unwritten:
         cat = item.get("category", "World")
@@ -324,6 +361,15 @@ def prioritize_unwritten(unwritten: list[dict]) -> list[dict]:
         lst.sort(key=lambda a: a.get("published_at") or "", reverse=True)
 
     ordered: list[dict] = []
+    reserved_counts: dict[str, int] = {}
+    if reserve_secondary > 0:
+        for idx, c in enumerate(secondary_order):
+            cap = 3 if idx == 0 else 2
+            q = buckets.get(c, [])
+            take = q[:cap]
+            ordered.extend(take)
+            reserved_counts[c] = len(take)
+
     core_queues = [buckets.get(c, []) for c in CORE_CATEGORIES]
     idx = 0
     while True:
@@ -336,8 +382,8 @@ def prioritize_unwritten(unwritten: list[dict]) -> list[dict]:
             break
         idx += 1
 
-    for c in SECONDARY_CATEGORIES:
-        ordered.extend(buckets.get(c, []))
+    for c in secondary_order:
+        ordered.extend(buckets.get(c, [])[reserved_counts.get(c, 0):])
     for c, q in buckets.items():
         if c not in CORE_CATEGORIES and c not in SECONDARY_CATEGORIES:
             ordered.extend(q)
@@ -385,6 +431,7 @@ def main():
     written = 0
     held_count = 0
     secondary_written = 0
+    secondary_held = 0
     skipped_stub = 0
     skipped_dup_72h = 0
     skipped_secondary_cap = 0
@@ -404,7 +451,13 @@ def main():
             it = d["item"]
             recent_topics.append((it.get("title", ""), eg.parse_iso_ts(it.get("published_at", "")) or float(d.get("held_at", now_ts))))
 
-    unwritten = prioritize_unwritten([a for a in news.get("articles", []) if a["url"] not in articles_map and a["url"] not in held_urls])
+    sec_order = get_secondary_rotation(news.get("articles", []), articles_map, drafts)
+    print(f"[SECONDARY-ROTATION] order={sec_order}")
+    unwritten = prioritize_unwritten(
+        [a for a in news.get("articles", []) if a["url"] not in articles_map and a["url"] not in held_urls],
+        secondary_order=sec_order,
+        reserve_secondary=MAX_SECONDARY_PER_RUN,
+    )
     for item in unwritten:
         if written >= MAX_NEW_PER_RUN:
             break
@@ -414,7 +467,7 @@ def main():
         if item["url"] in covered_urls:
             continue
         cat = item.get("category", "World")
-        if cat in SECONDARY_CATEGORIES and secondary_written >= MAX_SECONDARY_PER_RUN:
+        if cat in SECONDARY_CATEGORIES and (secondary_written + secondary_held) >= MAX_SECONDARY_PER_RUN:
             skipped_secondary_cap += 1
             continue
         if eg.is_stub_title(item.get("title", "")):
@@ -470,6 +523,8 @@ def main():
                         drafts_changed = True
                     newly_held_urls.add(item["url"])
                     held_count += 1
+                    if cat in SECONDARY_CATEGORIES:
+                        secondary_held += 1
                     print(f"[HELD-DRAFT] ({item['category']}) {item['title'][:65]} | awaiting image ({img_id})")
                 else:
                     rep["image"] = pub_img
