@@ -3,6 +3,13 @@ let fullReports = {};
 let slugMap = {};
 let activeCategory = "Home";
 let currentStoryIdx = -1;
+let fullArchiveLoaded = false;
+let fullArchivePromise = null;
+let lastUpdatedAt = "";
+
+function hasFullReport(a) {
+  return Boolean(a && (a.has_full || fullReports[a.url]));
+}
 
 function esc(s) {
   return (s || "").replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
@@ -47,8 +54,8 @@ function storyAttr(a, idx) {
 }
 
 function cardHtml(a, idx, showSummary = true) {
-  const hasFull = Boolean(fullReports[a.url]);
-  const rawSlug = slugMap[a.url];
+  const hasFull = hasFullReport(a);
+  const rawSlug = slugMap[a.url] || a.slug;
   const staticPath = rawSlug ? "/" + rawSlug.replace(/^\/+/, "") : "";
   const href = staticPath || `?story=${idx}`;
   const imgBlock = a.image
@@ -182,7 +189,7 @@ function renderHome() {
         <a ${storyAttr(lead.a, lead.i)}>
           <img class="lead-img" src="${esc(lead.a.image)}" alt="${esc(lead.a.title)}" width="1200" height="675" />
         </a>
-        ${fullReports[lead.a.url] ? `<span class="orig-tag">MWN REPORT</span>` : ""}
+        ${hasFullReport(lead.a) ? `<span class="orig-tag">MWN REPORT</span>` : ""}
         <h1><a ${storyAttr(lead.a, lead.i)}>${esc(lead.a.title)}</a></h1>
         <p class="lead-desc">${esc(cardSummary(lead.a))}</p>
         <div class="meta-row">
@@ -258,11 +265,22 @@ function selectCategory(cat) {
       .map((a, i) => ({ a, i }))
       .filter(({ a }) => {
         const catOk = cat === "Home" || a.category === cat;
-        const qOk = !q || a.title.toLowerCase().includes(q) || (a.summary || "").toLowerCase().includes(q) || a.source.toLowerCase().includes(q);
+        const sumText = (a.card_summary || a.summary || "").toLowerCase();
+        const qOk = !q || a.title.toLowerCase().includes(q) || sumText.includes(q) || (a.source || "").toLowerCase().includes(q);
         return catOk && qOk;
       });
     document.getElementById("cat-title").textContent = q ? `Search: "${q}" (${filtered.length})` : `${cat} (${filtered.length})`;
     document.getElementById("cat-grid").innerHTML = filtered.slice(0, 32).map((x) => cardHtml(x.a, x.i, true)).join("");
+    if (!fullArchiveLoaded) {
+      ensureFullArchive()
+        .then(() => {
+          const curQ = document.getElementById("search-input").value.trim().toLowerCase();
+          if (activeCategory === cat && curQ === q) {
+            selectCategory(cat);
+          }
+        })
+        .catch(() => {});
+    }
   }
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -288,6 +306,43 @@ window.addEventListener("popstate", () => {
   }
 });
 
+async function ensureFullArchive() {
+  if (fullArchiveLoaded) return;
+  if (fullArchivePromise) return fullArchivePromise;
+  const v = Date.now();
+  fullArchivePromise = (async () => {
+    const [newsRes, artRes, slugRes] = await Promise.all([
+      fetch("data/news.json?v=" + v),
+      fetch("data/articles.json?v=" + v).catch(() => null),
+      fetch("data/slugs.json?v=" + v).catch(() => null),
+    ]);
+    const data = await newsRes.json();
+    if (artRes && artRes.ok) {
+      fullReports = await artRes.json();
+    }
+    if (slugRes && slugRes.ok) {
+      slugMap = await slugRes.json();
+    }
+    const rawArticles = data.articles || [];
+    const withReports = rawArticles.filter((a) => Boolean(fullReports[a.url]));
+    allArticles = withReports.length ? withReports : rawArticles;
+    lastUpdatedAt = data.updated_at || lastUpdatedAt;
+    fullArchiveLoaded = true;
+  })().catch((err) => {
+    fullArchivePromise = null;
+    throw err;
+  });
+  return fullArchivePromise;
+}
+
+function updateSyncStatus(iso) {
+  if (!iso) return;
+  const el = document.getElementById("sync-status");
+  if (el) {
+    el.textContent = "LIVE · " + new Date(iso).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" });
+  }
+}
+
 async function init() {
   document.querySelectorAll("#category-tabs .nav-link").forEach((b) => {
     b.addEventListener("click", () => {
@@ -299,36 +354,41 @@ async function init() {
   });
   document.getElementById("search-input").addEventListener("input", () => selectCategory(activeCategory));
 
-  const v = Date.now();
-  const [newsRes, artRes, slugRes] = await Promise.all([
-    fetch("data/news.json?v=" + v),
-    fetch("data/articles.json?v=" + v).catch(() => null),
-    fetch("data/slugs.json?v=" + v).catch(() => null),
-  ]);
-  const data = await newsRes.json();
-  if (artRes && artRes.ok) {
-    fullReports = await artRes.json();
-  }
-  if (slugRes && slugRes.ok) {
-    slugMap = await slugRes.json();
-  }
-  // Display ONLY articles that have a full written report (zero 2-line stubs)
-  const rawArticles = data.articles || [];
-  allArticles = rawArticles.filter((a) => Boolean(fullReports[a.url]));
-  if (!allArticles.length) allArticles = rawArticles;
-
-  document.getElementById("sync-status").textContent = "LIVE · " + new Date(data.updated_at).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" });
-  renderHome();
-
   const params = new URLSearchParams(location.search);
   const s = params.get("story");
+  const catParam = resolveCategoryParam(params.get("cat"));
+
+  let loadedSlim = false;
+  if (s === null) {
+    try {
+      const feedRes = await fetch("data/home_feed.json?v=" + Date.now());
+      if (feedRes && feedRes.ok) {
+        const feed = await feedRes.json();
+        if (feed && Array.isArray(feed.articles) && feed.articles.length) {
+          allArticles = feed.articles;
+          feed.articles.forEach((a) => {
+            if (a && a.url && a.slug) slugMap[a.url] = a.slug;
+          });
+          lastUpdatedAt = feed.updated_at || "";
+          loadedSlim = true;
+        }
+      }
+    } catch {
+      loadedSlim = false;
+    }
+  }
+
+  if (!loadedSlim) {
+    await ensureFullArchive();
+  }
+
+  updateSyncStatus(lastUpdatedAt);
+  renderHome();
+
   if (s !== null && allArticles[Number(s)]) {
     openStory(null, Number(s), false);
-  } else {
-    const catParam = resolveCategoryParam(params.get("cat"));
-    if (catParam && catParam !== "Home") {
-      selectCategory(catParam);
-    }
+  } else if (catParam && catParam !== "Home") {
+    selectCategory(catParam);
   }
 }
 init();

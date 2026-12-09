@@ -37,7 +37,8 @@ jobs:
           should_run = True
           if p.exists():
               try:
-                  gen = json.loads(p.read_text(encoding="utf-8")).get("generated_at", "")
+                  payload = json.loads(p.read_text(encoding="utf-8"))
+                  gen = payload.get("updated_at") or payload.get("generated_at") or ""
                   if gen:
                       age_m = (time.time() - datetime.fromisoformat(gen.replace("Z", "+00:00")).timestamp()) / 60.0
                       if age_m < 90:

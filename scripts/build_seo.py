@@ -22,6 +22,60 @@ import editorial_guard as eg
 BASE_URL = "https://mwnwire.live"
 DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk", "Readiness": "readiness-desk"}
 NAV_CATEGORIES = ["US & Canada", "World", "Business", "Innovation", "Culture", "Earth", "Readiness", "Sport"]
+HOME_STRIP_CATEGORIES = ("US & Canada", "World", "Business", "Innovation", "Earth", "Readiness", "Culture")
+
+
+def build_home_feed(
+    selected: list[tuple[dict, str]],
+    updated_at: str,
+    max_recent: int = 50,
+    strip_min_per_cat: int = 4,
+) -> dict:
+    """Build a slim homepage feed (~50 newest full reports + strip category backfill)."""
+    chosen: list[tuple[dict, str]] = list(selected[:max_recent])
+    seen_urls = {a.get("url") for a, _ in chosen if a.get("url")}
+
+    cat_img_counts: dict[str, int] = {}
+    for a, _ in chosen:
+        if a.get("image"):
+            cat = a.get("category") or ""
+            cat_img_counts[cat] = cat_img_counts.get(cat, 0) + 1
+
+    for cat in HOME_STRIP_CATEGORIES:
+        if cat_img_counts.get(cat, 0) >= strip_min_per_cat:
+            continue
+        for a, slug in selected[max_recent:]:
+            if a.get("category") != cat or not a.get("image"):
+                continue
+            u = a.get("url")
+            if not u or u in seen_urls:
+                continue
+            chosen.append((a, slug))
+            seen_urls.add(u)
+            cat_img_counts[cat] = cat_img_counts.get(cat, 0) + 1
+            if cat_img_counts[cat] >= strip_min_per_cat:
+                break
+
+    slim_articles = []
+    for a, slug in chosen:
+        summary = a.get("card_summary") or a.get("summary") or ""
+        slim_articles.append({
+            "title": a.get("title", ""),
+            "url": a.get("url", ""),
+            "image": a.get("image", ""),
+            "category": a.get("category", ""),
+            "published_at": a.get("published_at", ""),
+            "source": a.get("source", ""),
+            "card_summary": summary,
+            "slug": f"articles/{slug}.html",
+            "has_full": True,
+        })
+
+    return {
+        "updated_at": updated_at,
+        "total": len(selected),
+        "articles": slim_articles,
+    }
 
 
 def slugify(text: str, url: str) -> str:
@@ -506,6 +560,11 @@ def main():
 
     now_dt = datetime.now(timezone.utc)
     now_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%S+00:00")
+    home_feed = build_home_feed(selected, news.get("updated_at") or now_iso)
+    Path("data/home_feed.json").write_text(
+        json.dumps(home_feed, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
     urls_xml = [
         f"  <url><loc>{BASE_URL}/</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>",
         f"  <url><loc>{BASE_URL}/alerts.html</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>",
@@ -589,7 +648,7 @@ def main():
     )
     Path("feed.xml").write_text(feed_xml, encoding="utf-8")
     ssr_count = inject_index_ssr(selected, reports)
-    print(f"Built {len(selected)} static SEO HTML pages, sitemap.xml, news-sitemap.xml ({len(news_urls_xml)} URLs), robots.txt, feed.xml, and {ssr_count} SSR links in index.html.")
+    print(f"Built {len(selected)} static SEO HTML pages, data/home_feed.json ({len(home_feed['articles'])} items), sitemap.xml, news-sitemap.xml ({len(news_urls_xml)} URLs), robots.txt, feed.xml, and {ssr_count} SSR links in index.html.")
 
 
 def inject_index_ssr(selected: list[tuple[dict, str]], reports: dict) -> int:
