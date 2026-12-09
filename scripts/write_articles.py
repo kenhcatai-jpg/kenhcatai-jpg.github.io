@@ -17,6 +17,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 import editorial_guard as eg
+import ga4_learning
 import media_engine
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
@@ -202,6 +203,7 @@ def build_system_prompt(
     extra_source_names: list[str] | None = None,
     top_signals: list[str] | None = None,
     reels_signals: dict | None = None,
+    ga4_style_hint: str = "",
 ) -> str:
     byline_hint, voice_guide = PERSONAS.get(category, PERSONAS["World"])
     sig_parts: list[str] = []
@@ -209,6 +211,8 @@ def build_system_prompt(
         sig_parts.append("Reader Interest Signal (high-traffic articles on MWN — match this clarity and practical angle): " + "; ".join(top_signals))
     if reels_signals and reels_signals.get("top_hooks"):
         sig_parts.append("Social Reels Winning Hooks (angles driving strong U.S. engagement): " + "; ".join(reels_signals["top_hooks"]))
+    if ga4_style_hint:
+        sig_parts.append(ga4_style_hint)
     sig_line = ("\n".join(sig_parts) + "\n") if sig_parts else ""
     if extra_source_names:
         all_outlets = ", ".join([primary_source] + extra_source_names)
@@ -244,6 +248,7 @@ def generate_article(
     extra_sources: list[dict] | None = None,
     reels_signals: dict | None = None,
     status_out: dict | None = None,
+    ga4_style_hint: str = "",
 ) -> dict | None:
     target_paras = random.choice([4, 4, 5])
     primary_source = _clean_source_name(item.get("source", ""))
@@ -255,6 +260,7 @@ def generate_article(
         extra_names,
         top_signals,
         reels_signals,
+        ga4_style_hint=ga4_style_hint,
     )
     base_user_text = (
         f"Category: {item['category']}\n"
@@ -351,13 +357,20 @@ def prioritize_unwritten(
     unwritten: list[dict],
     secondary_order: tuple[str, ...] = SECONDARY_CATEGORIES,
     reserve_secondary: int = MAX_SECONDARY_PER_RUN,
+    ga4_ctx: dict | None = None,
+    max_slots: int = MAX_NEW_PER_RUN,
 ) -> list[dict]:
     """Rank unwritten candidates: Tier 1 U.S. priority pillars -> Tier 2 core round-robin -> Tier 3 demoted/secondary."""
     now_ts = time.time()
-    scored_pairs: list[tuple[dict, dict]] = [
-        (item, eg.score_article_priority(item, now_ts=now_ts))
-        for item in unwritten
-    ]
+    scored_pairs: list[tuple[dict, dict]] = []
+    for item in unwritten:
+        sc = eg.score_article_priority(item, now_ts=now_ts)
+        if ga4_ctx:
+            sc["base_score"] = sc["score"]
+            sc["score"] = ga4_learning.apply_ga4_score_adjustment(
+                sc["score"], item.get("category", "World"), ga4_ctx
+            )
+        scored_pairs.append((item, sc))
 
     priority_tier: list[tuple[dict, dict]] = []
     core_buckets: dict[str, list[tuple[dict, dict]]] = {}
@@ -407,6 +420,8 @@ def prioritize_unwritten(
     for c in secondary_order:
         ordered.extend(item for item, _ in secondary_buckets.get(c, []))
     ordered.extend(item for item, _ in other_items)
+    if ga4_ctx:
+        ordered = ga4_learning.apply_learning_slot_policy(ordered, ga4_ctx, max_slots=max_slots)
     return ordered
 
 
@@ -447,9 +462,20 @@ def main():
     reels_signals = fetch_reels_winning_signals()
     if reels_signals.get("top_hooks"):
         print(f"[FEEDBACK] Loaded {len(reels_signals['top_hooks'])} Reels winning hooks.")
+    slugs_path = Path("data/slugs.json")
+    slugs_map = json.loads(slugs_path.read_text(encoding="utf-8")) if slugs_path.exists() else {}
+    ga4_ctx = ga4_learning.load_ga4_learning_context(
+        news.get("articles", []), articles_map, slugs_map
+    )
+    ga4_style_hint = ga4_learning.format_ga4_style_hint(ga4_ctx)
+    print(
+        f"[GA4-LEARN] mode={ga4_ctx['mode']} sessions_7d={ga4_ctx['total_sessions_7d']} "
+        f"top_samples={len(ga4_ctx['top_duration_samples'])} avoid_bounce={len(ga4_ctx['avoid_bounce_samples'])}"
+    )
     key_idx = [0, 0]
     written = 0
     held_count = 0
+    internal_links_inserted = 0
     secondary_written = 0
     secondary_held = 0
     skipped_stub = 0
@@ -477,6 +503,8 @@ def main():
         [a for a in news.get("articles", []) if a["url"] not in articles_map and a["url"] not in held_urls],
         secondary_order=sec_order,
         reserve_secondary=MAX_SECONDARY_PER_RUN,
+        ga4_ctx=ga4_ctx,
+        max_slots=MAX_NEW_PER_RUN,
     )
     for rank_i, cand in enumerate(unwritten[:6], 1):
         sc = eg.score_article_priority(cand, now_ts=now_ts)
@@ -514,6 +542,7 @@ def main():
                 extra_sources=extra_sources,
                 reels_signals=reels_signals,
                 status_out=gen_status,
+                ga4_style_hint=ga4_style_hint,
             )
             if not rep:
                 if gen_status.get("reason") == "quality_reject":
@@ -521,6 +550,12 @@ def main():
                 elif gen_status.get("reason") != "quota_exhausted":
                     api_errors += 1
             if rep:
+                link_info = ga4_learning.select_internal_link(item, rep.get("paragraphs") or [])
+                if link_info:
+                    rep["paragraphs"], inserted = ga4_learning.inject_internal_link(rep["paragraphs"], link_info)
+                    if inserted:
+                        rep["internal_link"] = link_info
+                        internal_links_inserted += 1
                 if extra_sources:
                     rep["corroborating_sources"] = [
                         {"source": _clean_source_name(s.get("source", "")), "url": s.get("url", "")}
@@ -586,8 +621,17 @@ def main():
         fresh_items.sort(key=lambda x: (1 if x.get("image") else 0, x.get("published_at") or ""), reverse=True)
         news["articles"] = written_items + fresh_items
         Path("data/news.json").write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
+    ga4_learning.write_learning_state(
+        ga4_ctx,
+        run_summary={
+            "wrote": written,
+            "held": held_count,
+            "internal_links_inserted": internal_links_inserted,
+            "candidates": len(unwritten),
+        },
+    )
     print(
-        f"[SUMMARY] wrote={written} held={held_count} skip_stub={skipped_stub} "
+        f"[SUMMARY] wrote={written} held={held_count} internal_links={internal_links_inserted} skip_stub={skipped_stub} "
         f"skip_dup72h={skipped_dup_72h} skip_sec_cap={skipped_secondary_cap} "
         f"quality_reject={quality_rejected} api_err={api_errors} "
         f"quota_exhausted={key_idx[0] >= len(MODEL_CHAIN)} | "

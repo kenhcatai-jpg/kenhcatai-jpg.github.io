@@ -322,6 +322,7 @@ _CARD_LEAK_RE = re.compile(
 
 def sanitize_card_summary(text: str) -> str:
     s = strip_markdown(text or "")
+    s = re.sub(r"\[([^\]]+)\]\((?:/(?:alerts|guides)/[^)]+)\)", r"\1", s)
     s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"\btells The Reg\b", "reported", s, flags=re.I)
     s = _CARD_LEAK_RE.sub("", s).strip(" ,;|-–—")

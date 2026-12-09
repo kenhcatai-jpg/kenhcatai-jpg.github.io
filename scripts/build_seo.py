@@ -137,6 +137,26 @@ def clean_inline_md(s: str) -> str:
     return s
 
 
+_INTERNAL_LINK_RE = re.compile(r"\[([^\[\]]+)\]\((/(?:alerts|guides)/[a-z0-9-]+\.html)\)")
+
+
+def render_paragraph_html(text: str) -> str:
+    """Escape text and safely render allowlisted internal /alerts/ and /guides/ links."""
+    s = text or ""
+    out: list[str] = []
+    pos = 0
+    for m in _INTERNAL_LINK_RE.finditer(s):
+        if m.start() > pos:
+            out.append(esc(s[pos:m.start()]))
+        label = esc(m.group(1))
+        href = esc(m.group(2))
+        out.append(f'<a href="..{href}" class="inline-internal-link">{label}</a>')
+        pos = m.end()
+    if pos < len(s):
+        out.append(esc(s[pos:]))
+    return "".join(out)
+
+
 def make_image_alt(a: dict, rep: dict | None) -> str:
     alt = (rep or {}).get("image_alt") or ""
     if alt.strip():
@@ -254,18 +274,18 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             if not in_ul:
                 chunks.append('<ul style="margin:12px 0 20px 22px;line-height:1.65;">')
                 in_ul = True
-            chunks.append(f'<li style="margin-bottom:8px;">{esc(p[2:].strip())}</li>')
+            chunks.append(f'<li style="margin-bottom:8px;">{render_paragraph_html(p[2:].strip())}</li>')
         else:
             if in_ul:
                 chunks.append("</ul>")
                 in_ul = False
             if p_idx == 0:
                 lead_txt, rest_txt = _split_lead_paragraph(p)
-                chunks.append(f'<p class="lead-p">{esc(lead_txt)}</p>')
+                chunks.append(f'<p class="lead-p">{render_paragraph_html(lead_txt)}</p>')
                 if rest_txt:
-                    chunks.append(f"<p>{esc(rest_txt)}</p>")
+                    chunks.append(f"<p>{render_paragraph_html(rest_txt)}</p>")
             else:
-                chunks.append(f"<p>{esc(p)}</p>")
+                chunks.append(f"<p>{render_paragraph_html(p)}</p>")
             p_idx += 1
     if in_ul:
         chunks.append("</ul>")

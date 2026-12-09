@@ -1162,6 +1162,13 @@
           </h2>
           <div id="w-layout-body" class="sub">Đang tải dữ liệu Layout DNA…</div>
         </div>
+        <div class="panel">
+          <h2>
+            <span>Vòng học Viết bài Web (GA4 → Newsroom)</span>
+            <span id="w-web-learn-badge" class="badge">Đang tải</span>
+          </h2>
+          <div id="w-web-learn-body" class="sub">Đang tải trạng thái học viết bài Web…</div>
+        </div>
       </div>
 
       <div class="panel panel-stack">
@@ -1301,6 +1308,7 @@
     const OPS_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/ops_summary.json";
     const OPT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/topic_weights.json";
     const LAYOUT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/layout_dna.json";
+    const WEB_LEARN_DATA_URL = "data/web_learning_state.json";
 
     let fbData = null;
     let webData = null;
@@ -1926,6 +1934,52 @@
     });
 
     let layoutData = null;
+    let webLearnData = null;
+
+    function renderWebLearning() {
+      const box = document.getElementById("w-web-learn-body");
+      const badge = document.getElementById("w-web-learn-badge");
+      if (!box || !webLearnData) return;
+      const mode = webLearnData.mode || "fallback";
+      const sessions = Number(webLearnData.total_sessions_7d || 0);
+      const threshold = Number(webLearnData.threshold_sessions || 200);
+      if (badge) {
+        badge.className = "badge " + (mode === "full_70_30" ? "" : mode === "ramp_up" ? "warn" : "err");
+        badge.textContent = mode === "full_70_30"
+          ? `Tối ưu 70/30 (${fmt(sessions)} sessions)`
+          : mode === "ramp_up"
+            ? `Chạy đà (${fmt(sessions)}/${fmt(threshold)})`
+            : "Fallback";
+      }
+      const weights = webLearnData.applied_category_weights || {};
+      const weightRows = Object.entries(weights)
+        .sort((a, b) => Number(b[1]) - Number(a[1]))
+        .map(([cat, w]) => `<span class="ops-pill" style="margin:0;">${esc(cat)} <strong class="mono">×${Number(w).toFixed(2)}</strong></span>`)
+        .join("");
+      const samples = (webLearnData.top_duration_samples || []).slice(0, 3);
+      const sampleRows = samples.map(s => `
+        <tr>
+          <td class="cell-title"><a class="page-link" href="https://mwnwire.live${esc(s.page_path || "")}" target="_blank" rel="noopener noreferrer">${esc(s.title || s.page_path)} ↗</a></td>
+          <td class="num">${fmt(Math.round(Number(s.avg_duration_sec || 0)))}s</td>
+          <td class="num">${fmt(s.sessions || 0)}</td>
+        </tr>`).join("");
+      const avoidCount = (webLearnData.avoid_bounce_samples || []).length;
+      box.innerHTML = `
+        <div class="opt-meta-row" style="margin-bottom:10px;">
+          <span><strong>Chế độ:</strong> ${esc(webLearnData.mode_label || mode)}</span>
+          <span><strong>Tránh bounce:</strong> ${fmt(avoidCount)} mẫu</span>
+          <span><strong>Cập nhật:</strong> ${esc(fmtTimestamp(webLearnData.updated_at))}</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+          ${weightRows || '<span class="muted">Chưa có hệ số ưu tiên (đang dùng mặc định ×1.00).</span>'}
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Top 3 bài mẫu giữ chân cao</th><th class="num">Đọc TB</th><th class="num">Phiên</th></tr></thead>
+            <tbody>${sampleRows || '<tr><td colspan="3" style="color:var(--muted);text-align:center;padding:12px;">Chưa có bài mẫu đủ dữ liệu từ GA4.</td></tr>'}</tbody>
+          </table>
+        </div>`;
+    }
 
     function renderLayoutScores() {
       const box = document.getElementById("w-layout-body");
@@ -2011,6 +2065,8 @@
     fetch(OPT_DATA_URL + ts).then(r => r.ok ? r.json() : null).then(d => { if (d) { optData = d; renderOptimizer(); } })
       .catch(() => {});
     fetch(LAYOUT_DATA_URL + ts).then(r => r.ok ? r.json() : null).then(d => { if (d) { layoutData = d; renderLayoutScores(); } })
+      .catch(() => {});
+    fetch(WEB_LEARN_DATA_URL + ts).then(r => r.ok ? r.json() : null).then(d => { if (d) { webLearnData = d; renderWebLearning(); } })
       .catch(() => {});
   </script>
 </body>
