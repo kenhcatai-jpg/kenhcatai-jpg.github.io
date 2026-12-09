@@ -49,16 +49,35 @@
     return iDevice || iPadOs;
   }
 
-  function isIosInAppBrowser() {
+  function detectInAppBrowser() {
     const ua = navigator.userAgent || "";
-    if (
-      /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Bluesky|Threads|Twitter|TikTok|Snapchat|Pinterest|LinkedInApp|Line\/|WhatsApp|Reddit/i.test(
-        ua
-      )
-    ) {
-      return true;
+    const os = isIos() ? "ios" : (/Android/i.test(ua) ? "android" : "other");
+    let app = "";
+
+    if (/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)) app = "facebook";
+    else if (/Instagram/i.test(ua)) app = "instagram";
+    else if (/Twitter/i.test(ua)) app = "twitter";
+    else if (/Bluesky/i.test(ua)) app = "bluesky";
+    else if (/Threads/i.test(ua)) app = "threads";
+    else if (/TikTok/i.test(ua)) app = "tiktok";
+    else if (/Snapchat/i.test(ua)) app = "snapchat";
+    else if (/Pinterest/i.test(ua)) app = "pinterest";
+    else if (/LinkedInApp/i.test(ua)) app = "linkedin";
+    else if (/Line\//i.test(ua)) app = "line";
+    else if (/WhatsApp/i.test(ua)) app = "whatsapp";
+    else if (/Reddit/i.test(ua)) app = "reddit";
+    else if (os === "android" && (/;\s*wv\)/i.test(ua) || /Version\/[\d.]+.*Chrome\/[\d.]+/i.test(ua))) {
+      app = "android_webview";
+    } else if (os === "ios" && !/Safari/i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua)) {
+      app = "ios_webview";
     }
-    return /(iPhone|iPad|iPod)/i.test(ua) && !/Safari/i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua);
+
+    return { isInApp: Boolean(app), app: app, os: os };
+  }
+
+  function isIosInAppBrowser() {
+    const info = detectInAppBrowser();
+    return info.isInApp && info.os === "ios";
   }
 
   function isAnalyticsSkipped() {
@@ -104,14 +123,14 @@
 
   syncInstalledClass();
 
-  function trackPwaEvent(eventName, platform, meta) {
+  function trackPwaEvent(eventName, platform, meta, extraParams) {
     if (isAnalyticsSkipped()) return;
     const m = meta || getPageMeta(null);
     const cat = m.category || "Alerts & Tool";
     const slugCat = cat.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "general";
     try {
       if (typeof window.gtag === "function") {
-        window.gtag("event", eventName, {
+        const payload = Object.assign({
           event_category: "pwa",
           event_label: platform,
           platform: platform,
@@ -119,7 +138,8 @@
           article_slug: m.article_slug,
           article_title: m.article_title,
           category: cat
-        });
+        }, extraParams || {});
+        window.gtag("event", eventName, payload);
       }
     } catch (_) {}
     try {
@@ -274,6 +294,68 @@
     }
   }
 
+  function openInAppInstallModal(triggerBtn, inApp) {
+    ensureIosModalStyles();
+    const existing = document.getElementById("mwn-inapp-pwa-modal");
+    if (existing) existing.remove();
+
+    const isIosDevice = inApp && inApp.os === "ios";
+    const line1 = "In-app browsers block direct app installs.";
+    const line2 = isIosDevice
+      ? "Tap <strong>⋯</strong> or <strong>Share</strong> → <strong>Open in Safari</strong>, then tap <strong>Share</strong> → <strong>Add to Home Screen</strong>."
+      : "Tap <strong>⋯</strong> (top right) → <strong>Open in Chrome / Browser</strong> to install the offline alert app.";
+
+    const backdrop = document.createElement("div");
+    backdrop.id = "mwn-inapp-pwa-modal";
+    backdrop.className = "mwn-ios-modal-backdrop";
+    backdrop.setAttribute("role", "dialog");
+    backdrop.setAttribute("aria-modal", "true");
+    backdrop.setAttribute("aria-labelledby", "mwn-inapp-modal-title");
+
+    backdrop.innerHTML =
+      '<div class="mwn-ios-modal-card">' +
+      '<div class="mwn-ios-modal-head">' +
+      '<div class="mwn-ios-modal-brand">' +
+      '<img src="/brand/apple-touch-icon.png?v=2" alt="MWN Alerts icon" width="36" height="36" />' +
+      "<div>" +
+      '<h2 id="mwn-inapp-modal-title" class="mwn-ios-modal-title">Open in System Browser to Install</h2>' +
+      '<p class="mwn-ios-modal-sub">' + line1 + "</p>" +
+      "</div>" +
+      "</div>" +
+      '<button type="button" class="mwn-ios-modal-x" data-mwn-inapp-close aria-label="Close">&times;</button>' +
+      "</div>" +
+      '<div class="mwn-ios-step mwn-ios-step-warn" style="margin-bottom:14px;">' +
+      '<span>' + line2 + "</span>" +
+      "</div>" +
+      '<button type="button" class="mwn-ios-modal-close" data-mwn-inapp-close>Got it</button>' +
+      "</div>";
+
+    function closeModal() {
+      document.removeEventListener("keydown", onKeyDown);
+      if (backdrop.parentNode) backdrop.parentNode.removeChild(backdrop);
+      if (triggerBtn && typeof triggerBtn.focus === "function") {
+        triggerBtn.focus();
+      }
+    }
+
+    function onKeyDown(ev) {
+      if (ev.key === "Escape") closeModal();
+    }
+
+    backdrop.addEventListener("click", function (ev) {
+      if (ev.target === backdrop || (ev.target && ev.target.closest("[data-mwn-inapp-close]"))) {
+        closeModal();
+      }
+    });
+    document.addEventListener("keydown", onKeyDown);
+    document.body.appendChild(backdrop);
+
+    const closeBtn = backdrop.querySelector(".mwn-ios-modal-x");
+    if (closeBtn && typeof closeBtn.focus === "function") {
+      closeBtn.focus();
+    }
+  }
+
   function showGuide(btn, html) {
     const banner = btn.closest(".mwn-pwa-banner") || document;
     const guide = banner.querySelector("[data-pwa-ios-guide]");
@@ -331,7 +413,14 @@
     const btn = e.target.closest("[data-pwa-install-btn]");
     if (!btn) return;
 
-    const platform = deferredPrompt ? "android_chrome_prompt" : isIos() ? "ios_safari" : "browser_menu_guide";
+    const inApp = detectInAppBrowser();
+    const platform = deferredPrompt
+      ? "android_chrome_prompt"
+      : inApp.isInApp
+        ? "inapp_" + inApp.os + "_" + inApp.app
+        : isIos()
+          ? "ios_safari"
+          : "browser_menu_guide";
     const meta = getPageMeta(btn);
     lastClickMeta = meta;
     trackPwaEvent("pwa_install_click", platform, meta);
@@ -348,6 +437,15 @@
       } catch (_) {}
       deferredPrompt = null;
       updateButtons();
+      return;
+    }
+
+    if (inApp.isInApp) {
+      openInAppInstallModal(btn, inApp);
+      trackPwaEvent("pwa_inapp_prompt_shown", inApp.os + "_" + inApp.app, meta, {
+        inapp_browser: inApp.app,
+        os: inApp.os
+      });
       return;
     }
 

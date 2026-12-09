@@ -4,6 +4,16 @@
   if (!PRODUCTS.length) return;
   let idx = 0;
 
+  function isEmergencyArticle() {
+    if (!document.querySelector(".art-body")) return false;
+    const metaSec = document.querySelector('meta[property="article:section"]');
+    const sec = (metaSec && metaSec.content ? metaSec.content : "").trim().toLowerCase();
+    if (sec === "earth" || sec === "readiness") return true;
+    const h1 = document.querySelector(".article-main h1, h1");
+    const txt = ((h1 && h1.textContent) || "") + " " + (document.title || "");
+    return /\b(storm|tornado|hurricane|flood|blackout|outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|72-hour|backup power)\b/i.test(txt);
+  }
+
   function withUtm(url, medium) {
     return url + (url.indexOf("?") === -1 ? "?" : "&") + "utm_source=mwnwire&utm_medium=" + medium;
   }
@@ -11,9 +21,10 @@
   function mountDesktopRail() {
     const sidebar = document.querySelector(".article-sidebar");
     if (!sidebar || document.getElementById("es-rail-wrap")) return;
+    const emergency = isEmergencyArticle();
     const wrap = document.createElement("div");
     wrap.id = "es-rail-wrap";
-    wrap.className = "es-rail-wrap es-desktop-only";
+    wrap.className = "es-rail-wrap es-desktop-only" + (emergency ? " es-rail-top" : "");
     wrap.innerHTML = `
       <div class="es-rail-card">
         <div class="es-rail-head">
@@ -36,7 +47,11 @@
           <div class="es-dots" id="es-d-dots"></div>
         </div>
       </div>`;
-    sidebar.appendChild(wrap);
+    if (emergency && sidebar.firstChild) {
+      sidebar.insertBefore(wrap, sidebar.firstChild);
+    } else {
+      sidebar.appendChild(wrap);
+    }
   }
 
   function mountMobileInArticle() {
@@ -44,12 +59,13 @@
     if (!body || document.getElementById("es-mob-inline")) return;
     const paras = body.querySelectorAll("p");
     if (!paras.length) return;
+    const emergency = isEmergencyArticle();
     const card = document.createElement("div");
     card.id = "es-mob-inline";
     card.className = "es-mob-card es-mobile-only";
     card.innerHTML = `
       <div class="es-mob-top">
-        <span class="es-live-badge"><span class="es-pulse-dot"></span> BE STORM READY</span>
+        <span class="es-live-badge"><span class="es-pulse-dot"></span> ${emergency ? "STORM &amp; OUTAGE GEAR" : "BE STORM READY"}</span>
         <span>PARTNER · ELESURVIVOR</span>
       </div>
       <div class="es-mob-row">

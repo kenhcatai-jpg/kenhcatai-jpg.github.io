@@ -23,7 +23,16 @@
   function isGridArticle() {
     if (document.getElementById("home-view")) return false;
     const cat = getArticleCategory().toLowerCase();
-    return cat === "earth" || cat === "readiness";
+    if (cat === "earth" || cat === "readiness") return true;
+    const h1 = document.querySelector(".article-main h1, h1");
+    const txt = ((h1 && h1.textContent) || "") + " " + (document.title || "");
+    return /\b(storm|tornado|hurricane|flood|blackout|outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|72-hour|backup power)\b/i.test(txt);
+  }
+
+  function escHtml(str) {
+    return String(str || "").replace(/[&<>"']/g, function (m) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m];
+    });
   }
 
   function injectStyles() {
@@ -205,9 +214,13 @@
     box.id = "mwn-newsletter-box";
 
     const category = getArticleCategory();
-    const headline = isGridArticle()
+    const gridMode = isGridArticle();
+    const headline = gridMode
       ? (cfg.grid_headline || DEFAULT_CFG.grid_headline)
       : (cfg.headline || DEFAULT_CFG.headline);
+    const subline = gridMode
+      ? "Free 72-hour storm alerts, grid risks &amp; U.S. morning briefing. Zero spam."
+      : "3-minute daily economy &amp; grid alerts. Zero spam.";
 
     function renderCollapsed() {
       box.className = "mwn-nl-box mwn-nl-subscribed";
@@ -221,8 +234,8 @@
     }
 
     box.innerHTML = `
-      <h3>Get the 7:00 AM U.S. Briefing</h3>
-      <p>3-minute daily economy &amp; grid alerts. Zero spam.</p>
+      <h3>${escHtml(headline)}</h3>
+      <p>${subline}</p>
       <form class="mwn-nl-form" id="mwn-nl-form">
         <input type="email" id="mwn-nl-email" name="email" placeholder="Your email address" required autocomplete="email" />
         <button type="submit" id="mwn-nl-btn">Subscribe</button>
@@ -251,6 +264,13 @@
       try {
         await submitEmail(cfg, email, category);
         localStorage.setItem("mwn_newsletter_subscribed", email);
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "newsletter_signup", {
+            page_path: window.location.pathname || "/",
+            category: category || "General",
+            placement: gridMode ? "in_article_contextual" : "article_bottom"
+          });
+        }
         if (window.goatcounter && typeof window.goatcounter.count === "function") {
           window.goatcounter.count({ path: "event/newsletter-signup", title: "Newsletter Signup", event: true });
         }
@@ -282,6 +302,15 @@
 
     const isSpaHome = !!document.getElementById("home-view");
     if (!isSpaHome) {
+      if (isGridArticle()) {
+        const artBody = document.querySelector(".article-main .art-body");
+        const paras = artBody ? artBody.querySelectorAll("p") : null;
+        if (paras && paras.length) {
+          const anchor = paras[Math.min(3, paras.length - 1)];
+          anchor.insertAdjacentElement("afterend", widget);
+          return;
+        }
+      }
       const pwaBanner = document.querySelector(".article-main .mwn-pwa-banner");
       if (pwaBanner && pwaBanner.parentNode) {
         pwaBanner.parentNode.insertBefore(widget, pwaBanner.nextSibling);
