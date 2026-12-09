@@ -305,8 +305,9 @@
     ],
     "ai_prompt": "",
     "target_path": "assets/images/700cb476eb.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "Round1-6Src REJECTED ALL (All candidates fail editorial standards or depict unrelated military/stock subjects.) -> Round2-Context-6Src REJEC",
-    "requested_at": 1796803962
+    "requested_at": 1796803962,
+    "fulfilled_at": 1796812600
   }
 ]
