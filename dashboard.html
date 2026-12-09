@@ -209,6 +209,7 @@
           <p id="web-meta-line" class="sub">Đang tải dữ liệu sức khỏe &amp; traffic…</p>
         </div>
         <div class="range-group" id="range-group-web">
+          <button class="rbtn" id="btn-exclude-vn" type="button" title="Loại trừ traffic từ Việt Nam (operator) khỏi KPI Visits/PV và biểu đồ Quốc gia">Lọc VN / Operator: Tắt</button>
           <button class="rbtn active" data-days="7">7 ngày</button>
           <button class="rbtn" data-days="30">30 ngày</button>
           <button class="rbtn" data-days="90">90 ngày</button>
@@ -354,6 +355,8 @@
     let fbDays = 7;
     let webDays = 7;
     let ytFormatFilter = "all";
+    let excludeVnTraffic = false;
+    try { excludeVnTraffic = localStorage.getItem("mwn_dash_exclude_vn") === "1"; } catch (e) {}
 
     const fmt = n => Number(n || 0).toLocaleString("vi-VN");
     const pctStr = (v, tot) => tot > 0 ? `${Math.round((v / tot) * 100)}%` : "0%";
@@ -521,7 +524,7 @@
         const w = Math.max(4, Math.round(((it.visits || 0) / maxV) * 100));
         const cls = colorFn ? colorFn(it.name) : "sky";
         return `<div class="h-row">
-          <span class="h-name" title="${it.name}">${it.name}</span>
+          <span class="h-name" title="${esc(it.name)}">${esc(it.name)}</span>
           <div class="h-track"><div class="h-fill ${cls}" style="width:${w}%"></div></div>
           <div class="h-num">${fmt(it.visits)} (${pctStr(it.visits, tot)})</div>
         </div>`;
@@ -549,22 +552,46 @@
       const checks = h.checks || [];
       document.getElementById("w-health-tbody").innerHTML = checks.map(c => `
         <tr>
-          <td><a class="page-link" href="${c.url}" target="_blank" rel="noopener noreferrer">${c.name} ↗</a></td>
+          <td><a class="page-link" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.name)} ↗</a></td>
           <td><span class="badge ${c.ok ? "" : "err"}">${c.ok ? "ỔN ĐỊNH" : "CẦN KIỂM TRA"}</span></td>
-          <td class="num mono">${c.detail ? c.detail : (c.ms ? c.ms + " ms" : "OK")}</td>
+          <td class="num mono">${esc(c.detail ? c.detail : (c.ms ? c.ms + " ms" : "OK"))}</td>
         </tr>
       `).join("");
 
+      // Operator / Vietnam traffic filter computation
+      const isVnCountry = c => {
+        const code = String((c && c.code) || "").trim().toUpperCase();
+        const name = String((c && c.name) || "").trim();
+        return code === "VN" || /^(viet\s*nam|việt\s*nam)$/i.test(name);
+      };
+      const allCountries = Array.isArray(tr.countries) ? tr.countries : [];
+      const totalCountryVisits = allCountries.reduce((s, c) => s + Number(c.visits || 0), 0);
+      const vnVisits = allCountries.filter(isVnCountry).reduce((s, c) => s + Number(c.visits || 0), 0);
+      const vnShare = totalCountryVisits > 0 ? (vnVisits / totalCountryVisits) : 0;
+      const nonVnFactor = excludeVnTraffic ? Math.max(0, 1 - vnShare) : 1;
+      const vnBtn = document.getElementById("btn-exclude-vn");
+      if (vnBtn) {
+        vnBtn.classList.toggle("active", excludeVnTraffic);
+        vnBtn.textContent = excludeVnTraffic
+          ? `Lọc VN / Operator: Bật (-${Math.round(vnShare * 100)}%)`
+          : "Lọc VN / Operator: Tắt";
+      }
+
       // Traffic KPIs & Charts
-      document.getElementById("w-range-lbl").textContent = webDays >= 9999 ? "Tất cả" : `${webDays} ngày`;
+      const rangeBase = webDays >= 9999 ? "Tất cả" : `${webDays} ngày`;
+      document.getElementById("w-range-lbl").textContent = excludeVnTraffic && vnVisits > 0
+        ? `${rangeBase} · Đã lọc VN (-${fmt(vnVisits)} / -${Math.round(vnShare * 100)}%)`
+        : rangeBase;
       document.getElementById("w-provider").textContent = connected ? webData.analytics_provider : "Chưa gắn GA4 / GoatCounter";
 
       const dailyAll = tr.daily || [];
       const slice = webDays >= 9999 ? dailyAll : dailyAll.slice(-webDays);
 
       if (connected && slice.length) {
-        const totVisits = slice.reduce((s, d) => s + (d.visits || 0), 0);
-        const totPV = slice.reduce((s, d) => s + (d.pageviews || d.visits || 0), 0);
+        const rawVisits = slice.reduce((s, d) => s + (d.visits || 0), 0);
+        const rawPV = slice.reduce((s, d) => s + (d.pageviews || d.visits || 0), 0);
+        const totVisits = excludeVnTraffic ? Math.max(0, Math.round(rawVisits * nonVnFactor)) : rawVisits;
+        const totPV = excludeVnTraffic ? Math.max(0, Math.round(rawPV * nonVnFactor)) : rawPV;
         const chs = tr.channels || [];
         const chTot = chs.reduce((s, c) => s + (c.visits || 0), 0);
         const orgV = chs.filter(c => /organic\s*search/i.test(c.name)).reduce((s, c) => s + (c.visits || 0), 0);
@@ -573,13 +600,17 @@
         document.getElementById("w-pv").textContent = fmt(totPV);
         document.getElementById("w-org").textContent = pctStr(orgV, chTot);
 
-        const maxV = Math.max(1, ...slice.map(d => d.visits || 0));
-        document.getElementById("w-daily-chart").innerHTML = slice.map(d => {
+        const plotSlice = slice.map(d => ({
+          date: d.date,
+          visits: excludeVnTraffic ? Math.max(0, Math.round((d.visits || 0) * nonVnFactor)) : (d.visits || 0),
+        }));
+        const maxV = Math.max(1, ...plotSlice.map(d => d.visits || 0));
+        document.getElementById("w-daily-chart").innerHTML = plotSlice.map(d => {
           const pct = Math.max(3, Math.round(((d.visits || 0) / maxV) * 100));
           return `<div class="bar-col">
             <div class="bar-val">${fmt(d.visits)}</div>
             <div class="bar-rect sky" style="height:${pct}%"></div>
-            <div class="bar-lbl">${d.date.slice(5)}</div>
+            <div class="bar-lbl">${esc(d.date.slice(5))}</div>
           </div>`;
         }).join("");
       } else {
@@ -603,7 +634,8 @@
         return "purple";
       }, "Chờ kết nối bộ đếm để phân tách Điện thoại / Máy tính / Tablet.");
 
-      renderHBars("w-countries", tr.countries, () => "", "Chờ kết nối bộ đếm để thống kê vị trí địa lý (Mỹ, Việt Nam, Anh, Canada…).");
+      const shownCountries = excludeVnTraffic ? allCountries.filter(c => !isVnCountry(c)) : allCountries;
+      renderHBars("w-countries", shownCountries, () => "", "Chờ kết nối bộ đếm để thống kê vị trí địa lý (Mỹ, Việt Nam, Anh, Canada…).");
 
       const topRows = [
         ...(tr.top_pages || []).slice(0, 6).map(p => ({ label: p.title || p.path, url: p.url, type: "Bài viết", count: p.views })),
@@ -680,14 +712,23 @@
       });
     });
 
-    document.querySelectorAll("#range-group-web .rbtn").forEach(btn => {
+    document.querySelectorAll("#range-group-web .rbtn[data-days]").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll("#range-group-web .rbtn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll("#range-group-web .rbtn[data-days]").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         webDays = Number(btn.dataset.days);
         renderWeb();
       });
     });
+
+    const excludeVnBtn = document.getElementById("btn-exclude-vn");
+    if (excludeVnBtn) {
+      excludeVnBtn.addEventListener("click", () => {
+        excludeVnTraffic = !excludeVnTraffic;
+        try { localStorage.setItem("mwn_dash_exclude_vn", excludeVnTraffic ? "1" : "0"); } catch (e) {}
+        renderWeb();
+      });
+    }
 
     /* -------- TAB 3: YOUTUBE (@mwnwire) -------- */
     function renderYT() {
