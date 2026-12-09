@@ -104,6 +104,11 @@ STATE_HERO_STYLE = """<style>
 .state-map-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b7280}
 .state-map-badge{background:#B80000;color:#fff;padding:1px 6px;border-radius:3px;font-size:10.5px;font-weight:800;letter-spacing:.04em}
 .us-map-svg{width:100%;height:auto;display:block}
+.us-map-svg a.us-tile{cursor:pointer;text-decoration:none;outline:none}
+.us-map-svg a.us-tile rect{transition:fill .15s ease,stroke .15s ease}
+.us-map-svg a.us-tile:not(.is-active):hover rect,.us-map-svg a.us-tile:not(.is-active):focus-visible rect{fill:#D1D5DB;stroke:#64748B;stroke-width:1.2}
+.us-map-svg a.us-tile:not(.is-active):hover text,.us-map-svg a.us-tile:not(.is-active):focus-visible text{fill:#111827}
+.us-map-svg a.us-tile.is-active:hover rect,.us-map-svg a.us-tile.is-active:focus-visible rect{fill:#991B1B;stroke:#7F1D1D;stroke-width:1.4}
 .us-map-svg text{font:600 9.5px/1 Inter,system-ui,-apple-system,sans-serif;fill:#64748B;text-anchor:middle;dominant-baseline:central;pointer-events:none}
 .us-map-svg text.active{font-weight:800;font-size:10.5px;fill:#FFFFFF}
 .state-map-cap{margin-top:6px;font-size:11px;color:#6b7280;display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -112,25 +117,35 @@ STATE_HERO_STYLE = """<style>
 
 
 def build_us_svg_map(active_code: str, active_name: str) -> str:
-    """Build a lightweight (~4 KB) inline NYT-style U.S. vector tile map highlighting active_code."""
+    """Build a lightweight interactive NYT-style U.S. vector tile map with 51 clickable state links."""
     parts = [
-        f'<svg class="us-map-svg" viewBox="0 0 358 242" role="img" '
-        f'aria-label="United States map highlighting {esc(active_name)} ({esc(active_code)})">'
+        f'<svg class="us-map-svg" viewBox="0 0 358 242" role="group" '
+        f'aria-label="Interactive United States map highlighting {esc(active_name)} ({esc(active_code)})">'
     ]
     for st_code, col, row in US_MAP_TILES:
+        st_row = STATE_BY_CODE[st_code]
+        st_name, st_slug = st_row[1], st_row[2]
+        label = esc(f"{st_name} ({st_code}) Live Alerts")
+        href = f"/alerts/{esc(st_slug)}.html"
         x = 6 + col * 29
         y = 6 + row * 29
         cx = x + 13
         cy = y + 13
         if st_code == active_code:
             parts.append(
+                f'<a class="us-tile is-active" href="{href}" aria-label="{label}" title="{label}" aria-current="page">'
+                f'<title>{label}</title>'
                 f'<rect x="{x}" y="{y}" width="26" height="26" rx="4" fill="#B80000" stroke="#7F1D1D" stroke-width="1.2"/>'
                 f'<text x="{cx}" y="{cy}" class="active">{st_code}</text>'
+                f'</a>'
             )
         else:
             parts.append(
+                f'<a class="us-tile" href="{href}" aria-label="{label}" title="{label}">'
+                f'<title>{label}</title>'
                 f'<rect x="{x}" y="{y}" width="26" height="26" rx="4" fill="#E5E7EB"/>'
                 f'<text x="{cx}" y="{cy}">{st_code}</text>'
+                f'</a>'
             )
     parts.append("</svg>")
     return "".join(parts)
@@ -310,7 +325,7 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
         {build_us_svg_map(code, name)}
         <div class="state-map-cap">
           <span><strong>{esc(name)}</strong> highlighted</span>
-          <span>50 States + DC</span>
+          <span>Click any state</span>
         </div>
       </aside>
     </section>
