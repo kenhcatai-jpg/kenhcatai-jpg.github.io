@@ -469,16 +469,31 @@ def main():
         art_path.write_text(json.dumps(reports, indent=2, ensure_ascii=False), encoding="utf-8")
 
     out_dir = Path("articles")
-    if out_dir.exists():
-        shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    slug_map = {}
+    slugs_path = Path("data/slugs.json")
+    slug_map: dict[str, str] = {}
+    if slugs_path.exists():
+        try:
+            loaded_slugs = json.loads(slugs_path.read_text(encoding="utf-8"))
+            if isinstance(loaded_slugs, dict):
+                slug_map = {
+                    str(k): str(v)
+                    for k, v in loaded_slugs.items()
+                    if isinstance(k, str) and isinstance(v, str)
+                }
+        except Exception:
+            slug_map = {}
+
     selected = []
     for idx, a in enumerate(articles):
         if a["url"] in reports:
-            slug = slugify(a["title"], a["url"])
-            slug_map[a["url"]] = f"articles/{slug}.html"
+            existing_rel = slug_map.get(a["url"], "")
+            if existing_rel.startswith("articles/") and existing_rel.endswith(".html"):
+                slug = existing_rel[len("articles/"):-len(".html")]
+            else:
+                slug = slugify(a["title"], a["url"])
+                slug_map[a["url"]] = f"articles/{slug}.html"
             selected.append((a, slug))
 
     for a, slug in selected:

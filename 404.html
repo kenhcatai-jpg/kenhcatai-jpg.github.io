@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <title>Page Not Found — Meridian World News (MWN)</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/analytics.js" defer></script>
+  <script src="/pwa.js?v=4" defer></script>
+  <style>
+    .mwn-404-wrap {
+      max-width: 680px;
+      margin: 48px auto;
+      padding: 32px 24px;
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-top: 4px solid #b80000;
+      border-radius: 6px;
+      text-align: center;
+    }
+    .mwn-404-code {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #b80000;
+      margin-bottom: 10px;
+    }
+    .mwn-404-wrap h1 {
+      font-family: "Newsreader", Georgia, serif;
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.2;
+      margin: 0 0 12px;
+      color: #111827;
+    }
+    .mwn-404-wrap p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #4b5563;
+      margin: 0 0 24px;
+    }
+    .mwn-404-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+    .mwn-404-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: opacity 0.15s ease;
+    }
+    .mwn-404-btn:hover { opacity: 0.9; }
+    .mwn-404-btn-primary {
+      background: #b80000;
+      color: #ffffff;
+    }
+    .mwn-404-btn-secondary {
+      background: #111827;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <header class="bbc-header">
+    <div class="container header-top">
+      <div class="header-left"></div>
+      <a href="/" class="monogram" aria-label="MWN Home"><span>M</span><span>W</span><span>N</span></a>
+      <div class="header-right"></div>
+    </div>
+    <nav class="bbc-nav" aria-label="Primary sections">
+      <div class="container nav-scroll">
+        <a class="nav-link nav-link-home" href="/">Home</a>
+        <a class="nav-link" href="/?cat=US%20%26%20Canada">US &amp; Canada</a>
+        <a class="nav-link" href="/?cat=World">World</a>
+        <a class="nav-link" href="/?cat=Business">Business</a>
+        <a class="nav-link" href="/?cat=Innovation">Innovation</a>
+        <a class="nav-link" href="/?cat=Culture">Culture</a>
+        <a class="nav-link" href="/?cat=Earth">Earth</a>
+        <a class="nav-link" href="/?cat=Readiness">Readiness</a>
+        <a class="nav-link" href="/?cat=Sport">Sport</a>
+        <a class="nav-link nav-link-alerts" href="/alerts.html">Alerts &amp; Tool</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="mwn-404-card" class="mwn-404-wrap" style="display:none;">
+      <span class="mwn-404-code">404 · Story Not Found</span>
+      <h1>We couldn&rsquo;t find that page</h1>
+      <p>The link may have been updated or removed from the wire. Jump back to the latest breaking U.S. &amp; world coverage or open our offline 72-hour blackout &amp; weather alert tool.</p>
+      <div class="mwn-404-actions">
+        <a class="mwn-404-btn mwn-404-btn-primary" href="/">Latest Breaking News</a>
+        <a class="mwn-404-btn mwn-404-btn-secondary" href="/alerts.html">Live U.S. Weather &amp; 72h Blackout Alerts</a>
+      </div>
+    </section>
+    <p id="mwn-404-loading" style="text-align:center;color:#6b7280;margin:48px 0;font-size:15px;">Locating updated article&hellip;</p>
+  </main>
+
+  <script>
+    (function () {
+      var pathname = window.location.pathname || "/";
+      var search = window.location.search || "";
+      var hash = window.location.hash || "";
+
+      var LEGACY_REDIRECTS = {
+        "/articles/ex-trump-adviser-john-bolton-jailed-for-mishandling-classified-mater-32.html":
+          "/articles/ex-trump-adviser-john-bolton-jailed-for-mishandling-classified-m-5cc186.html",
+        "/articles/air-force-pilot-rescued-after-f-16-jet-crashes-into-strait-of-hormuz-31.html":
+          "/articles/air-force-pilot-rescued-after-f-16-jet-crashes-into-strait-of-ho-98cee1.html",
+        "/articles/72-hour-winter-blackout-checklist-what-every-u-s-household-needs-bef-0.html":
+          "/articles/72-hour-winter-blackout-checklist-what-every-u-s-household-needs-bd1efe.html"
+      };
+
+      function showFallback() {
+        var loadingEl = document.getElementById("mwn-404-loading");
+        var cardEl = document.getElementById("mwn-404-card");
+        if (loadingEl) loadingEl.style.display = "none";
+        if (cardEl) cardEl.style.display = "block";
+      }
+
+      var legacyTarget = LEGACY_REDIRECTS[pathname.toLowerCase()];
+      if (legacyTarget) {
+        window.location.replace(legacyTarget + search + hash);
+        return;
+      }
+
+      var m = pathname.match(/^\/articles\/.*-([a-f0-9]{6})\.html$/i);
+      if (!m) {
+        showFallback();
+        return;
+      }
+
+      var shortHash = m[1].toLowerCase();
+      fetch("/data/slugs.json", { cache: "no-store" })
+        .then(function (res) {
+          if (!res.ok) throw new Error("slugs fetch failed");
+          return res.json();
+        })
+        .then(function (slugMap) {
+          var suffix = "-" + shortHash + ".html";
+          var values = Object.values(slugMap || {});
+          for (var i = 0; i < values.length; i++) {
+            var rel = String(values[i] || "");
+            if (rel.toLowerCase().endsWith(suffix)) {
+              var target = "/" + rel.replace(/^\/+/, "");
+              if (target.toLowerCase() !== pathname.toLowerCase()) {
+                window.location.replace(target + search + hash);
+                return;
+              }
+            }
+          }
+          showFallback();
+        })
+        .catch(function () {
+          showFallback();
+        });
+    })();
+  </script>
+</body>
+</html>
