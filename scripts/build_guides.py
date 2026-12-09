@@ -250,7 +250,7 @@ def build_guide_html(g: dict, now_iso: str) -> str:
         "@type": "Article",
         "headline": g["title"],
         "description": g["desc"],
-        "image": prods[0]["img"] if prods else f"{BASE_URL}/brand/mwn-cover.jpg",
+        "image": prods[0]["img"] if prods else f"{BASE_URL}/assets/og-mwn-clean.png",
         "datePublished": "2026-12-09T00:00:00+00:00",
         "dateModified": now_iso,
         "author": {"@type": "Organization", "name": "MWN Readiness Desk", "url": f"{BASE_URL}/about.html"},
@@ -282,7 +282,7 @@ def build_guide_html(g: dict, now_iso: str) -> str:
   <meta property="og:title" content="{esc(g["title"])}" />
   <meta property="og:description" content="{esc(g["desc"])}" />
   <meta property="og:url" content="{esc(canonical)}" />
-  <meta property="og:image" content="{esc(prods[0]['img'] if prods else BASE_URL + '/brand/mwn-cover.jpg')}" />
+  <meta property="og:image" content="{esc(prods[0]['img'] if prods else BASE_URL + '/assets/og-mwn-clean.png')}" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

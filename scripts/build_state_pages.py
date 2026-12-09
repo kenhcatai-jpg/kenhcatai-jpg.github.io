@@ -196,7 +196,7 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
   <meta property="og:title" content="{esc(title)}" />
   <meta property="og:description" content="{esc(desc)}" />
   <meta property="og:url" content="{esc(canonical)}" />
-  <meta property="og:image" content="{BASE_URL}/brand/mwn-cover.jpg" />
+  <meta property="og:image" content="{BASE_URL}/assets/og-mwn-clean.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{esc(title)}" />
   <meta name="twitter:description" content="{esc(desc)}" />
