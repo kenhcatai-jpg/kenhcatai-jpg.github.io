@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-09T18:28:52.726978+00:00",
+  "updated_at": "2026-12-09T20:09:10.285616+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-10T00:11:35+07:00",
+  "ga4_updated_at": "2026-12-10T02:11:34+07:00",
   "topic_weights_updated_at": "2026-12-09T23:21:52+07:00",
-  "total_sessions_7d": 47,
+  "total_sessions_7d": 56,
   "threshold_sessions": 200,
   "mode": "ramp_up",
   "mode_label": "Chạy đà (<200 sessions)",
@@ -63,6 +63,14 @@
   ],
   "avoid_bounce_samples": [
     {
+      "page_path": "/articles/ai-may-have-become-dangerously-radioactive-microsoft-president-w-b3e567.html",
+      "title": "AI may have become dangerously radioactive, Microsoft president warns",
+      "lead": "The Microsoft president warned that artificial intelligence has become radioactive, according to The Register, signaling a sharp pivot in corporate strategy. Th",
+      "avg_duration_sec": 0.0,
+      "sessions": 3,
+      "engaged_sessions": 0
+    },
+    {
       "page_path": "/articles/texas-approves-500m-gas-plant-for-meta-what-it-means-for-u-s-pow-d610bf.html",
       "title": "Texas Approves $500M Gas Plant for Meta: What It Means for U.S. Power Bills",
       "lead": "Texas utility regulators have approved a $500 million natural gas power plant proposed by El Paso Electric to supply a Meta data center, according to Utility Di",
@@ -77,18 +85,12 @@
       "avg_duration_sec": 0.0,
       "sessions": 2,
       "engaged_sessions": 0
-    },
-    {
-      "page_path": "/articles/txu-energy-taps-enphase-for-battery-based-retail-choice-plan-db1db7.html",
-      "title": "TXU Energy taps Enphase for battery-based retail choice plan",
-      "lead": "TXU Energy is partnering with Enphase Energy to launch a residential battery storage plan, a pilot program designed to integrate home systems into the Texas gri",
-      "avg_duration_sec": 0.0,
-      "sessions": 2,
-      "engaged_sessions": 0
     }
   ],
   "last_run_summary": {
-    "dry_run": true,
-    "candidates": 148
+    "wrote": 6,
+    "held": 0,
+    "internal_links_inserted": 1,
+    "candidates": 152
   }
 }
