@@ -1,5 +1,6 @@
-const CACHE_VERSION = "mwn-pwa-v11";
+const CACHE_VERSION = "mwn-pwa-v12";
 const API_CACHE = "mwn-nws-api-v1";
+const IMG_CACHE = "mwn-img-v1";
 
 const PRECACHE_URLS = [
   "/",
@@ -93,7 +94,7 @@ self.addEventListener("activate", (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((k) => k !== CACHE_VERSION && k !== API_CACHE)
+          .filter((k) => k !== CACHE_VERSION && k !== API_CACHE && k !== IMG_CACHE)
           .map((k) => caches.delete(k))
       )
     ).then(() => self.clients.claim())
@@ -136,6 +137,21 @@ self.addEventListener("fetch", (event) => {
   }
 
   const path = url.pathname;
+
+  if (path.startsWith("/assets/images/")) {
+    event.respondWith(
+      caches.open(IMG_CACHE).then(async (cache) => {
+        const cached = await cache.match(event.request);
+        if (cached) return cached;
+        const res = await fetch(event.request);
+        if (res && res.ok) {
+          cache.put(event.request, res.clone()).catch(() => {});
+        }
+        return res;
+      })
+    );
+    return;
+  }
 
   if (event.request.mode === "navigate") {
     const cacheKey = path === "/index.html" ? "/" : path;

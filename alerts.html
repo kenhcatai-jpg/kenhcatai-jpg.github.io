@@ -1091,11 +1091,13 @@
           return;
         }
         newsGridEl.innerHTML = picked.map(function (a) {
-          const href = slugMap[a.url] ? "/" + slugMap[a.url].replace(/^\/+/, "") : a.url;
+          const rawSlug = a.slug || slugMap[a.url] || "";
+          const href = rawSlug ? "/" + rawSlug.replace(/^\/+/, "") : a.url;
           const dateStr = (a.published_at || "").slice(0, 10);
           const summary = a.card_summary || a.summary || "";
-          const img = a.image
-            ? '<div class="card-img-wrap"><a href="' + esc(href) + '"><img src="' + esc(a.image) + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.parentNode.parentNode.style.display=\'none\'" /></a></div>'
+          const imgSrc = a.image ? String(a.image).replace(/^https?:\/\/mwnwire\.live\//i, "/") : "";
+          const img = imgSrc
+            ? '<div class="card-img-wrap"><a href="' + esc(href) + '"><img src="' + esc(imgSrc) + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.parentNode.parentNode.style.display=\'none\'" /></a></div>'
             : "";
           return (
             '<article class="news-feed-card">' +
@@ -1119,12 +1121,18 @@
       });
 
       Promise.all([
-        fetch("/data/news.json").then(function (r) { return r.ok ? r.json() : { articles: [] }; }),
+        fetch("/data/home_feed.json")
+          .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error("home_feed")); })
+          .catch(function () {
+            return fetch("/data/news.json").then(function (r) { return r.ok ? r.json() : { articles: [] }; });
+          }),
         fetch("/data/slugs.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
       ]).then(function (res) {
         const raw = (res[0] && res[0].articles) || [];
+        const withImg = raw.filter(function (a) { return Boolean(a && a.image); });
+        const pool = withImg.length ? withImg : raw;
         slugMap = res[1] || {};
-        allArticles = raw.slice().sort(function (a, b) {
+        allArticles = pool.slice().sort(function (a, b) {
           return String(b.published_at || "").localeCompare(String(a.published_at || ""));
         });
         renderNewsFeed();
