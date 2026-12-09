@@ -4,265 +4,989 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Báo cáo Fanpage, Website &amp; YouTube — MWN</title>
+  <title>Báo cáo Điều hành — Fanpage, Website &amp; YouTube | MWN</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0b1120;
-      --card: #111827;
+      --bg: #080d1a;
+      --bg-elev: #0d1425;
+      --card: #11192c;
+      --card-hover: #152038;
       --border: #1e293b;
+      --border-soft: rgba(148, 163, 184, 0.14);
       --text: #f8fafc;
+      --text-2: #cbd5e1;
       --muted: #94a3b8;
       --sky: #38bdf8;
+      --sky-dim: rgba(56, 189, 248, 0.14);
       --green: #22c55e;
+      --green-dim: rgba(34, 197, 94, 0.14);
       --purple: #a855f7;
       --amber: #f59e0b;
+      --amber-dim: rgba(245, 158, 11, 0.14);
       --rose: #f43f5e;
+      --rose-dim: rgba(244, 63, 94, 0.14);
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 8px 24px rgba(2, 6, 23, 0.35);
     }
+
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--text); font-family: "Inter", sans-serif; padding: 28px 20px 64px; }
-    .wrap { max-width: 1200px; margin: 0 auto; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(1200px 420px at 50% -120px, rgba(56, 189, 248, 0.08), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      padding: 0 0 64px;
+      overflow-x: hidden;
+      line-height: 1.45;
+    }
 
-    .top-tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 22px; align-items: center; }
+    /* ===== Top Executive App Bar ===== */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(8, 13, 26, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      color: #fff;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+    }
+    .brand-text { min-width: 0; }
+    .brand-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* Segmented primary tabs */
+    .top-tabs {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
     .pill {
-      padding: 9px 16px; border-radius: 10px; font-size: 13px; font-weight: 600;
-      border: 1px solid var(--border); background: var(--card); color: #cbd5e1;
-      text-decoration: none; cursor: pointer; font-family: inherit;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      text-decoration: none;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: background 0.16s, color 0.16s, border-color 0.16s;
     }
-    .pill.active { background: var(--sky); color: #0b1120; border-color: var(--sky); }
-    .pill:hover { border-color: var(--sky); }
-    .spacer { flex: 1; }
+    .pill:hover { color: var(--text); background: rgba(148, 163, 184, 0.08); }
+    .pill.active {
+      background: var(--sky);
+      color: #061224;
+      border-color: var(--sky);
+      box-shadow: 0 2px 10px rgba(56, 189, 248, 0.25);
+    }
 
-    .header-row { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 14px; margin-bottom: 22px; }
-    h1 { margin: 0 0 6px; font-size: 24px; font-weight: 800; }
-    .sub { margin: 0; font-size: 13px; color: var(--muted); }
+    .util-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .util-link {
+      padding: 7px 11px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-2);
+      background: var(--card);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+    .util-link:hover { border-color: var(--sky); color: var(--sky); }
 
-    .range-group { display: flex; gap: 6px; }
+    .wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 20px 24px 0;
+    }
+
+    /* ===== Collapsible Ops Health Bar ===== */
+    .ops-bar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+    .ops-summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      cursor: pointer;
+      user-select: none;
+      font-size: 12.5px;
+    }
+    .ops-summary::-webkit-details-marker { display: none; }
+    .ops-summary-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+    .ops-bar-title { font-weight: 700; color: var(--text-2); }
+    .ops-count { color: var(--muted); font-size: 12px; }
+    .ops-toggle {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--sky);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ops-bar[open] .ops-toggle-label::after { content: " ▴"; }
+    .ops-bar:not([open]) .ops-toggle-label::after { content: " ▾"; }
+    .ops-pills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 0 14px 12px;
+      border-top: 1px solid var(--border-soft);
+      padding-top: 10px;
+    }
+    .ops-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      color: var(--text-2);
+      font-size: 11.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .ops-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+    .ops-dot.ok { background: var(--green); box-shadow: 0 0 6px rgba(34, 197, 94, 0.6); }
+    .ops-dot.warn { background: var(--amber); box-shadow: 0 0 6px rgba(245, 158, 11, 0.6); }
+    .ops-dot.stale, .ops-dot.missing { background: var(--rose); box-shadow: 0 0 6px rgba(244, 63, 94, 0.6); }
+
+    /* ===== Section Header & Period Controls ===== */
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .header-copy { min-width: 0; flex: 1 1 360px; }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+    .sub {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .controls-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+    .range-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      padding: 3px;
+      border-radius: 10px;
+    }
     .rbtn {
-      padding: 7px 14px; border-radius: 8px; border: 1px solid var(--border);
-      background: var(--card); color: #cbd5e1; font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit;
+      padding: 6px 12px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
     }
-    .rbtn.active { background: var(--sky); color: #0b1120; border-color: var(--sky); }
+    .rbtn:hover { color: var(--text); }
+    .rbtn.active {
+      background: var(--sky);
+      color: #061224;
+      border-color: var(--sky);
+    }
+    .filter-toggle {
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text-2);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+      transition: border-color 0.15s, background 0.15s, color 0.15s;
+    }
+    .filter-toggle:hover { border-color: var(--sky); }
+    .filter-toggle.active {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: var(--sky);
+      color: var(--sky);
+    }
 
-    .kpi-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 22px; }
-    .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
-    .kpi-label { font-size: 11px; font-weight: 700; color: var(--muted); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 10px; }
-    .kpi-val { font-size: 28px; font-weight: 800; line-height: 1.1; }
-    .kpi-sub { font-size: 12px; color: var(--green); margin-top: 6px; font-weight: 500; }
+    /* ===== KPI Grid ===== */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .kpi-grid.cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .kpi {
+      min-width: 0;
+      background: linear-gradient(180deg, #131d33 0%, #10182a 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      box-shadow: var(--shadow);
+    }
+    .kpi::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 16px;
+      right: 16px;
+      height: 2px;
+      border-radius: 0 0 4px 4px;
+      background: linear-gradient(90deg, rgba(56, 189, 248, 0.45), rgba(168, 85, 247, 0.25));
+      opacity: 0.7;
+    }
+    .kpi.kpi-hero::before {
+      background: linear-gradient(90deg, var(--sky), var(--green));
+      opacity: 1;
+    }
+    .kpi-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+    .kpi-val {
+      font-size: 27px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .kpi-sub {
+      font-size: 12px;
+      color: #4ade80;
+      margin-top: 7px;
+      font-weight: 500;
+      line-height: 1.35;
+    }
     .kpi-sub.muted { color: var(--muted); }
+    .kpi-sub.neg { color: #fb7185; }
 
-    .charts-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; margin-bottom: 22px; }
-    .charts-grid.even { grid-template-columns: 1fr 1fr; }
-    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 0; }
-    .panel h2 { margin: 0 0 18px; font-size: 16px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .chart-legend { display: inline-flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 600; color: var(--muted); }
-    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
-    .legend-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+    /* ===== Charts & Panels ===== */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .charts-grid.even {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .panel {
+      min-width: 0;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .panel-stack { margin-top: 18px; }
+    .panel h2 {
+      margin: 0 0 16px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      letter-spacing: -0.01em;
+    }
+    .panel-title-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .chart-legend {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .legend-dot { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
     .legend-dot.purple { background: var(--purple); }
     .legend-dot.green { background: var(--green); }
-    .badge { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: rgba(34,197,94,0.16); color: #4ade80; }
-    .badge.warn { background: rgba(245,158,11,0.16); color: #fbbf24; }
-    .badge.err { background: rgba(244,63,94,0.16); color: #fb7185; }
+    .legend-dot.sky { background: var(--sky); }
+    .legend-dot.rose { background: var(--rose); }
 
-    /* Ops Health Lights Bar */
-    .ops-bar {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
-      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 10px 14px; margin-bottom: 18px; font-size: 12px;
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--green-dim);
+      color: #4ade80;
+      white-space: nowrap;
+      line-height: 1.3;
     }
-    .ops-bar-title { font-weight: 700; color: #cbd5e1; margin-right: 4px; }
-    .ops-pill {
-      display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px;
-      border-radius: 999px; background: #0f172a; border: 1px solid var(--border);
-      color: #cbd5e1; font-size: 11.5px; font-weight: 600;
-    }
-    .ops-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
-    .ops-dot.ok { background: var(--green); box-shadow: 0 0 6px rgba(34,197,94,0.6); }
-    .ops-dot.warn { background: var(--amber); box-shadow: 0 0 6px rgba(245,158,11,0.6); }
-    .ops-dot.stale, .ops-dot.missing { background: var(--rose); box-shadow: 0 0 6px rgba(244,63,94,0.6); }
+    .badge.warn { background: var(--amber-dim); color: #fbbf24; }
+    .badge.err { background: var(--rose-dim); color: #fb7185; }
+    .badge.sky { background: var(--sky-dim); color: #7dd3fc; }
 
     /* Notice Banner */
     .notice {
-      background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 12px; padding: 14px 18px; margin-bottom: 20px; font-size: 13.5px; line-height: 1.55; color: #e2e8f0;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: #e2e8f0;
     }
     .notice strong { color: var(--sky); }
     .notice code { background: #0f172a; padding: 2px 6px; border-radius: 5px; font-size: 12px; color: #7dd3fc; }
 
-    /* Daily Bar Chart */
-    .bar-chart { display: flex; align-items: flex-end; gap: 8px; height: 220px; padding-top: 14px; border-bottom: 1px solid var(--border); }
-    .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; min-width: 18px; }
-    .bar-rect { width: 100%; max-width: 34px; background: var(--purple); border-radius: 5px 5px 0 0; min-height: 4px; transition: height 0.3s; }
-    .bar-rect.sky { background: var(--sky); }
-    .bar-rect.green { background: var(--green); }
-    .bar-val { font-size: 11px; color: #cbd5e1; margin-bottom: 5px; font-weight: 600; }
-    .bar-val.reach-val { color: #d8b4fe; font-size: 10.5px; }
-    .bar-val.web-val { color: #4ade80; font-size: 10.5px; }
-    .bar-lbl { font-size: 10.5px; color: var(--muted); margin-top: 8px; }
-    .bar-chart.dual-chart { overflow-x: auto; padding-bottom: 4px; }
-    .bar-col.dual { min-width: 52px; }
-    .bar-pair { flex: 1; width: 100%; display: flex; align-items: flex-end; justify-content: center; gap: 4px; min-height: 0; }
-    .bar-sub { flex: 1; max-width: 26px; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+    /* ===== Daily Bar Chart (Scrollable, Crisp Gridlines) ===== */
+    .bar-chart {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      height: 230px;
+      padding: 16px 4px 8px;
+      border-bottom: 1px solid var(--border);
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      background-image: linear-gradient(to top, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+      background-size: 100% 25%;
+      scrollbar-width: thin;
+      scrollbar-color: #334155 transparent;
+    }
+    .bar-col {
+      flex: 1 0 34px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100%;
+      justify-content: flex-end;
+      min-width: 34px;
+    }
+    .bar-col.dual { flex: 1 0 58px; min-width: 58px; }
+    .bar-rect {
+      width: 100%;
+      max-width: 28px;
+      background: linear-gradient(180deg, #c084fc 0%, #9333ea 100%);
+      border-radius: 5px 5px 0 0;
+      min-height: 4px;
+      transition: height 0.25s ease;
+    }
+    .bar-rect.sky { background: linear-gradient(180deg, #7dd3fc 0%, #0284c7 100%); }
+    .bar-rect.green { background: linear-gradient(180deg, #4ade80 0%, #16a34a 100%); }
+    .bar-rect.rose { background: linear-gradient(180deg, #fb7185 0%, #e11d48 100%); }
+    .bar-val {
+      font-size: 10.5px;
+      color: var(--text-2);
+      margin-bottom: 4px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .bar-val.reach-val { color: #d8b4fe; }
+    .bar-val.web-val { color: #4ade80; }
+    .bar-lbl {
+      font-size: 10.5px;
+      color: var(--muted);
+      margin-top: 7px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .bar-pair {
+      flex: 1;
+      width: 100%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 4px;
+      min-height: 0;
+    }
+    .bar-sub {
+      flex: 1;
+      max-width: 26px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+    }
 
-    /* Horizontal Bar Chart */
-    .h-list { display: flex; flex-direction: column; gap: 14px; }
-    .h-row { display: grid; grid-template-columns: 175px 1fr 82px; align-items: center; gap: 12px; }
-    .h-name { font-size: 13px; font-weight: 600; color: #e2e8f0; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    /* ===== Horizontal Bar Chart ===== */
+    .h-list { display: flex; flex-direction: column; gap: 13px; }
+    .h-row {
+      display: grid;
+      grid-template-columns: minmax(120px, 185px) minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .h-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: #e2e8f0;
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+    }
     .h-name:hover { color: var(--sky); text-decoration: underline; }
-    .h-track { background: #1e293b; height: 24px; border-radius: 6px; overflow: hidden; }
-    .h-fill { background: var(--green); height: 100%; border-radius: 6px; min-width: 6px; }
-    .h-fill.sky { background: var(--sky); }
-    .h-fill.purple { background: var(--purple); }
-    .h-fill.amber { background: var(--amber); }
-    .h-num { font-size: 12.5px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .h-track {
+      background: #1a253b;
+      height: 10px;
+      border-radius: 999px;
+      overflow: hidden;
+      min-width: 40px;
+    }
+    .h-fill {
+      background: linear-gradient(90deg, #16a34a, #4ade80);
+      height: 100%;
+      border-radius: 999px;
+      min-width: 6px;
+    }
+    .h-fill.sky { background: linear-gradient(90deg, #0284c7, #38bdf8); }
+    .h-fill.purple { background: linear-gradient(90deg, #7e22ce, #c084fc); }
+    .h-fill.amber { background: linear-gradient(90deg, #d97706, #fbbf24); }
+    .h-num {
+      font-size: 12.5px;
+      font-weight: 700;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      color: var(--text);
+    }
+    .h-pct {
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 11.5px;
+      margin-left: 3px;
+    }
 
     .empty-state {
-      height: 180px; display: flex; flex-direction: column; align-items: center; justify-content: center;
-      color: var(--muted); font-size: 13px; text-align: center; border: 1px dashed var(--border); border-radius: 10px; padding: 16px;
+      min-height: 150px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      line-height: 1.5;
     }
 
-    /* Table */
-    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-    th { text-align: left; padding: 11px 10px; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--border); font-size: 12px; }
-    td { padding: 12px 10px; border-bottom: 1px solid #162032; }
+    /* ===== Tables (Always Contained & Clean) ===== */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      scrollbar-width: thin;
+      scrollbar-color: #334155 transparent;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    thead th {
+      text-align: left;
+      padding: 10px 12px;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: rgba(15, 23, 42, 0.72);
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    td {
+      padding: 11px 12px;
+      border-bottom: 1px solid rgba(30, 41, 59, 0.75);
+      vertical-align: middle;
+    }
+    tbody tr:hover td { background: rgba(56, 189, 248, 0.04); }
     tr:last-child td { border-bottom: none; }
-    .num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
-    .page-link { color: var(--sky); font-weight: 700; text-decoration: none; }
+    .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .page-link {
+      color: var(--sky);
+      font-weight: 600;
+      text-decoration: none;
+    }
     .page-link:hover { text-decoration: underline; }
     .open-btn {
-      display: inline-block; padding: 5px 10px; border-radius: 6px; background: #1e293b;
-      color: #e2e8f0; font-size: 12px; font-weight: 600; text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 10px;
+      border-radius: 7px;
+      background: #1e293b;
+      color: #e2e8f0;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
     }
-    .open-btn:hover { background: var(--sky); color: #0b1120; }
-    .mono { font-family: ui-monospace, monospace; color: var(--muted); font-size: 12.5px; }
+    .open-btn:hover { background: var(--sky); color: #061224; }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .cell-title {
+      max-width: 280px;
+      line-height: 1.4;
+      word-break: break-word;
+    }
+    .cell-meta {
+      max-width: 220px;
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--text-2);
+      word-break: break-word;
+    }
+    .opt-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-bottom: 12px;
+      padding: 10px 12px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      font-size: 12.5px;
+      color: var(--text-2);
+    }
+    .scroll-hint {
+      display: none;
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
     .hidden { display: none !important; }
 
-    @media (max-width: 960px) {
-      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
-      .charts-grid, .charts-grid.even { grid-template-columns: 1fr; }
-      .h-row { grid-template-columns: 130px 1fr 72px; }
+    /* ===== Tablet (<= 1040px) ===== */
+    @media (max-width: 1040px) {
+      .topbar-inner {
+        flex-wrap: wrap;
+        padding: 10px 18px;
+        gap: 10px;
+      }
+      .top-tabs { order: 3; width: 100%; justify-content: space-between; }
+      .top-tabs .pill { flex: 1; text-align: center; }
+      .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .charts-grid, .charts-grid.even { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    /* ===== Mobile (<= 640px) ===== */
+    @media (max-width: 640px) {
+      body { padding-bottom: 44px; }
+      .topbar-inner { padding: 10px 14px; gap: 8px; }
+      .brand-mark { width: 30px; height: 30px; font-size: 11px; }
+      .brand-title { font-size: 13.5px; }
+      .brand-sub { display: none; }
+      .util-links { gap: 5px; }
+      .util-link { padding: 6px 8px; font-size: 11.5px; }
+      .util-hide-xs { display: none; }
+
+      .top-tabs {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100%;
+        padding: 3px;
+      }
+      .top-tabs .pill {
+        padding: 8px 6px;
+        font-size: 12px;
+        text-align: center;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .wrap { padding: 14px 14px 0; }
+      .ops-bar { margin-bottom: 14px; }
+      .ops-summary { padding: 9px 12px; font-size: 12px; }
+      .ops-pills-wrap { padding: 8px 12px 10px; gap: 6px; }
+      .ops-pill { font-size: 11px; padding: 4px 8px; }
+
+      .header-row { gap: 10px; margin-bottom: 14px; }
+      h1 { font-size: 18px; }
+      .sub { font-size: 12px; }
+
+      .controls-wrap { width: 100%; }
+      .range-group { width: 100%; justify-content: space-between; }
+      .range-group .rbtn { flex: 1; text-align: center; padding: 7px 6px; font-size: 12px; }
+      .filter-toggle { width: 100%; text-align: center; font-size: 12px; }
+
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      .kpi-grid.cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kpi-grid > .kpi:first-child { grid-column: 1 / -1; }
+      .kpi { padding: 13px 14px; border-radius: 12px; }
+      .kpi-label { font-size: 10.5px; margin-bottom: 6px; }
+      .kpi-val { font-size: 23px; }
+      .kpi-sub { font-size: 11.5px; margin-top: 5px; }
+
+      .charts-grid { gap: 12px; margin-bottom: 12px; }
+      .panel { padding: 14px; border-radius: 12px; }
+      .panel-stack { margin-top: 12px; }
+      .panel h2 { font-size: 14px; margin-bottom: 12px; }
+
+      .bar-chart { height: 205px; gap: 6px; }
+      .bar-col { flex: 0 0 32px; min-width: 32px; }
+      .bar-col.dual { flex: 0 0 54px; min-width: 54px; }
+
+      /* Stacked 2-line horizontal bar rows on mobile for clean readability */
+      .h-list { gap: 12px; }
+      .h-row {
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas:
+          "name num"
+          "track track";
+        gap: 5px 10px;
+      }
+      .h-name { grid-area: name; font-size: 12.5px; }
+      .h-num { grid-area: num; font-size: 12px; }
+      .h-track { grid-area: track; height: 8px; }
+
+      .col-hide-xs { display: none; }
+      .scroll-hint { display: block; }
+      table { font-size: 12.5px; }
+      thead th { padding: 9px 10px; font-size: 10.5px; }
+      td { padding: 9px 10px; }
+      .cell-title { max-width: 210px; }
+      .cell-meta { max-width: 170px; }
+    }
+
+    /* ===== Print / PDF Executive Report Mode ===== */
+    @media print {
+      body { background: #fff; color: #0f172a; padding: 0; }
+      .topbar, .controls-wrap, .scroll-hint, .ops-toggle { display: none !important; }
+      .wrap { max-width: 100%; padding: 0; }
+      .panel, .kpi, .ops-bar {
+        background: #fff !important;
+        color: #0f172a !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .kpi-val, .h-num, .panel h2, h1 { color: #0f172a !important; }
+      .kpi-label, .sub, .mono, .bar-lbl { color: #475569 !important; }
+      .page-link { color: #0369a1 !important; }
+      .table-wrap { overflow: visible !important; }
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="top-tabs">
-      <button class="pill active" id="tab-btn-fb" data-tab="fb">Nhóm Báo Mỹ (6 Fanpage)</button>
-      <button class="pill" id="tab-btn-web" data-tab="web">Sức khỏe Website (MWN)</button>
-      <button class="pill" id="tab-btn-yt" data-tab="yt">YouTube (@mwnwire)</button>
-      <span class="spacer"></span>
-      <a class="pill" href="https://mwnwire.goatcounter.com/" target="_blank" rel="noopener noreferrer">Xem Live GoatCounter ↗</a>
-      <a class="pill" href="./">← Về Trang Báo MWN</a>
-      <a class="pill" href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer">Cửa hàng EleSurvivor ↗</a>
-    </div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">MWN</span>
+        <div class="brand-text">
+          <div class="brand-title">Báo cáo Điều hành MWN</div>
+          <div class="brand-sub">Fanpage · Website · YouTube</div>
+        </div>
+      </div>
 
-    <div id="ops-status-bar" class="ops-bar hidden" aria-label="Trạng thái vận hành hệ thống"></div>
+      <nav class="top-tabs" aria-label="Chuyển mục báo cáo">
+        <button class="pill active" id="tab-btn-fb" data-tab="fb">6 Fanpage</button>
+        <button class="pill" id="tab-btn-web" data-tab="web">Website MWN</button>
+        <button class="pill" id="tab-btn-yt" data-tab="yt">YouTube</button>
+      </nav>
+
+      <div class="util-links">
+        <a class="util-link" href="https://mwnwire.goatcounter.com/" target="_blank" rel="noopener noreferrer">Live GC ↗</a>
+        <a class="util-link" href="./">Trang báo</a>
+        <a class="util-link util-hide-xs" href="https://elesurvivor.com/" target="_blank" rel="noopener noreferrer">EleSurvivor ↗</a>
+        <button class="util-link util-hide-xs" type="button" onclick="window.print()" title="In hoặc lưu PDF báo cáo">In báo cáo</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <details id="ops-status-bar" class="ops-bar hidden" aria-label="Trạng thái vận hành hệ thống"></details>
 
     <!-- ================= TAB 1: FANPAGE REACH ================= -->
     <section id="tab-fb">
       <div class="header-row">
-        <div>
+        <div class="header-copy">
           <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (6 Fanpage)</h1>
           <p id="meta-line" class="sub">Đang tải dữ liệu trực tiếp…</p>
         </div>
-        <div class="range-group" id="range-group-fb">
-          <button class="rbtn active" data-days="7">7 ngày</button>
-          <button class="rbtn" data-days="30">30 ngày</button>
-          <button class="rbtn" data-days="90">90 ngày</button>
-          <button class="rbtn" data-days="9999">Tất cả</button>
+        <div class="controls-wrap">
+          <div class="range-group" id="range-group-fb">
+            <button class="rbtn active" data-days="7">7 ngày</button>
+            <button class="rbtn" data-days="30">30 ngày</button>
+            <button class="rbtn" data-days="90">90 ngày</button>
+            <button class="rbtn" data-days="9999">Tất cả</button>
+          </div>
         </div>
       </div>
 
       <div class="kpi-grid">
-        <div class="kpi"><div class="kpi-label">Reach 10 bài gần nhất</div><div id="k-reach" class="kpi-val">0</div><div id="k-range-lbl" class="kpi-sub">Snapshot mới nhất</div></div>
-        <div class="kpi"><div class="kpi-label" id="k-latest-lbl">Biến động Reach</div><div id="k-latest" class="kpi-val">0</div><div id="k-delta" class="kpi-sub">Cập nhật 3 lần/ngày</div></div>
-        <div class="kpi"><div class="kpi-label">Lượt xem 10 bài gần nhất</div><div id="k-views" class="kpi-val">0</div><div class="kpi-sub">Không cộng dồn trùng lặp</div></div>
-        <div class="kpi"><div class="kpi-label">Tương tác 10 bài gần nhất</div><div id="k-eng" class="kpi-val">0</div><div class="kpi-sub">Like / Comment / Share</div></div>
-        <div class="kpi"><div class="kpi-label">Tổng Follower</div><div id="k-fol" class="kpi-val">0</div><div id="k-fol-sub" class="kpi-sub">6 Fanpage</div></div>
+        <div class="kpi kpi-hero">
+          <div class="kpi-label">Reach 10 bài gần nhất</div>
+          <div id="k-reach" class="kpi-val">0</div>
+          <div id="k-range-lbl" class="kpi-sub">Snapshot mới nhất</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label" id="k-latest-lbl">Biến động Reach</div>
+          <div id="k-latest" class="kpi-val">0</div>
+          <div id="k-delta" class="kpi-sub muted">Cập nhật 3 lần/ngày</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Lượt xem 10 bài</div>
+          <div id="k-views" class="kpi-val">0</div>
+          <div class="kpi-sub muted">Không cộng dồn trùng lặp</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Tương tác 10 bài</div>
+          <div id="k-eng" class="kpi-val">0</div>
+          <div class="kpi-sub muted">Like · Comment · Share</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Tổng Follower</div>
+          <div id="k-fol" class="kpi-val">0</div>
+          <div id="k-fol-sub" class="kpi-sub">6 Fanpage</div>
+        </div>
       </div>
 
       <div class="charts-grid">
         <div class="panel">
           <h2>
-            <span>Biểu đồ cột: Tổng Reach &amp; Traffic Web theo ngày</span>
+            <span>Reach &amp; Traffic Web theo ngày</span>
             <span class="chart-legend">
-              <span class="legend-item"><span class="legend-dot purple"></span>Cột tím = Reach</span>
-              <span class="legend-item"><span class="legend-dot green"></span>Cột xanh = Kéo từ Facebook về Web</span>
+              <span class="legend-item"><span class="legend-dot purple"></span>Reach</span>
+              <span class="legend-item"><span class="legend-dot green"></span>Kéo về Web</span>
             </span>
           </h2>
           <div id="daily-chart" class="bar-chart dual-chart"></div>
         </div>
         <div class="panel">
-          <h2>Top Fanpage có Reach tốt nhất (bấm tên để mở Page)</h2>
+          <h2>Top Fanpage theo Reach <span class="badge sky">Bấm tên để mở</span></h2>
           <div id="top-pages" class="h-list"></div>
         </div>
       </div>
 
       <div class="panel">
         <h2 id="fb-table-title">Chi tiết 6 Fanpage trong kỳ</h2>
-        <table>
-          <thead>
-            <tr>
-              <th>#</th>
-              <th>Fanpage</th>
-              <th>Page ID</th>
-              <th class="num">Reach</th>
-              <th class="num">Lượt xem</th>
-              <th class="num">Tương tác</th>
-              <th class="num">Follower</th>
-              <th class="num">Kéo về Web</th>
-              <th class="num">Xem Page</th>
-            </tr>
-          </thead>
-          <tbody id="pages-tbody"></tbody>
-        </table>
+        <div class="scroll-hint">← Vuốt ngang bảng để xem đầy đủ các cột →</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Fanpage</th>
+                <th class="col-hide-xs">Page ID</th>
+                <th class="num">Reach</th>
+                <th class="num">Lượt xem</th>
+                <th class="num">Tương tác</th>
+                <th class="num">Follower</th>
+                <th class="num">Kéo về Web</th>
+                <th class="num">Liên kết</th>
+              </tr>
+            </thead>
+            <tbody id="pages-tbody"></tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <!-- ================= TAB 2: WEBSITE HEALTH & TRAFFIC ================= -->
     <section id="tab-web" class="hidden">
       <div class="header-row">
-        <div>
+        <div class="header-copy">
           <h1>Sức khỏe &amp; Traffic Website — Meridian World News</h1>
           <p id="web-meta-line" class="sub">Đang tải dữ liệu sức khỏe &amp; traffic…</p>
         </div>
-        <div class="range-group" id="range-group-web">
-          <button class="rbtn" id="btn-exclude-vn" type="button" title="Loại trừ traffic từ Việt Nam (operator) khỏi KPI Visits/PV và biểu đồ Quốc gia">Lọc VN / Operator: Tắt</button>
-          <button class="rbtn active" data-days="7">7 ngày</button>
-          <button class="rbtn" data-days="30">30 ngày</button>
-          <button class="rbtn" data-days="90">90 ngày</button>
-          <button class="rbtn" data-days="9999">Tất cả</button>
+        <div class="controls-wrap">
+          <button class="filter-toggle" id="btn-exclude-vn" type="button" title="Loại trừ traffic từ Việt Nam (operator) khỏi KPI Visits/PV và biểu đồ Quốc gia">Lọc VN / Operator: Tắt</button>
+          <div class="range-group" id="range-group-web">
+            <button class="rbtn active" data-days="7">7 ngày</button>
+            <button class="rbtn" data-days="30">30 ngày</button>
+            <button class="rbtn" data-days="90">90 ngày</button>
+            <button class="rbtn" data-days="9999">Tất cả</button>
+          </div>
         </div>
       </div>
 
       <div id="web-connect-notice" class="notice hidden">
         <strong>Chưa gắn bộ đếm khách truy cập (GA4 / GoatCounter):</strong>
-        Các chỉ số kỹ thuật &amp; SEO bên dưới đang chạy thật 3 lần/ngày. Để hiện <strong>biểu đồ Traffic thật, nguồn Organic Search / Facebook, Thiết bị (Điện thoại/Máy tính) và Vị trí địa lý</strong>, chỉ cần gửi mã <code>G-XXXXXXXXXX</code> (Google Analytics 4) hoặc tên site <code>GoatCounter</code> để gắn vào <code>data/analytics_config.json</code> + GitHub Secrets.
+        Các chỉ số kỹ thuật &amp; SEO bên dưới đang chạy thật 3 lần/ngày. Để hiện <strong>biểu đồ Traffic thật, nguồn Organic Search / Facebook, Thiết bị và Vị trí địa lý</strong>, chỉ cần gửi mã <code>G-XXXXXXXXXX</code> hoặc tên site <code>GoatCounter</code> để gắn vào <code>data/analytics_config.json</code>.
       </div>
 
       <div class="kpi-grid">
-        <div class="kpi"><div class="kpi-label">Khách duy nhất (Visits)</div><div id="w-visits" class="kpi-val">—</div><div id="w-range-lbl" class="kpi-sub">7 ngày</div></div>
-        <div class="kpi"><div class="kpi-label">Tổng lượt xem (Pageviews)</div><div id="w-pv" class="kpi-val">—</div><div class="kpi-sub muted" id="w-provider">Chờ kết nối</div></div>
-        <div class="kpi"><div class="kpi-label">Organic Search</div><div id="w-org" class="kpi-val">—</div><div class="kpi-sub">Google / Bing / Search</div></div>
-        <div class="kpi"><div class="kpi-label">Tốc độ tải web (TTFB)</div><div id="w-ttfb" class="kpi-val">—</div><div id="w-http" class="kpi-sub">Đang kiểm tra…</div></div>
-        <div class="kpi"><div class="kpi-label">Bài viết chuẩn SEO</div><div id="w-articles" class="kpi-val">—</div><div id="w-sitemap" class="kpi-sub">Sitemap URLs</div></div>
+        <div class="kpi kpi-hero">
+          <div class="kpi-label">Khách duy nhất (Visits)</div>
+          <div id="w-visits" class="kpi-val">—</div>
+          <div id="w-range-lbl" class="kpi-sub">7 ngày</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Tổng lượt xem (PV)</div>
+          <div id="w-pv" class="kpi-val">—</div>
+          <div id="w-provider" class="kpi-sub muted">Chờ kết nối</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Organic Search</div>
+          <div id="w-org" class="kpi-val">—</div>
+          <div class="kpi-sub muted">Google · Bing · Search</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Tốc độ tải (TTFB)</div>
+          <div id="w-ttfb" class="kpi-val">—</div>
+          <div id="w-http" class="kpi-sub">Đang kiểm tra…</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Bài viết chuẩn SEO</div>
+          <div id="w-articles" class="kpi-val">—</div>
+          <div id="w-sitemap" class="kpi-sub muted">Sitemap URLs</div>
+        </div>
       </div>
 
       <div class="charts-grid">
         <div class="panel">
-          <h2>Biểu đồ cột: Traffic Website theo ngày</h2>
+          <h2>Traffic Website theo ngày</h2>
           <div id="w-daily-chart" class="bar-chart"></div>
         </div>
         <div class="panel">
-          <h2>Nguồn truy cập (Organic Search / MXH / Direct / Referral)</h2>
+          <h2>Nguồn truy cập (Kênh)</h2>
           <div id="w-channels" class="h-list"></div>
         </div>
       </div>
 
       <div class="charts-grid even">
         <div class="panel">
-          <h2>Thiết bị truy cập (Điện thoại / Máy tính / Tablet)</h2>
+          <h2>Thiết bị truy cập</h2>
           <div id="w-devices" class="h-list"></div>
         </div>
         <div class="panel">
@@ -273,71 +997,116 @@
 
       <div class="charts-grid even">
         <div class="panel">
-          <h2>Top nguồn Referrer &amp; Bài viết nhiều lượt xem</h2>
-          <table>
-            <thead>
-              <tr><th>Trang / Nguồn</th><th>Loại</th><th class="num">Lượt</th></tr>
-            </thead>
-            <tbody id="w-top-tbody"></tbody>
-          </table>
+          <h2>Top nguồn Referrer &amp; Bài viết</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Trang / Nguồn</th><th>Loại</th><th class="num">Lượt</th></tr>
+              </thead>
+              <tbody id="w-top-tbody"></tbody>
+            </table>
+          </div>
         </div>
         <div class="panel">
-          <h2>Chẩn đoán Sức khỏe Kỹ thuật &amp; SEO <span id="w-seo-badge" class="badge">100%</span></h2>
-          <table>
-            <thead>
-              <tr><th>Hạng mục kiểm tra</th><th>Trạng thái</th><th class="num">Độ trễ / Chi tiết</th></tr>
-            </thead>
-            <tbody id="w-health-tbody"></tbody>
-          </table>
+          <h2>
+            <span>Sức khỏe Kỹ thuật &amp; SEO</span>
+            <span id="w-seo-badge" class="badge">100%</span>
+          </h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Hạng mục</th><th>Trạng thái</th><th class="num">Chi tiết</th></tr>
+              </thead>
+              <tbody id="w-health-tbody"></tbody>
+            </table>
+          </div>
         </div>
       </div>
 
-      <div class="panel" style="margin-top:14px;">
-        <h2>Chất lượng đọc &amp; Chuyển đổi (GA4) <span id="w-ga4-badge" class="badge">Đang chờ</span></h2>
-        <div id="w-ga4-body" class="sub" style="margin-top:8px;">Đang tải dữ liệu GA4…</div>
+      <div class="panel panel-stack">
+        <h2>
+          <span>Chất lượng đọc &amp; Chuyển đổi (GA4)</span>
+          <span id="w-ga4-badge" class="badge">Đang chờ</span>
+        </h2>
+        <div id="w-ga4-body" class="sub">Đang tải dữ liệu GA4…</div>
       </div>
 
-      <div class="panel" style="margin-top:14px;">
-        <h2>Top Bang Mỹ truy cập nhiều nhất (GA4 · 7 ngày) <span id="w-us-states-badge" class="badge">U.S. Geo</span></h2>
-        <div id="w-us-states" class="h-list" style="margin-top:8px;"></div>
+      <div class="charts-grid even panel-stack">
+        <div class="panel">
+          <h2>
+            <span>Top Bang Mỹ (GA4 · 7 ngày)</span>
+            <span id="w-us-states-badge" class="badge sky">U.S. Geo</span>
+          </h2>
+          <div id="w-us-states" class="h-list"></div>
+        </div>
+        <div class="panel">
+          <h2>
+            <span>Vòng lặp Tối ưu Tự động</span>
+            <span id="w-opt-badge" class="badge">Closed-Loop</span>
+          </h2>
+          <div id="w-opt-body" class="sub">Đang tải trọng số chủ đề…</div>
+        </div>
       </div>
 
-      <div class="panel" style="margin-top:14px;">
-        <h2>Cài đặt Công cụ PWA &amp; Bài viết chuyển đổi cao <span id="w-pwa-badge" class="badge">7 ngày · GA4</span></h2>
-        <div id="w-pwa-body" class="sub" style="margin-top:8px;">Đang tải số liệu PWA…</div>
-      </div>
-
-      <div class="panel" style="margin-top:14px;">
-        <h2>Vòng lặp Tối ưu Tự động (GA4 → Pinterest &amp; Bluesky) <span id="w-opt-badge" class="badge">Closed-Loop</span></h2>
-        <div id="w-opt-body" class="sub" style="margin-top:8px;">Đang tải trọng số chủ đề…</div>
+      <div class="panel panel-stack">
+        <h2>
+          <span>Cài đặt Công cụ PWA &amp; Bài viết chuyển đổi cao</span>
+          <span id="w-pwa-badge" class="badge">7 ngày · GA4</span>
+        </h2>
+        <div id="w-pwa-body" class="sub">Đang tải số liệu PWA…</div>
       </div>
     </section>
 
     <!-- ================= TAB 3: YOUTUBE (@mwnwire) ================= -->
     <section id="tab-yt" class="hidden">
       <div class="header-row">
-        <div>
+        <div class="header-copy">
           <h1>Báo cáo kênh YouTube — Meridian World News (@mwnwire)</h1>
           <p id="yt-meta-line" class="sub">Đang tải dữ liệu YouTube &amp; GA4…</p>
         </div>
-        <div class="range-group" id="filter-group-yt">
-          <button class="rbtn active" data-fmt="all">Tất cả</button>
-          <button class="rbtn" data-fmt="16:9">Video dài 16:9</button>
-          <button class="rbtn" data-fmt="9:16">Shorts 9:16</button>
+        <div class="controls-wrap">
+          <div class="range-group" id="filter-group-yt">
+            <button class="rbtn active" data-fmt="all">Tất cả</button>
+            <button class="rbtn" data-fmt="16:9">Video 16:9</button>
+            <button class="rbtn" data-fmt="9:16">Shorts 9:16</button>
+          </div>
         </div>
       </div>
 
       <div class="kpi-grid">
-        <div class="kpi"><div class="kpi-label">Người đăng ký kênh</div><div id="yt-subs" class="kpi-val">—</div><div id="yt-subs-sub" class="kpi-sub">28 ngày gần nhất</div></div>
-        <div class="kpi"><div class="kpi-label">Lượt xem (28 ngày)</div><div id="yt-views" class="kpi-val">—</div><div id="yt-views-sub" class="kpi-sub">Like / Comment 28 ngày</div></div>
-        <div class="kpi"><div class="kpi-label">Giờ xem (28 ngày)</div><div id="yt-hours" class="kpi-val">—</div><div id="yt-hours-sub" class="kpi-sub">Xem TB —</div></div>
-        <div class="kpi"><div class="kpi-label">YouTube → mwnwire.live</div><div id="yt-web" class="kpi-val">—</div><div id="yt-web-sub" class="kpi-sub">GA4 · 28 ngày</div></div>
-        <div class="kpi"><div class="kpi-label">YouTube → /alerts</div><div id="yt-alerts" class="kpi-val">—</div><div id="yt-alerts-sub" class="kpi-sub">GA4 · 28 ngày</div></div>
+        <div class="kpi kpi-hero">
+          <div class="kpi-label">Người đăng ký kênh</div>
+          <div id="yt-subs" class="kpi-val">—</div>
+          <div id="yt-subs-sub" class="kpi-sub">28 ngày gần nhất</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Lượt xem (28 ngày)</div>
+          <div id="yt-views" class="kpi-val">—</div>
+          <div id="yt-views-sub" class="kpi-sub muted">Like · Bình luận</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Giờ xem (28 ngày)</div>
+          <div id="yt-hours" class="kpi-val">—</div>
+          <div id="yt-hours-sub" class="kpi-sub muted">Xem TB —</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">YouTube → Web</div>
+          <div id="yt-web" class="kpi-val">—</div>
+          <div id="yt-web-sub" class="kpi-sub muted">GA4 · 28 ngày</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">YouTube → /alerts</div>
+          <div id="yt-alerts" class="kpi-val">—</div>
+          <div id="yt-alerts-sub" class="kpi-sub muted">GA4 · 28 ngày</div>
+        </div>
       </div>
 
       <div class="charts-grid">
         <div class="panel">
-          <h2>Biểu đồ cột: Lượt xem YouTube theo ngày (28 ngày)</h2>
+          <h2>
+            <span>Lượt xem YouTube theo ngày (28 ngày)</span>
+            <span class="chart-legend"><span class="legend-item"><span class="legend-dot rose"></span>Lượt xem</span></span>
+          </h2>
           <div id="yt-daily-chart" class="bar-chart"></div>
         </div>
         <div class="panel">
@@ -346,40 +1115,74 @@
         </div>
       </div>
 
-      <div class="panel" style="margin-top:18px; overflow-x:auto;">
+      <div class="panel">
         <h2>
-          <span>Chi tiết từng video đã đăng (16:9 &amp; Shorts 9:16) <span id="yt-video-count" class="badge">0 video</span></span>
-          <span id="yt-imp-note" class="sub" style="font-size:12px;"></span>
+          <span class="panel-title-wrap">
+            <span>Chi tiết từng video đã đăng</span>
+            <span id="yt-video-count" class="badge">0 video</span>
+          </span>
+          <span id="yt-imp-note" class="sub" style="font-size:11.5px;"></span>
         </h2>
-        <table>
-          <thead>
-            <tr>
-              <th>Tập / Định dạng</th>
-              <th>Tiêu đề &amp; Ngày đăng</th>
-              <th>Metadata tập (meta.json)</th>
-              <th class="num">Hiển thị / CTR</th>
-              <th class="num">Lượt xem</th>
-              <th class="num">Xem TB</th>
-              <th class="num">Giữ chân 30s</th>
-              <th class="num">Tương tác / Sub</th>
-              <th class="num">Kéo về Web (GA4)</th>
-            </tr>
-          </thead>
-          <tbody id="yt-videos-tbody"></tbody>
-        </table>
+        <div class="scroll-hint">← Vuốt ngang bảng để xem đầy đủ chỉ số video →</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tập / Loại</th>
+                <th>Tiêu đề &amp; Ngày đăng</th>
+                <th class="col-hide-xs">Metadata tập</th>
+                <th class="num">Hiển thị / CTR</th>
+                <th class="num">Lượt xem</th>
+                <th class="num">Xem TB</th>
+                <th class="num">Giữ 30s</th>
+                <th class="num">Tương tác / Sub</th>
+                <th class="num">Kéo về Web</th>
+              </tr>
+            </thead>
+            <tbody id="yt-videos-tbody"></tbody>
+          </table>
+        </div>
       </div>
     </section>
-  </div>
+  </main>
 
   <script>
-  // Automatically exclude any browser/device that opens this private admin dashboard
-  try { localStorage.setItem("skipgc", "t"); } catch (e) {}
-  function esc(s) { return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
+    // Automatically exclude any browser/device that opens this private admin dashboard
+    try { localStorage.setItem("skipgc", "t"); } catch (e) {}
+
+    function esc(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function fmtTimestamp(iso) {
+      if (!iso) return "—";
+      const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}:\d{2})/);
+      if (m) return `${m[3]}/${m[2]}/${m[1]} · ${m[4]}`;
+      return String(iso).slice(0, 16).replace("T", " ");
+    }
+
+    function fmtShortDate(d) {
+      if (!d) return "—";
+      const m = String(d).match(/^(\d{4})-(\d{2})-(\d{2})/);
+      if (m) return `${m[3]}/${m[2]}`;
+      return String(d).slice(5);
+    }
+
+    function humanizeKey(s) {
+      return String(s || "").replace(/_/g, " ").replace(/\s+/g, " ").trim();
+    }
+
     const FB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/metrics_history.json";
     const WEB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json";
     const YT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/youtube_metrics.json";
     const OPS_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/ops_summary.json";
     const OPT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/topic_weights.json";
+
     let fbData = null;
     let webData = null;
     let ytData = null;
@@ -401,6 +1204,7 @@
       "1382397188299767": "fb_mwnd",
       "1494306517102766": "fb_sd"
     };
+
     function mergeReferrers(refs) {
       const map = new Map();
       (refs || []).forEach(r => {
@@ -436,20 +1240,35 @@
     if (location.hash === "#web") switchTab("web");
     else if (location.hash === "#yt" || location.hash === "#youtube") switchTab("yt");
 
-    /* -------- OPS STATUS LIGHTS BAR -------- */
+    /* -------- OPS STATUS LIGHTS BAR (COLLAPSIBLE) -------- */
     function renderOpsBar() {
       const bar = document.getElementById("ops-status-bar");
       if (!bar || !opsData || !Array.isArray(opsData.pipelines)) return;
+      const pipelines = opsData.pipelines;
+      const okCount = pipelines.filter(p => (p.status || "") === "ok").length;
       const overall = opsData.overall_status || "ok";
       const overallLbl = overall === "ok" ? "Hệ thống Xanh" : overall === "warn" ? "Cần chú ý" : "Có luồng trễ";
       const overallCls = overall === "ok" ? "" : overall === "warn" ? "warn" : "err";
-      const pills = opsData.pipelines.map(p => {
+      const dotCls = overall === "ok" ? "ok" : overall === "warn" ? "warn" : "stale";
+
+      const pills = pipelines.map(p => {
         const st = p.status || "missing";
         const ageTxt = p.age_hours != null ? `${p.age_hours}h` : "—";
         const tip = `${p.label}: ${p.detail || st} (cập nhật: ${p.updated_at || "chưa có"})`;
         return `<span class="ops-pill" title="${esc(tip)}"><span class="ops-dot ${esc(st)}"></span>${esc(p.label)} <span class="mono">${esc(p.detail || ageTxt)}</span></span>`;
       }).join("");
-      bar.innerHTML = `<span class="ops-bar-title">Đèn vận hành:</span><span class="badge ${overallCls}">${overallLbl}</span>${pills}`;
+
+      bar.innerHTML = `
+        <summary class="ops-summary">
+          <span class="ops-summary-left">
+            <span class="ops-dot ${dotCls}"></span>
+            <span class="ops-bar-title">Vận hành hệ thống</span>
+            <span class="badge ${overallCls}">${overallLbl}</span>
+            <span class="ops-count">${okCount}/${pipelines.length} luồng ổn định</span>
+          </span>
+          <span class="ops-toggle"><span class="ops-toggle-label">Chi tiết</span></span>
+        </summary>
+        <div class="ops-pills-wrap">${pills}</div>`;
       bar.classList.remove("hidden");
     }
 
@@ -458,20 +1277,20 @@
       if (!fbData) return;
       const pageCount = (fbData.pages || []).length;
       if (pageCount > 0) {
-        document.getElementById("tab-btn-fb").textContent = `Nhóm Báo Mỹ (${pageCount} Fanpage)`;
+        document.getElementById("tab-btn-fb").textContent = `${pageCount} Fanpage`;
         const fbTitle = document.getElementById("fb-title");
         if (fbTitle) fbTitle.textContent = `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Fanpage)`;
         const folSub = document.getElementById("k-fol-sub");
-        if (folSub) folSub.textContent = `${pageCount} Fanpage`;
+        if (folSub) folSub.textContent = `${pageCount} Fanpage đang theo dõi`;
         const tblTitle = document.getElementById("fb-table-title");
         if (tblTitle) tblTitle.textContent = `Chi tiết ${pageCount} Fanpage trong kỳ`;
       }
       const dailyAll = fbData.daily || [];
       const slice = fbDays >= 9999 ? dailyAll : dailyAll.slice(-fbDays);
-      const firstD = slice[0]?.date || "-";
-      const lastD = slice[slice.length - 1]?.date || "-";
+      const firstD = fmtShortDate(slice[0]?.date);
+      const lastD = fmtShortDate(slice[slice.length - 1]?.date);
       document.getElementById("meta-line").textContent =
-        `Cập nhật lúc: ${fbData.updated_at} · Dữ liệu tích lũy: ${dailyAll.length} ngày (${firstD} → ${lastD}) · Tự làm mới 3 lần/ngày (07:00, 15:00, 23:00)`;
+        `Cập nhật ${fmtTimestamp(fbData.updated_at)} · Tích lũy ${dailyAll.length} ngày (${firstD} → ${lastD}) · Tự làm mới 3 lần/ngày`;
 
       const latest = slice[slice.length - 1] || { date: "-", reach: 0, views: 0, engagement: 0, followers: 0 };
       const prev = slice[slice.length - 2] || null;
@@ -479,10 +1298,12 @@
       const peakReach = slice.length ? Math.max(...slice.map(d => Number(d.reach || 0))) : 0;
 
       document.getElementById("k-reach").textContent = fmt(latest.reach || 0);
-      document.getElementById("k-range-lbl").textContent = `Đỉnh ${fbDays >= 9999 ? "tất cả" : fbDays + " ngày"}: ${fmt(peakReach)}`;
-      document.getElementById("k-latest-lbl").textContent = `Snapshot (${latest.date})`;
+      document.getElementById("k-range-lbl").textContent = `Đỉnh ${fbDays >= 9999 ? "toàn kỳ" : fbDays + " ngày"}: ${fmt(peakReach)}`;
+      document.getElementById("k-latest-lbl").textContent = `Biến động · ${fmtShortDate(latest.date)}`;
       document.getElementById("k-latest").textContent = prev ? `${delta >= 0 ? "+" : ""}${fmt(delta)}` : fmt(latest.reach || 0);
-      document.getElementById("k-delta").textContent = prev ? "Chênh lệch so với hôm trước" : "Ngày đầu ghi nhận";
+      const deltaEl = document.getElementById("k-delta");
+      deltaEl.textContent = prev ? "So với ngày liền trước" : "Ngày đầu ghi nhận";
+      deltaEl.className = "kpi-sub " + (!prev ? "muted" : delta >= 0 ? "" : "neg");
       document.getElementById("k-views").textContent = fmt(latest.views || 0);
       document.getElementById("k-eng").textContent = fmt(latest.engagement || 0);
       document.getElementById("k-fol").textContent = fmt(latest.followers || 0);
@@ -509,7 +1330,7 @@
               <div class="bar-rect green" style="height:${webPct}%"></div>
             </div>
           </div>
-          <div class="bar-lbl">${esc(d.date.slice(5))}</div>
+          <div class="bar-lbl">${esc(fmtShortDate(d.date))}</div>
         </div>`;
       }).join("");
 
@@ -531,7 +1352,7 @@
       document.getElementById("top-pages").innerHTML = ranked.map(p => {
         const w = Math.max(4, Math.round((p.reach / maxP) * 100));
         return `<div class="h-row">
-          <a class="h-name" href="${p.url}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a>
+          <a class="h-name" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a>
           <div class="h-track"><div class="h-fill" style="width:${w}%"></div></div>
           <div class="h-num">${fmt(p.reach)}</div>
         </div>`;
@@ -547,17 +1368,16 @@
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
         return `
         <tr>
-          <td>${i + 1}</td>
-          <td><a class="page-link" href="${p.url}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a></td>
-          <td class="mono">${esc(p.page_id)}</td>
+          <td class="mono">${i + 1}</td>
+          <td><a class="page-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a></td>
+          <td class="mono col-hide-xs">${esc(p.page_id)}</td>
           <td class="num">${fmt(p.reach)}</td>
           <td class="num">${fmt(p.views)}</td>
           <td class="num">${fmt(p.engagement)}</td>
           <td class="num">${fmt(p.followers)}</td>
           <td class="num" style="color:${webClicks > 0 ? 'var(--green)' : 'var(--muted)'}">${fmt(webClicks)}</td>
-          <td class="num"><a class="open-btn" href="${p.url}" target="_blank" rel="noopener noreferrer">Mở Fanpage ↗</a></td>
-        </tr>
-      `;
+          <td class="num"><a class="open-btn" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Mở ↗</a></td>
+        </tr>`;
       }).join("");
     }
 
@@ -576,7 +1396,7 @@
         return `<div class="h-row">
           <span class="h-name" title="${esc(it.name)}">${esc(it.name)}</span>
           <div class="h-track"><div class="h-fill ${cls}" style="width:${w}%"></div></div>
-          <div class="h-num">${fmt(it.visits)} (${pctStr(it.visits, tot)})</div>
+          <div class="h-num">${fmt(it.visits)}<span class="h-pct">(${pctStr(it.visits, tot)})</span></div>
         </div>`;
       }).join("");
     }
@@ -589,26 +1409,25 @@
 
       document.getElementById("web-connect-notice").classList.toggle("hidden", connected);
       document.getElementById("web-meta-line").textContent =
-        `Cập nhật lúc: ${webData.updated_at} · Nguồn đo: ${webData.analytics_provider} · Tự làm mới mỗi 2 tiếng · Bấm 'Xem Live' để soi từng giây`;
+        `Cập nhật ${fmtTimestamp(webData.updated_at)} · Nguồn đo: ${webData.analytics_provider} · Làm mới mỗi 2 tiếng`;
 
-      // Health KPIs (always live)
       document.getElementById("w-ttfb").textContent = h.ttfb_ms ? `${fmt(h.ttfb_ms)} ms` : "—";
-      document.getElementById("w-http").textContent = h.status_code === 200 ? "HTTP 200 OK · Sống khỏe" : `HTTP ${h.status_code || "ERR"}`;
+      const httpEl = document.getElementById("w-http");
+      httpEl.textContent = h.status_code === 200 ? "HTTP 200 · Ổn định" : `HTTP ${h.status_code || "ERR"}`;
+      httpEl.className = "kpi-sub " + (h.status_code === 200 ? "" : "neg");
       document.getElementById("w-articles").textContent = fmt(h.published_articles || 0);
       document.getElementById("w-sitemap").textContent = `${fmt(h.sitemap_urls || 0)} URL trong Sitemap`;
-      document.getElementById("w-seo-badge").textContent = `Điểm SEO ${h.seo_score || 0}%`;
+      document.getElementById("w-seo-badge").textContent = `SEO ${h.seo_score || 0}%`;
 
-      // Technical Health Checklist Table
       const checks = h.checks || [];
       document.getElementById("w-health-tbody").innerHTML = checks.map(c => `
         <tr>
-          <td><a class="page-link" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.name)} ↗</a></td>
-          <td><span class="badge ${c.ok ? "" : "err"}">${c.ok ? "ỔN ĐỊNH" : "CẦN KIỂM TRA"}</span></td>
+          <td class="cell-title"><a class="page-link" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.name)} ↗</a></td>
+          <td><span class="badge ${c.ok ? "" : "err"}">${c.ok ? "ỔN ĐỊNH" : "KIỂM TRA"}</span></td>
           <td class="num mono">${esc(c.detail ? c.detail : (c.ms ? c.ms + " ms" : "OK"))}</td>
         </tr>
       `).join("");
 
-      // Operator / Vietnam traffic filter computation
       const isVnCountry = c => {
         const code = String((c && c.code) || "").trim().toUpperCase();
         const name = String((c && c.name) || "").trim();
@@ -627,12 +1446,11 @@
           : "Lọc VN / Operator: Tắt";
       }
 
-      // Traffic KPIs & Charts
       const rangeBase = webDays >= 9999 ? "Tất cả" : `${webDays} ngày`;
       document.getElementById("w-range-lbl").textContent = excludeVnTraffic && vnVisits > 0
-        ? `${rangeBase} · Đã lọc VN (-${fmt(vnVisits)} / -${Math.round(vnShare * 100)}%)`
+        ? `${rangeBase} · Đã lọc VN (-${Math.round(vnShare * 100)}%)`
         : rangeBase;
-      document.getElementById("w-provider").textContent = connected ? webData.analytics_provider : "Chưa gắn GA4 / GoatCounter";
+      document.getElementById("w-provider").textContent = connected ? webData.analytics_provider : "Chưa gắn bộ đếm";
 
       const dailyAll = tr.daily || [];
       const slice = webDays >= 9999 ? dailyAll : dailyAll.slice(-webDays);
@@ -656,11 +1474,11 @@
         }));
         const maxV = Math.max(1, ...plotSlice.map(d => d.visits || 0));
         document.getElementById("w-daily-chart").innerHTML = plotSlice.map(d => {
-          const pct = Math.max(3, Math.round(((d.visits || 0) / maxV) * 100));
-          return `<div class="bar-col">
+          const pct = Math.max(4, Math.round(((d.visits || 0) / maxV) * 82));
+          return `<div class="bar-col" title="${esc(d.date)} · ${fmt(d.visits)} visits">
             <div class="bar-val">${fmt(d.visits)}</div>
             <div class="bar-rect sky" style="height:${pct}%"></div>
-            <div class="bar-lbl">${esc(d.date.slice(5))}</div>
+            <div class="bar-lbl">${esc(fmtShortDate(d.date))}</div>
           </div>`;
         }).join("");
       } else {
@@ -668,11 +1486,11 @@
         document.getElementById("w-pv").textContent = connected ? "0" : "—";
         document.getElementById("w-org").textContent = connected ? "0%" : "—";
         document.getElementById("w-daily-chart").innerHTML =
-          `<div class="empty-state" style="width:100%;">Chưa có dữ liệu lượt truy cập theo ngày.<br/>Gắn GA4 hoặc GoatCounter để tự động vẽ biểu đồ traffic thật.</div>`;
+          `<div class="empty-state">Chưa có dữ liệu lượt truy cập theo ngày.<br/>Gắn GA4 hoặc GoatCounter để tự động vẽ biểu đồ traffic thật.</div>`;
       }
 
       renderHBars("w-channels", tr.channels, name => {
-        if (/organic/i.test(name)) return ""; // green
+        if (/organic/i.test(name)) return "";
         if (/social|facebook/i.test(name)) return "sky";
         if (/direct/i.test(name)) return "purple";
         return "amber";
@@ -685,7 +1503,7 @@
       }, "Chờ kết nối bộ đếm để phân tách Điện thoại / Máy tính / Tablet.");
 
       const shownCountries = excludeVnTraffic ? allCountries.filter(c => !isVnCountry(c)) : allCountries;
-      renderHBars("w-countries", shownCountries, () => "", "Chờ kết nối bộ đếm để thống kê vị trí địa lý (Mỹ, Việt Nam, Anh, Canada…).");
+      renderHBars("w-countries", shownCountries, () => "", "Chờ kết nối bộ đếm để thống kê vị trí địa lý.");
 
       const topRows = [
         ...(tr.top_pages || []).slice(0, 6).map(p => ({ label: p.title || p.path, url: p.url, type: "Bài viết", count: p.views })),
@@ -694,7 +1512,7 @@
       document.getElementById("w-top-tbody").innerHTML = topRows.length
         ? topRows.map(r => `
             <tr>
-              <td>${r.url ? `<a class="page-link" href="${r.url}" target="_blank" rel="noopener noreferrer">${esc(r.label)} ↗</a>` : esc(r.label)}</td>
+              <td class="cell-title">${r.url ? `<a class="page-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.label)} ↗</a>` : esc(r.label)}</td>
               <td class="mono">${esc(r.type)}</td>
               <td class="num">${fmt(r.count)}</td>
             </tr>`).join("")
@@ -725,26 +1543,34 @@
             const convTotal = Math.max(Number(v.conversions || 0), Number(v.custom_conversions || 0), ele + nl + pwaC);
             const chReach = reachByUtm[ch] || 0;
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
-            return `<tr><td class="mono">${esc(ch)}</td><td class="num">${fmt(v.engaged_sessions || 0)}</td><td class="num">${Math.round(v.avg_duration_sec || 0)}s</td><td class="num">${fmt(ele)}</td><td class="num">${fmt(nl)}</td><td class="num">${fmt(pwaC)}</td><td class="num">${fmt(convTotal)} <span class="mono">(${per1k})</span></td></tr>`;
+            return `<tr>
+              <td class="mono">${esc(ch)}</td>
+              <td class="num">${fmt(v.engaged_sessions || 0)}</td>
+              <td class="num">${Math.round(v.avg_duration_sec || 0)}s</td>
+              <td class="num">${fmt(ele)}</td>
+              <td class="num">${fmt(nl)}</td>
+              <td class="num">${fmt(pwaC)}</td>
+              <td class="num">${fmt(convTotal)} <span class="mono">(${per1k})</span></td>
+            </tr>`;
           })
           .join("");
         ga4Body.innerHTML = `
-          <div class="kpi-grid" style="margin-bottom:12px;">
+          <div class="kpi-grid" style="margin-bottom:14px;">
             <div class="kpi"><div class="kpi-label">Engaged Sessions</div><div class="kpi-val">${fmt(s.total_engaged_sessions || 0)}</div></div>
             <div class="kpi"><div class="kpi-label">Thời gian đọc TB</div><div class="kpi-val">${Math.round(s.avg_session_duration_sec || 0)}s</div></div>
             <div class="kpi"><div class="kpi-label">Scroll / Đọc sâu</div><div class="kpi-val">${fmt(s.scroll_events || 0)}</div></div>
             <div class="kpi"><div class="kpi-label">Click EleSurvivor</div><div class="kpi-val">${fmt(s.elesurvivor_clicks || 0)}</div></div>
             <div class="kpi"><div class="kpi-label">Lead / Newsletter</div><div class="kpi-val">${fmt(s.lead_events || 0)}</div></div>
           </div>
-          ${utmRows ? `<table><thead><tr><th>Kênh UTM</th><th class="num">Engaged</th><th class="num">Đọc TB</th><th class="num">EleSurvivor</th><th class="num">Newsletter</th><th class="num">Cài PWA</th><th class="num">Chuyển đổi (/1k)</th></tr></thead><tbody>${utmRows}</tbody></table>` : ""}`;
+          ${utmRows ? `<div class="scroll-hint">← Vuốt ngang bảng UTM để xem đầy đủ →</div><div class="table-wrap"><table><thead><tr><th>Kênh UTM</th><th class="num">Engaged</th><th class="num">Đọc TB</th><th class="num">EleSurvivor</th><th class="num">Newsletter</th><th class="num">Cài PWA</th><th class="num">Chuyển đổi (/1k)</th></tr></thead><tbody>${utmRows}</tbody></table></div>` : ""}`;
       } else {
-        ga4Badge.textContent = "Đang chờ dữ liệu mới";
-        ga4Body.textContent = "Đang chờ GA4 đổ dữ liệu ngày mới (độ trễ 24–48h) — Hệ thống đang chạy mượt bằng 100% số liệu GoatCounter realtime.";
+        ga4Badge.textContent = "Đang chờ dữ liệu";
+        ga4Body.textContent = "Đang chờ GA4 đổ dữ liệu ngày mới (độ trễ 24–48h) — Hệ thống đang chạy bằng số liệu GoatCounter realtime.";
       }
 
       const usStates = Array.isArray(ga4.us_states) ? ga4.us_states : [];
       const usBadge = document.getElementById("w-us-states-badge");
-      if (usBadge) usBadge.textContent = usStates.length ? `${usStates.length} bang Mỹ` : "Chờ dữ liệu GA4";
+      if (usBadge) usBadge.textContent = usStates.length ? `${usStates.length} bang Mỹ` : "Chờ GA4";
       renderHBars(
         "w-us-states",
         usStates.slice(0, 10).map(st => ({ name: st.state, visits: Number(st.sessions || 0) })),
@@ -763,21 +1589,23 @@
         pwaBadge.textContent = (clicks > 0 || installed > 0 || returns > 0) ? "Đang hoạt động (7 ngày)" : "Chờ lượt cài đặt";
         const pwaRows = topPwa.slice(0, 10).map(a => `
           <tr>
-            <td>${a.url ? `<a class="page-link" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title || a.page_path)} ↗</a>` : esc(a.title || a.page_path)}</td>
+            <td class="cell-title">${a.url ? `<a class="page-link" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title || a.page_path)} ↗</a>` : esc(a.title || a.page_path)}</td>
             <td class="mono">${esc(a.category || "General")}</td>
-            <td class="mono">${esc(a.desk || "MWN Wire")}</td>
+            <td class="mono col-hide-xs">${esc(a.desk || "MWN Wire")}</td>
             <td class="num">${fmt(a.install_clicks || 0)}</td>
           </tr>`).join("");
         pwaBody.innerHTML = `
-          <div class="kpi-grid" style="margin-bottom:12px;">
+          <div class="kpi-grid cols-3" style="margin-bottom:14px;">
             <div class="kpi"><div class="kpi-label">Lượt bấm cài Tool</div><div class="kpi-val">${fmt(clicks)}</div></div>
             <div class="kpi"><div class="kpi-label">App đã cài đặt</div><div class="kpi-val">${fmt(installed)}</div></div>
-            <div class="kpi"><div class="kpi-label">Phiên quay lại từ App (utm_source=pwa)</div><div class="kpi-val">${fmt(returns)}</div></div>
+            <div class="kpi"><div class="kpi-label">Phiên quay lại từ App</div><div class="kpi-val">${fmt(returns)}</div></div>
           </div>
-          <table>
-            <thead><tr><th>Bài viết / Trang kéo cài Tool</th><th>Chuyên mục</th><th>Desk</th><th class="num">Lượt cài Tool</th></tr></thead>
-            <tbody>${pwaRows || '<tr><td colspan="4" style="color:var(--muted);text-align:center;padding:18px;">Chưa ghi nhận lượt bấm cài đặt PWA nào trong 7 ngày gần nhất.</td></tr>'}</tbody>
-          </table>`;
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Bài viết / Trang kéo cài Tool</th><th>Chuyên mục</th><th class="col-hide-xs">Desk</th><th class="num">Lượt cài</th></tr></thead>
+              <tbody>${pwaRows || '<tr><td colspan="4" style="color:var(--muted);text-align:center;padding:18px;">Chưa ghi nhận lượt bấm cài đặt PWA nào trong 7 ngày gần nhất.</td></tr>'}</tbody>
+            </table>
+          </div>`;
       }
     }
 
@@ -816,7 +1644,7 @@
       const yaOk = src.youtube_analytics && src.youtube_analytics.connected;
       const gaOk = src.ga4 && src.ga4.connected;
       document.getElementById("yt-meta-line").textContent =
-        `Cập nhật lúc: ${ytData.updated_at || "—"} · YouTube Analytics: ${yaOk ? "OK" : "Chờ"} · GA4: ${gaOk ? "OK" : "Chờ"} · Tự làm mới 2 lần/ngày (08:25, 20:25)`;
+        `Cập nhật ${fmtTimestamp(ytData.updated_at)} · YouTube Analytics: ${yaOk ? "OK" : "Chờ"} · GA4: ${gaOk ? "OK" : "Chờ"} · Làm mới 2 lần/ngày`;
 
       document.getElementById("yt-subs").textContent = fmt(ov.subscribers_total || 0);
       const gained = Number(ov.subscribers_gained_28d || 0);
@@ -830,25 +1658,25 @@
       document.getElementById("yt-hours-sub").textContent = `Xem TB ${fmt(ov.avg_view_duration_sec_28d || 0)}s · ${Number(ov.avg_view_percentage_28d || 0).toFixed(1)}%`;
 
       document.getElementById("yt-web").textContent = fmt(ov.web_visits_28d || 0);
-      document.getElementById("yt-web-sub").textContent = `${fmt(ov.web_users_28d || 0)} người dùng · ${fmt(ov.web_engaged_28d || 0)} tương tác`;
+      document.getElementById("yt-web-sub").textContent = `${fmt(ov.web_users_28d || 0)} người dùng · ${fmt(ov.web_engaged_28d || 0)} engaged`;
 
       document.getElementById("yt-alerts").textContent = fmt(ov.alerts_visits_28d || 0);
-      document.getElementById("yt-alerts-sub").textContent = `${fmt(ov.alerts_users_28d || 0)} người dùng · ${fmt(ov.alerts_pageviews_28d || 0)} lượt xem`;
+      document.getElementById("yt-alerts-sub").textContent = `${fmt(ov.alerts_users_28d || 0)} người dùng · ${fmt(ov.alerts_pageviews_28d || 0)} PV`;
 
       const daily = ytData.daily_28d || [];
       if (daily.length) {
         const maxV = Math.max(1, ...daily.map(d => d.views || 0));
         document.getElementById("yt-daily-chart").innerHTML = daily.map(d => {
-          const pct = Math.max(3, Math.round(((d.views || 0) / maxV) * 100));
+          const pct = Math.max(4, Math.round(((d.views || 0) / maxV) * 82));
           return `<div class="bar-col" title="${esc(d.date)} · ${fmt(d.views)} views · ${d.watch_hours}h · +${fmt(d.subscribers_gained)} sub">
             <div class="bar-val">${fmt(d.views)}</div>
-            <div class="bar-rect" style="height:${pct}%; background:var(--rose);"></div>
-            <div class="bar-lbl">${esc((d.date || "").slice(5))}</div>
+            <div class="bar-rect rose" style="height:${pct}%"></div>
+            <div class="bar-lbl">${esc(fmtShortDate(d.date))}</div>
           </div>`;
         }).join("");
       } else {
         document.getElementById("yt-daily-chart").innerHTML =
-          `<div class="empty-state" style="width:100%;">Chưa có lượt xem theo ngày trong 28 ngày gần nhất.</div>`;
+          `<div class="empty-state">Chưa có lượt xem theo ngày trong 28 ngày gần nhất.</div>`;
       }
 
       const allVids = ytData.videos || [];
@@ -877,22 +1705,22 @@
 
       tbody.innerHTML = filtered.map(v => {
         const isShort = v.format === "9:16";
-        const fmtBadge = `<span class="badge ${isShort ? "warn" : ""}">${esc(v.format || "16:9")}</span>`;
+        const fmtBadge = `<span class="badge ${isShort ? "warn" : "sky"}">${esc(v.format || "16:9")}</span>`;
         const parentLbl = v.parent_episode ? `<div class="mono" style="margin-top:4px;">↳ ${esc(v.parent_episode)}</div>` : "";
-        const pubStr = v.published_at ? esc(v.published_at.replace("T", " ").replace("Z", " UTC").slice(0, 19)) : "—";
+        const pubStr = v.published_at ? fmtTimestamp(v.published_at) : "—";
         const metaParts = [
-          v.topic_arc ? `<div><strong>Chủ đề:</strong> ${esc(v.topic_arc)}</div>` : "",
-          v.intro_style ? `<div><strong>Mở đầu:</strong> ${esc(v.intro_style)}</div>` : "",
-          v.stat_card_position ? `<div><strong>Thẻ số:</strong> ${esc(v.stat_card_position)}</div>` : "",
+          v.topic_arc ? `<div><strong>Chủ đề:</strong> ${esc(humanizeKey(v.topic_arc))}</div>` : "",
+          v.intro_style ? `<div><strong>Mở đầu:</strong> ${esc(humanizeKey(v.intro_style))}</div>` : "",
+          v.stat_card_position ? `<div><strong>Thẻ số:</strong> ${esc(humanizeKey(v.stat_card_position))}</div>` : "",
         ].filter(Boolean).join("") || `<span class="mono">—</span>`;
         const impTxt = v.impressions != null ? fmt(v.impressions) : "—";
         const ctrTxt = v.ctr_pct != null ? `${Number(v.ctr_pct).toFixed(1)}%` : "—";
         const ret30 = v.retention_30s_pct != null ? `${Number(v.retention_30s_pct).toFixed(1)}%` : "—";
         const campTag = v.utm_campaign ? `<div class="mono" style="font-size:11px;">${esc(v.utm_campaign)}</div>` : "";
         return `<tr>
-          <td><strong>${esc(v.episode || "—")}</strong><div>${fmtBadge}</div>${parentLbl}</td>
-          <td><a class="page-link" href="${esc(v.watch_url || "#")}" target="_blank" rel="noopener noreferrer">${esc(v.title || v.video_id)} ↗</a><div class="mono" style="margin-top:4px;">${pubStr}</div></td>
-          <td style="font-size:12px;line-height:1.45;">${metaParts}</td>
+          <td><strong>${esc(v.episode || "—")}</strong><div style="margin-top:4px;">${fmtBadge}</div>${parentLbl}</td>
+          <td class="cell-title"><a class="page-link" href="${esc(v.watch_url || "#")}" target="_blank" rel="noopener noreferrer">${esc(v.title || v.video_id)} ↗</a><div class="mono" style="margin-top:4px;">${esc(pubStr)}</div></td>
+          <td class="cell-meta col-hide-xs">${metaParts}</td>
           <td class="num"><div>${impTxt}</div><div class="mono">${ctrTxt}</div></td>
           <td class="num">${fmt(v.views || 0)}</td>
           <td class="num"><div>${fmt(v.avg_view_duration_sec || 0)}s</div><div class="mono">${Number(v.avg_view_percentage || 0).toFixed(1)}%</div></td>
@@ -919,17 +1747,17 @@
       const rows = (optData.category_breakdown || []).slice(0, 6);
       const pinPri = (optData.pinterest_priority || []).join(" → ");
       const bskyPri = (optData.bluesky_priority || []).join(" → ");
-      if (badge) badge.textContent = `Cập nhật ${(optData.updated_at || "").slice(5, 16).replace("T", " ")}`;
+      if (badge) badge.textContent = fmtTimestamp(optData.updated_at);
       box.innerHTML = `
-        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:10px;font-size:12.5px;color:#cbd5e1;">
-          <span><strong>Ưu tiên Pinterest:</strong> ${esc(pinPri || "Readiness → Earth → Business")}</span>
-          <span><strong>Ưu tiên Bluesky:</strong> ${esc(bskyPri || "US & Canada → Readiness → Business")}</span>
-          <span><strong>Kho Evergreen xoay vòng:</strong> ${fmt((optData.evergreen_rotation || []).length)} trang (Guides + Bang)</span>
+        <div class="opt-meta-row">
+          <span><strong>Pinterest:</strong> ${esc(pinPri || "Readiness → Earth → Business")}</span>
+          <span><strong>Bluesky:</strong> ${esc(bskyPri || "US & Canada → Readiness → Business")}</span>
+          <span><strong>Evergreen:</strong> ${fmt((optData.evergreen_rotation || []).length)} trang</span>
         </div>
-        <div style="overflow-x:auto;">
+        <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>Chuyên mục</th><th class="num">Hệ số Boost</th><th class="num">Phiên GA4</th><th class="num">Đọc sâu</th><th class="num">Chuyển đổi</th></tr>
+              <tr><th>Chuyên mục</th><th class="num">Boost</th><th class="num">Phiên</th><th class="num">Đọc sâu</th><th class="num">CĐ</th></tr>
             </thead>
             <tbody>
               ${rows.map(r => `<tr>
