@@ -2033,6 +2033,7 @@
         <div class="opt-meta-row">
           <span><strong>Pinterest:</strong> ${esc(pinPri || "Readiness → Earth → Business")}</span>
           <span><strong>Bluesky:</strong> ${esc(bskyPri || "US & Canada → Readiness → Business")}</span>
+          <span><strong>Instagram (@mwnwire):</strong> ${opsData && opsData.social_counts ? `${fmt(opsData.social_counts.instagram_24h || 0)} reel/24h · ${fmt(opsData.social_counts.instagram_7d || 0)} reel/7d` : "Chờ dữ liệu"}</span>
           <span><strong>Evergreen:</strong> ${fmt((optData.evergreen_rotation || []).length)} trang</span>
         </div>
         <div class="table-wrap">
