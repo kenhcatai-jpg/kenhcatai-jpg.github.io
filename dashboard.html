@@ -1155,6 +1155,13 @@
           </h2>
           <div id="w-opt-body" class="sub">Đang tải trọng số chủ đề…</div>
         </div>
+        <div class="card">
+          <h2>
+            Hiệu quả bố cục Reel (70/30) theo từng Page
+            <span id="w-layout-badge" class="badge">70/30 Exploit/Explore</span>
+          </h2>
+          <div id="w-layout-body" class="sub">Đang tải điểm bố cục…</div>
+        </div>
       </div>
 
       <div class="panel panel-stack">
@@ -1293,6 +1300,7 @@
     const YT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/youtube_metrics.json";
     const OPS_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/ops_summary.json";
     const OPT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/topic_weights.json";
+    const LAYOUT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/layout_scores.json";
 
     let fbData = null;
     let webData = null;
@@ -1917,6 +1925,44 @@
       });
     });
 
+    let layoutData = null;
+
+    function renderLayoutScores() {
+      const box = document.getElementById("w-layout-body");
+      const badge = document.getElementById("w-layout-badge");
+      if (!box || !layoutData) return;
+      if (badge) badge.textContent = fmtTimestamp(layoutData.updated_at);
+      const byCh = layoutData.by_channel || {};
+      const chKeys = Object.keys(byCh).sort();
+      if (!chKeys.length) {
+        box.innerHTML = "<p>Chưa có dữ liệu bố cục.</p>";
+        return;
+      }
+      box.innerHTML = `
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Page</th><th>Bố cục tối ưu (70%)</th><th class="num">Mẫu</th><th class="num">TB Views</th><th class="num">TB Tương tác</th><th class="num">Điểm TB</th></tr>
+            </thead>
+            <tbody>
+              ${chKeys.map(ck => {
+                const c = byCh[ck] || {};
+                const best = c.best_layout || "Chờ mẫu";
+                const bestStats = (c.layouts && c.best_layout && c.layouts[c.best_layout]) ? c.layouts[c.best_layout] : {};
+                return `<tr>
+                  <td><strong>${esc(ck.toUpperCase())}</strong></td>
+                  <td><span class="badge">${esc(best)}</span></td>
+                  <td class="num">${fmt(c.total_samples || 0)}</td>
+                  <td class="num">${fmt(Math.round(bestStats.avg_views || 0))}</td>
+                  <td class="num">${Number(bestStats.avg_engagement || 0).toFixed(1)}</td>
+                  <td class="num"><strong>${Number(bestStats.avg_score || 0).toFixed(2)}</strong></td>
+                </tr>`;
+              }).join("")}
+            </tbody>
+          </table>
+        </div>`;
+    }
+
     function renderOptimizer() {
       const box = document.getElementById("w-opt-body");
       const badge = document.getElementById("w-opt-badge");
@@ -1959,6 +2005,8 @@
     fetch(OPS_DATA_URL + ts).then(r => r.ok ? r.json() : null).then(d => { if (d) { opsData = d; renderOpsBar(); } })
       .catch(() => {});
     fetch(OPT_DATA_URL + ts).then(r => r.ok ? r.json() : null).then(d => { if (d) { optData = d; renderOptimizer(); } })
+      .catch(() => {});
+    fetch(LAYOUT_DATA_URL + ts).then(r => r.ok ? r.json() : null).then(d => { if (d) { layoutData = d; renderLayoutScores(); } })
       .catch(() => {});
   </script>
 </body>
