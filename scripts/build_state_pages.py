@@ -79,6 +79,62 @@ STATES_DATA = [
 
 STATE_BY_CODE = {row[0]: row for row in STATES_DATA}
 
+# NYT Live Tracker minimalist 12x8 U.S. tile-grid coordinates (50 states + DC)
+US_MAP_TILES = [
+    ("AK", 0, 0), ("ME", 11, 0),
+    ("VT", 10, 1), ("NH", 11, 1),
+    ("WA", 1, 2), ("ID", 2, 2), ("MT", 3, 2), ("ND", 4, 2), ("MN", 5, 2), ("WI", 6, 2), ("MI", 7, 2), ("NY", 9, 2), ("MA", 10, 2), ("RI", 11, 2),
+    ("OR", 1, 3), ("NV", 2, 3), ("WY", 3, 3), ("SD", 4, 3), ("IA", 5, 3), ("IL", 6, 3), ("IN", 7, 3), ("OH", 8, 3), ("PA", 9, 3), ("NJ", 10, 3), ("CT", 11, 3),
+    ("CA", 1, 4), ("UT", 2, 4), ("CO", 3, 4), ("NE", 4, 4), ("MO", 5, 4), ("KY", 6, 4), ("WV", 7, 4), ("VA", 8, 4), ("MD", 9, 4), ("DE", 10, 4), ("DC", 11, 4),
+    ("AZ", 2, 5), ("NM", 3, 5), ("KS", 4, 5), ("AR", 5, 5), ("TN", 6, 5), ("NC", 7, 5), ("SC", 8, 5),
+    ("OK", 4, 6), ("LA", 5, 6), ("MS", 6, 6), ("AL", 7, 6), ("GA", 8, 6),
+    ("HI", 0, 7), ("TX", 4, 7), ("FL", 8, 7),
+]
+
+STATE_HERO_STYLE = """<style>
+.state-hero-nyt{display:grid;grid-template-columns:minmax(0,1fr) 316px;gap:22px;align-items:center;background:#fff;border:1px solid #e5e7eb;border-top:3px solid #B80000;border-radius:6px;padding:22px 24px;margin:0 0 22px}
+.state-hero-copy{min-width:0}
+.live-kicker{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#B80000;margin-bottom:8px}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#B80000;box-shadow:0 0 0 3px rgba(184,0,0,.18);display:inline-block}
+.state-hero-nyt h1{font-family:"Newsreader",Georgia,serif;font-size:clamp(1.55rem,2.5vw,2.15rem);line-height:1.15;margin:0 0 10px;color:#111827;letter-spacing:-.01em}
+.state-hero-nyt p{margin:0 0 16px;color:#4b5563;font-size:14.5px;line-height:1.55}
+.state-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.state-grid-pill{font-size:12px;font-weight:600;color:#374151;background:#f3f4f6;border:1px solid #e5e7eb;border-radius:4px;padding:6px 10px}
+.state-map-panel{background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px 12px 8px}
+.state-map-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b7280}
+.state-map-badge{background:#B80000;color:#fff;padding:1px 6px;border-radius:3px;font-size:10.5px;font-weight:800;letter-spacing:.04em}
+.us-map-svg{width:100%;height:auto;display:block}
+.us-map-svg text{font:600 9.5px/1 Inter,system-ui,-apple-system,sans-serif;fill:#64748B;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.us-map-svg text.active{font-weight:800;font-size:10.5px;fill:#FFFFFF}
+.state-map-cap{margin-top:6px;font-size:11px;color:#6b7280;display:flex;justify-content:space-between;align-items:center;gap:8px}
+@media (max-width:780px){.state-hero-nyt{grid-template-columns:1fr;gap:16px;padding:16px}.state-map-panel{max-width:320px;width:100%;margin:0 auto}}
+</style>"""
+
+
+def build_us_svg_map(active_code: str, active_name: str) -> str:
+    """Build a lightweight (~4 KB) inline NYT-style U.S. vector tile map highlighting active_code."""
+    parts = [
+        f'<svg class="us-map-svg" viewBox="0 0 358 242" role="img" '
+        f'aria-label="United States map highlighting {esc(active_name)} ({esc(active_code)})">'
+    ]
+    for st_code, col, row in US_MAP_TILES:
+        x = 6 + col * 29
+        y = 6 + row * 29
+        cx = x + 13
+        cy = y + 13
+        if st_code == active_code:
+            parts.append(
+                f'<rect x="{x}" y="{y}" width="26" height="26" rx="4" fill="#B80000" stroke="#7F1D1D" stroke-width="1.2"/>'
+                f'<text x="{cx}" y="{cy}" class="active">{st_code}</text>'
+            )
+        else:
+            parts.append(
+                f'<rect x="{x}" y="{y}" width="26" height="26" rx="4" fill="#E5E7EB"/>'
+                f'<text x="{cx}" y="{cy}">{st_code}</text>'
+            )
+    parts.append("</svg>")
+    return "".join(parts)
+
 GUIDES_LINKS = [
     ("Best 72-Hour Blackout & Power Outage Kit", "/guides/best-72-hour-blackout-power-outage-kit.html"),
     ("Emergency Water Filtration & Storage Guide", "/guides/emergency-water-filtration-storage-guide.html"),
@@ -204,6 +260,7 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
+  {STATE_HERO_STYLE}
   <script src="/analytics.js" defer></script>
   <script src="/pwa.js?v=4" defer></script>
   {GROW_SCRIPT}
@@ -235,13 +292,28 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
       <a href="/" style="color:inherit;">Home</a> › <a href="/alerts.html" style="color:inherit;">U.S. Alerts</a> › <strong>{esc(name)} ({esc(code)})</strong>
     </nav>
 
-    <div class="alerts-hero">
-      <div>
+    <section class="state-hero-nyt" aria-label="{esc(name)} Live Weather Tracker Overview">
+      <div class="state-hero-copy">
+        <div class="live-kicker"><span class="live-dot" aria-hidden="true"></span>LIVE NWS TRACKER · {esc(code)}</div>
         <h1>{esc(name)} ({esc(code)}) Severe Weather Alerts &amp; Power Outage Readiness</h1>
         <p>Live National Weather Service alerts for {esc(name)}, regional grid profile ({esc(grid_op)}), and offline 72-hour emergency preparation.</p>
+        <div class="state-hero-actions">
+          <a class="mwn-pwa-btn" href="/alerts.html?state={esc(code)}&amp;scenario={esc(scenario)}" style="text-decoration:none;white-space:nowrap;">Open Interactive 72h Tool →</a>
+          <span class="state-grid-pill">Grid: {esc(grid_op)}</span>
+        </div>
       </div>
-      <a class="mwn-pwa-btn" href="/alerts.html?state={esc(code)}&amp;scenario={esc(scenario)}" style="text-decoration:none;white-space:nowrap;">Open Interactive 72h Tool →</a>
-    </div>
+      <aside class="state-map-panel" aria-label="{esc(name)} U.S. location map">
+        <div class="state-map-head">
+          <span>U.S. Alert Tracker</span>
+          <span class="state-map-badge">{esc(code)}</span>
+        </div>
+        {build_us_svg_map(code, name)}
+        <div class="state-map-cap">
+          <span><strong>{esc(name)}</strong> highlighted</span>
+          <span>50 States + DC</span>
+        </div>
+      </aside>
+    </section>
 
     <section class="tool-section" id="state-live-alerts">
       <div class="tool-section-head">

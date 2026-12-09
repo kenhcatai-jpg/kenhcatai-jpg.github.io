@@ -14,7 +14,7 @@
   <meta property="og:title" content="Georgia (GA) Live Severe Weather Alerts &amp; 72-Hour Blackout Checklist — MWN" />
   <meta property="og:description" content="Check live National Weather Service (NWS) alerts for Georgia (GA), SERC / Georgia Power power outage readiness tips, and a free offline 72-hour blackout calculator." />
   <meta property="og:url" content="https://mwnwire.live/alerts/georgia.html" />
-  <meta property="og:image" content="https://mwnwire.live/brand/mwn-cover.jpg" />
+  <meta property="og:image" content="https://mwnwire.live/assets/og-mwn-clean.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Georgia (GA) Live Severe Weather Alerts &amp; 72-Hour Blackout Checklist — MWN" />
   <meta name="twitter:description" content="Check live National Weather Service (NWS) alerts for Georgia (GA), SERC / Georgia Power power outage readiness tips, and a free offline 72-hour blackout calculator." />
@@ -22,10 +22,28 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
+  <style>
+.state-hero-nyt{display:grid;grid-template-columns:minmax(0,1fr) 316px;gap:22px;align-items:center;background:#fff;border:1px solid #e5e7eb;border-top:3px solid #B80000;border-radius:6px;padding:22px 24px;margin:0 0 22px}
+.state-hero-copy{min-width:0}
+.live-kicker{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#B80000;margin-bottom:8px}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#B80000;box-shadow:0 0 0 3px rgba(184,0,0,.18);display:inline-block}
+.state-hero-nyt h1{font-family:"Newsreader",Georgia,serif;font-size:clamp(1.55rem,2.5vw,2.15rem);line-height:1.15;margin:0 0 10px;color:#111827;letter-spacing:-.01em}
+.state-hero-nyt p{margin:0 0 16px;color:#4b5563;font-size:14.5px;line-height:1.55}
+.state-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.state-grid-pill{font-size:12px;font-weight:600;color:#374151;background:#f3f4f6;border:1px solid #e5e7eb;border-radius:4px;padding:6px 10px}
+.state-map-panel{background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px 12px 8px}
+.state-map-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b7280}
+.state-map-badge{background:#B80000;color:#fff;padding:1px 6px;border-radius:3px;font-size:10.5px;font-weight:800;letter-spacing:.04em}
+.us-map-svg{width:100%;height:auto;display:block}
+.us-map-svg text{font:600 9.5px/1 Inter,system-ui,-apple-system,sans-serif;fill:#64748B;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.us-map-svg text.active{font-weight:800;font-size:10.5px;fill:#FFFFFF}
+.state-map-cap{margin-top:6px;font-size:11px;color:#6b7280;display:flex;justify-content:space-between;align-items:center;gap:8px}
+@media (max-width:780px){.state-hero-nyt{grid-template-columns:1fr;gap:16px;padding:16px}.state-map-panel{max-width:320px;width:100%;margin:0 auto}}
+</style>
   <script src="/analytics.js" defer></script>
   <script src="/pwa.js?v=4" defer></script>
   <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Georgia (GA) Live Severe Weather Alerts & 72-Hour Blackout Checklist — MWN", "description": "Check live National Weather Service (NWS) alerts for Georgia (GA), SERC / Georgia Power power outage readiness tips, and a free offline 72-hour blackout calculator.", "url": "https://mwnwire.live/alerts/georgia.html", "dateModified": "2026-12-09T16:21:33+00:00", "isPartOf": {"@type": "WebSite", "name": "Meridian World News (MWN)", "url": "https://mwnwire.live"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Georgia (GA) Live Severe Weather Alerts & 72-Hour Blackout Checklist — MWN", "description": "Check live National Weather Service (NWS) alerts for Georgia (GA), SERC / Georgia Power power outage readiness tips, and a free offline 72-hour blackout calculator.", "url": "https://mwnwire.live/alerts/georgia.html", "dateModified": "2026-12-09T16:39:37+00:00", "isPartOf": {"@type": "WebSite", "name": "Meridian World News (MWN)", "url": "https://mwnwire.live"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I check active National Weather Service alerts in Georgia?", "acceptedAnswer": {"@type": "Answer", "text": "This page queries the official NWS API (api.weather.gov) live for Georgia (GA). You can also open the MWN Alerts & 72-Hour Blackout Tool to look up your exact 5-digit ZIP code and save up to 3 locations offline."}}, {"@type": "Question", "name": "What are the biggest weather and power outage risks in Georgia?", "acceptedAnswer": {"@type": "Answer", "text": "Key hazards in Georgia (SERC / Georgia Power) include: Inland hurricane winds, severe thunderstorms, and occasional winter ice. Prepare for tree-downed distribution outages with charged power banks and safe outdoor boiling gear."}}, {"@type": "Question", "name": "How much water and backup power should a Georgia household store for 72 hours?", "acceptedAnswer": {"@type": "Answer", "text": "FEMA recommends at least 1 gallon of water per person per day (3 gallons per person for 72 hours, more in extreme heat), plus portable battery reserves for phones, NOAA weather radios, and essential lighting."}}]}</script>
 </head>
 <body>
@@ -53,13 +71,28 @@
       <a href="/" style="color:inherit;">Home</a> › <a href="/alerts.html" style="color:inherit;">U.S. Alerts</a> › <strong>Georgia (GA)</strong>
     </nav>
 
-    <div class="alerts-hero">
-      <div>
+    <section class="state-hero-nyt" aria-label="Georgia Live Weather Tracker Overview">
+      <div class="state-hero-copy">
+        <div class="live-kicker"><span class="live-dot" aria-hidden="true"></span>LIVE NWS TRACKER · GA</div>
         <h1>Georgia (GA) Severe Weather Alerts &amp; Power Outage Readiness</h1>
         <p>Live National Weather Service alerts for Georgia, regional grid profile (SERC / Georgia Power), and offline 72-hour emergency preparation.</p>
+        <div class="state-hero-actions">
+          <a class="mwn-pwa-btn" href="/alerts.html?state=GA&amp;scenario=hurricane" style="text-decoration:none;white-space:nowrap;">Open Interactive 72h Tool →</a>
+          <span class="state-grid-pill">Grid: SERC / Georgia Power</span>
+        </div>
       </div>
-      <a class="mwn-pwa-btn" href="/alerts.html?state=GA&amp;scenario=hurricane" style="text-decoration:none;white-space:nowrap;">Open Interactive 72h Tool →</a>
-    </div>
+      <aside class="state-map-panel" aria-label="Georgia U.S. location map">
+        <div class="state-map-head">
+          <span>U.S. Alert Tracker</span>
+          <span class="state-map-badge">GA</span>
+        </div>
+        <svg class="us-map-svg" viewBox="0 0 358 242" role="img" aria-label="United States map highlighting Georgia (GA)"><rect x="6" y="6" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="19" y="19">AK</text><rect x="325" y="6" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="338" y="19">ME</text><rect x="296" y="35" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="309" y="48">VT</text><rect x="325" y="35" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="338" y="48">NH</text><rect x="35" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="48" y="77">WA</text><rect x="64" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="77" y="77">ID</text><rect x="93" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="106" y="77">MT</text><rect x="122" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="135" y="77">ND</text><rect x="151" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="164" y="77">MN</text><rect x="180" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="193" y="77">WI</text><rect x="209" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="222" y="77">MI</text><rect x="267" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="280" y="77">NY</text><rect x="296" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="309" y="77">MA</text><rect x="325" y="64" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="338" y="77">RI</text><rect x="35" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="48" y="106">OR</text><rect x="64" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="77" y="106">NV</text><rect x="93" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="106" y="106">WY</text><rect x="122" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="135" y="106">SD</text><rect x="151" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="164" y="106">IA</text><rect x="180" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="193" y="106">IL</text><rect x="209" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="222" y="106">IN</text><rect x="238" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="251" y="106">OH</text><rect x="267" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="280" y="106">PA</text><rect x="296" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="309" y="106">NJ</text><rect x="325" y="93" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="338" y="106">CT</text><rect x="35" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="48" y="135">CA</text><rect x="64" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="77" y="135">UT</text><rect x="93" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="106" y="135">CO</text><rect x="122" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="135" y="135">NE</text><rect x="151" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="164" y="135">MO</text><rect x="180" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="193" y="135">KY</text><rect x="209" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="222" y="135">WV</text><rect x="238" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="251" y="135">VA</text><rect x="267" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="280" y="135">MD</text><rect x="296" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="309" y="135">DE</text><rect x="325" y="122" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="338" y="135">DC</text><rect x="64" y="151" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="77" y="164">AZ</text><rect x="93" y="151" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="106" y="164">NM</text><rect x="122" y="151" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="135" y="164">KS</text><rect x="151" y="151" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="164" y="164">AR</text><rect x="180" y="151" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="193" y="164">TN</text><rect x="209" y="151" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="222" y="164">NC</text><rect x="238" y="151" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="251" y="164">SC</text><rect x="122" y="180" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="135" y="193">OK</text><rect x="151" y="180" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="164" y="193">LA</text><rect x="180" y="180" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="193" y="193">MS</text><rect x="209" y="180" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="222" y="193">AL</text><rect x="238" y="180" width="26" height="26" rx="4" fill="#B80000" stroke="#7F1D1D" stroke-width="1.2"/><text x="251" y="193" class="active">GA</text><rect x="6" y="209" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="19" y="222">HI</text><rect x="122" y="209" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="135" y="222">TX</text><rect x="238" y="209" width="26" height="26" rx="4" fill="#E5E7EB"/><text x="251" y="222">FL</text></svg>
+        <div class="state-map-cap">
+          <span><strong>Georgia</strong> highlighted</span>
+          <span>50 States + DC</span>
+        </div>
+      </aside>
+    </section>
 
     <section class="tool-section" id="state-live-alerts">
       <div class="tool-section-head">
