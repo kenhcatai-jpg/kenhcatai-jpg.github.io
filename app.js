@@ -219,6 +219,7 @@ function renderHome() {
     ["strip-business", "Business"],
     ["strip-innovation", "Innovation"],
     ["strip-earth", "Earth"],
+    ["strip-readiness", "Readiness"],
     ["strip-culture", "Culture"],
   ];
   strips.forEach(([elId, cat]) => {

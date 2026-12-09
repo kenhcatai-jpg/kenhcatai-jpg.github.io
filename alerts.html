@@ -272,6 +272,26 @@
         });
       }
 
+      function trackPwaEvent(eventName, params, gcPath, gcTitle) {
+        try {
+          if (typeof window.gtag === "function") {
+            window.gtag("event", eventName, Object.assign({
+              event_category: "pwa_alerts_tool",
+              page_path: window.location.pathname || "/alerts.html"
+            }, params || {}));
+          }
+        } catch (_) {}
+        try {
+          if (gcPath && window.goatcounter && typeof window.goatcounter.count === "function") {
+            window.goatcounter.count({
+              path: gcPath,
+              title: gcTitle || eventName,
+              event: true
+            });
+          }
+        } catch (_) {}
+      }
+
       // Online / Offline pill
       function updateNetStatus() {
         const pill = document.getElementById("net-status-pill");
@@ -298,13 +318,89 @@
         return '<option value="' + st[0] + '"' + (st[0] === savedState ? " selected" : "") + ">" + st[1] + " (" + st[0] + ")</option>";
       }).join("");
 
+      function renderAlertCards(st, features) {
+        if (!features || !features.length) {
+          alertsList.innerHTML = '<div class="alert-empty">No active severe weather alerts for <strong>' + esc(st) + "</strong> right now.</div>";
+          return;
+        }
+        alertsList.innerHTML = features.slice(0, 12).map(function (f) {
+          const p = f.properties || {};
+          const sev = (p.severity || "Unknown").toLowerCase();
+          const sevCls = sev === "extreme" ? "sev-extreme" : sev === "severe" ? "sev-severe" : sev === "moderate" ? "sev-moderate" : "";
+          const exp = p.expires ? new Date(p.expires).toLocaleString("en-US", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "Until further notice";
+          const desc = (p.headline || p.description || "").slice(0, 260);
+          return (
+            '<article class="alert-item ' + sevCls + '">' +
+              '<div class="alert-top">' +
+                '<span class="sev-badge">' + esc(p.severity || "Alert") + "</span>" +
+                '<span class="alert-meta" style="margin:0;">' + esc(p.urgency || "") + (p.certainty ? " · " + esc(p.certainty) : "") + "</span>" +
+              "</div>" +
+              "<h3>" + esc(p.event || "Weather Alert") + "</h3>" +
+              '<div class="alert-meta"><strong>Areas:</strong> ' + esc(p.areaDesc || st) + "<br><strong>Expires:</strong> " + esc(exp) + "</div>" +
+              '<p class="alert-desc">' + esc(desc) + "</p>" +
+            "</article>"
+          );
+        }).join("");
+      }
+
+      function readCachedAlerts(st) {
+        try {
+          const raw = localStorage.getItem("mwn_nws_cache_" + st);
+          if (!raw) return null;
+          const parsed = JSON.parse(raw);
+          if (!parsed || !Array.isArray(parsed.features)) return null;
+          return parsed;
+        } catch (_) {
+          return null;
+        }
+      }
+
+      function saveCachedAlerts(st, nowStr, features) {
+        try {
+          const slim = (features || []).slice(0, 12).map(function (f) {
+            const p = (f && f.properties) || {};
+            return {
+              properties: {
+                severity: p.severity || "",
+                urgency: p.urgency || "",
+                certainty: p.certainty || "",
+                event: p.event || "",
+                areaDesc: p.areaDesc || "",
+                expires: p.expires || "",
+                headline: p.headline || "",
+                description: (p.description || "").slice(0, 300)
+              }
+            };
+          });
+          localStorage.setItem("mwn_nws_cache_" + st, JSON.stringify({
+            fetched_at: Date.now(),
+            fetched_label: nowStr,
+            total_count: (features || []).length,
+            features: slim
+          }));
+        } catch (_) {}
+      }
+
+      function renderOfflineOrCached(st, reason) {
+        const cached = readCachedAlerts(st);
+        if (cached) {
+          const cnt = typeof cached.total_count === "number" ? cached.total_count : cached.features.length;
+          alertsStatus.textContent = (reason === "offline" ? "Offline · " : "NWS API busy · ") + "Showing saved alerts from " + (cached.fetched_label || "earlier") + " (" + cnt + " alert(s) for " + st + "). Calculator & checklist work 100% offline.";
+          renderAlertCards(st, cached.features);
+          return true;
+        }
+        return false;
+      }
+
       async function loadAlerts() {
         const st = stateSelect.value || "TX";
         localStorage.setItem("mwn_alerts_state", st);
 
         if (!navigator.onLine) {
-          alertsStatus.textContent = "You are currently offline. Live NWS alerts require an internet connection — your 72-Hour Calculator & Checklist below continue to work offline.";
-          alertsList.innerHTML = '<div class="alert-empty"><strong>Offline Mode:</strong> Reconnect to fetch live National Weather Service alerts for ' + esc(st) + ".</div>";
+          if (!renderOfflineOrCached(st, "offline")) {
+            alertsStatus.textContent = "You are currently offline. Live NWS alerts require an internet connection — your 72-Hour Calculator & Checklist below continue to work offline.";
+            alertsList.innerHTML = '<div class="alert-empty"><strong>Offline Mode:</strong> No saved alerts cached yet for ' + esc(st) + ". Reconnect once to cache alerts for this state.</div>";
+          }
           return;
         }
 
@@ -319,40 +415,34 @@
           const data = await res.json();
           const features = Array.isArray(data.features) ? data.features : [];
           const nowStr = new Date().toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" });
+          saveCachedAlerts(st, nowStr, features);
 
           if (!features.length) {
-            alertsStatus.textContent = "Updated " + nowStr + " · 0 active NWS alerts for " + st + ".";
-            alertsList.innerHTML = '<div class="alert-empty">No active severe weather alerts for <strong>' + esc(st) + "</strong> right now.</div>";
+            alertsStatus.textContent = "Updated " + nowStr + " · 0 active NWS alerts for " + st + " (saved for offline).";
+            renderAlertCards(st, []);
             return;
           }
 
-          alertsStatus.textContent = "Updated " + nowStr + " · " + features.length + " active alert(s) for " + st + ".";
-          alertsList.innerHTML = features.slice(0, 12).map(function (f) {
-            const p = f.properties || {};
-            const sev = (p.severity || "Unknown").toLowerCase();
-            const sevCls = sev === "extreme" ? "sev-extreme" : sev === "severe" ? "sev-severe" : sev === "moderate" ? "sev-moderate" : "";
-            const exp = p.expires ? new Date(p.expires).toLocaleString("en-US", { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "Until further notice";
-            const desc = (p.headline || p.description || "").slice(0, 260);
-            return (
-              '<article class="alert-item ' + sevCls + '">' +
-                '<div class="alert-top">' +
-                  '<span class="sev-badge">' + esc(p.severity || "Alert") + "</span>" +
-                  '<span class="alert-meta" style="margin:0;">' + esc(p.urgency || "") + (p.certainty ? " · " + esc(p.certainty) : "") + "</span>" +
-                "</div>" +
-                "<h3>" + esc(p.event || "Weather Alert") + "</h3>" +
-                '<div class="alert-meta"><strong>Areas:</strong> ' + esc(p.areaDesc || st) + "<br><strong>Expires:</strong> " + esc(exp) + "</div>" +
-                '<p class="alert-desc">' + esc(desc) + "</p>" +
-              "</article>"
-            );
-          }).join("");
+          alertsStatus.textContent = "Updated " + nowStr + " · " + features.length + " active alert(s) for " + st + " (saved for offline).";
+          renderAlertCards(st, features);
         } catch (err) {
-          alertsStatus.textContent = "Unable to reach api.weather.gov right now.";
-          alertsList.innerHTML = '<div class="alert-empty">Could not load live NWS alerts (network offline or NWS API busy). Your 72-Hour Calculator &amp; Checklist below remain 100% functional offline.</div>';
+          if (!renderOfflineOrCached(st, "error")) {
+            alertsStatus.textContent = "Unable to reach api.weather.gov right now.";
+            alertsList.innerHTML = '<div class="alert-empty">Could not load live NWS alerts (network offline or NWS API busy). Your 72-Hour Calculator &amp; Checklist below remain 100% functional offline.</div>';
+          }
         }
       }
 
-      stateSelect.addEventListener("change", loadAlerts);
-      document.getElementById("refresh-alerts-btn").addEventListener("click", loadAlerts);
+      stateSelect.addEventListener("change", function () {
+        const st = stateSelect.value || "TX";
+        trackPwaEvent("alerts_state_change", { state: st }, "event/alerts-state/" + st.toLowerCase(), "Alerts State: " + st);
+        loadAlerts();
+      });
+      document.getElementById("refresh-alerts-btn").addEventListener("click", function () {
+        const st = stateSelect.value || "TX";
+        trackPwaEvent("alerts_refresh", { state: st });
+        loadAlerts();
+      });
       loadAlerts();
 
       // Feature 2: 72-Hour Calculator, Checklist & Dynamic Gear
@@ -462,7 +552,11 @@
       }
 
       scenarioBtns.forEach(function (b) {
-        b.addEventListener("click", function () { setScenario(b.dataset.scenario); });
+        b.addEventListener("click", function () {
+          const sc = b.dataset.scenario;
+          setScenario(sc);
+          trackPwaEvent("alerts_scenario_select", { scenario: sc }, "event/alerts-scenario/" + sc, "Alerts Scenario: " + (SCENARIO_LABELS[sc] || sc));
+        });
       });
       [adultsEl, childrenEl, petsEl].forEach(function (inp) {
         inp.addEventListener("input", renderCalculator);
@@ -475,6 +569,16 @@
         map[cb.dataset.ck] = cb.checked;
         localStorage.setItem("mwn_checklist_v1", JSON.stringify(map));
         renderChecklist();
+        const items = CHECKLISTS[calcState.scenario] || CHECKLISTS.grid_outage;
+        const doneCount = items.reduce(function (acc, _, i) {
+          return acc + (map[calcState.scenario + "_" + i] ? 1 : 0);
+        }, 0);
+        trackPwaEvent(
+          "alerts_checklist_toggle",
+          { scenario: calcState.scenario, checked: cb.checked, completed: doneCount, total: items.length },
+          doneCount === items.length ? "event/alerts-checklist-complete/" + calcState.scenario : null,
+          "Checklist Completed: " + calcState.scenario
+        );
       });
 
       document.getElementById("reset-checklist-btn").addEventListener("click", function () {
@@ -515,7 +619,11 @@
       }
 
       switchBtns.forEach(function (b) {
-        b.addEventListener("click", function () { setMode(b.dataset.mode, true); });
+        b.addEventListener("click", function () {
+          const m = b.dataset.mode;
+          setMode(m, true);
+          trackPwaEvent("alerts_mode_switch", { mode: m }, "event/alerts-mode/" + m, "Alerts Mode: " + m);
+        });
       });
       if (window.location.hash === "#breaking-news-section" || window.location.search.indexOf("mode=news") !== -1) {
         setMode("news", false);

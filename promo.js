@@ -1,17 +1,127 @@
-/* EleSurvivor Native Partner Unit — Sticky Desktop Rail + Mobile In-Article & Bottom Bar */
+/* EleSurvivor Native Partner Unit — Topic-Matched Static Cards from data/gear.json */
 (function () {
-  const PRODUCTS = [{"title": "HIGHCOUNTRY COOK SYSTEM", "price": "$199.00", "url": "https://elesurvivor.com/products/highcountry-cook-system", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228"}, {"title": "Auvely® Emergency Power Bank", "price": "$49.99", "url": "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919"}, {"title": "Avero StormStove", "price": "$59.99", "url": "https://elesurvivor.com/products/avero-stormstove", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252"}, {"title": "VoltSafe 4-in-1 Jump Starter", "price": "$99.99", "url": "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221"}];
-  if (!PRODUCTS.length) return;
+  const FALLBACK_GEAR = {
+    scenarios: {
+      winter_freeze: [
+        {
+          title: "Avero StormStove",
+          tag: "HEAT & COOKING",
+          price: "$59.99",
+          why: "Compact off-grid stove for boiling water and warming meals during freezing blackouts.",
+          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
+          url: "https://elesurvivor.com/products/avero-stormstove"
+        },
+        {
+          title: "Auvely® Emergency Power Bank",
+          tag: "BACKUP POWER",
+          price: "$49.99",
+          why: "Keeps phones, NOAA radios, and medical sensors charged when sub-zero storms knock out lines.",
+          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+          url: "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank"
+        },
+        {
+          title: "VoltSafe 4-in-1 Jump Starter",
+          tag: "VEHICLE & POWER",
+          price: "$99.99",
+          why: "Starts dead car batteries in deep freezes plus portable USB backup power.",
+          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
+          url: "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter"
+        }
+      ],
+      hurricane: [
+        {
+          title: "Auvely® Emergency Power Bank",
+          tag: "STORM POWER",
+          price: "$49.99",
+          why: "Essential phone & alert-radio backup during multi-day coastal hurricane outages.",
+          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+          url: "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank"
+        },
+        {
+          title: "HIGHCOUNTRY COOK SYSTEM",
+          tag: "72H MEAL PREP",
+          price: "$199.00",
+          why: "All-in-one storm cooking kit for safe hot meals and water purification after flooding.",
+          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
+          url: "https://elesurvivor.com/products/highcountry-cook-system"
+        },
+        {
+          title: "VoltSafe 4-in-1 Jump Starter",
+          tag: "EVACUATION READY",
+          price: "$99.99",
+          why: "Keep your evacuation vehicle ready with jump-start, tire inflation, and emergency light.",
+          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
+          url: "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter"
+        }
+      ],
+      grid_outage: [
+        {
+          title: "Auvely® Emergency Power Bank",
+          tag: "PHONE & LIGHT",
+          price: "$49.99",
+          why: "Compact reserve power for family communications during rolling blackouts.",
+          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+          url: "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank"
+        },
+        {
+          title: "HIGHCOUNTRY COOK SYSTEM",
+          tag: "OFF-GRID KITCHEN",
+          price: "$199.00",
+          why: "Reliable cooking & boiling setup when electric ranges and gas lines are disrupted.",
+          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
+          url: "https://elesurvivor.com/products/highcountry-cook-system"
+        },
+        {
+          title: "Avero StormStove",
+          tag: "COMPACT STOVE",
+          price: "$59.99",
+          why: "Lightweight backup stove for 72-hour household blackout readiness.",
+          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
+          url: "https://elesurvivor.com/products/avero-stormstove"
+        }
+      ]
+    }
+  };
+
+  let products = [];
   let idx = 0;
+  const impressionsSent = {};
+
+  function isAlertsPage() {
+    const p = (window.location.pathname || "").toLowerCase();
+    return p.indexOf("/alerts") !== -1 || p.endsWith("alerts.html") || Boolean(document.getElementById("gear-grid"));
+  }
+
+  function getArticleText() {
+    const h1 = document.querySelector(".article-main h1, h1");
+    const metaDesc = document.querySelector('meta[name="description"]');
+    return (
+      ((h1 && h1.textContent) || "") + " " +
+      (document.title || "") + " " +
+      ((metaDesc && metaDesc.content) || "")
+    );
+  }
 
   function isEmergencyArticle() {
     if (!document.querySelector(".art-body")) return false;
     const metaSec = document.querySelector('meta[property="article:section"]');
     const sec = (metaSec && metaSec.content ? metaSec.content : "").trim().toLowerCase();
     if (sec === "earth" || sec === "readiness") return true;
-    const h1 = document.querySelector(".article-main h1, h1");
-    const txt = ((h1 && h1.textContent) || "") + " " + (document.title || "");
-    return /\b(storm|tornado|hurricane|flood|blackout|outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|72-hour|backup power)\b/i.test(txt);
+    return /\b(storm|tornado|hurricane|flood|blackout|outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|72-hour|backup power)\b/i.test(getArticleText());
+  }
+
+  function detectTopicScenario() {
+    const txt = getArticleText();
+    if (/\b(winter|freeze|blizzard|snowstorm|snow|ice storm|cold snap|sub-zero|polar|heating|hypothermia)\b/i.test(txt)) {
+      return { scenario: "winter_freeze", preferVehicle: false };
+    }
+    if (/\b(hurricane|tropical storm|cyclone|flood|tornado|coastal|evacuat|wildfire|severe storm)\b/i.test(txt)) {
+      return { scenario: "hurricane", preferVehicle: /\b(evacuat|highway|road|traffic|stranded)\b/i.test(txt) };
+    }
+    if (/\b(roadside|highway|car battery|jump starter|stranded|winter driving|vehicle)\b/i.test(txt)) {
+      return { scenario: "winter_freeze", preferVehicle: true };
+    }
+    return { scenario: "grid_outage", preferVehicle: false };
   }
 
   function getArticleCampaign() {
@@ -20,9 +130,95 @@
     return sec.replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "") || "general";
   }
 
+  function cleanBaseUrl(rawUrl) {
+    try {
+      const u = new URL(rawUrl);
+      u.search = "";
+      return u.toString();
+    } catch (_) {
+      return String(rawUrl || "").split("?")[0];
+    }
+  }
+
   function withUtm(url, medium) {
+    const base = cleanBaseUrl(url);
     const camp = getArticleCampaign();
-    return url + (url.indexOf("?") === -1 ? "?" : "&") + "utm_source=mwnwire&utm_medium=" + encodeURIComponent(medium) + "&utm_campaign=" + encodeURIComponent(camp);
+    return base + "?utm_source=mwnwire&utm_medium=" + encodeURIComponent(medium) + "&utm_campaign=" + encodeURIComponent(camp);
+  }
+
+  function pickProductsFromGear(gearJson) {
+    const scenarios = (gearJson && gearJson.scenarios) || FALLBACK_GEAR.scenarios;
+    const match = detectTopicScenario();
+    const list = (scenarios[match.scenario] || scenarios.grid_outage || []).slice();
+    if (match.preferVehicle) {
+      const vIdx = list.findIndex(function (p) { return /voltsafe|jump/i.test(p.title || ""); });
+      if (vIdx > 0) {
+        const picked = list.splice(vIdx, 1)[0];
+        list.unshift(picked);
+      }
+    } else if (!isEmergencyArticle()) {
+      // On non-emergency articles, lead with the lowest-friction $49.99 entry SKU
+      const pIdx = list.findIndex(function (p) { return /power bank|auvely/i.test(p.title || ""); });
+      if (pIdx > 0) {
+        const picked = list.splice(pIdx, 1)[0];
+        list.unshift(picked);
+      }
+    }
+    return list.length ? list : FALLBACK_GEAR.scenarios.grid_outage.slice();
+  }
+
+  function trackImpression(placement, product) {
+    if (impressionsSent[placement]) return;
+    impressionsSent[placement] = true;
+    try {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "elesurvivor_impression", {
+          placement: placement,
+          product_title: (product && product.title) || "",
+          campaign: getArticleCampaign(),
+          page_path: window.location.pathname || "/"
+        });
+      }
+    } catch (_) {}
+  }
+
+  function observeImpression(el, placement) {
+    if (!el || impressionsSent[placement]) return;
+    const fire = function () {
+      const p = products[idx] || products[0];
+      trackImpression(placement, p);
+    };
+    if ("IntersectionObserver" in window) {
+      const obs = new IntersectionObserver(function (entries) {
+        for (let i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) {
+            fire();
+            obs.disconnect();
+            break;
+          }
+        }
+      }, { threshold: 0.25 });
+      obs.observe(el);
+    } else {
+      fire();
+    }
+  }
+
+  function bindClickTracking(el, placement) {
+    if (!el || el.dataset.esTracked === "1") return;
+    el.dataset.esTracked = "1";
+    el.addEventListener("click", function () {
+      try {
+        if (window.goatcounter && typeof window.goatcounter.count === "function") {
+          const p = products[idx] || products[0];
+          window.goatcounter.count({
+            path: "event/elesurvivor-click/" + placement,
+            title: "EleSurvivor Click (" + placement + ": " + ((p && p.title) || "") + ")",
+            event: true
+          });
+        }
+      } catch (_) {}
+    });
   }
 
   function mountDesktopRail() {
@@ -35,7 +231,7 @@
     wrap.innerHTML = `
       <div class="es-rail-card">
         <div class="es-rail-head">
-          <span class="es-live-badge"><span class="es-pulse-dot"></span> STORM &amp; GRID READY</span>
+          <span class="es-live-badge"><span class="es-pulse-dot"></span> <span id="es-d-tag">STORM &amp; GRID READY</span></span>
           <span>PARTNER</span>
         </div>
         <div class="es-img-box">
@@ -45,7 +241,7 @@
         <div class="es-rail-body">
           <div class="es-kicker">EleSurvivor · U.S. Preparedness</div>
           <h3 id="es-d-title" class="es-prod-title"></h3>
-          <p class="es-desc">Field-tested gear for 72-hour blackouts, severe storms, and roadside emergencies.</p>
+          <p id="es-d-desc" class="es-desc">Field-tested gear for 72-hour blackouts, severe storms, and roadside emergencies.</p>
           <ul class="es-perks">
             <li>Fast U.S. shipping from EleSurvivor</li>
             <li>Built for real grid-down outages</li>
@@ -59,6 +255,7 @@
     } else {
       sidebar.appendChild(wrap);
     }
+    observeImpression(wrap, "sticky_sidebar");
   }
 
   function mountMobileInArticle() {
@@ -85,9 +282,12 @@
       </div>`;
     const anchor = paras[Math.min(1, paras.length - 1)];
     anchor.insertAdjacentElement("afterend", card);
+    observeImpression(card, "mobile_in_article");
   }
 
   function mountMobileStickyBar() {
+    // Do not overlap alerts.html gear cards or interactive controls
+    if (isAlertsPage()) return;
     if (sessionStorage.getItem("es_bar_closed") === "1") return;
     if (document.getElementById("es-mob-sticky")) return;
     const bar = document.createElement("div");
@@ -106,45 +306,67 @@
       sessionStorage.setItem("es_bar_closed", "1");
     });
     document.body.appendChild(bar);
+    observeImpression(bar, "mobile_bottom_bar");
   }
 
   function render() {
-    const p = PRODUCTS[idx];
+    const p = products[idx];
     if (!p) return;
-    const set = (id, fn) => { const el = document.getElementById(id); if (el) fn(el); };
-    set("es-d-img", el => el.src = p.img);
-    set("es-d-price", el => el.textContent = p.price);
-    set("es-d-title", el => el.textContent = p.title);
-    set("es-d-cta", el => el.href = withUtm(p.url, "sticky_sidebar"));
-    set("es-d-dots", el => {
-      el.innerHTML = PRODUCTS.map((_, i) =>
-        `<button type="button" class="es-dot ${i === idx ? "active" : ""}" data-i="${i}" aria-label="Product ${i+1}"></button>`
-      ).join("");
-      el.querySelectorAll(".es-dot").forEach(b => b.addEventListener("click", () => { idx = Number(b.dataset.i); render(); }));
+    const set = function (id, fn) { const el = document.getElementById(id); if (el) fn(el); };
+    set("es-d-tag", function (el) { el.textContent = p.tag || "STORM & GRID READY"; });
+    set("es-d-img", function (el) { el.src = p.img; el.alt = p.title || "EleSurvivor Gear"; });
+    set("es-d-price", function (el) { el.textContent = p.price; });
+    set("es-d-title", function (el) { el.textContent = p.title; });
+    set("es-d-desc", function (el) {
+      el.textContent = p.why || "Field-tested gear for 72-hour blackouts, severe storms, and roadside emergencies.";
+    });
+    set("es-d-cta", function (el) {
+      el.href = withUtm(p.url, "sticky_sidebar");
+      bindClickTracking(el, "sticky_sidebar");
+    });
+    set("es-d-dots", function (el) {
+      el.innerHTML = products.map(function (_, i) {
+        return '<button type="button" class="es-dot ' + (i === idx ? "active" : "") + '" data-i="' + i + '" aria-label="Product ' + (i + 1) + '"></button>';
+      }).join("");
+      el.querySelectorAll(".es-dot").forEach(function (b) {
+        b.addEventListener("click", function () { idx = Number(b.dataset.i); render(); });
+      });
     });
 
-    set("es-m-img", el => el.src = p.img);
-    set("es-m-title", el => el.textContent = p.title);
-    set("es-m-sub", el => el.textContent = p.price + " · Ready for blackouts & storms");
-    set("es-m-cta", el => el.href = withUtm(p.url, "mobile_in_article"));
+    set("es-m-img", function (el) { el.src = p.img; el.alt = p.title || "EleSurvivor"; });
+    set("es-m-title", function (el) { el.textContent = p.title; });
+    set("es-m-sub", function (el) { el.textContent = p.price + " · " + (p.tag || "Ready for blackouts & storms"); });
+    set("es-m-cta", function (el) {
+      el.href = withUtm(p.url, "mobile_in_article");
+      bindClickTracking(el, "mobile_in_article");
+    });
 
-    set("es-ms-img", el => el.src = p.img);
-    set("es-ms-title", el => el.textContent = p.title);
-    set("es-ms-price", el => el.textContent = p.price + " · EleSurvivor");
-    set("es-ms-cta", el => el.href = withUtm(p.url, "mobile_bottom_bar"));
+    set("es-ms-img", function (el) { el.src = p.img; el.alt = p.title || "EleSurvivor"; });
+    set("es-ms-title", function (el) { el.textContent = p.title; });
+    set("es-ms-price", function (el) { el.textContent = p.price + " · EleSurvivor"; });
+    set("es-ms-cta", function (el) {
+      el.href = withUtm(p.url, "mobile_bottom_bar");
+      bindClickTracking(el, "mobile_bottom_bar");
+    });
   }
 
   function init() {
+    products = pickProductsFromGear(FALLBACK_GEAR);
     mountDesktopRail();
     mountMobileInArticle();
     mountMobileStickyBar();
     render();
-    setInterval(() => {
-      if (document.getElementById("es-rail-wrap") || document.getElementById("es-mob-inline") || document.getElementById("es-mob-sticky")) {
-        idx = (idx + 1) % PRODUCTS.length;
-        render();
-      }
-    }, 5000);
+
+    fetch("/data/gear.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (d && d.scenarios) {
+          products = pickProductsFromGear(d);
+          idx = 0;
+          render();
+        }
+      })
+      .catch(function () {});
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

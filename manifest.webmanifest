@@ -2,7 +2,7 @@
   "name": "MWN Alerts & News",
   "short_name": "MWN Wire",
   "description": "Live U.S. severe weather alerts, offline 72-hour blackout calculator & checklist, and MWN readiness news.",
-  "start_url": "/?utm_source=pwa&utm_medium=homescreen",
+  "start_url": "/alerts.html?utm_source=pwa&utm_medium=homescreen",
   "scope": "/",
   "display": "standalone",
   "background_color": "#000000",

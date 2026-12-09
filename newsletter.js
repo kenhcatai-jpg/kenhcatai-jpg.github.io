@@ -140,6 +140,17 @@
     document.head.appendChild(style);
   }
 
+  async function parseJsonResponse(res) {
+    const rawText = await res.text();
+    if (!rawText || !rawText.trim()) return null;
+    try {
+      const parsed = JSON.parse(rawText);
+      return parsed && typeof parsed === "object" ? parsed : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
   async function submitEmail(cfg, email, category) {
     const provider = (cfg.provider || "").toLowerCase();
     const endpoint = cfg.endpoint || "";
@@ -157,9 +168,22 @@
         body: JSON.stringify(basePayload)
       });
       if (!res.ok) throw new Error("HTTP " + res.status);
-      const data = await res.json().catch(() => ({}));
-      if (data && (data.ok === false || data.success === false)) {
-        throw new Error(data.message || "Signup rejected");
+      const data = await parseJsonResponse(res);
+      if (!data) {
+        throw new Error("Invalid non-JSON response from signup webhook");
+      }
+      if (data.ok === false || data.success === false || data.status === "error") {
+        throw new Error(data.message || data.error || "Signup rejected");
+      }
+      const confirmed = (
+        data.ok === true ||
+        data.success === true ||
+        data.status === "ok" ||
+        data.status === "success" ||
+        data.result === "success"
+      );
+      if (!confirmed) {
+        throw new Error(data.message || "Signup not confirmed by webhook");
       }
       return;
     }
@@ -171,8 +195,8 @@
         body: JSON.stringify(basePayload)
       });
       if (!res.ok) throw new Error("HTTP " + res.status);
-      const data = await res.json().catch(() => ({}));
-      if (data && (data.errors || data.ok === false)) {
+      const data = await parseJsonResponse(res);
+      if (!data || data.errors || data.ok === false) {
         throw new Error("Formspree error");
       }
       return;
@@ -189,7 +213,7 @@
         }))
       });
       if (!res.ok) throw new Error("HTTP " + res.status);
-      const data = await res.json().catch(() => ({}));
+      const data = await parseJsonResponse(res);
       if (!(data && (data.success === "true" || data.success === true))) {
         throw new Error((data && data.message) || "Signup not confirmed");
       }
@@ -202,9 +226,9 @@
       body: JSON.stringify(basePayload)
     });
     if (!res.ok) throw new Error("HTTP " + res.status);
-    const data = await res.json().catch(() => ({}));
-    if (data && (data.ok === false || data.success === false)) {
-      throw new Error(data.message || "Signup not confirmed");
+    const data = await parseJsonResponse(res);
+    if (!data || data.ok === false || data.success === false) {
+      throw new Error((data && data.message) || "Signup not confirmed");
     }
   }
 
