@@ -4,11 +4,12 @@ Multi-desk Official RSS Wire Aggregator (BBC-style dense newsroom layout).
 Fetches ONLY public RSS metadata (headline, brief excerpt <= 155 chars,
 official RSS photojournalism thumbnail, timestamp, source, direct link).
 """
-import json, html, re, urllib.request
+import json, html, re, time, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+import editorial_guard as eg
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
@@ -283,8 +284,22 @@ def main():
     written_items = [x for x in all_items if x["url"] in written_urls]
     fresh_items = [x for x in all_items if x["url"] not in written_urls]
     written_items.sort(key=lambda x: x["published_at"], reverse=True)
-    fresh_items.sort(key=lambda x: (1 if x["image"] else 0, x["published_at"]), reverse=True)
-    merged = written_items + fresh_items[:180]
+    now_ts = time.time()
+    fresh_scores = {
+        x.get("url") or id(x): eg.score_article_priority(x, now_ts=now_ts)
+        for x in fresh_items
+    }
+    fresh_items.sort(
+        key=lambda x: (
+            fresh_scores[x.get("url") or id(x)]["score"],
+            x.get("published_at") or "",
+        ),
+        reverse=True,
+    )
+    kept_fresh = fresh_items[:180]
+    priority_hits = sum(1 for x in kept_fresh if fresh_scores[x.get("url") or id(x)]["is_priority"])
+    print(f"[PRIORITY-WIRE] {priority_hits}/{len(kept_fresh)} kept fresh wire items matched priority U.S. pillars.")
+    merged = written_items + kept_fresh
 
     out = {
         "updated_at": datetime.now(timezone.utc).isoformat(),

@@ -361,3 +361,321 @@ def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = ""
     if out and out[-1] not in ".!?…":
         out += "."
     return out
+
+
+def _compile_patterns(patterns: tuple[str, ...]) -> tuple[re.Pattern, ...]:
+    return tuple(re.compile(p, re.IGNORECASE) for p in patterns)
+
+
+PRIORITY_US_MILITARY_PATTERNS = _compile_patterns((
+    r"\bu\.?s\.?\s+(?:military|army|navy|air\s+force|marine\s+corps|marines|coast\s+guard|space\s+force|national\s+guard|troops|forces|defense)\b",
+    r"\bpentagon\b",
+    r"\bdepartment\s+of\s+defense\b",
+    r"\bdod\b",
+    r"\bveterans?\b",
+    r"\bveterans\s+affairs\b",
+    r"\bva\s+(?:benefits|hospital|healthcare|clinic|disability)\b",
+    r"\bjoint\s+chiefs\b",
+    r"\bcentcom\b",
+    r"\bindopacom\b",
+    r"\bnorad\b",
+    r"\buss\s+[a-z]+\b",
+    r"\baircraft\s+carrier\b",
+    r"\bfighter\s+jet\b",
+    r"\bf-(?:16|22|35)\b",
+    r"\bb-(?:2|52)\b",
+    r"\bstealth\s+bomber\b",
+    r"\bnavy\s+(?:ship|destroyer|submarine|fleet)\b",
+    r"\bmilitary\s+(?:base|history|aid|strike|operation|budget)\b",
+    r"\bactive\s+duty\b",
+    r"\bservice\s+members?\b",
+    r"\bmedal\s+of\s+honor\b",
+    r"\bpurple\s+heart\b",
+    r"\barlington\s+national\s+cemetery\b",
+    r"\bmemorial\s+day\b",
+    r"\bveterans\s+day\b",
+    r"\bpearl\s+harbor\b",
+    r"\bd-day\b",
+    r"\bworld\s+war\s+(?:ii|2|i|1)\b",
+    r"\bvietnam\s+war\b",
+    r"\bkorean\s+war\b",
+    r"\bcold\s+war\b",
+    r"\bairstrike\b",
+    r"\bmissile\s+defense\b",
+    r"\bndaa\b",
+    r"\bwest\s+point\b",
+    r"\bfort\s+(?:liberty|bragg|cavazos|hood|campbell|moore|benning)\b",
+))
+
+PRIORITY_US_POLITICS_LEGAL_PATTERNS = _compile_patterns((
+    r"\bwhite\s+house\b",
+    r"\boval\s+office\b",
+    r"\bu\.?s\.?\s+(?:senate|house|congress|supreme\s+court|justice\s+department|attorney\s+general|constitution)\b",
+    r"\bsenate\b",
+    r"\bcongress\b",
+    r"\bcongressional\b",
+    r"\bcapitol\s+hill\b",
+    r"\blawmakers?\b",
+    r"\bsenators?\b",
+    r"\bhouse\s+speaker\b",
+    r"\bdoj\b",
+    r"\bdepartment\s+of\s+justice\b",
+    r"\bsupreme\s+court\b",
+    r"\bscotus\b",
+    r"\bfederal\s+(?:court|judge|prosecutors?|indictment|ruling|appeals?|law|agency|government|shutdown|reserve)\b",
+    r"\battorney\s+general\b",
+    r"\bfbi\b",
+    r"\bdhs\b",
+    r"\bhomeland\s+security\b",
+    r"\bice\s+(?:raids?|agents?|enforcement)\b",
+    r"\bborder\s+(?:patrol|security|bill|wall)\b",
+    r"\bexecutive\s+order\b",
+    r"\bimpeach(?:ment)?\b",
+    r"\bsubpoena\b",
+    r"\bindict(?:ed|ment)\b",
+    r"\bconstitutional\b",
+    r"\bfirst\s+amendment\b",
+    r"\bsecond\s+amendment\b",
+    r"\btariff(?:s)?\b",
+    r"\bsanctions?\b",
+    r"\btrump\b",
+    r"\bbiden\b",
+    r"\bvance\b",
+    r"\bgop\b",
+    r"\brepublicans?\b",
+    r"\bdemocrats?\b",
+    r"\bmidterm\b",
+    r"\bpresidential\s+(?:race|election|order|campaign)\b",
+))
+
+PRIORITY_SEVERE_WEATHER_GRID_PATTERNS = _compile_patterns((
+    r"\bsevere\s+weather\b",
+    r"\bwinter\s+storm\b",
+    r"\bblizzard\b",
+    r"\bice\s+storm\b",
+    r"\bsnowstorm\b",
+    r"\bnor'?easter\b",
+    r"\barctic\s+blast\b",
+    r"\bpolar\s+vortex\b",
+    r"\bfreeze\s+warning\b",
+    r"\bwind\s+chill\b",
+    r"\btornado(?:es)?\b",
+    r"\btwister\b",
+    r"\bhurricane\b",
+    r"\btropical\s+storm\b",
+    r"\bstorm\s+surge\b",
+    r"\bflash\s+flood(?:ing|s)?\b",
+    r"\bflood\s+warning\b",
+    r"\bwildfire(?:s)?\b",
+    r"\bred\s+flag\s+warning\b",
+    r"\bheat\s*wave\b",
+    r"\bexcessive\s+heat\b",
+    r"\bearthquake\b",
+    r"\btsunami\b",
+    r"\bhailstorm\b",
+    r"\bderecho\b",
+    r"\bpower\s+outage(?:s)?\b",
+    r"\bblackout(?:s)?\b",
+    r"\brolling\s+blackout(?:s)?\b",
+    r"\bpower\s+grid\b",
+    r"\belectric\s+grid\b",
+    r"\bgrid\s+(?:failure|strain|emergency|collapse|reliability|operator)\b",
+    r"\bercot\b",
+    r"\bnerc\b",
+    r"\bferc\b",
+    r"\bnoaa\b",
+    r"\bnational\s+weather\s+service\b",
+    r"\bnws\b",
+    r"\bfema\b",
+    r"\bevacuation(?:s)?\b",
+    r"\bstate\s+of\s+emergency\b",
+    r"\bboil\s+water\b",
+    r"\bsubstation\b",
+    r"\bwithout\s+power\b",
+    r"\butility\s+(?:rate|bills?|outage|emergency)\b",
+))
+
+DEMOTE_SPORT_ENTERTAINMENT_PATTERNS = _compile_patterns((
+    r"\bnfl\b",
+    r"\bnba\b",
+    r"\bmlb\b",
+    r"\bnhl\b",
+    r"\bmls\b",
+    r"\bncaa\b",
+    r"\bufc\b",
+    r"\bpga\b",
+    r"\bfifa\b",
+    r"\bpremier\s+league\b",
+    r"\bchampions\s+league\b",
+    r"\bworld\s+cup\b",
+    r"\bolympics?\b",
+    r"\bsuper\s+bowl\b",
+    r"\bworld\s+series\b",
+    r"\bplayoffs?\b",
+    r"\bquarterback\b",
+    r"\bpitcher(?:s)?\b",
+    r"\btouchdown\b",
+    r"\bhome\s+run\b",
+    r"\bgoalkeeper\b",
+    r"\btransfer\s+window\b",
+    r"\btennis\b",
+    r"\bwimbledon\b",
+    r"\bgolf\b",
+    r"\bcricket\b",
+    r"\brugby\b",
+    r"\bformula\s+1\b",
+    r"\bf1\s+race\b",
+    r"\bcelebrity\b",
+    r"\bhollywood\b",
+    r"\bbox\s+office\b",
+    r"\boscars?\b",
+    r"\bgrammys?\b",
+    r"\bemmys?\b",
+    r"\bred\s+carpet\b",
+    r"\balbum\s+review\b",
+    r"\bmovie\s+review\b",
+    r"\btv\s+review\b",
+    r"\bconcert\s+tour\b",
+    r"\bpop\s+star\b",
+    r"\breality\s+tv\b",
+    r"\bkardashian\b",
+    r"\btaylor\s+swift\b",
+    r"\bbroadway\b",
+    r"\bfashion\s+week\b",
+    r"\bmet\s+gala\b",
+    r"\bbook\s+review\b",
+    r"\bvideo\s+game\s+review\b",
+    r"\bstreaming\s+guide\b",
+))
+
+DEMOTE_MINOR_LOCAL_PATTERNS = _compile_patterns((
+    r"\blocal\s+(?:council|bakery|restaurant|cafe|park|library|museum|festival|parade|fair)\b",
+    r"\bcity\s+council\b",
+    r"\btown\s+hall\b",
+    r"\bschool\s+board\b",
+    r"\bpta\b",
+    r"\bribbon\s+cutting\b",
+    r"\bcharity\s+run\b",
+    r"\bbake\s+sale\b",
+    r"\bpet\s+adoption\b",
+    r"\bdog\s+show\b",
+    r"\bcat\s+video\b",
+    r"\brecipes?\b",
+    r"\bkids['’]?\s+meals?\b",
+    r"\bgift\s+guide\b",
+    r"\bhoroscope\b",
+    r"\bcrossword\b",
+    r"\bwordle\b",
+    r"\bdaily\s+quiz\b",
+    r"\bretirement\s+party\b",
+    r"\bhigh\s+school\s+(?:band|prom|team)\b",
+    r"\bcounty\s+fair\b",
+    r"\bfarmers['’]?\s+market\b",
+    r"\bparking\s+meter\b",
+    r"\bpothole\b",
+    r"\bhoa\b",
+    r"\bhomeowners\s+association\b",
+    r"faces\s+a\s+new\s+challenge:\s+retirement",
+))
+
+DEMOTE_FOREIGN_LOCAL_PATTERNS = _compile_patterns((
+    r"\bcornwall\b",
+    r"\byorkshire\b",
+    r"\bmanchester\b",
+    r"\bbirmingham\b",
+    r"\bscotland\b",
+    r"\bwales\b",
+    r"\bnhs\s+trust\b",
+    r"\bcouncil\s+tax\b",
+    r"\btube\s+strike\b",
+    r"\brail\s+strike\s+in\s+uk\b",
+))
+
+_CATEGORY_BASELINES = {
+    "US & Canada": 4.0,
+    "Earth": 4.0,
+    "Business": 1.0,
+    "World": 1.0,
+    "Innovation": 0.0,
+    "Culture": -20.0,
+    "Sport": -20.0,
+    "Sports": -20.0,
+    "Entertainment": -20.0,
+    "Lifestyle": -20.0,
+}
+
+_SECONDARY_CATS = {"Culture", "Sport", "Sports", "Entertainment", "Lifestyle"}
+
+
+def _count_pattern_hits(text: str, patterns: tuple[re.Pattern, ...]) -> int:
+    if not text:
+        return 0
+    return sum(1 for pat in patterns if pat.search(text))
+
+
+def score_article_priority(item: dict, now_ts: float | None = None) -> dict:
+    """Score an article candidate for U.S. audience retention and Reels/Shorts potential."""
+    title = str(item.get("title") or "")
+    summary = str(item.get("summary") or "")
+    category = str(item.get("category") or "World")
+    combined = f"{title} {summary}".strip()
+
+    total_score = _CATEGORY_BASELINES.get(category, 0.0)
+    matched_pillars: list[str] = []
+    demote_tags: list[str] = []
+
+    pillar_specs = (
+        ("us_military_veterans", PRIORITY_US_MILITARY_PATTERNS, 30.0, 6.0, 48.0),
+        ("us_politics_legal", PRIORITY_US_POLITICS_LEGAL_PATTERNS, 26.0, 5.0, 42.0),
+        ("severe_weather_grid", PRIORITY_SEVERE_WEATHER_GRID_PATTERNS, 28.0, 6.0, 46.0),
+    )
+    for name, patterns, base_w, step_w, cap_w in pillar_specs:
+        title_hits = _count_pattern_hits(title, patterns)
+        total_hits = _count_pattern_hits(combined, patterns)
+        if total_hits > 0:
+            matched_pillars.append(name)
+            pillar_score = min(cap_w, base_w + (total_hits - 1) * step_w)
+            if title_hits > 0:
+                pillar_score += 4.0
+            total_score += pillar_score
+
+    sport_hits = _count_pattern_hits(combined, DEMOTE_SPORT_ENTERTAINMENT_PATTERNS)
+    if category in _SECONDARY_CATS or sport_hits > 0:
+        demote_tags.append("sport_entertainment")
+        if sport_hits > 0:
+            kw_pen = min(36.0, 22.0 + (sport_hits - 1) * 5.0)
+            if category in _SECONDARY_CATS:
+                # Category baseline already applies -20.0; cap combined penalty at -48.0.
+                kw_pen = min(kw_pen, 28.0)
+            total_score -= kw_pen
+
+    local_hits = _count_pattern_hits(combined, DEMOTE_MINOR_LOCAL_PATTERNS)
+    if local_hits > 0:
+        demote_tags.append("minor_local_fluff")
+        local_pen = min(28.0, 18.0 + (local_hits - 1) * 4.0)
+        if matched_pillars:
+            local_pen *= 0.5
+        total_score -= local_pen
+
+    if not matched_pillars:
+        foreign_hits = _count_pattern_hits(combined, DEMOTE_FOREIGN_LOCAL_PATTERNS)
+        if foreign_hits > 0:
+            demote_tags.append("foreign_local")
+            total_score -= 12.0
+
+    ts = parse_iso_ts(str(item.get("published_at") or ""))
+    if ts is not None:
+        ref_ts = now_ts if now_ts is not None else time.time()
+        age_hours = max(0.0, (ref_ts - ts) / 3600.0)
+        recency_bonus = max(0.0, 12.0 - age_hours * 0.35)
+    else:
+        recency_bonus = 6.0
+    total_score += recency_bonus
+
+    return {
+        "score": round(total_score, 2),
+        "is_priority": bool(matched_pillars),
+        "is_demoted": bool(demote_tags) and not bool(matched_pillars),
+        "pillars": matched_pillars,
+        "demotions": demote_tags,
+    }

@@ -352,41 +352,61 @@ def prioritize_unwritten(
     secondary_order: tuple[str, ...] = SECONDARY_CATEGORIES,
     reserve_secondary: int = MAX_SECONDARY_PER_RUN,
 ) -> list[dict]:
-    """Put reserved alternating secondary candidates first, then interleave core categories round-robin."""
-    buckets: dict[str, list[dict]] = {}
-    for item in unwritten:
+    """Rank unwritten candidates: Tier 1 U.S. priority pillars -> Tier 2 core round-robin -> Tier 3 demoted/secondary."""
+    now_ts = time.time()
+    scored_pairs: list[tuple[dict, dict]] = [
+        (item, eg.score_article_priority(item, now_ts=now_ts))
+        for item in unwritten
+    ]
+
+    priority_tier: list[tuple[dict, dict]] = []
+    core_buckets: dict[str, list[tuple[dict, dict]]] = {}
+    demoted_core: list[tuple[dict, dict]] = []
+    secondary_buckets: dict[str, list[tuple[dict, dict]]] = {}
+    other_items: list[tuple[dict, dict]] = []
+
+    for item, sc in scored_pairs:
         cat = item.get("category", "World")
-        buckets.setdefault(cat, []).append(item)
-    for lst in buckets.values():
-        lst.sort(key=lambda a: a.get("published_at") or "", reverse=True)
+        is_sec = cat in SECONDARY_CATEGORIES
+        if sc["is_priority"] and ((not is_sec and sc["score"] >= 22.0) or (is_sec and sc["score"] >= 28.0)):
+            priority_tier.append((item, sc))
+        elif cat in CORE_CATEGORIES:
+            if sc["is_demoted"]:
+                demoted_core.append((item, sc))
+            else:
+                core_buckets.setdefault(cat, []).append((item, sc))
+        elif is_sec:
+            secondary_buckets.setdefault(cat, []).append((item, sc))
+        else:
+            other_items.append((item, sc))
 
-    ordered: list[dict] = []
-    reserved_counts: dict[str, int] = {}
-    if reserve_secondary > 0:
-        for idx, c in enumerate(secondary_order):
-            cap = 3 if idx == 0 else 2
-            q = buckets.get(c, [])
-            take = q[:cap]
-            ordered.extend(take)
-            reserved_counts[c] = len(take)
+    sort_key = lambda pair: (pair[1]["score"], pair[0].get("published_at") or "")
+    priority_tier.sort(key=sort_key, reverse=True)
+    for lst in core_buckets.values():
+        lst.sort(key=sort_key, reverse=True)
+    demoted_core.sort(key=sort_key, reverse=True)
+    for lst in secondary_buckets.values():
+        lst.sort(key=sort_key, reverse=True)
+    other_items.sort(key=sort_key, reverse=True)
 
-    core_queues = [buckets.get(c, []) for c in CORE_CATEGORIES]
+    ordered: list[dict] = [item for item, _ in priority_tier]
+
+    core_queues = [core_buckets.get(c, []) for c in CORE_CATEGORIES]
     idx = 0
     while True:
         added = False
         for q in core_queues:
             if idx < len(q):
-                ordered.append(q[idx])
+                ordered.append(q[idx][0])
                 added = True
         if not added:
             break
         idx += 1
 
+    ordered.extend(item for item, _ in demoted_core)
     for c in secondary_order:
-        ordered.extend(buckets.get(c, [])[reserved_counts.get(c, 0):])
-    for c, q in buckets.items():
-        if c not in CORE_CATEGORIES and c not in SECONDARY_CATEGORIES:
-            ordered.extend(q)
+        ordered.extend(item for item, _ in secondary_buckets.get(c, []))
+    ordered.extend(item for item, _ in other_items)
     return ordered
 
 
@@ -458,6 +478,10 @@ def main():
         secondary_order=sec_order,
         reserve_secondary=MAX_SECONDARY_PER_RUN,
     )
+    for rank_i, cand in enumerate(unwritten[:6], 1):
+        sc = eg.score_article_priority(cand, now_ts=now_ts)
+        tag = f"pillars={sc['pillars']}" if sc["pillars"] else (f"demoted={sc['demotions']}" if sc["demotions"] else "standard")
+        print(f"[PRIORITY-RANK] #{rank_i} score={sc['score']} {tag} ({cand.get('category', 'World')}) {cand.get('title', '')[:60]}")
     for item in unwritten:
         if written >= MAX_NEW_PER_RUN:
             break
