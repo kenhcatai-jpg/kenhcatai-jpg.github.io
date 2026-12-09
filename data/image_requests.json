@@ -284,5 +284,29 @@
     "img_id": "b478e62cd8",
     "status": "done",
     "fulfilled_at": 1796769230
+  },
+  {
+    "img_id": "700cb476eb",
+    "url": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/",
+    "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
+    "category": "US & Canada",
+    "summary": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the…",
+    "requires_real_photo": false,
+    "allows_ai_illustration": false,
+    "search_queries": [
+      "artificial intelligence screen",
+      "chatbot interface screen",
+      "laptop computer code"
+    ],
+    "context_queries": [
+      "computer keyboard glow",
+      "digital screen light",
+      "american city street"
+    ],
+    "ai_prompt": "",
+    "target_path": "assets/images/700cb476eb.jpg",
+    "status": "pending",
+    "reason": "Round1-6Src REJECTED ALL (All candidates fail editorial standards or depict unrelated military/stock subjects.) -> Round2-Context-6Src REJEC",
+    "requested_at": 1796803962
   }
 ]
