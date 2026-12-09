@@ -1,7 +1,85 @@
 {
-  "updated_at": "2026-12-09T08:05:28.069253+00:00",
-  "total": 330,
+  "updated_at": "2026-12-09T10:05:27.179621+00:00",
+  "total": 334,
   "articles": [
+    {
+      "title": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.",
+      "url": "https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html",
+      "summary": "The Supreme Court is weighing whether local zoning laws can block an Ohio man from hosting Orthodox Jewish prayer services in his suburban home, a case that tests the boundaries of…",
+      "image": "https://mwnwire.live/assets/images/409a0b6efe.jpg?v=a5e211e3",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T10:00:42+00:00",
+      "image_credit": "Photo: Jarek Tuszyński / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court_-_corrected.jpg",
+      "image_license_name": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "card_summary": "The Supreme Court is weighing whether local zoning laws can block an Ohio man from hosting Orthodox Jewish prayer services in his suburban home, a case that tests the boundaries of…"
+    },
+    {
+      "title": "After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement",
+      "url": "https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html",
+      "summary": "After a career spanning 5,000 surgical procedures, Dr.",
+      "image": "https://mwnwire.live/assets/images/9263baa334.jpg?v=da9e2aee",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-09T10:00:34+00:00",
+      "image_credit": "Photo: sasint / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/surgery-hospital-1807541/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "After a career spanning 5,000 surgical procedures, Dr."
+    },
+    {
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Anthropic is restricting access to its newest artificial intelligence models as industry leaders warn that the technology could be weaponized by hackers, according to a report from BBC…",
+      "image": "https://mwnwire.live/assets/images/71f560df61.jpg?v=15c17846",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-09T09:49:37+00:00",
+      "card_summary": "Anthropic is restricting access to its newest artificial intelligence models as industry leaders warn that the technology could be weaponized by hackers, according to a report from BBC…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@florianolv?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Florian Olivo</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Talon gets its claws into Royal Navy's carrier drone trials",
+      "url": "https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224",
+      "summary": "The Royal Navy plans to launch jet-powered Talon drones from its aircraft carriers by late 2027, marking a significant shift toward unmanned aerial operations at sea.",
+      "image": "https://mwnwire.live/assets/images/ef5f192ff3.jpg?v=ababe707",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-09T09:30:00+00:00",
+      "image_credit": "Photo: SrA Aidan Martinez Rosiere / U.S. DoD / DVIDS",
+      "image_source_url": "https://www.dvidshub.net/image/10115633/us-sof-performs-integrated-mio-training-with-royal-navy",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright",
+      "card_summary": "The Royal Navy plans to launch jet-powered Talon drones from its aircraft carriers by late 2027, marking a significant shift toward unmanned aerial operations at sea."
+    },
+    {
+      "title": "Spotify is cutting 5 percent of its global workforce",
+      "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+      "summary": "Spotify is slashing roughly 400 jobs, representing five percent of its global workforce, as the music streaming giant scales back its headcount.",
+      "image": "https://mwnwire.live/assets/images/95266be2dc.jpg?v=a9527b27",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-09T09:03:19+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@robanderson72?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Robert Anderson</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Spotify is slashing roughly 400 jobs, representing five percent of its global workforce, as the music streaming giant scales back its headcount."
+    },
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "summary": "A projectile launched by Yemen’s Houthi rebels struck a high-rise building in Riyadh on Tuesday night, injuring at least 13 people.",
+      "image": "https://mwnwire.live/assets/images/1c3c913ace.jpg?v=1455f115",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-09T08:23:34+00:00",
+      "image_credit": "Photo: B.alotaby / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+      "image_license_name": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "card_summary": "A projectile launched by Yemen’s Houthi rebels struck a high-rise building in Riyadh on Tuesday night, injuring at least 13 people."
+    },
     {
       "title": "Iran in public shutdown over flu outbreak and gas shortages",
       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
@@ -10,11 +88,11 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-09T07:55:55+00:00",
+      "card_summary": "Iranian authorities have ordered a nationwide public shutdown as the country grapples with a dual crisis of a spreading flu outbreak and critical gas shortages, according to a report by…",
       "image_credit": "Photo: Behrooz Rezvani / Wikimedia Commons (CC BY 3.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Frist_Snow,_2011_Winter,_Tehran_-_panoramio.jpg",
       "image_license_name": "CC BY 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
-      "card_summary": "Iranian authorities have ordered a nationwide public shutdown as the country grapples with a dual crisis of a spreading flu outbreak and critical gas shortages, according to a report by…"
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
@@ -24,8 +102,8 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-09T07:34:38+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@anna_kharkivska?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Anna Kharkivska</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "British lawmakers have summoned the chief executive of JCB to explain allegations that the company’s heavy machinery is still reaching Russia despite international sanctions, according to…"
+      "card_summary": "British lawmakers have summoned the chief executive of JCB to explain allegations that the company’s heavy machinery is still reaching Russia despite international sanctions, according to…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@anna_kharkivska?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Anna Kharkivska</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Vietnam unveils plans for Trump Tower after new tariffs announced",
@@ -35,22 +113,11 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-09T06:52:16+00:00",
+      "card_summary": "Vietnam has unveiled plans to build a Trump Tower in Hanoi just weeks after the United States announced a 35% tariff on Vietnamese imports, according to reporting from CBS News.",
       "image_credit": "Photo: Shealeah Craighead / Wikimedia Commons (Public Domain)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait_(cropped).jpg",
       "image_license_name": "Public Domain",
-      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "card_summary": "Vietnam has unveiled plans to build a Trump Tower in Hanoi just weeks after the United States announced a 35% tariff on Vietnamese imports, according to reporting from CBS News."
-    },
-    {
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Anthropic is restricting access to its newest artificial intelligence models as industry leaders warn that the technology could be weaponized by hackers, according to a report from BBC…",
-      "image": "https://mwnwire.live/assets/images/71f560df61.jpg?v=15c17846",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-09T06:36:58+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@florianolv?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Florian Olivo</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Anthropic is restricting access to its newest artificial intelligence models as industry leaders warn that the technology could be weaponized by hackers, according to a report from BBC…"
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
       "title": "Scotland's climate risk outpacing preparedness, advisors warn",
@@ -62,6 +129,20 @@
       "published_at": "2026-12-09T06:04:41+00:00",
       "card_summary": "Scotland’s efforts to shield its infrastructure from extreme weather are failing to keep pace with escalating environmental threats, according to a new assessment from the Climate Change…",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@bjorns?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Bjorn Snelders</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+      "summary": "Iceland’s climate minister is warning that the potential collapse of the Atlantic Meridional Overturning Circulation represents an existential threat to global stability, according to…",
+      "image": "https://mwnwire.live/assets/images/797c4e5d8e.jpg?v=e4262f1b",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-09T06:00:02+00:00",
+      "image_credit": "Photo: US army / Wikimedia Commons (Public Domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ocean_currents_1943_(borderless)3.png",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "card_summary": "Iceland’s climate minister is warning that the potential collapse of the Atlantic Meridional Overturning Circulation represents an existential threat to global stability, according to…"
     },
     {
       "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
@@ -85,11 +166,11 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-09T05:00:04+00:00",
+      "card_summary": "Julia King, a top climate adviser to the British government, warned of a potential retreat from national environmental commitments as Scotland struggles to address extreme weather risks…",
       "image_credit": "Photo: liushuquan / Pixabay",
       "image_source_url": "https://pixabay.com/photos/thames-london-river-uk-city-541456/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Julia King, a top climate adviser to the British government, warned of a potential retreat from national environmental commitments as Scotland struggles to address extreme weather risks…"
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
@@ -236,8 +317,8 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-08T23:50:58+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@clark_fransa?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Arnold Francisca</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "A biotech CEO is challenging Anthropic by building a custom benchmark to prove the AI startup is nerfing its Claude models, according to a report from The Register."
+      "card_summary": "A biotech CEO is challenging Anthropic by building a custom benchmark to prove the AI startup is nerfing its Claude models, according to a report from The Register.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@clark_fransa?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Arnold Francisca</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
@@ -505,7 +586,7 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
-      "title": "Enhanced geothermal: too risky to finance, too important not to",
+      "title": "Enhanced geothermal is too risky to finance, but too important not to",
       "url": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
       "summary": "Energy developers and federal regulators face a narrowing window to scale enhanced geothermal systems as the U.S.",
       "image": "https://mwnwire.live/assets/images/b460f21c05.jpg?v=eb7c87d2",
@@ -2503,6 +2584,132 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "Families of Trans Children and Teens Adrift Amid Shifting Landscape",
+      "url": "https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html",
+      "summary": "Major pediatric hospitals have halted gender treatments, citing pressure from the Trump administration. Some parents say the clear guidance they once got…",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T10:00:12+00:00"
+    },
+    {
+      "title": "Are you shopping for ACA health insurance? Tell us about your experience",
+      "url": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
+      "summary": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T10:00:00+00:00"
+    },
+    {
+      "title": "Thousands 'sleep out' in solidarity with homeless this year",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
+      "summary": "This year marks the 15th in which people sleep outside to raise money and awareness for efforts to reduce homelessness. But this year has also brought a…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T10:00:00+00:00"
+    },
+    {
+      "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
+      "summary": "The Supreme Court will weigh the legality of the Trump administration's policy on deporting migrants to countries where they have no prior ties;…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T10:00:00+00:00"
+    },
+    {
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-09T09:57:07+00:00"
+    },
+    {
+      "title": "CIA interfered with 'Havana syndrome' research, government report says",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069907/cia-interfered-with-havana-syndrome-research-government-report-says",
+      "summary": "NPR's Leila Fadel speaks with journalist Michael Rey about a new government report that acknowledges the CIA manipulated research into \"Havana Syndrome\"…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T09:43:21+00:00"
+    },
+    {
+      "title": "New York City Mayor Zohran Mamdani unveils proposal to tax the rich",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069796/new-york-city-mayor-zohran-mamdani-unveils-proposal-to-tax-the-rich",
+      "summary": "New York City Mayor Zohran Mamdani unveiled a proposal for how he would raise taxes on wealthy New Yorkers and big businesses, pairing the announcement…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T09:43:12+00:00"
+    },
+    {
+      "title": "A group that reviews civil rights-era cold cases could be shut down",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6065230/a-group-that-reviews-civil-rights-era-cold-cases-could-be-shut-down",
+      "summary": "A group that's been looking into civil rights-era cold cases could be dismantled if Congress doesn't act, keeping thousands of federal documents in limbo.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T09:42:41+00:00"
+    },
+    {
+      "title": "Ceremony marks the start of construction for the USS Doris Miller",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069484/ceremony-marks-the-start-of-construction-for-the-uss-doris-miller",
+      "summary": "A ceremony was held over the weekend to start construction of the USS Doris Miller, named after an African American World War Two hero. The Trump…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T09:41:10+00:00"
+    },
+    {
+      "title": "No more application data silos: Everpure outlines the secret to data management success",
+      "url": "https://www.theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482",
+      "summary": "Data stuck in application silos holds up everything. And it really holds up AI success.",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-09T09:00:00+00:00"
+    },
+    {
+      "title": "How Bellingham is building a brand beyond the game",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
+      "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand…",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-09T08:26:17+00:00"
+    },
+    {
+      "title": "What xG tells us about how well Premier League teams are playing",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss",
+      "summary": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-09T08:24:05+00:00"
+    },
+    {
+      "title": "Joshua respects Fury but they'll never be friends - Hearn",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
+      "summary": "In his BBC Sport column, promoter Eddie Hearn discusses Anthony Joshua's emotional training camp, rivalry with Tyson Fury and retirement plans.",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-09T08:17:28+00:00"
+    },
+    {
+      "title": "Search for Townsend's successor under way, says SRU",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5lykplp4kr0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Scottish Rugby performance director David Nucifora talks Gregor Townsend's successor as head coach, player pathways and finding more Test-match animals.",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-09T08:01:12+00:00"
+    },
+    {
       "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
       "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
       "summary": "With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.",
@@ -2512,22 +2719,22 @@
       "published_at": "2026-12-09T07:27:48+00:00"
     },
     {
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9e852zp0rryo?at_medium=RSS&at_campaign=rss",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-09T07:06:53+00:00"
-    },
-    {
-      "title": "How friends risked a house deposit on radio rights after sandpapergate",
+      "title": "The friends who risked a house deposit on radio rights after sandpapergate",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
       "summary": "How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.",
       "image": "",
       "source": "BBC Sport",
       "category": "Sport",
       "published_at": "2026-12-09T06:34:19+00:00"
+    },
+    {
+      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+      "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-09T06:17:35+00:00"
     },
     {
       "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
@@ -2539,15 +2746,6 @@
       "published_at": "2026-12-09T06:00:03+00:00"
     },
     {
-      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-      "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’. The collapse of the key Atlantic…",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-09T06:00:02+00:00"
-    },
-    {
       "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
       "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
@@ -2557,13 +2755,22 @@
       "published_at": "2026-12-09T05:54:58+00:00"
     },
     {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "title": "Justice for Mrs Bennet: new Pride and Prejudice puts motherhood at the centre of one of the greatest love stories of all time |…",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/09/olivia-colman-mrs-bennet-pride-and-prejudice-adaptation-motherhood-speech-virginia-trioli",
+      "summary": "The romance is still there, of course – but it is the tenderness with which Mrs Bennet is rendered that is most affecting. There is a moment in the new…",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-09T05:46:52+00:00"
+      "source": "The Guardian Culture",
+      "category": "Culture",
+      "published_at": "2026-12-09T05:00:05+00:00"
+    },
+    {
+      "title": "Forget Barbenheimer! Brace yourself for Dunesday – and the $1,000 ticket",
+      "url": "https://www.theguardian.com/film/2026/dec/09/barbenheimer-dunesday-dune-part-three-avengers-doomsday-cinemaxxing",
+      "summary": "As Avengers: Doomsday and Dune: Part Three go head to head at the box office, we look at how movies became super-event experiences. Are we now in the age…",
+      "image": "",
+      "source": "The Guardian Culture",
+      "category": "Culture",
+      "published_at": "2026-12-09T05:00:03+00:00"
     },
     {
       "title": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
@@ -2582,15 +2789,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-09T04:31:29+00:00"
-    },
-    {
-      "title": "Ferrari boss says controversial EV was launched in wrong colour",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-09T04:23:48+00:00"
     },
     {
       "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
@@ -2692,7 +2890,7 @@
       "published_at": "2026-12-09T00:07:34+00:00"
     },
     {
-      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "title": "Are you one of the millions who will get a £10 Christmas bonus?",
       "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
       "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
       "image": "",
@@ -2755,15 +2953,6 @@
       "published_at": "2026-12-08T23:06:51+00:00"
     },
     {
-      "title": "California Open-Carry Ban Upheld by Appeals Court",
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/guns-open-carry-california.html",
-      "summary": "The plaintiff said he would appeal the ruling to the Supreme Court.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T22:58:20+00:00"
-    },
-    {
       "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
       "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
       "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief…",
@@ -2809,15 +2998,6 @@
       "published_at": "2026-12-08T22:02:35+00:00"
     },
     {
-      "title": "JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
-      "summary": "The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of…",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T21:51:00+00:00"
-    },
-    {
       "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
       "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
       "summary": "Record-setting year for Redmond's security flaws",
@@ -2852,15 +3032,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-08T21:10:33+00:00"
-    },
-    {
-      "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about…",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-08T21:06:21+00:00"
     },
     {
       "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
@@ -2980,15 +3151,6 @@
       "published_at": "2026-12-08T18:46:52+00:00"
     },
     {
-      "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
-      "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
-      "summary": "Here's hoping you're in a kernel update-level holiday lull right about now",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-08T18:46:00+00:00"
-    },
-    {
       "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
       "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
       "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively,…",
@@ -2996,33 +3158,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-08T18:21:20+00:00"
-    },
-    {
-      "title": "Klitschko predicts victory for 'powerhouse' Joshua",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
-      "summary": "Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-anticipated fight in Cardiff on Friday.",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-08T18:20:50+00:00"
-    },
-    {
-      "title": "SQLite 3.55.0 ends the database's entirely human-written run",
-      "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
-      "summary": "Creator turns to coding assistants as AI-generated bug reports swamp small team",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-08T18:15:00+00:00"
-    },
-    {
-      "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-      "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-08T18:14:38+00:00"
     },
     {
       "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
@@ -3043,13 +3178,13 @@
       "published_at": "2026-12-08T17:51:37+00:00"
     },
     {
-      "title": "LLMs are driving Lisp OS experimentation",
-      "url": "https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291",
-      "summary": "Claude and kin lend a hand to computing's more unconventional projects",
+      "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+      "url": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
+      "summary": ". Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear…",
       "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-08T17:30:00+00:00"
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-08T17:34:46+00:00"
     },
     {
       "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
@@ -3106,15 +3241,6 @@
       "published_at": "2026-12-08T17:00:00+00:00"
     },
     {
-      "title": "Athletes should not be punished if their country is at war - Coventry",
-      "url": "https://www.bbc.co.uk/sport/olympics/articles/cmd71perp10lo?at_medium=RSS&at_campaign=rss",
-      "summary": "International Olympic Committee president Kirsty Coventry says \"athletes should not be punished\" with bans even if their countries are at war.",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-08T16:58:49+00:00"
-    },
-    {
       "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
       "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
       "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal. Mark Carney ’s Liberal government has…",
@@ -3122,6 +3248,24 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-08T16:52:36+00:00"
+    },
+    {
+      "title": "Jon Stewart on Jensen Huang: ‘It is hard to convey just how profoundly absurd this is’",
+      "url": "https://www.theguardian.com/culture/2026/dec/08/jon-stewart-jensen-huang-nvidia-trump",
+      "summary": "Late-night hosts discussed the Nvidia CEO telling Congress he doesn’t know anything and Trump’s midterms amnesia. Late-night hosts reacted to Jensen…",
+      "image": "",
+      "source": "The Guardian Culture",
+      "category": "Culture",
+      "published_at": "2026-12-08T16:46:49+00:00"
+    },
+    {
+      "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
+      "url": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
+      "summary": ". The EV fast-charging network, created as part of Volkswagen’s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its…",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-08T16:42:00+00:00"
     },
     {
       "title": "Household levy being considered for BBC funding, minister confirms",
@@ -3142,6 +3286,15 @@
       "published_at": "2026-12-08T16:11:05+00:00"
     },
     {
+      "title": "Grand Theft Auto VI has driven Carly Rae Jepsen’s lost 2015 banger into the charts. Now let’s get her to Christmas No 1!",
+      "url": "https://www.theguardian.com/music/2026/dec/08/grand-theft-auto-vi-has-driven-carly-rae-jepsens-lost-2015-banger-into-the-charts-now-lets-get-her-to-christmas-no-1",
+      "summary": "Soundtracking jetski fun in GTA has finally given Run Away With Me the success it deserves. Let’s not stop there: Jepsen’s sax-addled cult classic is the…",
+      "image": "",
+      "source": "The Guardian Culture",
+      "category": "Culture",
+      "published_at": "2026-12-08T16:00:43+00:00"
+    },
+    {
       "title": "Nori launches an AI agent to help families manage their everyday lives",
       "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
       "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
@@ -3158,15 +3311,6 @@
       "source": "BBC Entertainment",
       "category": "Culture",
       "published_at": "2026-12-08T15:40:01+00:00"
-    },
-    {
-      "title": "Pride and Prejudice just got given a new ending – and it changes everything",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything",
-      "summary": "Dolly Alderton’s adaptation sidelines Mr Bennet, elevating his wife, played to perfection by Olivia Colman, to the ultimate arbiter of her family’s fate.…",
-      "image": "",
-      "source": "The Guardian Culture",
-      "category": "Culture",
-      "published_at": "2026-12-08T15:02:36+00:00"
     },
     {
       "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
@@ -3205,24 +3349,6 @@
       "published_at": "2026-12-08T12:00:38+00:00"
     },
     {
-      "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
-      "summary": "The source of $300 million for Trump's Washington makeover is no longer a mystery. Rep. Don Beyer explains how Democrats could challenge the funding come…",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T11:52:35+00:00"
-    },
-    {
-      "title": "Tell us your favourite TV shows of 2026",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/tell-us-your-favourite-tv-shows-of-2026",
-      "summary": "We would like to hear about your television highlights of the year. Share your thoughts now. The Guardian’s culture writers are counting down their best…",
-      "image": "",
-      "source": "The Guardian Culture",
-      "category": "Culture",
-      "published_at": "2026-12-08T11:21:07+00:00"
-    },
-    {
       "title": "An all-star White Lotus in the works? Here is my objectively correct cast wishlist",
       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/all-star-white-lotus-season-cast-wishlist",
       "summary": "The last season of Mike White’s series is set to feature the return of some familiar faces. He should get these actors on the phone, stat. A new story in…",
@@ -3250,31 +3376,13 @@
       "published_at": "2026-12-08T10:00:56+00:00"
     },
     {
-      "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
-      "summary": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T10:00:00+00:00"
-    },
-    {
       "title": "Inside one company's plans to mass-produce nuclear power",
       "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
       "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
       "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
+      "source": "NPR Science",
+      "category": "Earth",
       "published_at": "2026-12-08T10:00:00+00:00"
-    },
-    {
-      "title": "Trump shares his vision for Kennedy Center redesign",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6068641/trump-shares-his-vision-for-kennedy-center-redesign",
-      "summary": "NPR's Leila Fadel speaks with Norm Eisen about President Trump's suggested redesign of the Kennedy Center. Eisen has been fighting Trump in court over…",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-08T09:43:05+00:00"
     },
     {
       "title": "NewJeans to return as duo after bruising battle with record label",
@@ -3284,24 +3392,6 @@
       "source": "BBC Entertainment",
       "category": "Culture",
       "published_at": "2026-12-08T09:07:06+00:00"
-    },
-    {
-      "title": "Pink Floyd’s The Dark Side of the Moon becomes first album to hit 1,000 weeks on US chart",
-      "url": "https://www.theguardian.com/music/2026/dec/08/pink-floyd-the-dark-side-of-the-moon-first-album-1000-weeks-us-chart",
-      "summary": "Prog rockers’ 1973 classic passes milestone ahead of nearest competitors Bob Marley and Journey. Pink Floyd’s 1973 opus The Dark Side of the Moon has…",
-      "image": "",
-      "source": "The Guardian Culture",
-      "category": "Culture",
-      "published_at": "2026-12-08T08:51:27+00:00"
-    },
-    {
-      "title": "‘It’s part of a well-planned strategy to maximise time at the parks!’ Snuggle up for the ultimate festive romance, as Hallmark gets…",
-      "url": "https://www.theguardian.com/film/2026/dec/08/hallmark-disney-world-christmas-movie-product-placement-deranged",
-      "summary": "In Hallmark’s latest Christmas offering, Holiday Ever After forces Lacey Chabert to profess her love for every last Disney attraction, app and snack. We…",
-      "image": "",
-      "source": "The Guardian Culture",
-      "category": "Culture",
-      "published_at": "2026-12-08T08:18:30+00:00"
     },
     {
       "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
@@ -3365,15 +3455,6 @@
       "source": "BBC Entertainment",
       "category": "Culture",
       "published_at": "2026-12-07T23:30:17+00:00"
-    },
-    {
-      "title": "Muslims, South Asians in Texas hope their time as political targets is ending",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6061949/muslims-south-asians-in-texas-hope-their-time-as-political-targets-is-ending",
-      "summary": "Muslim and South Asian communities in Texas were targets of political attacks during the election season. Now they are hoping to engage with newly…",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-07T22:57:10+00:00"
     },
     {
       "title": "I'm A Celebrity 2026 winner crowned in series final",
@@ -3527,15 +3608,6 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-12-04T15:39:00+00:00"
-    },
-    {
-      "title": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center",
-      "url": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
-      "summary": ". The approval requires Meta to pay for all costs associated with the plant. It’s slated to begin operation as an islanded generation resource in 2027,…",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-04T13:32:04+00:00"
     },
     {
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
