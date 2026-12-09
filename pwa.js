@@ -49,6 +49,26 @@
     return iDevice || iPadOs;
   }
 
+  function isIosInAppBrowser() {
+    const ua = navigator.userAgent || "";
+    if (
+      /FBAN|FBAV|FB_IAB|FBIOS|Instagram|Bluesky|Threads|Twitter|TikTok|Snapchat|Pinterest|LinkedInApp|Line\/|WhatsApp|Reddit/i.test(
+        ua
+      )
+    ) {
+      return true;
+    }
+    return /(iPhone|iPad|iPod)/i.test(ua) && !/Safari/i.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua);
+  }
+
+  function isAnalyticsSkipped() {
+    try {
+      return window.localStorage && window.localStorage.getItem("skipgc") === "t";
+    } catch (_) {
+      return false;
+    }
+  }
+
   function isStandalone() {
     return (
       (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
@@ -85,6 +105,7 @@
   syncInstalledClass();
 
   function trackPwaEvent(eventName, platform, meta) {
+    if (isAnalyticsSkipped()) return;
     const m = meta || getPageMeta(null);
     const cat = m.category || "Alerts & Tool";
     const slugCat = cat.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "general";
@@ -93,6 +114,7 @@
         window.gtag("event", eventName, {
           event_category: "pwa",
           event_label: platform,
+          platform: platform,
           page_path: m.page_path,
           article_slug: m.article_slug,
           article_title: m.article_title,
@@ -125,6 +147,9 @@
       return;
     }
     btns.forEach((btn) => {
+      btn.hidden = false;
+      const banner = btn.closest(".mwn-pwa-banner");
+      if (banner) banner.hidden = false;
       if (!btn.dataset.defaultLabel) {
         btn.dataset.defaultLabel = (btn.textContent || "").trim() || "Save Tool to Phone";
       }
@@ -136,6 +161,117 @@
         btn.textContent = btn.dataset.defaultLabel;
       }
     });
+  }
+
+  function ensureIosModalStyles() {
+    if (document.getElementById("mwn-ios-pwa-modal-styles")) return;
+    const style = document.createElement("style");
+    style.id = "mwn-ios-pwa-modal-styles";
+    style.textContent = [
+      ".mwn-ios-modal-backdrop{position:fixed;inset:0;z-index:99999;background:rgba(15,23,42,.62);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);display:flex;align-items:flex-end;justify-content:center;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,sans-serif}",
+      "@media(min-width:520px){.mwn-ios-modal-backdrop{align-items:center;padding:16px}}",
+      ".mwn-ios-modal-card{width:100%;max-width:420px;background:#fff;color:#0f172a;border-radius:16px 16px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px));box-shadow:0 20px 44px rgba(15,23,42,.28);box-sizing:border-box}",
+      "@media(min-width:520px){.mwn-ios-modal-card{border-radius:14px;padding:20px}}",
+      ".mwn-ios-modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}",
+      ".mwn-ios-modal-brand{display:flex;align-items:center;gap:10px;min-width:0}",
+      ".mwn-ios-modal-brand img{width:36px;height:36px;border-radius:8px;flex-shrink:0;border:1px solid #e2e8f0}",
+      ".mwn-ios-modal-title{margin:0;font-size:16px;font-weight:700;line-height:1.25;color:#0f172a}",
+      ".mwn-ios-modal-sub{margin:2px 0 0;font-size:12.5px;color:#475569;line-height:1.3}",
+      ".mwn-ios-modal-x{width:32px;height:32px;border-radius:999px;border:none;background:#f1f5f9;color:#334155;font-size:20px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}",
+      ".mwn-ios-modal-x:hover{background:#e2e8f0}",
+      ".mwn-ios-steps{display:flex;flex-direction:column;gap:10px;margin:0 0 16px;padding:0;list-style:none}",
+      ".mwn-ios-step{display:flex;align-items:flex-start;gap:11px;padding:10px 12px;border-radius:10px;background:#f8fafc;border:1px solid #e2e8f0;font-size:13.5px;line-height:1.45;color:#1e293b}",
+      ".mwn-ios-step-warn{background:#fffbeb;border-color:#fde68a;color:#78350f}",
+      ".mwn-ios-step-icon{width:24px;height:24px;flex-shrink:0;margin-top:1px;display:inline-flex;align-items:center;justify-content:center}",
+      ".mwn-ios-modal-close{width:100%;padding:11px 14px;border-radius:10px;border:1px solid #cbd5e1;background:#f8fafc;color:#0f172a;font-size:14px;font-weight:600;cursor:pointer}",
+      ".mwn-ios-modal-close:hover{background:#f1f5f9}"
+    ].join("");
+    document.head.appendChild(style);
+  }
+
+  function openIosInstallModal(triggerBtn) {
+    ensureIosModalStyles();
+    const existing = document.getElementById("mwn-ios-pwa-modal");
+    if (existing) existing.remove();
+
+    const inApp = isIosInAppBrowser();
+    const compassSvg =
+      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>' +
+      "</svg>";
+    const shareSvg =
+      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#007aff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M4 13v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/>' +
+      "</svg>";
+    const addSvg =
+      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8"/><path d="M8 12h8"/>' +
+      "</svg>";
+
+    const step0Html = inApp
+      ? '<li class="mwn-ios-step mwn-ios-step-warn">' +
+        '<span class="mwn-ios-step-icon">' + compassSvg + "</span>" +
+        '<span><strong>Step 0:</strong> You\'re in an in-app browser. Tap the menu (<strong>⋯</strong>) or compass icon and choose <strong>"Open in Safari"</strong> first.</span>' +
+        "</li>"
+      : "";
+
+    const backdrop = document.createElement("div");
+    backdrop.id = "mwn-ios-pwa-modal";
+    backdrop.className = "mwn-ios-modal-backdrop";
+    backdrop.setAttribute("role", "dialog");
+    backdrop.setAttribute("aria-modal", "true");
+    backdrop.setAttribute("aria-labelledby", "mwn-ios-modal-title");
+
+    backdrop.innerHTML =
+      '<div class="mwn-ios-modal-card">' +
+      '<div class="mwn-ios-modal-head">' +
+      '<div class="mwn-ios-modal-brand">' +
+      '<img src="/brand/apple-touch-icon.png?v=2" alt="MWN Alerts icon" width="36" height="36" />' +
+      "<div>" +
+      '<h2 id="mwn-ios-modal-title" class="mwn-ios-modal-title">Add MWN Alerts to Home Screen</h2>' +
+      '<p class="mwn-ios-modal-sub">Quick offline access from your iPhone</p>' +
+      "</div>" +
+      "</div>" +
+      '<button type="button" class="mwn-ios-modal-x" data-mwn-ios-close aria-label="Close">&times;</button>' +
+      "</div>" +
+      '<ul class="mwn-ios-steps">' +
+      step0Html +
+      '<li class="mwn-ios-step">' +
+      '<span class="mwn-ios-step-icon">' + shareSvg + "</span>" +
+      "<span><strong>Step 1:</strong> Tap the <strong>Share</strong> icon (square with up arrow) at the bottom of Safari.</span>" +
+      "</li>" +
+      '<li class="mwn-ios-step">' +
+      '<span class="mwn-ios-step-icon">' + addSvg + "</span>" +
+      "<span><strong>Step 2:</strong> Scroll down and tap <strong>Add to Home Screen</strong>, then tap <strong>Add</strong>.</span>" +
+      "</li>" +
+      "</ul>" +
+      '<button type="button" class="mwn-ios-modal-close" data-mwn-ios-close>Close</button>' +
+      "</div>";
+
+    function closeModal() {
+      document.removeEventListener("keydown", onKeyDown);
+      if (backdrop.parentNode) backdrop.parentNode.removeChild(backdrop);
+      if (triggerBtn && typeof triggerBtn.focus === "function") {
+        triggerBtn.focus();
+      }
+    }
+
+    function onKeyDown(ev) {
+      if (ev.key === "Escape") closeModal();
+    }
+
+    backdrop.addEventListener("click", function (ev) {
+      if (ev.target === backdrop || (ev.target && ev.target.closest("[data-mwn-ios-close]"))) {
+        closeModal();
+      }
+    });
+    document.addEventListener("keydown", onKeyDown);
+    document.body.appendChild(backdrop);
+
+    const closeBtn = backdrop.querySelector(".mwn-ios-modal-x");
+    if (closeBtn && typeof closeBtn.focus === "function") {
+      closeBtn.focus();
+    }
   }
 
   function showGuide(btn, html) {
@@ -195,7 +331,7 @@
     const btn = e.target.closest("[data-pwa-install-btn]");
     if (!btn) return;
 
-    const platform = deferredPrompt ? "android_chrome_prompt" : isIos() ? "ios_safari_guide" : "browser_menu_guide";
+    const platform = deferredPrompt ? "android_chrome_prompt" : isIos() ? "ios_safari" : "browser_menu_guide";
     const meta = getPageMeta(btn);
     lastClickMeta = meta;
     trackPwaEvent("pwa_install_click", platform, meta);
@@ -216,10 +352,7 @@
     }
 
     if (isIos()) {
-      showGuide(
-        btn,
-        '<strong>iPhone / iPad Safari (2 steps):</strong><br>1. Tap the <strong>Share</strong> button (⎋) at the bottom of Safari.<br>2. Scroll down and tap <strong>"Add to Home Screen"</strong>.'
-      );
+      openIosInstallModal(btn);
       return;
     }
 
