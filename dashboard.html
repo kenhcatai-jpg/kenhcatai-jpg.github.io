@@ -1155,13 +1155,6 @@
           </h2>
           <div id="w-opt-body" class="sub">Đang tải trọng số chủ đề…</div>
         </div>
-        <div class="card">
-          <h2>
-            Tiến hóa Bố cục Reel (Layout DNA 70/30)
-            <span id="w-layout-badge" class="badge">70/30 Exploit/Mutate</span>
-          </h2>
-          <div id="w-layout-body" class="sub">Đang tải dữ liệu Layout DNA…</div>
-        </div>
         <div class="panel">
           <h2>
             <span>Vòng học Viết bài Web (GA4 → Newsroom)</span>
@@ -1321,10 +1314,6 @@
     const OPT_DATA_URLS = [
       "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/topic_weights.json",
       "https://cdn.jsdelivr.net/gh/kenhcatai-jpg/mwn-reels-studio@main/data/topic_weights.json"
-    ];
-    const LAYOUT_DATA_URLS = [
-      "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/layout_dna.json",
-      "https://cdn.jsdelivr.net/gh/kenhcatai-jpg/mwn-reels-studio@main/data/layout_dna.json"
     ];
     const WEB_LEARN_DATA_URLS = [
       "/data/web_learning_state.json",
@@ -1955,7 +1944,6 @@
       });
     });
 
-    let layoutData = null;
     let webLearnData = null;
 
     function renderWebLearning() {
@@ -1999,46 +1987,6 @@
           <table>
             <thead><tr><th>Top 3 bài mẫu giữ chân cao</th><th class="num">Đọc TB</th><th class="num">Phiên</th></tr></thead>
             <tbody>${sampleRows || '<tr><td colspan="3" style="color:var(--muted);text-align:center;padding:12px;">Chưa có bài mẫu đủ dữ liệu từ GA4.</td></tr>'}</tbody>
-          </table>
-        </div>`;
-    }
-
-    function renderLayoutScores() {
-      const box = document.getElementById("w-layout-body");
-      const badge = document.getElementById("w-layout-badge");
-      if (!box || !layoutData) return;
-      if (badge) badge.textContent = fmtTimestamp(layoutData.updated_at);
-      const byCh = layoutData.by_channel || {};
-      const genomes = layoutData.genomes || {};
-      const chKeys = Object.keys(byCh).sort();
-      if (!chKeys.length) {
-        box.innerHTML = "<p>Chưa có dữ liệu Layout DNA.</p>";
-        return;
-      }
-      box.innerHTML = `
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr><th>Page</th><th>Champion (70%)</th><th>Đột biến thử (30%)</th><th class="num">Mẫu</th><th class="num">TB Views</th><th class="num">Điểm TB</th></tr>
-            </thead>
-            <tbody>
-              ${chKeys.map(ck => {
-                const c = byCh[ck] || {};
-                const champs = c.champions || [];
-                const topId = champs[0] || "GEN_001";
-                const topName = (genomes[topId] && genomes[topId].name) ? `${topId} (${genomes[topId].name})` : topId;
-                const challs = (c.challengers || []).slice(-2).join(", ") || "-";
-                const stats = (c.dna_stats && c.dna_stats[topId]) ? c.dna_stats[topId] : {};
-                return `<tr>
-                  <td><strong>${esc(ck.toUpperCase())}</strong></td>
-                  <td><span class="badge">${esc(topName)}</span></td>
-                  <td>${esc(challs)}</td>
-                  <td class="num">${fmt(stats.samples || 0)}</td>
-                  <td class="num">${fmt(Math.round(stats.avg_views || 0))}</td>
-                  <td class="num"><strong>${Number(stats.avg_score || 0).toFixed(2)}</strong></td>
-                </tr>`;
-              }).join("")}
-            </tbody>
           </table>
         </div>`;
     }
@@ -2120,10 +2068,6 @@
       if (d) { optData = d; renderOptimizer(); }
       else { const b = document.getElementById("w-opt-body"); if (b) b.innerHTML = '<p class="muted">Chưa có dữ liệu trọng số chủ đề.</p>'; }
     }).catch(() => { const b = document.getElementById("w-opt-body"); if (b) b.innerHTML = '<p class="muted">Chưa tải được dữ liệu trọng số chủ đề.</p>'; });
-    fetchJsonWithFallback(LAYOUT_DATA_URLS).then(d => {
-      if (d) { layoutData = d; renderLayoutScores(); }
-      else { const b = document.getElementById("w-layout-body"); if (b) b.innerHTML = '<p class="muted">Chưa có dữ liệu Layout DNA.</p>'; }
-    }).catch(() => { const b = document.getElementById("w-layout-body"); if (b) b.innerHTML = '<p class="muted">Chưa tải được dữ liệu Layout DNA.</p>'; });
     fetchJsonWithFallback(WEB_LEARN_DATA_URLS).then(d => {
       if (d) { webLearnData = d; renderWebLearning(); }
       else { const b = document.getElementById("w-web-learn-body"); if (b) b.innerHTML = '<p class="muted">Chưa có dữ liệu học viết bài Web.</p>'; }
