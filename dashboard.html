@@ -156,10 +156,10 @@
       </div>
 
       <div class="kpi-grid">
-        <div class="kpi"><div class="kpi-label">Tổng Reach trong kỳ</div><div id="k-reach" class="kpi-val">0</div><div id="k-range-lbl" class="kpi-sub">7 ngày</div></div>
-        <div class="kpi"><div class="kpi-label" id="k-latest-lbl">Reach ngày gần nhất</div><div id="k-latest" class="kpi-val">0</div><div id="k-delta" class="kpi-sub">Cập nhật 3 lần/ngày</div></div>
-        <div class="kpi"><div class="kpi-label">Tổng lượt xem</div><div id="k-views" class="kpi-val">0</div><div class="kpi-sub">Tích lũy trong kỳ</div></div>
-        <div class="kpi"><div class="kpi-label">Tổng tương tác</div><div id="k-eng" class="kpi-val">0</div><div class="kpi-sub">Like / Comment / Share</div></div>
+        <div class="kpi"><div class="kpi-label">Reach 10 bài gần nhất</div><div id="k-reach" class="kpi-val">0</div><div id="k-range-lbl" class="kpi-sub">Snapshot mới nhất</div></div>
+        <div class="kpi"><div class="kpi-label" id="k-latest-lbl">Biến động Reach</div><div id="k-latest" class="kpi-val">0</div><div id="k-delta" class="kpi-sub">Cập nhật 3 lần/ngày</div></div>
+        <div class="kpi"><div class="kpi-label">Lượt xem 10 bài gần nhất</div><div id="k-views" class="kpi-val">0</div><div class="kpi-sub">Không cộng dồn trùng lặp</div></div>
+        <div class="kpi"><div class="kpi-label">Tương tác 10 bài gần nhất</div><div id="k-eng" class="kpi-val">0</div><div class="kpi-sub">Like / Comment / Share</div></div>
         <div class="kpi"><div class="kpi-label">Tổng Follower</div><div id="k-fol" class="kpi-val">0</div><div id="k-fol-sub" class="kpi-sub">6 Fanpage</div></div>
       </div>
 
@@ -420,20 +420,18 @@
       document.getElementById("meta-line").textContent =
         `Cập nhật lúc: ${fbData.updated_at} · Dữ liệu tích lũy: ${dailyAll.length} ngày (${firstD} → ${lastD}) · Tự làm mới 3 lần/ngày (07:00, 15:00, 23:00)`;
 
-      const totReach = slice.reduce((s, d) => s + (d.reach || 0), 0);
-      const totViews = slice.reduce((s, d) => s + (d.views || 0), 0);
-      const totEng = slice.reduce((s, d) => s + (d.engagement || 0), 0);
-      const latest = slice[slice.length - 1] || { date: "-", reach: 0, followers: 0 };
+      const latest = slice[slice.length - 1] || { date: "-", reach: 0, views: 0, engagement: 0, followers: 0 };
       const prev = slice[slice.length - 2] || null;
-      const delta = prev ? (latest.reach - prev.reach) : 0;
+      const delta = prev ? ((latest.reach || 0) - (prev.reach || 0)) : 0;
+      const peakReach = slice.length ? Math.max(...slice.map(d => Number(d.reach || 0))) : 0;
 
-      document.getElementById("k-reach").textContent = fmt(totReach);
-      document.getElementById("k-range-lbl").textContent = fbDays >= 9999 ? "Tất cả" : `${fbDays} ngày`;
-      document.getElementById("k-latest-lbl").textContent = `Reach ngày gần nhất (${latest.date})`;
-      document.getElementById("k-latest").textContent = fmt(latest.reach);
-      document.getElementById("k-delta").textContent = prev ? `${delta >= 0 ? "+" : ""}${fmt(delta)} so với hôm trước` : "Ngày đầu ghi nhận";
-      document.getElementById("k-views").textContent = fmt(totViews);
-      document.getElementById("k-eng").textContent = fmt(totEng);
+      document.getElementById("k-reach").textContent = fmt(latest.reach || 0);
+      document.getElementById("k-range-lbl").textContent = `Đỉnh ${fbDays >= 9999 ? "tất cả" : fbDays + " ngày"}: ${fmt(peakReach)}`;
+      document.getElementById("k-latest-lbl").textContent = `Snapshot (${latest.date})`;
+      document.getElementById("k-latest").textContent = prev ? `${delta >= 0 ? "+" : ""}${fmt(delta)}` : fmt(latest.reach || 0);
+      document.getElementById("k-delta").textContent = prev ? "Chênh lệch so với hôm trước" : "Ngày đầu ghi nhận";
+      document.getElementById("k-views").textContent = fmt(latest.views || 0);
+      document.getElementById("k-eng").textContent = fmt(latest.engagement || 0);
       document.getElementById("k-fol").textContent = fmt(latest.followers || 0);
 
       const webDailyMap = {};
@@ -463,17 +461,16 @@
       }).join("");
 
       const pageMap = {};
-      (fbData.pages || []).forEach(p => { pageMap[p.page_id] = { ...p, reach: 0, views: 0, engagement: 0 }; });
-      slice.forEach(d => {
-        const bp = d.by_page || {};
-        Object.keys(bp).forEach(pid => {
-          if (pageMap[pid]) {
-            pageMap[pid].reach += bp[pid].reach || 0;
-            pageMap[pid].views += bp[pid].views || 0;
-            pageMap[pid].engagement += bp[pid].engagement || 0;
-            pageMap[pid].followers = bp[pid].followers ?? pageMap[pid].followers;
-          }
-        });
+      const latestByPage = (latest && latest.by_page) || {};
+      (fbData.pages || []).forEach(p => {
+        const snap = latestByPage[p.page_id];
+        pageMap[p.page_id] = {
+          ...p,
+          reach: snap ? (snap.reach || 0) : (p.reach || 0),
+          views: snap ? (snap.views || 0) : (p.views || 0),
+          engagement: snap ? (snap.engagement || 0) : (p.engagement || 0),
+          followers: snap && snap.followers != null ? snap.followers : (p.followers || 0),
+        };
       });
       const ranked = Object.values(pageMap).sort((a, b) => b.reach - a.reach || b.followers - a.followers);
       const maxP = Math.max(1, ...ranked.map(p => p.reach));
@@ -629,7 +626,7 @@
         ga4Badge.textContent = "Đang hoạt động (7 ngày)";
         const utmRows = Object.entries(ga4.utm_channels || {})
           .filter(([, v]) => (v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0)
-          .map(([ch, v]) => `<tr><td class="mono">${esc(ch)}</td><td class="num">${fmt(v.engaged_sessions || 0)}</td><td class="num">${Math.round(v.avg_duration_sec || 0)}s</td><td class="num">${fmt(v.conversions || v.event_count || 0)}</td></tr>`)
+          .map(([ch, v]) => `<tr><td class="mono">${esc(ch)}</td><td class="num">${fmt(v.engaged_sessions || 0)}</td><td class="num">${Math.round(v.avg_duration_sec || 0)}s</td><td class="num">${fmt(v.event_count || 0)}</td><td class="num">${fmt(v.conversions || 0)}</td></tr>`)
           .join("");
         ga4Body.innerHTML = `
           <div class="kpi-grid" style="margin-bottom:12px;">
@@ -639,7 +636,7 @@
             <div class="kpi"><div class="kpi-label">Click EleSurvivor</div><div class="kpi-val">${fmt(s.elesurvivor_clicks || 0)}</div></div>
             <div class="kpi"><div class="kpi-label">Lead / Newsletter</div><div class="kpi-val">${fmt(s.lead_events || 0)}</div></div>
           </div>
-          ${utmRows ? `<table><thead><tr><th>Kênh UTM</th><th class="num">Engaged</th><th class="num">Đọc TB</th><th class="num">Chuyển đổi / Events</th></tr></thead><tbody>${utmRows}</tbody></table>` : ""}`;
+          ${utmRows ? `<table><thead><tr><th>Kênh UTM</th><th class="num">Engaged</th><th class="num">Đọc TB</th><th class="num">Events</th><th class="num">Chuyển đổi</th></tr></thead><tbody>${utmRows}</tbody></table>` : ""}`;
       } else {
         ga4Badge.textContent = "Đang chờ dữ liệu mới";
         ga4Body.textContent = "Đang chờ GA4 đổ dữ liệu ngày mới (độ trễ 24–48h) — Hệ thống đang chạy mượt bằng 100% số liệu GoatCounter realtime.";

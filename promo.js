@@ -1,6 +1,6 @@
 /* EleSurvivor Native Partner Unit — Sticky Desktop Rail + Mobile In-Article & Bottom Bar */
 (function () {
-  const PRODUCTS = [{"title": "HIGHCOUNTRY COOK SYSTEM", "price": "$199.00", "url": "https://elesurvivor.com/products/highcountry-cook-system", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228"}, {"title": "Auvely® Emergency Power Bank", "price": "$49.99", "url": "https://elesurvivor.com/products/auvely®-emergency-power-bank", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919"}, {"title": "Avero StormStove", "price": "$59.99", "url": "https://elesurvivor.com/products/avero-stormstove", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252"}, {"title": "VoltSafe 4-in-1 Jump Starter", "price": "$99.99", "url": "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221"}];
+  const PRODUCTS = [{"title": "HIGHCOUNTRY COOK SYSTEM", "price": "$199.00", "url": "https://elesurvivor.com/products/highcountry-cook-system", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228"}, {"title": "Auvely® Emergency Power Bank", "price": "$49.99", "url": "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919"}, {"title": "Avero StormStove", "price": "$59.99", "url": "https://elesurvivor.com/products/avero-stormstove", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252"}, {"title": "VoltSafe 4-in-1 Jump Starter", "price": "$99.99", "url": "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter", "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221"}];
   if (!PRODUCTS.length) return;
   let idx = 0;
 
@@ -14,8 +14,15 @@
     return /\b(storm|tornado|hurricane|flood|blackout|outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|72-hour|backup power)\b/i.test(txt);
   }
 
+  function getArticleCampaign() {
+    const metaSec = document.querySelector('meta[property="article:section"]');
+    const sec = (metaSec && metaSec.content ? metaSec.content : "general").trim().toLowerCase();
+    return sec.replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "") || "general";
+  }
+
   function withUtm(url, medium) {
-    return url + (url.indexOf("?") === -1 ? "?" : "&") + "utm_source=mwnwire&utm_medium=" + medium;
+    const camp = getArticleCampaign();
+    return url + (url.indexOf("?") === -1 ? "?" : "&") + "utm_source=mwnwire&utm_medium=" + encodeURIComponent(medium) + "&utm_campaign=" + encodeURIComponent(camp);
   }
 
   function mountDesktopRail() {
@@ -43,7 +50,7 @@
             <li>Fast U.S. shipping from EleSurvivor</li>
             <li>Built for real grid-down outages</li>
           </ul>
-          <a id="es-d-cta" class="es-cta" href="#" target="_blank" rel="noopener noreferrer">Shop EleSurvivor Now ↗</a>
+          <a id="es-d-cta" class="es-cta" href="#" target="_blank" rel="sponsored noopener noreferrer">Shop EleSurvivor Now ↗</a>
           <div class="es-dots" id="es-d-dots"></div>
         </div>
       </div>`;
@@ -73,7 +80,7 @@
         <div class="es-mob-info">
           <div id="es-m-title" class="es-mob-title"></div>
           <div id="es-m-sub" class="es-mob-sub"></div>
-          <a id="es-m-cta" class="es-mob-cta" href="#" target="_blank" rel="noopener noreferrer">Shop Now ↗</a>
+          <a id="es-m-cta" class="es-mob-cta" href="#" target="_blank" rel="sponsored noopener noreferrer">Shop Now ↗</a>
         </div>
       </div>`;
     const anchor = paras[Math.min(1, paras.length - 1)];
@@ -92,7 +99,7 @@
         <strong id="es-ms-title"></strong>
         <span id="es-ms-price"></span>
       </div>
-      <a id="es-ms-cta" href="#" target="_blank" rel="noopener noreferrer">Shop ↗</a>
+      <a id="es-ms-cta" href="#" target="_blank" rel="sponsored noopener noreferrer">Shop ↗</a>
       <button type="button" class="es-close" aria-label="Close">×</button>`;
     bar.querySelector(".es-close").addEventListener("click", function () {
       bar.remove();
