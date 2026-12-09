@@ -117,6 +117,14 @@
           <button type="button" id="refresh-alerts-btn" class="tool-btn">Refresh Alerts</button>
         </div>
       </div>
+      <form id="zip-lookup-form" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 8px;">
+        <input type="text" id="zip-lookup-input" inputmode="numeric" maxlength="5" placeholder="Enter 5-digit U.S. ZIP (e.g. 78701)" aria-label="5-digit U.S. ZIP code" style="flex:1 1 210px;min-width:160px;padding:8px 11px;border:1px solid #cbd5e1;border-radius:4px;font-size:13.5px;" />
+        <button type="submit" id="zip-lookup-btn" class="tool-btn">Check ZIP</button>
+        <button type="button" id="save-loc-btn" class="tool-btn tool-btn-ghost">+ Save Location (max 3)</button>
+        <a id="state-page-link" class="tool-btn tool-btn-ghost" href="/alerts/texas.html" style="text-decoration:none;">State Guide →</a>
+      </form>
+      <div id="zip-lookup-msg" class="alert-meta" style="margin:0 0 8px;font-size:12.5px;" aria-live="polite"></div>
+      <div id="saved-locations-bar" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;" aria-label="Saved U.S. locations"></div>
       <div id="alerts-status" class="alert-meta">Loading official National Weather Service alerts…</div>
       <div id="alerts-list" class="alert-list"></div>
     </section>
@@ -132,6 +140,9 @@
         <button type="button" class="scenario-tab active" data-scenario="winter_freeze">Winter Freeze</button>
         <button type="button" class="scenario-tab" data-scenario="hurricane">Hurricane</button>
         <button type="button" class="scenario-tab" data-scenario="grid_outage">Grid Outage</button>
+        <button type="button" class="scenario-tab" data-scenario="wildfire_smoke">Wildfire &amp; Smoke</button>
+        <button type="button" class="scenario-tab" data-scenario="tornado_storm">Tornado / Storm</button>
+        <button type="button" class="scenario-tab" data-scenario="extreme_heat">Extreme Heat</button>
       </div>
 
       <div class="calc-inputs">
@@ -179,6 +190,19 @@
       </div>
       <p class="alert-meta" style="margin:2px 0 10px;font-size:12px;">Partner disclosure: Gear links below go to our commercial partner EleSurvivor (<code>rel="sponsored"</code>); MWN may earn a partner share at no extra cost to you.</p>
       <div id="gear-grid" class="gear-grid"></div>
+    </section>
+
+    <section class="tool-section" id="evergreen-guides-section">
+      <div class="tool-section-head">
+        <h2>Evergreen Emergency Gear Guides (EleSurvivor)</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:8px;">
+        <a class="tool-btn tool-btn-ghost" href="/guides/best-72-hour-blackout-power-outage-kit.html" style="text-align:left;text-decoration:none;">Best 72-Hour Blackout Kit →</a>
+        <a class="tool-btn tool-btn-ghost" href="/guides/emergency-water-filtration-storage-guide.html" style="text-align:left;text-decoration:none;">Emergency Water Storage Guide →</a>
+        <a class="tool-btn tool-btn-ghost" href="/guides/solar-power-bank-emergency-charging-guide.html" style="text-align:left;text-decoration:none;">Power Bank &amp; Off-Grid Charging →</a>
+        <a class="tool-btn tool-btn-ghost" href="/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html" style="text-align:left;text-decoration:none;">Hurricane Evacuation Go-Bag →</a>
+        <a class="tool-btn tool-btn-ghost" href="/guides/winter-freeze-ice-storm-home-survival-kit.html" style="text-align:left;text-decoration:none;">Winter Freeze Home Survival Kit →</a>
+      </div>
     </section>
     </div>
 
@@ -248,7 +272,10 @@
       const SCENARIO_LABELS = {
         winter_freeze: "Winter Freeze",
         hurricane: "Hurricane",
-        grid_outage: "Grid Outage"
+        grid_outage: "Grid Outage",
+        wildfire_smoke: "Wildfire & Smoke",
+        tornado_storm: "Tornado / Storm",
+        extreme_heat: "Extreme Heat"
       };
 
       const CHECKLISTS = {
@@ -275,6 +302,30 @@
           "Keep refrigerator/freezer doors closed (food stays safe ~4 hrs / 48 hrs)",
           "Keep small-bill cash on hand (ATMs & card readers may go down)",
           "Verify prescription medications & first-aid kit are stocked"
+        ],
+        wildfire_smoke: [
+          "Stage N95 / KN95 respirators for every household member",
+          "Seal windows/doors and set HVAC to recirculate with MERV-13 filter",
+          "Pack 15-minute evacuation go-bag with IDs, meds, cash & pet carriers",
+          "Keep vehicle fuel above 3/4 tank and backed into the driveway",
+          "Charge emergency power banks ahead of PSPS utility power shutoffs",
+          "Map two distinct exit routes out of your neighborhood offline"
+        ],
+        tornado_storm: [
+          "Identify lowest interior room away from windows for shelter",
+          "Stage sturdy shoes, helmets, and flashlights inside your shelter",
+          "Keep NOAA weather radio & charged phone power bank in shelter bag",
+          "Store 3-day drinking water & first-aid kit near shelter zone",
+          "Save offline copies of home insurance & family emergency contacts",
+          "Keep vehicle jump-starter & work light ready for post-storm debris"
+        ],
+        extreme_heat: [
+          "Increase drinking water reserve to 1.5–2 gallons per person per day",
+          "Charge USB cooling fans and emergency power banks to 100%",
+          "Close blinds/curtains on sun-facing windows before midday peak",
+          "Stock electrolyte packets and light no-cook meals to avoid stove heat",
+          "Identify nearest municipal cooling center & check car battery health",
+          "Check on elderly neighbors, infants, and pets every few hours"
         ]
       };
 
@@ -320,24 +371,216 @@
       window.addEventListener("offline", updateNetStatus);
       updateNetStatus();
 
-      // Feature 1: NWS Alerts (supports ?state=XX deep-links from social/YouTube)
+      // Feature 1: NWS Alerts + U.S. ZIP Lookup + Up to 3 Saved Locations
       const stateSelect = document.getElementById("state-select");
       const alertsStatus = document.getElementById("alerts-status");
       const alertsList = document.getElementById("alerts-list");
+      const zipForm = document.getElementById("zip-lookup-form");
+      const zipInput = document.getElementById("zip-lookup-input");
+      const zipMsg = document.getElementById("zip-lookup-msg");
+      const saveLocBtn = document.getElementById("save-loc-btn");
+      const savedLocBar = document.getElementById("saved-locations-bar");
+      const statePageLink = document.getElementById("state-page-link");
+
       const validStateCodes = new Set(STATES.map(function (st) { return st[0]; }));
+      const STATE_NAME_BY_CODE = {};
+      STATES.forEach(function (st) { STATE_NAME_BY_CODE[st[0]] = st[1]; });
+
+      function stateToSlug(code) {
+        const nm = STATE_NAME_BY_CODE[code] || "Texas";
+        return nm.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+      }
+
+      // Offline 3-digit USPS ZIP prefix -> State code fallback (works with zero internet)
+      const ZIP3_RANGES = [
+        [10,27,"MA"],[28,29,"RI"],[30,38,"NH"],[39,49,"ME"],[50,59,"VT"],[60,69,"CT"],
+        [70,89,"NJ"],[100,149,"NY"],[150,196,"PA"],[197,199,"DE"],[200,205,"DC"],[206,219,"MD"],
+        [220,246,"VA"],[247,268,"WV"],[270,289,"NC"],[290,299,"SC"],[300,319,"GA"],[320,349,"FL"],
+        [350,369,"AL"],[370,385,"TN"],[386,397,"MS"],[398,399,"GA"],[400,427,"KY"],[430,459,"OH"],
+        [460,479,"IN"],[480,499,"MI"],[500,528,"IA"],[530,549,"WI"],[550,567,"MN"],[570,577,"SD"],
+        [580,588,"ND"],[590,599,"MT"],[600,629,"IL"],[630,658,"MO"],[660,679,"KS"],[680,693,"NE"],
+        [700,714,"LA"],[716,729,"AR"],[730,731,"OK"],[733,733,"TX"],[734,749,"OK"],[750,799,"TX"],
+        [800,816,"CO"],[820,831,"WY"],[832,838,"ID"],[840,847,"UT"],[850,865,"AZ"],[870,884,"NM"],
+        [885,885,"TX"],[889,898,"NV"],[900,961,"CA"],[967,968,"HI"],[970,979,"OR"],[980,994,"WA"],
+        [995,999,"AK"]
+      ];
+      function zipToStateOffline(zip) {
+        if (!/^\d{5}$/.test(zip)) return "";
+        const p3 = parseInt(zip.slice(0, 3), 10);
+        for (let i = 0; i < ZIP3_RANGES.length; i++) {
+          if (p3 >= ZIP3_RANGES[i][0] && p3 <= ZIP3_RANGES[i][1]) return ZIP3_RANGES[i][2];
+        }
+        return "";
+      }
+
+      let activeLocationLabel = "";
+      let activeZip = "";
+      try { activeZip = localStorage.getItem("mwn_alerts_zip") || ""; } catch (_) {}
+
       let initialState = localStorage.getItem("mwn_alerts_state") || "TX";
+      let qZip = "";
       try {
-        const qState = (new URLSearchParams(window.location.search).get("state") || "").trim().toUpperCase();
+        const sp = new URLSearchParams(window.location.search);
+        const qState = (sp.get("state") || "").trim().toUpperCase();
         if (validStateCodes.has(qState)) {
           initialState = qState;
           localStorage.setItem("mwn_alerts_state", qState);
         }
+        const z = (sp.get("zip") || "").replace(/\D+/g, "").slice(0, 5);
+        if (z.length === 5) qZip = z;
       } catch (_) {}
       const savedState = validStateCodes.has(initialState) ? initialState : "TX";
 
       stateSelect.innerHTML = STATES.map(function (st) {
         return '<option value="' + st[0] + '"' + (st[0] === savedState ? " selected" : "") + ">" + st[1] + " (" + st[0] + ")</option>";
       }).join("");
+      if (zipInput && (qZip || activeZip)) zipInput.value = qZip || activeZip;
+
+      function updateStatePageLink(st) {
+        if (!statePageLink) return;
+        const slug = stateToSlug(st);
+        statePageLink.href = "/alerts/" + slug + ".html";
+        statePageLink.textContent = (STATE_NAME_BY_CODE[st] || st) + " Guide →";
+      }
+      updateStatePageLink(savedState);
+
+      function getSavedLocations() {
+        try {
+          const arr = JSON.parse(localStorage.getItem("mwn_saved_locations_v1") || "[]");
+          return Array.isArray(arr) ? arr.slice(0, 3) : [];
+        } catch (_) { return []; }
+      }
+      function setSavedLocations(arr) {
+        try { localStorage.setItem("mwn_saved_locations_v1", JSON.stringify((arr || []).slice(0, 3))); } catch (_) {}
+      }
+      function renderSavedLocations() {
+        if (!savedLocBar) return;
+        const locs = getSavedLocations();
+        if (!locs.length) {
+          savedLocBar.innerHTML = '<span class="alert-meta" style="margin:0;font-size:12px;">Tip: Enter a ZIP or pick a state and tap <strong>+ Save Location</strong> to track up to 3 places (Home, Parents, Work).</span>';
+          return;
+        }
+        const curSt = stateSelect.value || "TX";
+        savedLocBar.innerHTML = locs.map(function (loc, idx) {
+          const cached = readCachedAlerts(loc.state);
+          const cnt = cached ? (typeof cached.total_count === "number" ? cached.total_count : cached.features.length) : null;
+          const badge = cnt === null ? "" : (' <span style="display:inline-block;padding:0 5px;border-radius:999px;font-size:10.5px;font-weight:700;background:' + (cnt > 0 ? "#b80000;color:#fff;" : "#e2e8f0;color:#334155;") + '">' + cnt + "</span>");
+          const isAct = loc.state === curSt && (!loc.zip || loc.zip === activeZip);
+          return '<span style="display:inline-flex;align-items:center;gap:4px;border:1px solid ' + (isAct ? "#b80000" : "#cbd5e1") + ';background:' + (isAct ? "#fef2f2" : "#fff") + ';border-radius:999px;padding:3px 9px;font-size:12px;font-weight:600;">' +
+            '<button type="button" data-loc-idx="' + idx + '" style="background:none;border:none;padding:0;cursor:pointer;font:inherit;color:#0f172a;">' + esc(loc.label) + badge + "</button>" +
+            '<button type="button" data-loc-del="' + idx + '" aria-label="Remove ' + esc(loc.label) + '" style="background:none;border:none;padding:0 2px;cursor:pointer;color:#64748b;font-size:13px;line-height:1;">×</button>' +
+          "</span>";
+        }).join("");
+      }
+
+      async function lookupZip(rawZip, silent) {
+        const zip = String(rawZip || "").replace(/\D+/g, "").slice(0, 5);
+        if (zip.length !== 5) {
+          if (zipMsg && !silent) {
+            zipMsg.style.color = "#b91c1c";
+            zipMsg.textContent = "Please enter a valid 5-digit U.S. ZIP code.";
+          }
+          return;
+        }
+        activeZip = zip;
+        try { localStorage.setItem("mwn_alerts_zip", zip); } catch (_) {}
+        let resolvedState = "";
+        let resolvedCity = "";
+
+        if (navigator.onLine) {
+          try {
+            const r = await fetch("https://api.zippopotam.us/us/" + encodeURIComponent(zip));
+            if (r.ok) {
+              const d = await r.json();
+              const place = (d.places && d.places[0]) || null;
+              if (place && validStateCodes.has(place["state abbreviation"])) {
+                resolvedState = place["state abbreviation"];
+                resolvedCity = place["place name"] || "";
+              }
+            }
+          } catch (_) {}
+        }
+
+        if (!resolvedState) {
+          resolvedState = zipToStateOffline(zip);
+        }
+
+        if (!resolvedState) {
+          if (zipMsg) {
+            zipMsg.style.color = "#b91c1c";
+            zipMsg.textContent = "ZIP " + zip + " not recognized as a 50-state/DC U.S. ZIP code.";
+          }
+          return;
+        }
+
+        activeLocationLabel = resolvedCity ? (resolvedCity + ", " + resolvedState + " " + zip) : (resolvedState + " · ZIP " + zip);
+        stateSelect.value = resolvedState;
+        updateStatePageLink(resolvedState);
+        if (zipMsg) {
+          zipMsg.style.color = "#166534";
+          zipMsg.textContent = "Location set: " + activeLocationLabel + (navigator.onLine ? "" : " (offline ZIP match)");
+        }
+        trackPwaEvent("alerts_zip_lookup", { state: resolvedState, zip_prefix: zip.slice(0, 3) }, "event/alerts-zip/" + resolvedState.toLowerCase(), "ZIP Lookup: " + resolvedState);
+        await loadAlerts();
+        renderSavedLocations();
+      }
+
+      if (zipForm) {
+        zipForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          lookupZip(zipInput ? zipInput.value : "", false);
+        });
+      }
+
+      if (saveLocBtn) {
+        saveLocBtn.addEventListener("click", function () {
+          const st = stateSelect.value || "TX";
+          const zip = zipInput ? zipInput.value.replace(/\D+/g, "").slice(0, 5) : "";
+          const label = (zip && zip === activeZip && activeLocationLabel) ? activeLocationLabel : ((STATE_NAME_BY_CODE[st] || st) + (zip.length === 5 ? " " + zip : " (" + st + ")"));
+          const locs = getSavedLocations();
+          const exists = locs.some(function (l) { return l.state === st && (l.zip || "") === (zip.length === 5 ? zip : ""); });
+          if (exists) {
+            if (zipMsg) { zipMsg.style.color = "#334155"; zipMsg.textContent = label + " is already in your saved locations."; }
+            return;
+          }
+          if (locs.length >= 3) {
+            if (zipMsg) { zipMsg.style.color = "#b45309"; zipMsg.textContent = "Maximum 3 saved locations reached. Tap × on one to replace it."; }
+            return;
+          }
+          locs.push({ state: st, zip: zip.length === 5 ? zip : "", label: label });
+          setSavedLocations(locs);
+          renderSavedLocations();
+          if (zipMsg) { zipMsg.style.color = "#166534"; zipMsg.textContent = "Saved " + label + " (" + locs.length + "/3)."; }
+          trackPwaEvent("alerts_location_save", { state: st, saved_count: locs.length });
+        });
+      }
+
+      if (savedLocBar) {
+        savedLocBar.addEventListener("click", function (e) {
+          const delBtn = e.target.closest("[data-loc-del]");
+          if (delBtn) {
+            const idx = Number(delBtn.dataset.locDel);
+            const locs = getSavedLocations();
+            locs.splice(idx, 1);
+            setSavedLocations(locs);
+            renderSavedLocations();
+            return;
+          }
+          const selBtn = e.target.closest("[data-loc-idx]");
+          if (selBtn) {
+            const idx = Number(selBtn.dataset.locIdx);
+            const locs = getSavedLocations();
+            const loc = locs[idx];
+            if (!loc) return;
+            activeZip = loc.zip || "";
+            activeLocationLabel = loc.label;
+            if (zipInput) zipInput.value = activeZip;
+            stateSelect.value = loc.state;
+            updateStatePageLink(loc.state);
+            loadAlerts().then(renderSavedLocations);
+          }
+        });
+      }
 
       function renderAlertCards(st, features) {
         if (!features || !features.length) {
@@ -456,17 +699,23 @@
 
       stateSelect.addEventListener("change", function () {
         const st = stateSelect.value || "TX";
+        activeLocationLabel = "";
+        updateStatePageLink(st);
         trackPwaEvent("alerts_state_change", { state: st }, "event/alerts-state/" + st.toLowerCase(), "Alerts State: " + st);
-        loadAlerts();
+        loadAlerts().then(renderSavedLocations);
       });
       document.getElementById("refresh-alerts-btn").addEventListener("click", function () {
         const st = stateSelect.value || "TX";
         trackPwaEvent("alerts_refresh", { state: st });
-        loadAlerts();
+        loadAlerts().then(renderSavedLocations);
       });
-      loadAlerts();
+      if (qZip) {
+        lookupZip(qZip, true);
+      } else {
+        loadAlerts().then(renderSavedLocations);
+      }
 
-      // Feature 2: 72-Hour Calculator, Checklist & Dynamic Gear
+      // Feature 2: 72-Hour Calculator, Checklist & Dynamic Gear (6 Scenarios)
       const adultsEl = document.getElementById("calc-adults");
       const childrenEl = document.getElementById("calc-children");
       const petsEl = document.getElementById("calc-pets");
@@ -477,6 +726,10 @@
         const savedCalc = JSON.parse(localStorage.getItem("mwn_calc_state") || "null");
         if (savedCalc && SCENARIO_LABELS[savedCalc.scenario]) {
           calcState = Object.assign(calcState, savedCalc);
+        }
+        const qSc = (new URLSearchParams(window.location.search).get("scenario") || "").trim().toLowerCase();
+        if (qSc && SCENARIO_LABELS[qSc]) {
+          calcState.scenario = qSc;
         }
       } catch (_) {}
 
@@ -501,8 +754,17 @@
         calcState.pets = pets;
         localStorage.setItem("mwn_calc_state", JSON.stringify(calcState));
 
-        const waterGal = (adults * 3 + children * 2.25 + pets * 0.75).toFixed(1);
-        const scenarioMult = calcState.scenario === "winter_freeze" ? 1.25 : calcState.scenario === "hurricane" ? 1.15 : 1.0;
+        const waterMult = calcState.scenario === "extreme_heat" ? 1.5 : calcState.scenario === "wildfire_smoke" ? 1.15 : 1.0;
+        const waterGal = ((adults * 3 + children * 2.25 + pets * 0.75) * waterMult).toFixed(1);
+        const powerMultMap = {
+          winter_freeze: 1.25,
+          hurricane: 1.15,
+          grid_outage: 1.0,
+          wildfire_smoke: 1.1,
+          tornado_storm: 1.1,
+          extreme_heat: 1.3
+        };
+        const scenarioMult = powerMultMap[calcState.scenario] || 1.0;
         const powerWh = Math.round((adults * 250 + children * 120 + 150) * scenarioMult);
         const kcal = (adults * 2000 + children * 1400) * 3;
         const meals = (adults + children) * 9;

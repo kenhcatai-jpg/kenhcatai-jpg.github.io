@@ -105,6 +105,111 @@
         "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
         "url": "https://elesurvivor.com/products/avero-stormstove?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=grid_outage"
       }
+    ],
+    "wildfire_smoke": [
+      {
+        "title": "VoltSafe 4-in-1 Jump Starter",
+        "tag": "EVACUATION READY",
+        "role": "vehicle_power",
+        "power_wh": 80,
+        "best_for": "Rapid evacuation vehicle start, tire air & smoke floodlight",
+        "price": "$99.99",
+        "why": "Ensures your evacuation vehicle starts immediately during Red Flag warnings and PSPS utility shutoffs.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
+        "url": "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=wildfire_smoke"
+      },
+      {
+        "title": "Auvely® Emergency Power Bank",
+        "tag": "PSPS BACKUP POWER",
+        "role": "power",
+        "power_wh": 100,
+        "best_for": "Phones, air-quality monitors & evacuation alerts",
+        "price": "$49.99",
+        "why": "Keeps phones and air-quality trackers alive during multi-day Public Safety Power Shutoffs.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+        "url": "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=wildfire_smoke"
+      },
+      {
+        "title": "Avero StormStove",
+        "tag": "OFF-GRID MEALS",
+        "role": "cooking",
+        "power_wh": 0,
+        "best_for": "Boiling water in safe, cleared zones away from fire risk",
+        "price": "$59.99",
+        "why": "Compact backup boiling & meal gear for extended utility shutoffs when used strictly in cleared safe areas.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
+        "url": "https://elesurvivor.com/products/avero-stormstove?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=wildfire_smoke"
+      }
+    ],
+    "tornado_storm": [
+      {
+        "title": "Auvely® Emergency Power Bank",
+        "tag": "SHELTER POWER",
+        "role": "power",
+        "power_wh": 100,
+        "best_for": "Basement/shelter phones, radar alerts & emergency lighting",
+        "price": "$49.99",
+        "why": "Fits inside a storm-shelter go-bag to keep severe weather radar and family phones running after tornado damage.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+        "url": "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=tornado_storm"
+      },
+      {
+        "title": "VoltSafe 4-in-1 Jump Starter",
+        "tag": "RECOVERY & LIGHT",
+        "role": "vehicle_power",
+        "power_wh": 80,
+        "best_for": "High-output LED floodlight, tire inflator & vehicle start",
+        "price": "$99.99",
+        "why": "Powerful emergency work light, tire inflator, and jump-start reserve when storm debris knocks out local power.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
+        "url": "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=tornado_storm"
+      },
+      {
+        "title": "HIGHCOUNTRY COOK SYSTEM",
+        "tag": "POST-STORM COOK",
+        "role": "cooking",
+        "power_wh": 0,
+        "best_for": "Family hot meals & boiling water during multi-day utility repairs",
+        "price": "$199.00",
+        "why": "All-in-one family cooking system for safe meals and boiled water when tornado corridors face multi-day restoration.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
+        "url": "https://elesurvivor.com/products/highcountry-cook-system?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=tornado_storm"
+      }
+    ],
+    "extreme_heat": [
+      {
+        "title": "Auvely® Emergency Power Bank",
+        "tag": "COOLING & ALERTS",
+        "role": "power",
+        "power_wh": 100,
+        "best_for": "USB cooling fans, phones & heat-advisory alerts",
+        "price": "$49.99",
+        "why": "Runs personal USB cooling fans and keeps phones charged during 105°F+ peak-demand rolling blackouts.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+        "url": "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=extreme_heat"
+      },
+      {
+        "title": "VoltSafe 4-in-1 Jump Starter",
+        "tag": "HEAT-SAFE VEHICLE",
+        "role": "vehicle_power",
+        "power_wh": 80,
+        "best_for": "Heat-stressed car batteries & emergency A/C transit to cooling centers",
+        "price": "$99.99",
+        "why": "Extreme summer heat kills car batteries faster than winter—stay ready to reach a cooling center safely.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
+        "url": "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=extreme_heat"
+      },
+      {
+        "title": "Avero StormStove",
+        "tag": "OUTDOOR BOIL",
+        "role": "cooking",
+        "power_wh": 0,
+        "best_for": "Boiling water outdoors without heating up the house",
+        "price": "$59.99",
+        "why": "Keeps cooking heat outside your home during heatwave power cuts while ensuring safe boiled water.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
+        "url": "https://elesurvivor.com/products/avero-stormstove?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=extreme_heat"
+      }
     ]
   }
 }

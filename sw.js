@@ -1,28 +1,40 @@
-const CACHE_VERSION = "mwn-pwa-v10";
+const CACHE_VERSION = "mwn-pwa-v11";
+const API_CACHE = "mwn-nws-api-v1";
+
 const PRECACHE_URLS = [
   "/",
   "/alerts.html",
   "/styles.css",
+  "/analytics.js",
+  "/promo.js",
+  "/newsletter.js",
   "/pwa.js",
+  "/pwa.js?v=4",
   "/manifest.webmanifest",
   "/brand/icon-192.png",
   "/brand/icon-512.png",
   "/brand/apple-touch-icon.png",
   "/data/gear.json",
-  "/data/news.json",
+  "/data/newsletter_config.json",
+  "/data/home_feed.json",
   "/data/slugs.json"
 ];
 
 const NETWORK_FIRST_PATHS = new Set([
   "/alerts.html",
+  "/data/home_feed.json",
   "/data/news.json",
   "/data/gear.json",
+  "/data/newsletter_config.json",
   "/data/slugs.json"
 ]);
 
 const SWR_PATHS = new Set([
   "/styles.css",
   "/app.js",
+  "/analytics.js",
+  "/promo.js",
+  "/newsletter.js",
   "/pwa.js",
   "/manifest.webmanifest",
   "/brand/icon-192.png",
@@ -31,20 +43,32 @@ const SWR_PATHS = new Set([
 ]);
 
 const BYPASS_HOSTS = [
-  "api.weather.gov",
   "google-analytics.com",
   "googletagmanager.com",
   "goatcounter.com",
   "gc.zgo.at",
   "formsubmit.co",
   "script.google.com",
-  "googleusercontent.com"
+  "googleusercontent.com",
+  "faves.grow.me",
+  "subscribe-forms.beehiiv.com"
 ];
 
-function shouldBypass(url) {
-  if (url.origin !== self.location.origin) return true;
+function isCacheableExternalApi(url) {
   const host = url.hostname.toLowerCase();
-  return BYPASS_HOSTS.some((h) => host === h || host.endsWith("." + h));
+  return (
+    (host === "api.weather.gov" && url.pathname.startsWith("/alerts/active")) ||
+    (host === "api.zippopotam.us" && url.pathname.startsWith("/us/"))
+  );
+}
+
+function shouldBypass(url) {
+  const host = url.hostname.toLowerCase();
+  if (BYPASS_HOSTS.some((h) => host === h || host.endsWith("." + h))) return true;
+  if (url.origin !== self.location.origin) {
+    return !isCacheableExternalApi(url);
+  }
+  return false;
 }
 
 self.addEventListener("install", (event) => {
@@ -69,7 +93,7 @@ self.addEventListener("activate", (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((k) => k !== CACHE_VERSION)
+          .filter((k) => k !== CACHE_VERSION && k !== API_CACHE)
           .map((k) => caches.delete(k))
       )
     ).then(() => self.clients.claim())
@@ -88,6 +112,29 @@ self.addEventListener("fetch", (event) => {
 
   if (shouldBypass(url)) return;
 
+  // Network-first with offline cache fallback for NWS Alerts & Zippopotam.us
+  if (isCacheableExternalApi(url)) {
+    event.respondWith(
+      fetch(event.request)
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(API_CACHE).then((c) => c.put(event.request.url, copy)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(async () => {
+          const cached = await caches.match(event.request.url);
+          if (cached) return cached;
+          return new Response(JSON.stringify({ offline: true, features: [] }), {
+            status: 503,
+            headers: { "Content-Type": "application/json" }
+          });
+        })
+    );
+    return;
+  }
+
   const path = url.pathname;
 
   if (event.request.mode === "navigate") {
@@ -102,9 +149,16 @@ self.addEventListener("fetch", (event) => {
           return res;
         })
         .catch(async () => {
-          const cached = (await caches.match(cacheKey)) || (await caches.match(event.request));
+          const cached =
+            (await caches.match(cacheKey)) ||
+            (await caches.match(event.request)) ||
+            (path.startsWith("/alerts") ? await caches.match("/alerts.html") : await caches.match("/"));
           if (cached) return cached;
-          return new Response("Offline", { status: 503, statusText: "Offline" });
+          return new Response("Offline — open /alerts.html to use the 72-hour offline calculator.", {
+            status: 503,
+            statusText: "Offline",
+            headers: { "Content-Type": "text/plain; charset=utf-8" }
+          });
         })
     );
     return;
@@ -132,7 +186,7 @@ self.addEventListener("fetch", (event) => {
   if (SWR_PATHS.has(path)) {
     event.respondWith(
       caches.open(CACHE_VERSION).then(async (cache) => {
-        const cached = await cache.match(path);
+        const cached = (await cache.match(event.request)) || (await cache.match(path));
         const fetchPromise = fetch(event.request)
           .then((res) => {
             if (res && res.ok) {

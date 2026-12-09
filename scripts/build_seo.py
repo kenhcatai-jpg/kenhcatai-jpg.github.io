@@ -575,6 +575,14 @@ def main():
         f"  <url><loc>{BASE_URL}/dmca.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
         f"  <url><loc>{BASE_URL}/privacy.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
     ]
+    for guide_file in sorted(Path("guides").glob("*.html")) if Path("guides").exists() else []:
+        urls_xml.append(
+            f"  <url><loc>{BASE_URL}/guides/{esc(guide_file.name)}</loc><lastmod>{now_iso}</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>"
+        )
+    for state_file in sorted(Path("alerts").glob("*.html")) if Path("alerts").exists() else []:
+        urls_xml.append(
+            f"  <url><loc>{BASE_URL}/alerts/{esc(state_file.name)}</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>"
+        )
     news_urls_xml = []
     for a, slug in selected:
         lastmod = a.get("published_at") or now_iso

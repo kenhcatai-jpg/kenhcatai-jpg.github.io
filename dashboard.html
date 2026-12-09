@@ -306,6 +306,11 @@
         <h2>Cài đặt Công cụ PWA &amp; Bài viết chuyển đổi cao <span id="w-pwa-badge" class="badge">7 ngày · GA4</span></h2>
         <div id="w-pwa-body" class="sub" style="margin-top:8px;">Đang tải số liệu PWA…</div>
       </div>
+
+      <div class="panel" style="margin-top:14px;">
+        <h2>Vòng lặp Tối ưu Tự động (GA4 → Pinterest &amp; Bluesky) <span id="w-opt-badge" class="badge">Closed-Loop</span></h2>
+        <div id="w-opt-body" class="sub" style="margin-top:8px;">Đang tải trọng số chủ đề…</div>
+      </div>
     </section>
 
     <!-- ================= TAB 3: YOUTUBE (@mwnwire) ================= -->
@@ -374,10 +379,12 @@
     const WEB_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json";
     const YT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/youtube_metrics.json";
     const OPS_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/ops_summary.json";
+    const OPT_DATA_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/topic_weights.json";
     let fbData = null;
     let webData = null;
     let ytData = null;
     let opsData = null;
+    let optData = null;
     let fbDays = 7;
     let webDays = 7;
     let ytFormatFilter = "all";
@@ -905,6 +912,38 @@
       });
     });
 
+    function renderOptimizer() {
+      const box = document.getElementById("w-opt-body");
+      const badge = document.getElementById("w-opt-badge");
+      if (!box || !optData) return;
+      const rows = (optData.category_breakdown || []).slice(0, 6);
+      const pinPri = (optData.pinterest_priority || []).join(" → ");
+      const bskyPri = (optData.bluesky_priority || []).join(" → ");
+      if (badge) badge.textContent = `Cập nhật ${(optData.updated_at || "").slice(5, 16).replace("T", " ")}`;
+      box.innerHTML = `
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:10px;font-size:12.5px;color:#cbd5e1;">
+          <span><strong>Ưu tiên Pinterest:</strong> ${esc(pinPri || "Readiness → Earth → Business")}</span>
+          <span><strong>Ưu tiên Bluesky:</strong> ${esc(bskyPri || "US & Canada → Readiness → Business")}</span>
+          <span><strong>Kho Evergreen xoay vòng:</strong> ${fmt((optData.evergreen_rotation || []).length)} trang (Guides + Bang)</span>
+        </div>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr><th>Chuyên mục</th><th class="num">Hệ số Boost</th><th class="num">Phiên GA4</th><th class="num">Đọc sâu</th><th class="num">Chuyển đổi</th></tr>
+            </thead>
+            <tbody>
+              ${rows.map(r => `<tr>
+                <td><strong>${esc(r.category)}</strong></td>
+                <td class="num"><span class="badge ${r.weight >= 1.25 ? "" : "warn"}">×${Number(r.weight || 1).toFixed(2)}</span></td>
+                <td class="num">${fmt(r.sessions)}</td>
+                <td class="num">${fmt(r.engaged_sessions)}</td>
+                <td class="num">${fmt(r.conversions)}</td>
+              </tr>`).join("")}
+            </tbody>
+          </table>
+        </div>`;
+    }
+
     const ts = "?v=" + Date.now();
     fetch(FB_DATA_URL + ts).then(r => r.json()).then(d => { fbData = d; renderFB(); })
       .catch(() => { document.getElementById("meta-line").textContent = "Chưa tải được dữ liệu Fanpage — vui lòng tải lại sau 30 giây."; });
@@ -913,6 +952,8 @@
     fetch(YT_DATA_URL + ts).then(r => r.json()).then(d => { ytData = d; renderYT(); })
       .catch(() => { document.getElementById("yt-meta-line").textContent = "Chưa tải được dữ liệu YouTube — vui lòng tải lại sau 30 giây."; });
     fetch(OPS_DATA_URL + ts).then(r => r.ok ? r.json() : null).then(d => { if (d) { opsData = d; renderOpsBar(); } })
+      .catch(() => {});
+    fetch(OPT_DATA_URL + ts).then(r => r.ok ? r.json() : null).then(d => { if (d) { optData = d; renderOptimizer(); } })
       .catch(() => {});
   </script>
 </body>
