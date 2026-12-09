@@ -20,6 +20,7 @@ from urllib.parse import quote
 import editorial_guard as eg
 
 BASE_URL = "https://mwnwire.live"
+GROW_SCRIPT = '<script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>'
 DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk", "Readiness": "readiness-desk"}
 NAV_CATEGORIES = ["US & Canada", "World", "Business", "Innovation", "Culture", "Earth", "Readiness", "Sport"]
 HOME_STRIP_CATEGORIES = ("US & Canada", "World", "Business", "Innovation", "Earth", "Readiness", "Culture")
@@ -407,6 +408,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <script src="../analytics.js" defer></script>
   <script src="../promo.js" defer></script>
   <script src="/pwa.js?v=4" defer></script>
+  {GROW_SCRIPT}
 </head>
 <body>
   <header class="bbc-header">
