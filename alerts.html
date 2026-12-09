@@ -676,6 +676,21 @@
         if (!isIab || alreadySub) return;
 
         box.hidden = false;
+        fetch("/data/newsletter_config.json", { cache: "no-cache" })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (cfg) {
+            const formId = cfg && String(cfg.beehiiv_form_id || "").trim();
+            const loaderSrc = (cfg && String(cfg.beehiiv_loader_src || "").trim()) || "https://subscribe-forms.beehiiv.com/v3/loader.js";
+            if (formId && /^[a-z0-9-]+$/i.test(formId) && /^https:\/\/subscribe-forms\.beehiiv\.com\//i.test(loaderSrc)) {
+              form.hidden = true;
+              const s = document.createElement("script");
+              s.async = true;
+              s.src = loaderSrc;
+              s.setAttribute("data-beehiiv-form", formId);
+              box.appendChild(s);
+            }
+          })
+          .catch(function () {});
         form.addEventListener("submit", async function (e) {
           e.preventDefault();
           const email = (emailEl.value || "").trim();

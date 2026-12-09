@@ -3,6 +3,9 @@
   const DEFAULT_CFG = {
     enabled: true,
     provider: "formsubmit",
+    beehiiv_form_id: "",
+    beehiiv_loader_src: "https://subscribe-forms.beehiiv.com/v3/loader.js",
+    beehiiv_attribution_src: "https://subscribe-forms.beehiiv.com/attribution.js",
     beehiiv_embed_url: "",
     endpoint: "https://formsubmit.co/ajax/contact@mwnwire.live",
     headline: "Get the 7:00 AM U.S. Morning Briefing",
@@ -10,6 +13,17 @@
     subtext: "Free 3-minute daily briefing on U.S. economy, severe weather, power grid risks, and major tech shifts. Zero spam — unsubscribe anytime.",
     cta_text: "Subscribe Free"
   };
+
+  function loadBeehiivAttribution(src) {
+    if (!src || window.__mwnBeehiivAttrLoaded) return;
+    if (!/^https:\/\/subscribe-forms\.beehiiv\.com\//i.test(src)) return;
+    window.__mwnBeehiivAttrLoaded = true;
+    const s = document.createElement("script");
+    s.type = "text/javascript";
+    s.async = true;
+    s.src = src;
+    (document.body || document.head).appendChild(s);
+  }
 
   function getArticleCategory() {
     const meta = document.querySelector('meta[property="article:section"]');
@@ -299,6 +313,19 @@
       return box;
     }
 
+    const beehiivFormId = String(cfg.beehiiv_form_id || "").trim();
+    const beehiivLoader = String(cfg.beehiiv_loader_src || DEFAULT_CFG.beehiiv_loader_src).trim();
+    if (beehiivFormId && /^[a-z0-9-]+$/i.test(beehiivFormId) && /^https:\/\/subscribe-forms\.beehiiv\.com\//i.test(beehiivLoader)) {
+      box.style.padding = "10px 12px";
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = beehiivLoader;
+      s.setAttribute("data-beehiiv-form", beehiivFormId);
+      box.appendChild(s);
+      loadBeehiivAttribution(String(cfg.beehiiv_attribution_src || DEFAULT_CFG.beehiiv_attribution_src).trim());
+      return box;
+    }
+
     const beehiivUrl = String(cfg.beehiiv_embed_url || "").trim();
     if (beehiivUrl && /^https:\/\/embeds\.beehiiv\.com\//i.test(beehiivUrl)) {
       box.innerHTML = `
@@ -387,7 +414,7 @@
       const r = await fetch("/data/newsletter_config.json", { cache: "no-cache" });
       if (r.ok) cfg = Object.assign({}, DEFAULT_CFG, await r.json());
     } catch (_) {}
-    if (!cfg.enabled || (!cfg.endpoint && !cfg.beehiiv_embed_url)) return;
+    if (!cfg.enabled || (!cfg.endpoint && !cfg.beehiiv_embed_url && !cfg.beehiiv_form_id)) return;
 
     injectStyles();
     const widget = buildWidget(cfg);

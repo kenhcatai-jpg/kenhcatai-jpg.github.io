@@ -1,6 +1,9 @@
 {
   "enabled": true,
-  "provider": "apps_script",
+  "provider": "beehiiv",
+  "beehiiv_form_id": "55e73051-3a73-4e9a-9d8b-5d00992606bf",
+  "beehiiv_loader_src": "https://subscribe-forms.beehiiv.com/v3/loader.js",
+  "beehiiv_attribution_src": "https://subscribe-forms.beehiiv.com/attribution.js",
   "beehiiv_embed_url": "",
   "endpoint": "https://script.google.com/macros/s/AKfycbxMxh-SfHdRQaMrcnCAgXgrZEhBYhOfmdSILhn8Ag_1eEetQNAHvh5AEmDfmvMvJuD8/exec",
   "headline": "Get the 7:00 AM U.S. Morning Briefing",
