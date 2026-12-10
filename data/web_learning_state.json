@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10T00:06:03.441614+00:00",
+  "updated_at": "2026-12-10T02:07:38.269782+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-10T06:11:25+07:00",
-  "topic_weights_updated_at": "2026-12-09T23:21:52+07:00",
-  "total_sessions_7d": 69,
+  "ga4_updated_at": "2026-12-10T08:11:38+07:00",
+  "topic_weights_updated_at": "2026-12-10T07:18:28+07:00",
+  "total_sessions_7d": 80,
   "threshold_sessions": 200,
   "mode": "ramp_up",
   "mode_label": "Chạy đà (<200 sessions)",
@@ -23,12 +23,12 @@
   },
   "applied_category_weights": {
     "Readiness": 1.15,
-    "Earth": 0.95,
-    "Business": 0.95,
+    "Earth": 0.93,
+    "Business": 1.01,
     "US & Canada": 1.2,
-    "Innovation": 0.9,
-    "World": 0.93,
-    "Culture": 1.09,
+    "Innovation": 1.01,
+    "World": 0.98,
+    "Culture": 1.02,
     "Sport": 0.9
   },
   "top_categories": [
@@ -88,9 +88,9 @@
     }
   ],
   "last_run_summary": {
-    "wrote": 1,
+    "wrote": 2,
     "held": 0,
     "internal_links_inserted": 0,
-    "candidates": 152
+    "candidates": 157
   }
 }
