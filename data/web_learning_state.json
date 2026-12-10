@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10T02:07:38.269782+00:00",
+  "updated_at": "2026-12-10T04:08:12.190624+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-10T08:11:38+07:00",
+  "ga4_updated_at": "2026-12-10T10:11:35+07:00",
   "topic_weights_updated_at": "2026-12-10T07:18:28+07:00",
-  "total_sessions_7d": 80,
+  "total_sessions_7d": 90,
   "threshold_sessions": 200,
   "mode": "ramp_up",
   "mode_label": "Chạy đà (<200 sessions)",
@@ -79,16 +79,16 @@
       "engaged_sessions": 0
     },
     {
-      "page_path": "/articles/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-wide-42d6fa.html",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "lead": "Anthropic is blocking its Claude AI models from helping users find flaws in standard encryption algorithms, setting a hard boundary on how the tool can be used",
-      "avg_duration_sec": 0.0,
-      "sessions": 2,
-      "engaged_sessions": 0
+      "page_path": "/articles/senator-hawley-introduces-a-data-center-moratorium-bill-the-firs-b2b842.html",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "lead": "Senator Josh Hawley introduced a bill calling for a moratorium on new data center construction, marking the first time a Republican lawmaker has backed such a f",
+      "avg_duration_sec": 3.4,
+      "sessions": 3,
+      "engaged_sessions": 1
     }
   ],
   "last_run_summary": {
-    "wrote": 2,
+    "wrote": 4,
     "held": 0,
     "internal_links_inserted": 0,
     "candidates": 157
