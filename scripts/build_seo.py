@@ -595,7 +595,6 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="p:domain_verify" content="bd2c3c3bf9a24a12fe86a642d2ebbf26" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <title>{esc(a["title"])} — MWN</title>

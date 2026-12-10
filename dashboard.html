@@ -1404,7 +1404,7 @@
     function renderOpsBar() {
       const bar = document.getElementById("ops-status-bar");
       if (!bar || !opsData || !Array.isArray(opsData.pipelines)) return;
-      const pipelines = opsData.pipelines;
+      const pipelines = opsData.pipelines.filter(p => (p.key || "") !== "pinterest");
       const activePipelines = pipelines.filter(p => (p.status || "") !== "paused");
       const pausedCount = pipelines.length - activePipelines.length;
       const okCount = activePipelines.filter(p => (p.status || "") === "ok").length;
@@ -2112,12 +2112,10 @@
       const badge = document.getElementById("w-opt-badge");
       if (!box || !optData) return;
       const rows = (optData.category_breakdown || []).slice(0, 6);
-      const pinPri = (optData.pinterest_priority || []).join(" → ");
       const bskyPri = (optData.bluesky_priority || []).join(" → ");
       if (badge) badge.textContent = fmtTimestamp(optData.updated_at);
       box.innerHTML = `
         <div class="opt-meta-row">
-          <span><strong>Pinterest:</strong> ${esc(pinPri || "Readiness → Earth → Business")}</span>
           <span><strong>Bluesky:</strong> ${esc(bskyPri || "US & Canada → Readiness → Business")}</span>
           <span><strong>Instagram (@mwnwire):</strong> ${opsData && opsData.social_counts ? `${fmt(opsData.social_counts.instagram_24h || 0)} reel/24h · ${fmt(opsData.social_counts.instagram_7d || 0)} reel/7d` : "Chờ dữ liệu"}</span>
           <span><strong>Telegram (@mwnwire):</strong> ${opsData && opsData.telegram ? esc(opsData.telegram.detail || "Đang đồng bộ") : (opsData && opsData.social_counts ? `${opsData.social_counts.telegram_members ?? "—"} thành viên · ${fmt(opsData.social_counts.telegram_24h || 0)} bài/24h · ${fmt(opsData.social_counts.telegram_7d || 0)} bài/7d` : "Chờ dữ liệu")}</span>
