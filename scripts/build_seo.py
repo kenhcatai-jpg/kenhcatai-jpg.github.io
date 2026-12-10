@@ -637,7 +637,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     <div class="container">
       <div class="footer-brand-row">
         <a href="../" class="monogram monogram-sm"><span>M</span><span>W</span><span>N</span></a>
-        <div class="footer-nav"><a href="../">Home</a><a href="../alerts.html">Alerts &amp; Tool</a><a href="../about.html">About MWN</a><a href="../editorial-policy.html">Editorial Policy</a><a href="../dmca.html">DMCA / Copyright</a><a href="../privacy.html">Privacy</a><a href="../feed.xml">RSS Feed</a><a href="../sitemap.xml">Sitemap</a><a href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=article_footer&amp;utm_campaign={esc(a['category'].lower().replace(' ', '_').replace('&', 'and'))}" target="_blank" rel="sponsored noopener noreferrer">Survival Gear</a></div>
+        <div class="footer-nav"><a href="../">Home</a><a href="../alerts.html">Alerts &amp; Tool</a><a href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Telegram (@mwnwire)</a><a href="../about.html">About MWN</a><a href="../editorial-policy.html">Editorial Policy</a><a href="../dmca.html">DMCA / Copyright</a><a href="../privacy.html">Privacy</a><a href="../feed.xml">RSS Feed</a><a href="../sitemap.xml">Sitemap</a><a href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=article_footer&amp;utm_campaign={esc(a['category'].lower().replace(' ', '_').replace('&', 'and'))}" target="_blank" rel="sponsored noopener noreferrer">Survival Gear</a></div>
       </div>
       <p class="footer-legal"><strong>Meridian World News (MWN)</strong> — Original newsroom briefings and curated global news with direct publisher attribution.</p>
     </div>

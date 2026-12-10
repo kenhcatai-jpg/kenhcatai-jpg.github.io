@@ -324,6 +324,22 @@ html.mwn-pwa-installed .nav-scroll .nav-link-alerts { order: 0; }
 }
 .mwn-pwa-btn:hover { background: #b91c1c; }
 .mwn-pwa-btn:disabled { background: #15803d; cursor: default; }
+.mwn-tg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #0088cc;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.mwn-tg-btn:hover { background: #006ea8; color: #ffffff; }
 .mwn-pwa-link {
   display: inline-block;
   padding: 7px 12px;
