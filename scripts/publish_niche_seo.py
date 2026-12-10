@@ -147,6 +147,10 @@ def cmd_publish(args: argparse.Namespace) -> int:
         print("[NICHE SEO ERR] JSON must include non-empty 'headline' and 'source_url'.", file=sys.stderr)
         return 1
 
+    if eg.re.search(r"rel\s*=\s*[\"']sponsored|</?code>|<a\s+href=|<script\b", summary, eg.re.I):
+        print("[NICHE SEO REJECT] Summary contains raw HTML code/attribute leak.", file=sys.stderr)
+        return 1
+
     paras = [eg.strip_markdown(p) for p in raw_paras if isinstance(p, str) and len(p.strip()) > 10]
     failures = eg.check_article_quality(paras, min_words=750, min_paragraphs=6)
     if failures:
@@ -173,7 +177,7 @@ def cmd_publish(args: argparse.Namespace) -> int:
 
     new_entry = {
         "title": headline[:110],
-        "summary": (summary or paras[0][:155])[:165],
+        "summary": eg.make_meta_description(summary, paras, headline, max_len=155),
         "url": synthetic_url,
         "source": wire_source,
         "category": "Readiness",

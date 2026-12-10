@@ -366,7 +366,7 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
         <h2 style="margin:0;">Recommended Emergency Gear for {esc(name)}</h2>
         <span style="font-size:11px;font-weight:700;color:#6b7280;letter-spacing:0.04em;">PARTNER · ELESURVIVOR</span>
       </div>
-      <p class="alert-meta" style="margin:6px 0 12px;font-size:12px;">Partner disclosure: Gear links below go to our commercial partner EleSurvivor (<code>rel="sponsored"</code>); MWN may earn a partner share at no extra cost to you.</p>
+      <p class="alert-meta" style="margin:6px 0 12px;font-size:12px;">Partner disclosure: Gear links below go to our commercial partner EleSurvivor; MWN may earn a partner share at no extra cost to you.</p>
       <div class="gear-grid">
         {"".join(gear_cards_html)}
       </div>

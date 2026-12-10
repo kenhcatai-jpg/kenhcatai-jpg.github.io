@@ -329,7 +329,7 @@ def build_guide_html(g: dict, now_iso: str) -> str:
     </div>
 
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #b80000;border-radius:6px;padding:10px 14px;margin-bottom:18px;font-size:12.5px;color:#334155;">
-      <strong>Partner &amp; FTC Disclosure:</strong> Product links in this guide go to our commercial partner <strong>EleSurvivor</strong> (<code>rel="sponsored noopener noreferrer"</code>). MWN may earn a partner commission at no extra cost to you. Every recommendation is selected to match FEMA 72-hour household readiness baselines.
+      <strong>Partner &amp; FTC Disclosure:</strong> Product links in this guide go to our commercial partner <strong>EleSurvivor</strong>. MWN may earn a partner commission at no extra cost to you. Every recommendation is selected to match FEMA 72-hour household readiness baselines.
     </div>
 
     <section class="tool-section">

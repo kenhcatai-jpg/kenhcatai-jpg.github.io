@@ -150,6 +150,9 @@ def check_article_quality(
     if "**" in joined or "__" in joined or "```" in joined:
         reasons.append("raw markdown formatting found")
 
+    if re.search(r"rel\s*=\s*[\"']sponsored|</?code>|<a\s+href=|<script\b", joined, re.I):
+        reasons.append("raw HTML code/attribute leak found in prose")
+
     lead_low = clean_paras[0].lower()
     if any(lead_low.startswith(pfx) for pfx in _THROAT_CLEARING_PREFIXES):
         reasons.append("vague throat-clearing lead in paragraph 1")
@@ -330,7 +333,7 @@ def sanitize_card_summary(text: str) -> str:
     return s
 
 
-def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = "", max_len: int = 190) -> str:
+def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = "", max_len: int = 155) -> str:
     lead = ""
     for p in paragraphs or []:
         t = sanitize_card_summary(str(p or ""))
@@ -360,8 +363,24 @@ def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = ""
         else:
             out = lead[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
     if out and out[-1] not in ".!?…":
-        out += "."
+        if len(out) < max_len:
+            out += "."
+        else:
+            out = out[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
     return out
+
+
+def make_meta_description(preferred: str = "", paragraphs: list[str] | None = None, title: str = "", max_len: int = 155) -> str:
+    """Return a clean, complete meta description strictly <= max_len characters."""
+    pref = sanitize_card_summary(preferred)
+    if pref and 50 <= len(pref) <= max_len:
+        if pref[-1] not in ".!?…":
+            if len(pref) < max_len:
+                pref += "."
+            else:
+                pref = pref[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+        return pref
+    return make_card_summary(paragraphs or [], pref, title, max_len=max_len)
 
 
 def _compile_patterns(patterns: tuple[str, ...]) -> tuple[re.Pattern, ...]:

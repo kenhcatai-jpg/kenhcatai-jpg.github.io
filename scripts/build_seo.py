@@ -25,6 +25,114 @@ DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "I
 NAV_CATEGORIES = ["US & Canada", "World", "Business", "Innovation", "Culture", "Earth", "Readiness", "Sport"]
 HOME_STRIP_CATEGORIES = ("US & Canada", "World", "Business", "Innovation", "Earth", "Readiness", "Culture")
 
+US_STATE_LINKS = [
+    ("District of Columbia", "district-of-columbia"),
+    ("North Carolina", "north-carolina"),
+    ("North Dakota", "north-dakota"),
+    ("South Carolina", "south-carolina"),
+    ("South Dakota", "south-dakota"),
+    ("New Hampshire", "new-hampshire"),
+    ("New Jersey", "new-jersey"),
+    ("New Mexico", "new-mexico"),
+    ("New York", "new-york"),
+    ("Rhode Island", "rhode-island"),
+    ("West Virginia", "west-virginia"),
+    ("Connecticut", "connecticut"),
+    ("Massachusetts", "massachusetts"),
+    ("Mississippi", "mississippi"),
+    ("Pennsylvania", "pennsylvania"),
+    ("California", "california"),
+    ("Washington", "washington"),
+    ("Minnesota", "minnesota"),
+    ("Louisiana", "louisiana"),
+    ("Tennessee", "tennessee"),
+    ("Wisconsin", "wisconsin"),
+    ("Alabama", "alabama"),
+    ("Arizona", "arizona"),
+    ("Arkansas", "arkansas"),
+    ("Colorado", "colorado"),
+    ("Delaware", "delaware"),
+    ("Florida", "florida"),
+    ("Georgia", "georgia"),
+    ("Hawaii", "hawaii"),
+    ("Illinois", "illinois"),
+    ("Indiana", "indiana"),
+    ("Kentucky", "kentucky"),
+    ("Maryland", "maryland"),
+    ("Michigan", "michigan"),
+    ("Missouri", "missouri"),
+    ("Montana", "montana"),
+    ("Nebraska", "nebraska"),
+    ("Nevada", "nevada"),
+    ("Oklahoma", "oklahoma"),
+    ("Oregon", "oregon"),
+    ("Vermont", "vermont"),
+    ("Virginia", "virginia"),
+    ("Wyoming", "wyoming"),
+    ("Alaska", "alaska"),
+    ("Idaho", "idaho"),
+    ("Kansas", "kansas"),
+    ("Maine", "maine"),
+    ("Texas", "texas"),
+    ("Iowa", "iowa"),
+    ("Ohio", "ohio"),
+    ("Utah", "utah"),
+]
+_STATE_NAME_BY_SLUG = {slug: name for name, slug in US_STATE_LINKS}
+
+
+def detect_mentioned_states(title: str, paragraphs: list[str], max_states: int = 3) -> list[tuple[str, str]]:
+    """Detect U.S. states/DC mentioned in title and paragraphs, ordered by relevance."""
+    cleaned_paras = [re.sub(r"\[([^\[\]]+)\]\([^)]+\)", r"\1", str(p or "")) for p in (paragraphs or [])]
+    title_txt = str(title or "")
+    body_txt = "\n".join(cleaned_paras)
+    full_txt = f"{title_txt}\n{body_txt}"
+
+    dc_re = re.compile(r"\b(?:Washington,?\s*D\.?C\.?|District\s+of\s+Columbia)\b")
+    dc_hits = len(dc_re.findall(full_txt))
+    title_scrub = dc_re.sub(" ", title_txt)
+    body_scrub = dc_re.sub(" ", body_txt)
+
+    scored: list[tuple[int, int, int, str, str]] = []
+    for name, slug in US_STATE_LINKS:
+        if slug == "district-of-columbia":
+            if dc_hits > 0:
+                in_title = 1 if dc_re.search(title_txt) else 0
+                first_pos = dc_re.search(full_txt).start()
+                scored.append((in_title, dc_hits, -first_pos, name, slug))
+            continue
+        if slug == "washington":
+            if dc_hits > 0 and not re.search(r"\b(?:Washington\s+state|Seattle|Spokane|Tacoma|Olympia|Pacific\s+Northwest)\b", full_txt, re.I):
+                continue
+        pat = re.compile(r"\b" + re.escape(name) + r"\b")
+        t_hits = len(pat.findall(title_scrub))
+        b_hits = len(pat.findall(body_scrub))
+        total_hits = t_hits + b_hits
+        if total_hits > 0:
+            m_first = pat.search(f"{title_scrub}\n{body_scrub}")
+            first_pos = m_first.start() if m_first else 999999
+            scored.append((1 if t_hits > 0 else 0, total_hits, -first_pos, name, slug))
+
+    scored.sort(key=lambda x: (x[0], x[1], x[2]), reverse=True)
+    return [(name, slug) for _, _, _, name, slug in scored[:max_states]]
+
+
+def _inject_state_link_in_para_html(para_html: str, state_name: str, state_slug: str) -> tuple[str, bool]:
+    """Link the first plain-text mention of state_name outside <a> tags to ../alerts/<slug>.html."""
+    if f"../alerts/{state_slug}.html" in para_html:
+        return para_html, False
+    pat = re.compile(r"\b" + re.escape(state_name) + r"\b")
+    parts = re.split(r"(<a\b[^>]*>.*?</a>)", para_html, flags=re.I | re.S)
+    for idx, part in enumerate(parts):
+        if idx % 2 == 1:
+            continue
+        m = pat.search(part)
+        if m:
+            link = f'<a href="../alerts/{esc(state_slug)}.html" class="inline-internal-link">{m.group(0)}</a>'
+            parts[idx] = part[:m.start()] + link + part[m.end():]
+            return "".join(parts), True
+    return para_html, False
+
 
 def build_home_feed(
     selected: list[tuple[dict, str]],
@@ -258,6 +366,18 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         a.get("summary") or a["title"],
         f"This developing story is tracked by the MWN {a['category']} Desk. Full original reporting is available via {a['source']} below, and readers can share analysis in the commentary section.",
     ]
+    cat_name = (a.get("category") or "General").strip()
+    is_readiness_or_earth = cat_name.lower() in ("readiness", "earth")
+    mentioned_states = detect_mentioned_states(a.get("title", ""), paragraphs) if is_readiness_or_earth else []
+
+    already_linked_slugs = {
+        m.group(1)
+        for p in paragraphs
+        for m in re.finditer(r"\]\(/alerts/([a-z0-9-]+)\.html\)", str(p or ""))
+    }
+    auto_link_targets = [(n, s) for n, s in mentioned_states if s not in already_linked_slugs][:2]
+    linked_done: set[str] = set()
+
     chunks = []
     in_ul = False
     p_idx = 0
@@ -274,7 +394,13 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             if not in_ul:
                 chunks.append('<ul style="margin:12px 0 20px 22px;line-height:1.65;">')
                 in_ul = True
-            chunks.append(f'<li style="margin-bottom:8px;">{render_paragraph_html(p[2:].strip())}</li>')
+            li_html = render_paragraph_html(p[2:].strip())
+            for st_name, st_slug in auto_link_targets:
+                if st_slug not in linked_done:
+                    li_html, did_link = _inject_state_link_in_para_html(li_html, st_name, st_slug)
+                    if did_link:
+                        linked_done.add(st_slug)
+            chunks.append(f'<li style="margin-bottom:8px;">{li_html}</li>')
         else:
             if in_ul:
                 chunks.append("</ul>")
@@ -283,9 +409,21 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
                 lead_txt, rest_txt = _split_lead_paragraph(p)
                 chunks.append(f'<p class="lead-p">{render_paragraph_html(lead_txt)}</p>')
                 if rest_txt:
-                    chunks.append(f"<p>{render_paragraph_html(rest_txt)}</p>")
+                    rest_html = render_paragraph_html(rest_txt)
+                    for st_name, st_slug in auto_link_targets:
+                        if st_slug not in linked_done:
+                            rest_html, did_link = _inject_state_link_in_para_html(rest_html, st_name, st_slug)
+                            if did_link:
+                                linked_done.add(st_slug)
+                    chunks.append(f"<p>{rest_html}</p>")
             else:
-                chunks.append(f"<p>{render_paragraph_html(p)}</p>")
+                p_html = render_paragraph_html(p)
+                for st_name, st_slug in auto_link_targets:
+                    if st_slug not in linked_done:
+                        p_html, did_link = _inject_state_link_in_para_html(p_html, st_name, st_slug)
+                        if did_link:
+                            linked_done.add(st_slug)
+                chunks.append(f"<p>{p_html}</p>")
             p_idx += 1
     if in_ul:
         chunks.append("</ul>")
@@ -320,12 +458,13 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     tw_img = f'<meta name="twitter:image" content="{esc(img_abs)}" />'
     orig_badge = '<span class="orig-tag">MWN REPORT</span>' if rep else ""
 
+    meta_desc = eg.make_meta_description(a.get("summary", ""), paragraphs, a.get("title", ""), max_len=155)
     date_modified = (rep or {}).get("written_at") or a["published_at"]
     ld_json = json.dumps({
         "@context": "https://schema.org",
         "@type": "NewsArticle",
         "headline": a["title"][:110],
-        "description": a.get("summary") or a["title"],
+        "description": meta_desc,
         "image": {
             "@type": "ImageObject",
             "url": img_abs,
@@ -363,16 +502,26 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         f'</nav>'
     )
 
-    cat_name = (a.get("category") or "General").strip()
-    is_readiness_or_earth = cat_name.lower() in ("readiness", "earth")
     if is_readiness_or_earth:
+        if mentioned_states:
+            primary_name, primary_slug = mentioned_states[0]
+            primary_href = f"../alerts/{esc(primary_slug)}.html"
+            primary_label = f"Live {esc(primary_name)} Alerts &amp; Tool →"
+            extra_state_links = "".join(
+                f' <a class="mwn-pwa-link" href="../alerts/{esc(st_slug)}.html">{esc(st_name)} Alerts →</a>'
+                for st_name, st_slug in mentioned_states[1:]
+            )
+        else:
+            primary_href = "../alerts.html"
+            primary_label = "Open Tool →"
+            extra_state_links = ""
         pwa_promo_html = f"""
         <section class="mwn-pwa-banner" aria-label="Save MWN Emergency Tool" data-pwa-category="{esc(cat_name)}" data-article-slug="{esc(slug)}" data-article-title="{esc(a["title"])}">
           <h3>Free 72-Hour Storm &amp; Blackout Tool (Works Offline)</h3>
           <p>Live U.S. state weather alerts, 72-hour water &amp; power calculator, and offline checklist.</p>
           <div class="mwn-pwa-actions">
             <button type="button" class="mwn-pwa-btn" data-pwa-install-btn data-pwa-category="{esc(cat_name)}">Save Tool to Phone</button>
-            <a class="mwn-pwa-link" href="../alerts.html">Open Tool →</a>
+            <a class="mwn-pwa-link" href="{primary_href}">{primary_label}</a>{extra_state_links}
           </div>
           <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
         </section>"""
@@ -401,17 +550,17 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <title>{esc(a["title"])} — MWN</title>
-  <meta name="description" content="{esc(a.get("summary") or a["title"])}" />
+  <meta name="description" content="{esc(meta_desc)}" />
   <link rel="canonical" href="{esc(url)}" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Meridian World News (MWN)" />
   <meta property="og:title" content="{esc(a["title"])}" />
-  <meta property="og:description" content="{esc(a.get("summary") or a["title"])}" />
+  <meta property="og:description" content="{esc(meta_desc)}" />
   <meta property="og:url" content="{esc(url)}" />
   {og_img}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{esc(a["title"])}" />
-  <meta name="twitter:description" content="{esc(a.get("summary") or a["title"])}" />
+  <meta name="twitter:description" content="{esc(meta_desc)}" />
   {tw_img}
   <script type="application/ld+json">{ld_json}</script>
   <script type="application/ld+json">{breadcrumb_json}</script>
@@ -532,7 +681,7 @@ def main():
             a["image"] = version_local_image(a["image"])
         rep = reports.get(a.get("url", ""))
         if isinstance(rep, dict):
-            cs = eg.make_card_summary(rep.get("paragraphs") or [], a.get("summary", ""), a.get("title", ""))
+            cs = eg.make_meta_description(a.get("summary", ""), rep.get("paragraphs") or [], a.get("title", ""), max_len=155)
             if cs:
                 a["card_summary"] = cs
                 a["summary"] = cs
