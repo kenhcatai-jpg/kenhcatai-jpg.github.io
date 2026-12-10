@@ -1142,6 +1142,20 @@
         <div id="w-ga4-body" class="sub">Đang tải dữ liệu GA4…</div>
       </div>
 
+      <div class="panel panel-stack">
+        <h2>
+          <span>Google Search Console (SEO &amp; Thứ hạng)</span>
+          <span style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="range-group" id="gsc-range-group">
+              <button class="rbtn" data-gsc-win="7d">7 ngày</button>
+              <button class="rbtn active" data-gsc-win="28d">28 ngày</button>
+            </span>
+            <span id="w-gsc-badge" class="badge">Đang chờ</span>
+          </span>
+        </h2>
+        <div id="w-gsc-body" class="sub">Đang tải dữ liệu Google Search Console…</div>
+      </div>
+
       <div class="charts-grid even panel-stack">
         <div class="panel">
           <h2>
@@ -1322,14 +1336,20 @@
       "https://raw.githubusercontent.com/kenhcatai-jpg/kenhcatai-jpg.github.io/main/data/web_learning_state.json",
       "https://cdn.jsdelivr.net/gh/kenhcatai-jpg/kenhcatai-jpg.github.io@main/data/web_learning_state.json"
     ];
+    const GSC_DATA_URLS = [
+      "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/gsc_metrics.json",
+      "https://cdn.jsdelivr.net/gh/kenhcatai-jpg/mwn-reels-studio@main/data/gsc_metrics.json"
+    ];
 
     let fbData = null;
     let webData = null;
     let ytData = null;
     let opsData = null;
     let optData = null;
+    let gscData = null;
     let fbDays = 7;
     let webDays = 7;
+    let gscWin = "28d";
     let ytFormatFilter = "all";
     let excludeVnTraffic = false;
     try { excludeVnTraffic = localStorage.getItem("mwn_dash_exclude_vn") === "1"; } catch (e) {}
@@ -1812,6 +1832,98 @@
       });
     });
 
+    function renderGSC() {
+      const badge = document.getElementById("w-gsc-badge");
+      const body = document.getElementById("w-gsc-body");
+      if (!badge || !body) return;
+      if (!gscData) {
+        badge.textContent = "Đang chờ";
+        body.textContent = "Đang tải dữ liệu Google Search Console…";
+        return;
+      }
+
+      const status = String(gscData.status || "");
+      if (status === "api_disabled") {
+        badge.textContent = "Chưa bật API";
+        const enableUrl = gscData.enable_api_url ? `<div style="margin-top:8px;"><a class="page-link" href="${esc(gscData.enable_api_url)}" target="_blank" rel="noopener noreferrer">Bật Google Search Console API (1-click) ↗</a></div>` : "";
+        body.innerHTML = `<div class="muted">${esc(gscData.message || "Google Search Console API chưa được bật trong Google Cloud Project.")}${enableUrl}</div>`;
+        return;
+      }
+      if (status === "pending_permission" || status === "not_configured" || status === "error") {
+        badge.textContent = status === "pending_permission" ? "Chờ cấp quyền" : (status === "not_configured" ? "Chưa cấu hình" : "Tạm lỗi");
+        body.innerHTML = `<div class="muted">${esc(gscData.message || "Đang chờ kết nối Google Search Console.")}</div>`;
+        return;
+      }
+
+      const windows = gscData.windows || {};
+      const w = windows[gscWin] || windows["28d"] || windows["7d"] || {};
+      const winLabel = gscWin === "7d" ? "7 ngày" : "28 ngày";
+      badge.textContent = gscData.has_data ? `Đang hoạt động (${winLabel})` : `Đã kết nối (${winLabel})`;
+
+      const queries = Array.isArray(w.top_queries) ? w.top_queries.slice(0, 5) : [];
+      const pages = Array.isArray(w.top_pages) ? w.top_pages.slice(0, 5) : [];
+
+      const qRows = queries.length
+        ? queries.map(q => `<tr>
+            <td class="cell-title">${esc(q.query || "")}</td>
+            <td class="num">${fmt(q.clicks || 0)}</td>
+            <td class="num">${fmt(q.impressions || 0)}</td>
+            <td class="num">${Number(q.position || 0).toFixed(1)}</td>
+          </tr>`).join("")
+        : `<tr><td colspan="4" class="muted" style="text-align:center;padding:16px;">Chưa có dữ liệu từ khóa trong ${winLabel} qua.</td></tr>`;
+
+      const pRows = pages.length
+        ? pages.map(p => {
+            const href = p.page ? esc(p.page) : "";
+            const label = esc(p.path || p.page || "/");
+            const link = href ? `<a class="page-link" href="${href}" target="_blank" rel="noopener noreferrer">${label} ↗</a>` : label;
+            return `<tr>
+              <td class="cell-title">${link}</td>
+              <td class="num">${fmt(p.clicks || 0)}</td>
+              <td class="num">${fmt(p.impressions || 0)}</td>
+              <td class="num">${Number(p.position || 0).toFixed(1)}</td>
+            </tr>`;
+          }).join("")
+        : `<tr><td colspan="4" class="muted" style="text-align:center;padding:16px;">Chưa có dữ liệu bài viết trong ${winLabel} qua.</td></tr>`;
+
+      body.innerHTML = `
+        <div class="kpi-grid cols-4" style="margin-bottom:14px;">
+          <div class="kpi"><div class="kpi-label">Tổng hiển thị</div><div class="kpi-val">${fmt(w.impressions || 0)}</div><div class="kpi-sub muted">${winLabel} · GSC</div></div>
+          <div class="kpi"><div class="kpi-label">Tổng click</div><div class="kpi-val">${fmt(w.clicks || 0)}</div><div class="kpi-sub muted">CTR ${Number(w.ctr || 0).toFixed(2)}%</div></div>
+          <div class="kpi"><div class="kpi-label">Vị trí trung bình</div><div class="kpi-val">${w.position ? Number(w.position).toFixed(1) : "—"}</div><div class="kpi-sub muted">${esc(w.start_date || "")}${w.end_date ? " → " + esc(w.end_date) : ""}</div></div>
+          <div class="kpi"><div class="kpi-label">CTR trung bình</div><div class="kpi-val">${Number(w.ctr || 0).toFixed(2)}%</div><div class="kpi-sub muted">Cập nhật ${fmtTimestamp(gscData.updated_at)}</div></div>
+        </div>
+        <div class="charts-grid even">
+          <div>
+            <div class="kpi-label" style="margin-bottom:8px;">Top 5 Từ khóa (Queries)</div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Từ khóa</th><th class="num">Click</th><th class="num">Hiển thị</th><th class="num">Vị trí TB</th></tr></thead>
+                <tbody>${qRows}</tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <div class="kpi-label" style="margin-bottom:8px;">Top 5 Bài viết (Pages)</div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Bài viết</th><th class="num">Click</th><th class="num">Hiển thị</th><th class="num">Vị trí TB</th></tr></thead>
+                <tbody>${pRows}</tbody>
+              </table>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    document.querySelectorAll("#gsc-range-group .rbtn[data-gsc-win]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#gsc-range-group .rbtn[data-gsc-win]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        gscWin = btn.dataset.gscWin || "28d";
+        renderGSC();
+      });
+    });
+
     const excludeVnBtn = document.getElementById("btn-exclude-vn");
     if (excludeVnBtn) {
       excludeVnBtn.addEventListener("click", () => {
@@ -2077,6 +2189,14 @@
       if (d) { webLearnData = d; renderWebLearning(); }
       else { const b = document.getElementById("w-web-learn-body"); if (b) b.innerHTML = '<p class="muted">Chưa có dữ liệu học viết bài Web.</p>'; }
     }).catch(() => { const b = document.getElementById("w-web-learn-body"); if (b) b.innerHTML = '<p class="muted">Chưa tải được dữ liệu học viết bài Web.</p>'; });
+    fetchJsonWithFallback(GSC_DATA_URLS).then(d => {
+      if (d) { gscData = d; renderGSC(); }
+    }).catch(() => {
+      const badge = document.getElementById("w-gsc-badge");
+      const body = document.getElementById("w-gsc-body");
+      if (badge) badge.textContent = "Chưa có dữ liệu";
+      if (body) body.textContent = "Chưa tải được dữ liệu Google Search Console — sẽ tự cập nhật sau chu kỳ đồng bộ kế tiếp.";
+    });
   </script>
 </body>
 </html>
