@@ -20,6 +20,24 @@ from urllib.parse import quote
 import editorial_guard as eg
 
 BASE_URL = "https://mwnwire.live"
+DEFAULT_BEEHIIV_FORM_ID = "55e73051-3a73-4e9a-9d8b-5d00992606bf"
+DEFAULT_BEEHIIV_LOADER = "https://subscribe-forms.beehiiv.com/v3/loader.js"
+DEFAULT_BEEHIIV_ATTR = "https://subscribe-forms.beehiiv.com/attribution.js"
+
+
+def _load_newsletter_cfg() -> dict:
+    p = Path("data/newsletter_config.json")
+    try:
+        if p.exists():
+            cfg = json.loads(p.read_text(encoding="utf-8"))
+            if isinstance(cfg, dict):
+                return cfg
+    except Exception:
+        pass
+    return {}
+
+
+_NL_CFG = _load_newsletter_cfg()
 GROW_SCRIPT = '<script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>'
 DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk", "Readiness": "readiness-desk"}
 NAV_CATEGORIES = ["US & Canada", "World", "Business", "Innovation", "Culture", "Earth", "Readiness", "Sport"]
@@ -463,7 +481,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     tw_img = f'<meta name="twitter:image" content="{esc(img_abs)}" />'
     orig_badge = '<span class="orig-tag">MWN REPORT</span>' if rep else ""
 
-    meta_desc = eg.make_meta_description(a.get("summary", ""), paragraphs, a.get("title", ""), max_len=155)
+    meta_desc = eg.fit_meta_description(a.get("summary", ""), paragraphs, a.get("title", ""), min_len=140, max_len=155)
     date_modified = (rep or {}).get("written_at") or a["published_at"]
     raw_schema_type = str((rep or {}).get("schema_type") or "NewsArticle").strip()
     schema_type = raw_schema_type if raw_schema_type in ("NewsArticle", "Article") else "NewsArticle"
@@ -586,6 +604,25 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
           <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
         </section>"""
 
+    nl_form_id = str(_NL_CFG.get("beehiiv_form_id") or DEFAULT_BEEHIIV_FORM_ID).strip()
+    nl_loader = str(_NL_CFG.get("beehiiv_loader_src") or DEFAULT_BEEHIIV_LOADER).strip()
+    nl_attr = str(_NL_CFG.get("beehiiv_attribution_src") or DEFAULT_BEEHIIV_ATTR).strip()
+    nl_heading = (
+        "Get the 7:00 AM U.S. Morning &amp; Grid Alert Briefing"
+        if is_readiness_or_earth
+        else "Get the 7:00 AM U.S. Morning Briefing"
+    )
+    newsletter_html = (
+        f'\n        <section class="mwn-nl-box mwn-nl-article" id="mwn-newsletter-box" '
+        f'aria-label="Subscribe to MWN Morning Briefing" data-nl-placement="article_bottom" data-nl-category="{esc(cat_name)}">'
+        f'\n          <span class="mwn-nl-kicker">MWN MORNING BRIEFING · FREE</span>'
+        f'\n          <h3>{nl_heading}</h3>'
+        f'\n          <p>Free 3-minute daily economy, severe weather &amp; grid alerts. Zero spam.</p>'
+        f'\n          <script async src="{esc(nl_loader)}" data-beehiiv-form="{esc(nl_form_id)}"></script>'
+        f'\n          <script async src="{esc(nl_attr)}"></script>'
+        f'\n        </section>'
+    ) if nl_form_id else ""
+
     nav_cat_html = "\n        ".join(
         f'<a class="{"nav-link active" if cat_name.lower() == c.lower() else "nav-link"}" href="../?cat={quote(c)}">{esc(c)}</a>'
         for c in NAV_CATEGORIES
@@ -664,7 +701,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             <p>Get breaking U.S. &amp; world news briefings plus live severe weather and power grid alerts directly on Telegram.</p>
           </div>
           <a class="mwn-tg-btn" href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Follow MWN on Telegram (@mwnwire)</a>
-        </aside>
+        </aside>{newsletter_html}
         {pwa_promo_html}
 
         <section class="article-comments">
@@ -719,7 +756,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     }});
     renderC();
   </script>
-  <script src="../newsletter.js?v=5" defer></script>
+  <script src="../newsletter.js?v=6" defer></script>
 </body>
 </html>
 """

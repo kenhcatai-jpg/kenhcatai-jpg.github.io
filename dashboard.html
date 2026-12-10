@@ -1717,8 +1717,18 @@
             if (key) reachByUtm[key] = Number((snap ? snap.reach : p.reach) || 0);
           });
         }
-        const utmEntries = Object.entries(ga4.utm_channels || {})
-          .filter(([, v]) => (v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0);
+        const utmLabels = {
+          telegram: "Telegram (telegram)",
+          instagram: "Instagram (instagram)",
+          bsky: "Bluesky (bsky)",
+          youtube: "YouTube (youtube)"
+        };
+        const utmRaw = { ...(ga4.utm_channels || {}) };
+        delete utmRaw.pinterest;
+        if (!utmRaw.telegram) utmRaw.telegram = { sessions: 0, engaged_sessions: 0, avg_duration_sec: 0, elesurvivor_clicks: 0, newsletter_signups: 0, pwa_install_clicks: 0, conversions: 0, custom_conversions: 0 };
+        if (!utmRaw.instagram) utmRaw.instagram = { sessions: 0, engaged_sessions: 0, avg_duration_sec: 0, elesurvivor_clicks: 0, newsletter_signups: 0, pwa_install_clicks: 0, conversions: 0, custom_conversions: 0 };
+        const utmEntries = Object.entries(utmRaw)
+          .filter(([ch, v]) => ch === "telegram" || ch === "instagram" || (v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0);
         const utmRows = utmEntries
           .map(([ch, v]) => {
             const ele = Number(v.elesurvivor_clicks || 0);
@@ -1727,8 +1737,9 @@
             const convTotal = Math.max(Number(v.conversions || 0), Number(v.custom_conversions || 0), ele + nl + pwaC);
             const chReach = reachByUtm[ch] || 0;
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
+            const chLabel = utmLabels[ch] || ch;
             return `<tr>
-              <td class="mono">${esc(ch)}</td>
+              <td class="mono">${esc(chLabel)}</td>
               <td class="num">${fmt(v.engaged_sessions || 0)}</td>
               <td class="num">${Math.round(v.avg_duration_sec || 0)}s</td>
               <td class="num">${fmt(ele)}</td>
@@ -1746,9 +1757,10 @@
             const convTotal = Math.max(Number(v.conversions || 0), Number(v.custom_conversions || 0), ele + nl + pwaC);
             const chReach = reachByUtm[ch] || 0;
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
+            const chLabel = utmLabels[ch] || ch;
             return `<div class="m-card">
               <div class="m-card-head">
-                <span class="mono" style="color:var(--text);font-weight:700;">${esc(ch)}</span>
+                <span class="mono" style="color:var(--text);font-weight:700;">${esc(chLabel)}</span>
                 <span class="badge ${convTotal > 0 ? "" : "sky"}">CĐ: ${fmt(convTotal)} (${per1k})</span>
               </div>
               <div class="m-card-metrics">

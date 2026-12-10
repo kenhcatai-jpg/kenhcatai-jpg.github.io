@@ -288,6 +288,39 @@
     }
   }
 
+  function bindBeehiivTracking(box, category, placement) {
+    if (!box || box.dataset.bhTracked === "1") return;
+    box.dataset.bhTracked = "1";
+    window.addEventListener("message", function (ev) {
+      if (!ev || !ev.origin || !/beehiiv\.com$/i.test(ev.origin)) return;
+      if (window.__mwnNlSignupTracked) return;
+      let raw = ev.data;
+      let txt = "";
+      if (typeof raw === "string") {
+        txt = raw;
+      } else if (raw && typeof raw === "object") {
+        try { txt = JSON.stringify(raw); } catch (_) { txt = ""; }
+      }
+      if (!/(subscrib|signup|sign_up|submit|success|thank)/i.test(txt)) return;
+      window.__mwnNlSignupTracked = true;
+      try { localStorage.setItem("mwn_newsletter_subscribed", "beehiiv"); } catch (_) {}
+      const attr = getAttributionData();
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "newsletter_signup", {
+          page_path: window.location.pathname || "/",
+          category: category || "General",
+          placement: placement || "article_bottom",
+          origin_source: attr.utm_source || "(direct)",
+          us_state: attr.us_state || "",
+          provider: "beehiiv"
+        });
+      }
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path: "event/newsletter-signup", title: "Newsletter Signup", event: true });
+      }
+    });
+  }
+
   function buildWidget(cfg) {
     const box = document.createElement("section");
     box.className = "mwn-nl-box";
@@ -323,6 +356,7 @@
       s.setAttribute("data-beehiiv-form", beehiivFormId);
       box.appendChild(s);
       loadBeehiivAttribution(String(cfg.beehiiv_attribution_src || DEFAULT_CFG.beehiiv_attribution_src).trim());
+      bindBeehiivTracking(box, category, gridMode ? "in_article_contextual" : "article_bottom");
       return box;
     }
 
@@ -408,7 +442,20 @@
   }
 
   async function init() {
-    if (document.getElementById("mwn-newsletter-box")) return;
+    const existingBox = document.getElementById("mwn-newsletter-box");
+    if (existingBox) {
+      const cat = existingBox.getAttribute("data-nl-category") || getArticleCategory();
+      const placement = existingBox.getAttribute("data-nl-placement") || "article_bottom";
+      try {
+        if (localStorage.getItem("mwn_newsletter_subscribed")) {
+          existingBox.className = "mwn-nl-box mwn-nl-subscribed";
+          existingBox.innerHTML = '<div class="mwn-nl-subscribed-bar">✓ Subscribed to the 7:00 AM U.S. Briefing</div>';
+          return;
+        }
+      } catch (_) {}
+      bindBeehiivTracking(existingBox, cat, placement);
+      return;
+    }
     let cfg = DEFAULT_CFG;
     try {
       const r = await fetch("/data/newsletter_config.json", { cache: "no-cache" });

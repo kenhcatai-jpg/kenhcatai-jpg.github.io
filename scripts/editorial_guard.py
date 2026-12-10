@@ -403,7 +403,9 @@ def fit_meta_description(
                 body_pool.append(s)
 
     if not text or len(text) < 40:
-        text = body_pool[0] if body_pool else sanitize_card_summary(title)
+        impact_pats = re.compile(r"(\$[\d,.]+|\d+(?:\.\d+)?%|\b\d{2,}\b|\bU\.S\.|\bAmerican|\bhousehold|\bgrid|\bpower|\bbill|\bfamil)", re.I)
+        impact_sents = [s for s in body_pool if impact_pats.search(s)]
+        text = impact_sents[0] if impact_sents else (body_pool[0] if body_pool else sanitize_card_summary(title))
 
     if len(text) < min_len:
         for sent in body_pool:
