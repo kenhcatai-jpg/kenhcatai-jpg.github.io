@@ -597,10 +597,168 @@ def generate_evergreen_article(topic: dict, key_idx: list[int]) -> dict | None:
     return None
 
 
+def cmd_publish_local(
+    args: argparse.Namespace,
+    state: dict,
+    now_dt: datetime,
+    allowed: bool,
+    reason: str,
+) -> int:
+    if not allowed and not args.force:
+        print(f"[EVERGREEN SKIP] {reason}", file=sys.stderr)
+        return 1
+
+    credit = (args.credit or "").strip()
+    low_credit = credit.lower()
+    if not credit or low_credit.startswith("illustration:") or "graphic:" in low_credit or "mwn editorial desk" in low_credit:
+        print("[EVERGREEN REJECT] Evergreen SEO requires a 100% real photograph credit (no AI illustration/graphic).", file=sys.stderr)
+        return 1
+
+    in_path = Path(args.input)
+    img_in_path = Path(args.image)
+    if not in_path.exists():
+        print(f"[EVERGREEN ERR] Input JSON not found: {in_path}", file=sys.stderr)
+        return 1
+    if not img_in_path.exists():
+        print(f"[EVERGREEN ERR] Image file not found: {img_in_path}", file=sys.stderr)
+        return 1
+
+    parsed = json.loads(in_path.read_text(encoding="utf-8"))
+    failures, paras, clean_faqs = _validate_evergreen_payload(parsed)
+    if failures:
+        print(f"[EVERGREEN REJECT] Quality gate failed: {'; '.join(failures)}", file=sys.stderr)
+        return 1
+
+    headline = str(parsed.get("headline") or "").strip()[:110]
+    if not headline:
+        print("[EVERGREEN ERR] JSON must include non-empty 'headline'.", file=sys.stderr)
+        return 1
+
+    raw_meta = str(parsed.get("meta_description") or parsed.get("summary") or "").strip()
+    if eg.re.search(r"rel\s*=\s*[\"']sponsored|</?code>|<a\s+href=|<script\b", raw_meta, eg.re.I):
+        print("[EVERGREEN REJECT] meta_description contains raw HTML code/attribute leak.", file=sys.stderr)
+        return 1
+
+    meta_desc = eg.fit_meta_description(raw_meta, paras, headline, min_len=140, max_len=155)
+    byline = str(parsed.get("byline") or "MWN U.S. Readiness Desk").strip() or "MWN U.S. Readiness Desk"
+    keyword = str(parsed.get("keyword") or args.topic or headline).strip()
+    mode = str(parsed.get("mode") or "antigravity_evergreen").strip()
+    pillar = str(parsed.get("pillar") or "").strip()
+    backlog_id = str(parsed.get("backlog_id") or "").strip()
+    default_guide = str(parsed.get("default_guide") or "").strip()
+
+    full_text = f"{headline} " + " ".join(paras)
+    if "/alerts/" not in full_text:
+        mentioned_states = build_seo.detect_mentioned_states(headline, paras, max_states=1)
+        if mentioned_states:
+            st_name, st_slug = mentioned_states[0]
+            paras, _ = ga4_learning.inject_internal_link(
+                paras,
+                {
+                    "kind": "state_alert",
+                    "matched": st_name,
+                    "href": f"/alerts/{st_slug}.html",
+                    "anchor": f"live {st_name} weather alerts and 72-hour blackout checklist",
+                },
+            )
+    paras, _ = _inject_guide_link(paras, default_guide, full_text)
+
+    today_utc = now_dt.strftime("%Y-%m-%d")
+    uid = hashlib.md5(f"evergreen:{today_utc}:{keyword}".encode("utf-8")).hexdigest()[:8]
+    synthetic_url = f"https://mwnwire.live/readiness/evergreen-{today_utc}-{uid}"
+    img_id = hashlib.md5(synthetic_url.encode("utf-8")).hexdigest()[:10]
+    out_img_path = Path(f"assets/images/{img_id}.jpg")
+
+    raw_bytes = img_in_path.read_bytes()
+    if not media_engine._process_and_save(raw_bytes, out_img_path, is_portrait_bias=False, apply_grade=True):
+        print(f"[EVERGREEN ERR] Failed to process image: {img_in_path}", file=sys.stderr)
+        return 1
+
+    saved_bytes = out_img_path.read_bytes()
+    media_engine._record_used_media(args.source_url or f"antigravity://{img_id}", saved_bytes, img_id)
+
+    img_ver = hashlib.md5(saved_bytes).hexdigest()[:8]
+    pub_img = f"https://mwnwire.live/assets/images/{img_id}.jpg?v={img_ver}"
+    word_cnt = sum(len(p.split()) for p in paras)
+
+    item = {
+        "title": headline,
+        "summary": meta_desc,
+        "card_summary": meta_desc,
+        "url": synthetic_url,
+        "source": "MWN Readiness Desk",
+        "category": "Readiness",
+        "published_at": now_dt.isoformat(),
+        "image": pub_img,
+        "image_credit": credit,
+    }
+    report_obj = {
+        "byline": byline,
+        "read_time": f"{max(3, round(word_cnt / 200))} min read",
+        "paragraphs": paras[:24],
+        "faqs": clean_faqs,
+        "schema_type": "Article",
+        "card_summary": meta_desc,
+        "written_at": now_dt.isoformat(),
+        "image": pub_img,
+        "image_credit": credit,
+        "evergreen_seo": {
+            "mode": mode,
+            "keyword": keyword,
+            "pillar": pillar,
+            "gsc_position": parsed.get("gsc_position"),
+            "gsc_impressions": parsed.get("gsc_impressions"),
+        },
+    }
+    tasl = {
+        "image_source_url": (args.source_url or "").strip(),
+        "image_license_name": (args.license_name or "").strip(),
+        "image_license_url": (args.license_url or "").strip(),
+    }
+    for k, v in tasl.items():
+        if v:
+            item[k] = v
+            report_obj[k] = v
+
+    news = _load_json(NEWS_PATH, {"articles": []})
+    articles_map = _load_json(ARTICLES_PATH, {})
+    arr = news.get("articles") or []
+    arr.insert(min(3, len(arr)), item)
+    news["articles"] = arr
+    NEWS_PATH.write_text(json.dumps(news, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    articles_map[synthetic_url] = report_obj
+    ARTICLES_PATH.write_text(json.dumps(articles_map, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    if backlog_id and backlog_id not in state["used_backlog_ids"]:
+        state["used_backlog_ids"].append(backlog_id)
+    state["last_published_at"] = now_dt.isoformat()
+    state["published"].append({
+        "published_at": now_dt.isoformat(),
+        "url": synthetic_url,
+        "headline": headline,
+        "keyword": keyword,
+        "mode": mode,
+        "pillar": pillar,
+        "word_count": word_cnt,
+        "meta_len": len(meta_desc),
+    })
+    save_state(state)
+    print(f"[EVERGREEN OK] Published {synthetic_url} | mode={mode} | words={word_cnt} | meta={len(meta_desc)}c")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="MWN Evergreen Long-tail Keyword SEO Writer")
     parser.add_argument("--dry-run", action="store_true", help="Check cadence, GSC & backlog without writing")
     parser.add_argument("--status", action="store_true", help="Print weekly status and GSC candidates")
+    parser.add_argument("--publish", action="store_true", help="Validate and publish an Antigravity-authored Evergreen SEO JSON + real photo")
+    parser.add_argument("--input", default="", help="Path to Evergreen article JSON file")
+    parser.add_argument("--image", default="", help="Path to downloaded real photograph")
+    parser.add_argument("--credit", default="", help="Verified photo credit string")
+    parser.add_argument("--source-url", default="", help="Original photo source URL (TASL)")
+    parser.add_argument("--license-name", default="", help="License short name (TASL)")
+    parser.add_argument("--license-url", default="", help="License URL (TASL)")
     parser.add_argument("--force", action="store_true", help="Bypass 2-3/week cadence gate")
     parser.add_argument("--topic", default="", help="Manually force a specific target keyword/question")
     args = parser.parse_args()
@@ -611,6 +769,9 @@ def main() -> int:
     state = load_state()
     now_dt = datetime.now(timezone.utc)
     allowed, reason = check_cadence(state, now_dt=now_dt, force=force or bool(topic_override))
+
+    if args.publish:
+        return cmd_publish_local(args, state, now_dt, allowed, reason)
 
     gsc_data, gsc_err = _fetch_json_safe(GSC_METRICS_URL)
     tw_data, tw_err = _fetch_json_safe(TOPIC_WEIGHTS_URL)
