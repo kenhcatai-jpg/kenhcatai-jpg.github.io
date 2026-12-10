@@ -3819,5 +3819,23 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203197553",
     "image_license_name": "CC BY",
     "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html": {
+    "byline": "MWN Washington & National Desk",
+    "read_time": "2 min read",
+    "paragraphs": [
+      "Republican leaders are racing to extend a controversial federal wiretap law through 2029 during the current lame-duck session, despite legislative language suggesting the program could continue without immediate action. The New York Times reports that GOP officials are pushing to renew Section 702 of the Foreign Intelligence Surveillance Act without implementing significant privacy reforms.",
+      "Intelligence officials argue that the surveillance tool is vital for national security, yet the rush to reauthorize it has sparked a fierce debate over civil liberties. While proponents claim the program expires soon, legal experts point to specific provisions in the current law that keep the surveillance authority active even after the technical sunset date. This discrepancy creates a high-stakes standoff between security hawks and privacy advocates in both parties.",
+      "The push to bypass major changes reflects a desire to avoid a messy floor fight over warrants and data privacy. Many lawmakers want to require the FBI to obtain a warrant before searching the database for information on American citizens. By moving the extension now, leadership hopes to lock in existing rules before a new Congress can impose stricter oversight.",
+      "For the average American, Section 702 remains a tool that balances foreign intelligence and domestic privacy. The law allows the government to collect digital communications of non-citizens abroad, but it often sweeps up the private emails and texts of U.S. citizens in the process. Reformers argue that without new guardrails, the risk of warrantless domestic surveillance remains a persistent threat to constitutional protections.",
+      "Congressional leaders must now decide whether to fold the extension into a must-pass spending bill or risk a standalone vote that could fail. This maneuver forces a choice between maintaining current intelligence capabilities and addressing long-standing concerns about government overreach. A failure to reach a consensus by the end of the year could leave the program's legal standing in a state of uncertainty."
+    ],
+    "written_at": "2026-12-10T06:05:35.266348+00:00",
+    "card_summary": "Republican leaders are racing to extend a controversial federal wiretap law through 2029 during the current lame-duck session, despite legislative language suggesting the program could…",
+    "image": "https://mwnwire.live/assets/images/2f0839c74e.jpg?v=12067ca9",
+    "image_credit": "Photo: Noclip / Wikimedia Commons (Public Domain)",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "image_license_name": "Public Domain",
+    "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
   }
 }

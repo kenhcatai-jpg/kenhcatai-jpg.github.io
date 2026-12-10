@@ -8,7 +8,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-10T03:59:52+00:00</news:publication_date>
-      <news:title>Nvidia cuts Jensen Huang&#x27;s salary to $1 and warns of potential fines after alleged China spy scandal</news:title>
+      <news:title>Nvidia cuts Jensen Huang&#x27;s pay to $1 and warns of potential fines after alleged China spy scandal</news:title>
     </news:news>
   </url>
   <url>
@@ -108,6 +108,17 @@
       </news:publication>
       <news:publication_date>2026-12-10T01:27:54+00:00</news:publication_date>
       <news:title>Fed raises rates despite Trump&#x27;s push for cuts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/officials-say-wiretap-law-must-be-revived-now-its-text-allows-mo-2f0839.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:26:00+00:00</news:publication_date>
+      <news:title>Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.</news:title>
     </news:news>
   </url>
   <url>
@@ -1197,17 +1208,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T07:44:51+00:00</news:publication_date>
       <news:title>Visits to BoM website halve since contentious redesign that cost $96.5m</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/like-a-giant-sponge-restoring-uk-temperate-rainforests-may-reduc-0467f5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:51+00:00</news:publication_date>
-      <news:title>‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk</news:title>
     </news:news>
   </url>
 </urlset>
