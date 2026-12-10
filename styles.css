@@ -340,6 +340,35 @@ html.mwn-pwa-installed .nav-scroll .nav-link-alerts { order: 0; }
   cursor: pointer;
 }
 .mwn-tg-btn:hover { background: #006ea8; color: #ffffff; }
+.mwn-tg-editorial {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+  padding: 14px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 3px solid #0088cc;
+  border-radius: 6px;
+}
+.mwn-tg-editorial-copy { flex: 1 1 260px; min-width: 0; }
+.mwn-tg-kicker {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0077b5;
+  margin-bottom: 4px;
+}
+.mwn-tg-editorial p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #334155;
+}
 .mwn-pwa-link {
   display: inline-block;
   padding: 7px 12px;

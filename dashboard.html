@@ -225,6 +225,8 @@
     .ops-dot.ok { background: var(--green); box-shadow: 0 0 6px rgba(34, 197, 94, 0.6); }
     .ops-dot.warn { background: var(--amber); box-shadow: 0 0 6px rgba(245, 158, 11, 0.6); }
     .ops-dot.stale, .ops-dot.missing { background: var(--rose); box-shadow: 0 0 6px rgba(244, 63, 94, 0.6); }
+    .ops-dot.paused { background: #64748b; box-shadow: none; }
+    .ops-pill.paused { opacity: 0.72; border-style: dashed; }
 
     /* ===== Section Header & Period Controls ===== */
     .header-row {
@@ -1383,7 +1385,9 @@
       const bar = document.getElementById("ops-status-bar");
       if (!bar || !opsData || !Array.isArray(opsData.pipelines)) return;
       const pipelines = opsData.pipelines;
-      const okCount = pipelines.filter(p => (p.status || "") === "ok").length;
+      const activePipelines = pipelines.filter(p => (p.status || "") !== "paused");
+      const pausedCount = pipelines.length - activePipelines.length;
+      const okCount = activePipelines.filter(p => (p.status || "") === "ok").length;
       const overall = opsData.overall_status || "ok";
       const overallLbl = overall === "ok" ? "Hệ thống Xanh" : overall === "warn" ? "Cần chú ý" : "Có luồng trễ";
       const overallCls = overall === "ok" ? "" : overall === "warn" ? "warn" : "err";
@@ -1393,7 +1397,7 @@
         const st = p.status || "missing";
         const ageTxt = p.age_hours != null ? `${p.age_hours}h` : "—";
         const tip = `${p.label}: ${p.detail || st} (cập nhật: ${p.updated_at || "chưa có"})`;
-        return `<span class="ops-pill" title="${esc(tip)}"><span class="ops-dot ${esc(st)}"></span>${esc(p.label)} <span class="mono">${esc(p.detail || ageTxt)}</span></span>`;
+        return `<span class="ops-pill${st === "paused" ? " paused" : ""}" title="${esc(tip)}"><span class="ops-dot ${esc(st)}"></span>${esc(p.label)} <span class="mono">${esc(p.detail || ageTxt)}</span></span>`;
       }).join("");
 
       bar.innerHTML = `
@@ -1402,7 +1406,7 @@
             <span class="ops-dot ${dotCls}"></span>
             <span class="ops-bar-title">Vận hành hệ thống</span>
             <span class="badge ${overallCls}">${overallLbl}</span>
-            <span class="ops-count">${okCount}/${pipelines.length} luồng ổn định</span>
+            <span class="ops-count">${okCount}/${activePipelines.length} luồng ổn định${pausedCount ? ` · ${pausedCount} tạm dừng` : ""}</span>
           </span>
           <span class="ops-toggle"><span class="ops-toggle-label">Chi tiết</span></span>
         </summary>
@@ -2004,6 +2008,7 @@
           <span><strong>Pinterest:</strong> ${esc(pinPri || "Readiness → Earth → Business")}</span>
           <span><strong>Bluesky:</strong> ${esc(bskyPri || "US & Canada → Readiness → Business")}</span>
           <span><strong>Instagram (@mwnwire):</strong> ${opsData && opsData.social_counts ? `${fmt(opsData.social_counts.instagram_24h || 0)} reel/24h · ${fmt(opsData.social_counts.instagram_7d || 0)} reel/7d` : "Chờ dữ liệu"}</span>
+          <span><strong>Telegram (@mwnwire):</strong> ${opsData && opsData.telegram ? esc(opsData.telegram.detail || "Đang đồng bộ") : (opsData && opsData.social_counts ? `${opsData.social_counts.telegram_members ?? "—"} thành viên · ${fmt(opsData.social_counts.telegram_24h || 0)} bài/24h · ${fmt(opsData.social_counts.telegram_7d || 0)} bài/7d` : "Chờ dữ liệu")}</span>
           <span><strong>Evergreen:</strong> ${fmt((optData.evergreen_rotation || []).length)} trang</span>
         </div>
         <div class="table-wrap">

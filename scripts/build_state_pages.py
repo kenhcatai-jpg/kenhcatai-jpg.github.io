@@ -314,7 +314,7 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
         <p>Live National Weather Service alerts for {esc(name)}, regional grid profile ({esc(grid_op)}), and offline 72-hour emergency preparation.</p>
         <div class="state-hero-actions">
           <a class="mwn-pwa-btn" href="/alerts.html?state={esc(code)}&amp;scenario={esc(scenario)}" style="text-decoration:none;white-space:nowrap;">Open Interactive 72h Tool →</a>
-          <a class="mwn-tg-btn" href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Join Telegram Alerts (@mwnwire)</a>
+          <a class="mwn-tg-btn" href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Follow MWN on Telegram (@mwnwire)</a>
           <span class="state-grid-pill">Grid: {esc(grid_op)}</span>
         </div>
       </div>

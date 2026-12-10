@@ -610,6 +610,13 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
           <a href="{esc((rep or {}).get("niche_source_url") or a["url"])}" target="_blank" rel="nofollow noopener">Source: {esc(a["source"].split("· via ")[-1].strip())} ↗</a>
           {"".join(f' <a href="{esc(cs["url"])}" target="_blank" rel="nofollow noopener">Corroborating: {esc(cs["source"])} ↗</a>' for cs in ((rep or {}).get("corroborating_sources") or []) if isinstance(cs, dict) and cs.get("url") and cs.get("source"))}
         </div>
+        <aside class="mwn-tg-editorial" aria-label="Follow MWN on Telegram">
+          <div class="mwn-tg-editorial-copy">
+            <span class="mwn-tg-kicker">MWN TELEGRAM WIRE · FREE</span>
+            <p>Get breaking U.S. &amp; world news briefings plus live severe weather and power grid alerts directly on Telegram.</p>
+          </div>
+          <a class="mwn-tg-btn" href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Follow MWN on Telegram (@mwnwire)</a>
+        </aside>
         {pwa_promo_html}
 
         <section class="article-comments">
