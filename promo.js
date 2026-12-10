@@ -153,25 +153,61 @@
     return base + "?" + qs;
   }
 
+  function hashPathname(path) {
+    const str = String(path || "/");
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+
+  function buildGeneralNewsProducts(gearJson) {
+    const scenarios = (gearJson && gearJson.scenarios) || FALLBACK_GEAR.scenarios;
+    const pools = [
+      scenarios.grid_outage,
+      scenarios.winter_freeze,
+      scenarios.hurricane,
+      FALLBACK_GEAR.scenarios.winter_freeze,
+      FALLBACK_GEAR.scenarios.grid_outage
+    ];
+    const matchers = [
+      /auvely|power bank/i,
+      /avero|stormstove/i,
+      /voltsafe|jump/i
+    ];
+    return matchers.map(function (re) {
+      for (let i = 0; i < pools.length; i++) {
+        const arr = pools[i];
+        if (!Array.isArray(arr)) continue;
+        const found = arr.find(function (p) { return p && re.test(p.title || ""); });
+        if (found) return found;
+      }
+      return null;
+    }).filter(Boolean);
+  }
+
   function pickProductsFromGear(gearJson) {
     const scenarios = (gearJson && gearJson.scenarios) || FALLBACK_GEAR.scenarios;
     const match = detectTopicScenario();
-    const list = (scenarios[match.scenario] || scenarios.grid_outage || []).slice();
-    if (match.preferVehicle) {
-      const vIdx = list.findIndex(function (p) { return /voltsafe|jump/i.test(p.title || ""); });
-      if (vIdx > 0) {
-        const picked = list.splice(vIdx, 1)[0];
-        list.unshift(picked);
+    const isContextual = isEmergencyArticle() || isAlertsPage() || match.scenario !== "grid_outage" || match.preferVehicle;
+    if (isContextual) {
+      const list = (scenarios[match.scenario] || scenarios.grid_outage || []).slice();
+      if (match.preferVehicle) {
+        const vIdx = list.findIndex(function (p) { return /voltsafe|jump/i.test(p.title || ""); });
+        if (vIdx > 0) {
+          const picked = list.splice(vIdx, 1)[0];
+          list.unshift(picked);
+        }
       }
-    } else if (!isEmergencyArticle()) {
-      // On non-emergency articles, lead with the lowest-friction $49.99 entry SKU
-      const pIdx = list.findIndex(function (p) { return /power bank|auvely/i.test(p.title || ""); });
-      if (pIdx > 0) {
-        const picked = list.splice(pIdx, 1)[0];
-        list.unshift(picked);
-      }
+      return list.length ? list : FALLBACK_GEAR.scenarios.grid_outage.slice();
     }
-    return list.length ? list : FALLBACK_GEAR.scenarios.grid_outage.slice();
+
+    const pool = buildGeneralNewsProducts(gearJson);
+    if (!pool.length) return FALLBACK_GEAR.scenarios.grid_outage.slice();
+    const offset = hashPathname(window.location.pathname) % pool.length;
+    return pool.slice(offset).concat(pool.slice(0, offset));
   }
 
   function trackImpression(placement, product) {
