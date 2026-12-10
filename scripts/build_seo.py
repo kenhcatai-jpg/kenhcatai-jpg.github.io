@@ -390,6 +390,11 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
                 chunks.append("</ul>")
                 in_ul = False
             chunks.append(f'<h2 style="font-size:1.35rem;font-weight:800;margin:28px 0 12px;line-height:1.3;color:#111;">{esc(p[3:].strip())}</h2>')
+        elif p.startswith("### "):
+            if in_ul:
+                chunks.append("</ul>")
+                in_ul = False
+            chunks.append(f'<h3 style="font-size:1.12rem;font-weight:700;margin:20px 0 8px;line-height:1.35;color:#1e293b;">{esc(p[4:].strip())}</h3>')
         elif p.startswith("- ") or p.startswith("* "):
             if not in_ul:
                 chunks.append('<ul style="margin:12px 0 20px 22px;line-height:1.65;">')
@@ -460,9 +465,11 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
 
     meta_desc = eg.make_meta_description(a.get("summary", ""), paragraphs, a.get("title", ""), max_len=155)
     date_modified = (rep or {}).get("written_at") or a["published_at"]
+    raw_schema_type = str((rep or {}).get("schema_type") or "NewsArticle").strip()
+    schema_type = raw_schema_type if raw_schema_type in ("NewsArticle", "Article") else "NewsArticle"
     ld_json = json.dumps({
         "@context": "https://schema.org",
-        "@type": "NewsArticle",
+        "@type": schema_type,
         "headline": a["title"][:110],
         "description": meta_desc,
         "image": {
@@ -493,6 +500,48 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             {"@type": "ListItem", "position": 3, "name": a["title"][:110], "item": url},
         ],
     }, ensure_ascii=False)
+    faq_pairs: list[tuple[str, str]] = []
+    for item_faq in (rep or {}).get("faqs") or []:
+        if isinstance(item_faq, dict):
+            q = str(item_faq.get("q") or item_faq.get("question") or "").strip()
+            ans = str(item_faq.get("a") or item_faq.get("answer") or "").strip()
+        elif isinstance(item_faq, (list, tuple)) and len(item_faq) >= 2:
+            q = str(item_faq[0] or "").strip()
+            ans = str(item_faq[1] or "").strip()
+        else:
+            continue
+        if q and ans:
+            faq_pairs.append((q, ans))
+
+    faq_ld_tag = ""
+    faq_section_html = ""
+    if faq_pairs:
+        faq_ld_json = json.dumps({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": q,
+                    "acceptedAnswer": {"@type": "Answer", "text": ans},
+                }
+                for q, ans in faq_pairs
+            ],
+        }, ensure_ascii=False)
+        faq_ld_tag = f'\n  <script type="application/ld+json">{faq_ld_json}</script>'
+        faq_items_html = "".join(
+            f'<details style="border:1px solid #e5e7eb;border-radius:8px;padding:12px 14px;margin-bottom:10px;background:#fff;">'
+            f'<summary style="font-weight:700;cursor:pointer;font-size:14.5px;">{esc(q)}</summary>'
+            f'<p style="margin:8px 0 0;font-size:14px;line-height:1.6;color:#374151;">{esc(ans)}</p>'
+            f'</details>'
+            for q, ans in faq_pairs
+        )
+        faq_section_html = (
+            f'\n        <section class="article-faq" aria-label="Frequently Asked Questions" style="margin:28px 0 18px;">'
+            f'\n          <h2 style="font-size:1.3rem;font-weight:800;margin:0 0 12px;color:#111;">Frequently Asked Questions</h2>'
+            f'\n          {faq_items_html}'
+            f'\n        </section>'
+        )
     crumb_title = a["title"] if len(a["title"]) <= 68 else a["title"][:65].rstrip() + "…"
     breadcrumb_html = (
         f'<nav class="breadcrumb" aria-label="Breadcrumb">'
@@ -563,7 +612,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <meta name="twitter:description" content="{esc(meta_desc)}" />
   {tw_img}
   <script type="application/ld+json">{ld_json}</script>
-  <script type="application/ld+json">{breadcrumb_json}</script>
+  <script type="application/ld+json">{breadcrumb_json}</script>{faq_ld_tag}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -604,7 +653,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         <h1>{esc(a["title"])}</h1>
         <div class="art-meta"><strong>{esc(byline)}</strong> · <span>{esc(a["published_at"][:10])}</span> · <span>{esc(read_time)}</span></div>
         {fig_html}
-        <div class="art-body">{body_html}</div>
+        <div class="art-body">{body_html}</div>{faq_section_html}
 
         <div class="source-attribution-box">
           <a href="{esc((rep or {}).get("niche_source_url") or a["url"])}" target="_blank" rel="nofollow noopener">Source: {esc(a["source"].split("· via ")[-1].strip())} ↗</a>

@@ -79,10 +79,10 @@ _ENTITY_SKIP = {
 
 
 def strip_markdown(text: str) -> str:
-    """Strip inline markdown artifacts while preserving leading '## ', '- ', '* '."""
+    """Strip inline markdown artifacts while preserving leading '### ', '## ', '- ', '* '."""
     s = (text or "").strip()
     prefix = ""
-    for pfx in ("## ", "- ", "* "):
+    for pfx in ("### ", "## ", "- ", "* "):
         if s.startswith(pfx):
             prefix = pfx
             s = s[len(pfx):]
@@ -337,7 +337,7 @@ def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = ""
     lead = ""
     for p in paragraphs or []:
         t = sanitize_card_summary(str(p or ""))
-        if t and not t.startswith("## ") and len(t) >= 35:
+        if t and not t.startswith(("## ", "### ")) and len(t) >= 35:
             lead = t
             break
     if not lead:
@@ -381,6 +381,54 @@ def make_meta_description(preferred: str = "", paragraphs: list[str] | None = No
                 pref = pref[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
         return pref
     return make_card_summary(paragraphs or [], pref, title, max_len=max_len)
+
+
+def fit_meta_description(
+    preferred: str = "",
+    paragraphs: list[str] | None = None,
+    title: str = "",
+    min_len: int = 140,
+    max_len: int = 155,
+) -> str:
+    """Fit a clean meta description into [min_len, max_len] (140-155 chars) when source text permits."""
+    text = sanitize_card_summary(preferred)
+    body_pool: list[str] = []
+    for p in paragraphs or []:
+        clean = sanitize_card_summary(str(p or ""))
+        if not clean or clean.startswith(("## ", "### ")):
+            continue
+        for sent in re.split(r"(?<=[.!?])\s+", clean):
+            s = sent.strip()
+            if len(s) >= 20:
+                body_pool.append(s)
+
+    if not text or len(text) < 40:
+        text = body_pool[0] if body_pool else sanitize_card_summary(title)
+
+    if len(text) < min_len:
+        for sent in body_pool:
+            if sent in text:
+                continue
+            cand = f"{text.rstrip('.')} — {sent}" if text and text[-1] not in ".!?" else f"{text} {sent}".strip()
+            if len(cand) <= max_len:
+                text = cand
+                if len(text) >= min_len:
+                    break
+            elif len(text) < min_len:
+                text = cand
+                break
+
+    if len(text) < min_len:
+        suffix = " Practical U.S. household steps, power and safety baselines."
+        if len(text) + len(suffix) <= max_len:
+            text = text.rstrip(".") + "." + suffix if text and text[-1] not in ".!?" else text + suffix
+
+    if len(text) > max_len:
+        trimmed = text[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-")
+        text = (trimmed + "…") if trimmed else text[: max_len - 1] + "…"
+    elif text and text[-1] not in ".!?…" and len(text) < max_len:
+        text += "."
+    return text[:max_len]
 
 
 def _compile_patterns(patterns: tuple[str, ...]) -> tuple[re.Pattern, ...]:

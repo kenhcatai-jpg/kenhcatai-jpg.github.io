@@ -2,6 +2,17 @@ name: Auto-Update News Wire, AI Reports & Static SEO
 
 on:
   workflow_dispatch:
+    inputs:
+      force_evergreen:
+        description: "Force run 1 Evergreen Long-tail SEO article (bypass 2-3/week cadence)"
+        required: false
+        type: boolean
+        default: false
+      evergreen_topic:
+        description: "Optional manual target keyword/question for Evergreen SEO"
+        required: false
+        type: string
+        default: ""
 
 concurrency:
   group: mwn-site-write
@@ -62,9 +73,12 @@ jobs:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           DVIDS_API_KEY: ${{ secrets.DVIDS_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          FORCE_EVERGREEN: ${{ github.event.inputs.force_evergreen || 'false' }}
+          EVERGREEN_TOPIC_OVERRIDE: ${{ github.event.inputs.evergreen_topic || '' }}
         run: |
           python3 scripts/fetch_feeds.py
           python3 scripts/write_articles.py
+          python3 scripts/write_evergreen_seo.py || echo "[WARN] Evergreen SEO step failed (non-fatal)"
           python3 scripts/build_seo.py
 
       - name: Commit updated wire, articles, static HTML, sitemap & RSS
