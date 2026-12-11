@@ -4744,5 +4744,44 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/File:Don_McLean_2026_(cropped).jpg",
     "image_license_name": "CC BY-SA 4.0",
     "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html": {
+    "byline": "MWN Washington & National Desk",
+    "read_time": "2 min read",
+    "paragraphs": [
+      "A growing faction of Republican lawmakers is challenging Nvidia CEO Jensen Huang, signaling a sharp internal party divide over the chipmaker’s dominance and its relationship with the Trump administration, according to The New York Times. This friction marks a departure from traditional GOP support for major American tech leaders.",
+      "As reported by The New York Times, the friction stems from a split over how the Trump administration should manage the chipmaker’s massive market influence. While some Republicans view the company as a national champion in the AI race, others are intensifying their scrutiny of its business practices. This tension highlights a shift where populist skepticism of big tech now competes with standard pro-business platforms.",
+      "For ordinary Americans, this political infighting could dictate the future of the domestic semiconductor industry and the cost of artificial intelligence tools. Congressional committees are weighing whether to treat Nvidia as a strategic partner or a monopoly that requires tighter federal oversight. The outcome affects not just Silicon Valley investors but also the broader U.S. labor market tied to high-tech manufacturing.",
+      "Traditional conservatives often resist government interference in private enterprise. However, a growing faction within the party argues that the administration’s relationship with Nvidia must be reevaluated to ensure national security and domestic stability. These lawmakers are questioning if the executive branch should provide special treatment to a single firm that currently controls the vast majority of the global AI chip market.",
+      "Legislators will likely use upcoming oversight hearings to pressure Huang on his company's supply chain ties and pricing models. The administration faces a difficult choice between shielding a domestic powerhouse or siding with the vocal segment of the party demanding more competition. These policy decisions will determine how much leverage the federal government maintains over the hardware driving the next decade of American innovation."
+    ],
+    "written_at": "2026-12-11T00:05:39.568466+00:00",
+    "card_summary": "A growing faction of Republican lawmakers is challenging Nvidia CEO Jensen Huang, signaling a sharp internal party divide over the chipmaker’s dominance…",
+    "image": "https://mwnwire.live/assets/images/dbf9995529.jpg?v=3ec7ea52",
+    "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_005.jpg",
+    "image_license_name": "CC BY 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html": {
+    "byline": "MWN Weather & Infrastructure Desk",
+    "read_time": "2 min read",
+    "paragraphs": [
+      "Texas environmental regulators have issued draft permits to allow companies to release millions of gallons of treated oil and gas wastewater into state rivers, according to NYT Climate. The policy shift could send dozens of millions of gallons of treated fracking runoff into local watersheds each day.",
+      "The regulatory move targets a byproduct generated in immense volumes during modern extraction operations. Extracting oil and gas from shale formations requires millions of gallons of fluid pumped deep underground. This drilling process yields contaminated water laden with heavy metals, salts, and various chemical additives.",
+      "Treating this industrial byproduct to surface water standards presents severe technical challenges for municipal water authorities downstream. Conventional municipal wastewater facilities are rarely built to scrub complex petrochemical residues or elevated salt loads from heavy industrial sources. Agriculture and municipal water users downstream rely on these river basins for irrigation and drinking supplies.",
+      "Proponents of the draft permits argue that recycling and discharging treated water could ease severe drought burdens on freshwater aquifers across arid regions. Water scarcity remains a persistent operational constraint for both agricultural producers and energy firms operating in the Permian Basin. Finding safe disposal pathways for produced water is a long-standing logistical challenge for operators. Affected residents can track local updates via our [live Texas weather alerts and 72-hour blackout checklist](/alerts/texas.html).",
+      "State regulators will weigh public comments and environmental assessments before finalizing the discharge permits later this year. Agricultural associations and downstream communities are preparing legal and administrative challenges over potential water quality degradation."
+    ],
+    "written_at": "2026-12-11T00:06:01.872991+00:00",
+    "internal_link": {
+      "kind": "state_alert",
+      "matched": "Texas",
+      "href": "/alerts/texas.html",
+      "anchor": "live Texas weather alerts and 72-hour blackout checklist"
+    },
+    "card_summary": "Texas environmental regulators have issued draft permits to allow companies to release millions of gallons of treated oil and gas wastewater into state…",
+    "image": "https://mwnwire.live/assets/images/358183fe41.jpg?v=9fcbe4db",
+    "image_credit": "Photo by <a href=\"https://unsplash.com/@unstable_affliction?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Ivan Bandura</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
   }
 }

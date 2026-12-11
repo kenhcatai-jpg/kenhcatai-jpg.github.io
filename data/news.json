@@ -1,20 +1,28 @@
 {
-  "updated_at": "2026-12-10T22:05:34.596532+00:00",
-  "total": 437,
+  "updated_at": "2026-12-11T00:05:27.753046+00:00",
+  "total": 446,
   "articles": [
     {
-      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-      "summary": "Director Christopher Nolan is defending the controversial visual grading of The Odyssey on 4K Blu-ray, insisting the disc’s heavy grain and dark profile…",
-      "image": "https://mwnwire.live/assets/images/106c7d59d4.jpg?v=e829eda3",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-10T22:01:48+00:00",
-      "image_credit": "Photo: BrokenSphere / Wikimedia Commons (CC BY-SA 3.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Christopher_Nolan_at_WonderCon_2010_3.JPG",
-      "image_license_name": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "card_summary": "Director Christopher Nolan is defending the controversial visual grading of The Odyssey on 4K Blu-ray, insisting the disc’s heavy grain and dark profile…"
+      "title": "Suspected AI cyberattacks hit state unemployment websites",
+      "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+      "summary": "A wave of technical outages has paralyzed unemployment insurance systems across several states, blocking thousands of Americans from filing claims or…",
+      "image": "https://mwnwire.live/assets/images/45bc879340.jpg?v=2d146d63",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:45:31+00:00",
+      "card_summary": "A wave of technical outages has paralyzed unemployment insurance systems across several states, blocking thousands of Americans from filing claims or…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@diane_soko?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Diane Picchiottino</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+      "summary": "A coordinated cyberattack has paralyzed unemployment benefit systems in multiple states, disrupting critical financial lifelines for thousands of…",
+      "image": "https://mwnwire.live/assets/images/122c028d52.jpg?v=7b37be5d",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-10T23:37:58+00:00",
+      "card_summary": "A coordinated cyberattack has paralyzed unemployment benefit systems in multiple states, disrupting critical financial lifelines for thousands of…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@silverkblack?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Vitaly Gariev</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Don McLean, \"American Pie\" singer, dies at 81",
@@ -23,12 +31,65 @@
       "image": "https://mwnwire.live/assets/images/9cb0989068.jpg?v=c39cee8d",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-10T21:53:33+00:00",
+      "published_at": "2026-12-10T23:35:27+00:00",
+      "card_summary": "Don McLean, the folk-rock icon whose 1971 masterpiece \"American Pie\" defined a generation’s loss of innocence, has died at the age of 81.",
       "image_credit": "Photo: Gage Skidmore / Wikimedia Commons (CC BY-SA 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Don_McLean_2026_(cropped).jpg",
       "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "Don McLean, the folk-rock icon whose 1971 masterpiece \"American Pie\" defined a generation’s loss of innocence, has died at the age of 81."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Republicans Opposed to Nvidia’s Jensen Huang Mark a New Divide Within the Party",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html",
+      "summary": "A growing faction of Republican lawmakers is challenging Nvidia CEO Jensen Huang, signaling a sharp internal party divide over the chipmaker’s dominance…",
+      "image": "https://mwnwire.live/assets/images/dbf9995529.jpg?v=3ec7ea52",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:01:44+00:00",
+      "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_005.jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "card_summary": "A growing faction of Republican lawmakers is challenging Nvidia CEO Jensen Huang, signaling a sharp internal party divide over the chipmaker’s dominance…"
+    },
+    {
+      "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
+      "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
+      "summary": "Texas environmental regulators have issued draft permits to allow companies to release millions of gallons of treated oil and gas wastewater into state…",
+      "image": "https://mwnwire.live/assets/images/358183fe41.jpg?v=9fcbe4db",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-10T22:22:20+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@unstable_affliction?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Ivan Bandura</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Texas environmental regulators have issued draft permits to allow companies to release millions of gallons of treated oil and gas wastewater into state…"
+    },
+    {
+      "title": "Hertz must explain how it uses AI car scanning tech, lawmaker says",
+      "url": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
+      "summary": "Senator Richard Blumenthal is demanding that Hertz explain its use of AI-powered car scanners after customers reported receiving surprise repair bills…",
+      "image": "https://mwnwire.live/assets/images/b2a6864612.jpg?v=7aaa3214",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T22:10:44+00:00",
+      "card_summary": "Senator Richard Blumenthal is demanding that Hertz explain its use of AI-powered car scanners after customers reported receiving surprise repair bills…",
+      "image_credit": "Photo: United States Senate / Wikimedia Commons (Public Domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Richard_Blumenthal_Official_Portrait.jpg",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+      "summary": "Director Christopher Nolan is defending the controversial visual grading of The Odyssey on 4K Blu-ray, insisting the disc’s heavy grain and dark profile…",
+      "image": "https://mwnwire.live/assets/images/106c7d59d4.jpg?v=e829eda3",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-10T22:01:48+00:00",
+      "card_summary": "Director Christopher Nolan is defending the controversial visual grading of The Odyssey on 4K Blu-ray, insisting the disc’s heavy grain and dark profile…",
+      "image_credit": "Photo: BrokenSphere / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Christopher_Nolan_at_WonderCon_2010_3.JPG",
+      "image_license_name": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "title": "Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution",
@@ -66,11 +127,11 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-10T21:27:44+00:00",
+      "card_summary": "Meteorologists are tracking a rare atmospheric event as twin cyclones spin simultaneously on opposite sides of the equator, with Tropical Cyclone Kaani…",
       "image_credit": "Photo: NASA (GSFC)",
       "image_source_url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002119",
       "image_license_name": "Public Domain (NASA)",
-      "image_license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "card_summary": "Meteorologists are tracking a rare atmospheric event as twin cyclones spin simultaneously on opposite sides of the equator, with Tropical Cyclone Kaani…"
+      "image_license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
@@ -80,11 +141,11 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-10T21:20:03+00:00",
+      "card_summary": "Nvidia CEO Jensen Huang detailed a new strategy to block the unauthorized diversion of high-end AI chips during his third congressional appearance this…",
       "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_030.jpg",
       "image_license_name": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "card_summary": "Nvidia CEO Jensen Huang detailed a new strategy to block the unauthorized diversion of high-end AI chips during his third congressional appearance this…"
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
@@ -94,11 +155,11 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-10T21:17:19+00:00",
+      "card_summary": "Nvidia CEO Jensen Huang told U.S.",
       "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_001.jpg",
       "image_license_name": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "card_summary": "Nvidia CEO Jensen Huang told U.S."
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "title": "Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another",
@@ -127,31 +188,6 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Hart_Senate_Office_Building_Hearing_Room.jpg",
       "image_license_name": "Public Domain",
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
-    },
-    {
-      "title": "Hertz must explain how it uses AI car scanning tech, lawmaker says",
-      "url": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
-      "summary": "Senator Richard Blumenthal is demanding that Hertz explain its use of AI-powered car scanners after customers reported receiving surprise repair bills…",
-      "image": "https://mwnwire.live/assets/images/b2a6864612.jpg?v=7aaa3214",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T19:39:05+00:00",
-      "card_summary": "Senator Richard Blumenthal is demanding that Hertz explain its use of AI-powered car scanners after customers reported receiving surprise repair bills…",
-      "image_credit": "Photo: United States Senate / Wikimedia Commons (Public Domain)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Richard_Blumenthal_Official_Portrait.jpg",
-      "image_license_name": "Public Domain",
-      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
-    },
-    {
-      "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-      "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-      "summary": "A coordinated cyberattack has paralyzed unemployment benefit systems in multiple states, disrupting critical financial lifelines for thousands of…",
-      "image": "https://mwnwire.live/assets/images/122c028d52.jpg?v=7b37be5d",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-10T19:37:28+00:00",
-      "card_summary": "A coordinated cyberattack has paralyzed unemployment benefit systems in multiple states, disrupting critical financial lifelines for thousands of…",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@silverkblack?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Vitaly Gariev</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Two Emerging Timelines in the Nvidia Scandal",
@@ -445,17 +481,6 @@
       "published_at": "2026-12-10T14:00:00+00:00",
       "card_summary": "Google’s push to move Gemini AI from the smartphone to the face faces a harsh reality check on the noisy streets of Manhattan, according to a week-long…",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@jstrippa?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">James Harrison</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
-    },
-    {
-      "title": "Suspected AI cyberattacks hit state unemployment websites",
-      "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
-      "summary": "A wave of technical outages has paralyzed unemployment insurance systems across several states, blocking thousands of Americans from filing claims or…",
-      "image": "https://mwnwire.live/assets/images/45bc879340.jpg?v=2d146d63",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T13:45:00+00:00",
-      "card_summary": "A wave of technical outages has paralyzed unemployment insurance systems across several states, blocking thousands of Americans from filing claims or…",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@diane_soko?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Diane Picchiottino</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Kevin Warsh’s New Challenge at the Fed",
@@ -3864,6 +3889,231 @@
       "image_credit": "Photo by <a href=\"https://unsplash.com/@ah360?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">stephen momot</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-11T00:02:31+00:00"
+    },
+    {
+      "title": "Should you always go to work socials?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide…",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-11T00:01:36+00:00"
+    },
+    {
+      "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The French electro duo say Dire Straights and Miami Vice helped to shape the game's sonic landscape.",
+      "image": "",
+      "source": "BBC Entertainment",
+      "category": "Culture",
+      "published_at": "2026-12-11T00:00:39+00:00"
+    },
+    {
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-11T00:00:21+00:00"
+    },
+    {
+      "title": "Could Fury-AJ superfight signal new era for boxing?",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+      "summary": "The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key…",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-11T00:00:15+00:00"
+    },
+    {
+      "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans…",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-10T23:55:41+00:00"
+    },
+    {
+      "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
+      "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
+      "summary": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:43:03+00:00"
+    },
+    {
+      "title": "Salman Rushdie's attacker sentenced to another 10 years in prison",
+      "url": "https://www.cbsnews.com/news/salman-rushdie-attacker-hadi-matar-federal-prison-sentence/",
+      "summary": "The man who stabbed author Salman Rushdie onstage at a New York cultural center will serve an additional 10 years in federal prison after his 25-year…",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:35:08+00:00"
+    },
+    {
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-10T23:23:00+00:00"
+    },
+    {
+      "title": "G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html",
+      "summary": "A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:15:04+00:00"
+    },
+    {
+      "title": "Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html",
+      "summary": "Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence…",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:14:57+00:00"
+    },
+    {
+      "title": "Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-deportations-sardar-akbari-release.html",
+      "summary": "The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:06:34+00:00"
+    },
+    {
+      "title": "Stocks tumble as investors fret over inflation and interest rates",
+      "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+      "summary": "Dow dives more than 1,500 points and other stock indexes slide as new economic data shows inflation remains hot.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:05:52+00:00"
+    },
+    {
+      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+      "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+      "summary": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss…",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-10T23:03:46+00:00"
+    },
+    {
+      "title": "Many American Jews See New Israeli Government as ‘Important Turning Point’",
+      "url": "https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html",
+      "summary": "Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:02:42+00:00"
+    },
+    {
+      "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
+      "summary": "It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T22:56:15+00:00"
+    },
+    {
+      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "summary": "Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. But residents are still reporting attacks to the…",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T22:53:32+00:00"
+    },
+    {
+      "title": "New York City takes aim at how Amazon delivers your packages",
+      "url": "https://www.cbsnews.com/news/delivery-protection-act-mamdani-nyc-amazon-drivers-teamsters/",
+      "summary": "The Delivery Protection Act would require Amazon to directly employ its New York City delivery drivers rather than rely on third-party delivery firms.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T22:47:00+00:00"
+    },
+    {
+      "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+      "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+      "summary": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing…",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-10T22:39:27+00:00"
+    },
+    {
+      "title": "Khelif considered quitting boxing after Olympic gender row",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss",
+      "summary": "Algeria's Imane Khelif considered quitting boxing after being embroiled in a gender row at the 2024 Paris Olympics.",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-10T22:30:49+00:00"
+    },
+    {
+      "title": "Ex-UFC fighters charged with match-fixing",
+      "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o?at_medium=RSS&at_campaign=rss",
+      "summary": "Former UFC fighter and coach James Krause as well as competitors Darrick Minner and Jeff Molina are facing charges of fixing fights in an American…",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-10T22:28:56+00:00"
+    },
+    {
+      "title": "Judge rules that Mangione will face New York trial on murder, weapons charges",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070953/judge-rules-that-mangione-will-face-new-york-trial-on-murder-weapons-charges",
+      "summary": "A judge in Manhattan allowed New York's prosecution to move forward despite the fact that Mangione already pleaded guilty to federal stalking charges…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T22:18:12+00:00"
+    },
+    {
+      "title": "Will Celtic take Europa League chance after another late winner?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
+      "summary": "After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-10T22:11:50+00:00"
+    },
+    {
+      "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+      "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+      "summary": "The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-10T22:11:46+00:00"
+    },
+    {
+      "title": "College Sports Bill Falters in the House, Likely Sealing Its Fate",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html",
+      "summary": "A group of House Republicans joined Democrats in blocking debate on the legislation, forcing leaders to try to find another way forward and likely…",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T22:10:23+00:00"
+    },
+    {
       "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched…",
@@ -3873,22 +4123,13 @@
       "published_at": "2026-12-10T21:59:56+00:00"
     },
     {
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time",
+      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
       "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "summary": "Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price…",
+      "summary": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s…",
       "image": "",
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-10T21:57:50+00:00"
-    },
-    {
-      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-      "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-      "summary": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss…",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-10T21:53:02+00:00"
     },
     {
       "title": "Did a popular acne medication drive a Texas teen to shoot his friends?",
@@ -3900,15 +4141,6 @@
       "published_at": "2026-12-10T21:49:45+00:00"
     },
     {
-      "title": "Stocks tumble as investors fret over inflation and interest rates",
-      "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
-      "summary": "Dow dives more than 1,500 points and other stock indexes slide as new economic data shows inflation remains hot.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T21:41:41+00:00"
-    },
-    {
       "title": "James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance",
       "url": "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html",
       "summary": "The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar”…",
@@ -3916,15 +4148,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-10T21:40:12+00:00"
-    },
-    {
-      "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
-      "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
-      "summary": "The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-10T21:28:55+00:00"
     },
     {
       "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
@@ -3936,9 +4159,18 @@
       "published_at": "2026-12-10T21:28:16+00:00"
     },
     {
+      "title": "Cloudflare to ditch Belgian DNS service rather than play copyright cop",
+      "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913",
+      "summary": "Users relying on 1.1.1.1 in Belgium face disruption from January",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-10T21:20:14+00:00"
+    },
+    {
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace…",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless…",
       "image": "",
       "source": "TechCrunch AI",
       "category": "Innovation",
@@ -4017,15 +4249,6 @@
       "published_at": "2026-12-10T20:12:34+00:00"
     },
     {
-      "title": "Judge won't disqualify himself in Kohberger's bid to withdraw guilty plea",
-      "url": "https://www.cbsnews.com/news/bryan-kohberger-judge-wont-disqualify-himself-bid-withdraw-guilty-plea-idaho-murders/",
-      "summary": "Bryan Kohberger is serving four consecutive life sentences for the murders of Ethan Chapin, Kaylee Goncalves, Xana Kernodle and Madison Mogen",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T20:05:03+00:00"
-    },
-    {
       "title": "The FCC has failed to whack DJI’s latest mole",
       "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
       "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it…",
@@ -4044,15 +4267,6 @@
       "published_at": "2026-12-10T19:57:46+00:00"
     },
     {
-      "title": "Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison",
-      "url": "https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html",
-      "summary": "Dana Williamson, a Democratic political strategist, has been influential in shaping state policy.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T19:37:36+00:00"
-    },
-    {
       "title": "Google’s new Gemini transcription models are built right into the app",
       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
       "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models,…",
@@ -4064,7 +4278,7 @@
     {
       "title": "AI firms want Australia to change copyright laws - artists are crying foul",
       "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
       "image": "",
       "source": "BBC World",
       "category": "World",
@@ -4089,15 +4303,6 @@
       "published_at": "2026-12-10T19:23:11+00:00"
     },
     {
-      "title": "England told to stay vigilant after armed robbery near hotel",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
-      "summary": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-10T19:02:36+00:00"
-    },
-    {
       "title": "Fired-up Fury refuses to shake Joshua's hand at weigh-in",
       "url": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss",
       "summary": "A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their…",
@@ -4114,24 +4319,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-10T18:49:39+00:00"
-    },
-    {
-      "title": "Millions of Nutribullet blenders recalled after hundreds of injuries",
-      "url": "https://www.cbsnews.com/news/nutribullet-blender-recall-amazon-walmart/",
-      "summary": "Product safety regulators said the blenders, which were sold at major retailers such as Amazon and Walmart, can overpressurize.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T18:46:00+00:00"
-    },
-    {
-      "title": "Diamonds are forever.. and so is Dame Shirley's love of Welsh choirs",
-      "url": "https://www.bbc.co.uk/news/articles/cm9302n37j87o?at_medium=RSS&at_campaign=rss",
-      "summary": "The event at the Principality Stadium on 9 May forms part of the Land of Song Festival.",
-      "image": "",
-      "source": "BBC Entertainment",
-      "category": "Culture",
-      "published_at": "2026-12-10T18:02:05+00:00"
     },
     {
       "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
@@ -4188,6 +4375,15 @@
       "published_at": "2026-12-10T17:37:01+00:00"
     },
     {
+      "title": "Sutton's predictions v The Twang frontman Phil Etheridge",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictions for this weekend's…",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-10T17:35:20+00:00"
+    },
+    {
       "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
       "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
       "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
@@ -4224,15 +4420,6 @@
       "published_at": "2026-12-10T17:10:00+00:00"
     },
     {
-      "title": "Second Thoughts on Third-Country Deportations at the Supreme Court?",
-      "url": "https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html",
-      "summary": "Some conservative justices seemed troubled by parts of a program they had let stand for 18 months.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T17:02:31+00:00"
-    },
-    {
       "title": "Tell us: what do you think of the new Pride and Prejudice adaptation?",
       "url": "https://www.theguardian.com/culture/2026/dec/10/tell-us-what-do-you-think-of-the-new-pride-and-prejudice-adaptation",
       "summary": "The Netflix mini-series has divided opinion. Have you watched it? We’d like to hear what you thought of it. Netflix’s adaptation of Pride and Prejudice –…",
@@ -4240,15 +4427,6 @@
       "source": "The Guardian Culture",
       "category": "Culture",
       "published_at": "2026-12-10T17:01:22+00:00"
-    },
-    {
-      "title": "Houston Schools Consider Resignation of Superintendent Mike Miles",
-      "url": "https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html",
-      "summary": "Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T16:55:06+00:00"
     },
     {
       "title": "Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes again’",
@@ -4296,15 +4474,6 @@
       "published_at": "2026-12-10T16:28:06+00:00"
     },
     {
-      "title": "Ex-All Black Ioane investigated over street fight video",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm20vy1en5jwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Former New Zealand international Akira Ioane is being investigated by his Japanese club after video emerged of him apparently involved in a street fight…",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-10T16:19:03+00:00"
-    },
-    {
       "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
       "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
       "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite,…",
@@ -4330,6 +4499,15 @@
       "source": "BBC Sport",
       "category": "Sport",
       "published_at": "2026-12-10T15:45:56+00:00"
+    },
+    {
+      "title": "Fury v Joshua - heavyweight title fight predictions",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss",
+      "summary": "Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-10T15:41:39+00:00"
     },
     {
       "title": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
@@ -4449,15 +4627,6 @@
       "published_at": "2026-12-10T13:26:22+00:00"
     },
     {
-      "title": "Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say",
-      "url": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
-      "summary": "New Zealand aviation safety authorities cited a 2024 flight in which a fire switch probably released by itself, causing an engine shutdown. Airbus said a…",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-10T13:16:53+00:00"
-    },
-    {
       "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
       "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
       "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
@@ -4528,15 +4697,6 @@
       "source": "The Guardian Culture",
       "category": "Culture",
       "published_at": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "title": "'No-one nailed the big moments better' - Robertson by his successor",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss",
-      "summary": "Former BBC rugby union correspondent Ian Robertson's instinctive feel for words to fit the occasion was matched by his generosity to colleagues away from…",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-10T11:43:26+00:00"
     },
     {
       "title": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
@@ -4638,24 +4798,6 @@
       "published_at": "2026-12-10T09:30:00+00:00"
     },
     {
-      "title": "Stars congratulate Katie Taylor on Lifetime Achievement Award",
-      "url": "https://www.bbc.co.uk/sport/boxing/videos/cmkg50ng9rwyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Stars including Westlife, Joanne McNally and Robbie Keane congratulate Katie Taylor as the boxer will be honoured with the Lifetime Achievement Award at…",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-10T08:58:32+00:00"
-    },
-    {
-      "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
-      "summary": "Hackpocalypse when?",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-10T08:27:00+00:00"
-    },
-    {
       "title": "Former BBC rugby union correspondent Robertson dies, aged 81",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&at_campaign=rss",
       "summary": "Ian Robertson, who spent more than 40 years behind the microphone calling rugby union's biggest moments for BBC Sport, has died.",
@@ -4746,13 +4888,13 @@
       "published_at": "2026-12-10T00:27:23+00:00"
     },
     {
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "title": "Trump administration faces Supreme Court questions on third-country deportations",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070629/trump-administration-faces-supreme-court-questions-on-third-country-deportations",
+      "summary": "The Supreme Court heard arguments on the legality of the administration's policy to remove migrants to countries where they have no ties.",
       "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-10T00:00:10+00:00"
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-09T23:35:59+00:00"
     },
     {
       "title": "Colombia president says his helicopter targeted in drone attack",
@@ -4764,15 +4906,6 @@
       "published_at": "2026-12-09T23:29:12+00:00"
     },
     {
-      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-09T23:05:22+00:00"
-    },
-    {
       "title": "'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut",
       "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
       "summary": "He was speaking at the UK premiere for Dune: Part Three alongside co-stars Timothée Chalamet and Zendaya.",
@@ -4782,15 +4915,6 @@
       "published_at": "2026-12-09T22:53:02+00:00"
     },
     {
-      "title": "Liverpool stunned as Porto fight back to win at Anfield",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-09T22:26:09+00:00"
-    },
-    {
       "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
       "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
       "summary": "Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour. Hundreds of people are fleeing the…",
@@ -4798,24 +4922,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-09T22:21:04+00:00"
-    },
-    {
-      "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-09T22:17:22+00:00"
-    },
-    {
-      "title": "Barcelona strike late to beat Manchester City",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Raphinha scores late winner for Barcelona as they edge past Manchester City 2-1 at the Camp Nou, to make it five wins from six in the league phase of the…",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-09T21:59:38+00:00"
     },
     {
       "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
@@ -4998,15 +5104,6 @@
       "published_at": "2026-12-08T10:00:00+00:00"
     },
     {
-      "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
-      "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-      "summary": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-08T06:32:20+00:00"
-    },
-    {
       "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
       "url": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
       "summary": "Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence…",
@@ -5023,15 +5120,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-05T02:31:01+00:00"
-    },
-    {
-      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-      "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of…",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-05T01:27:50+00:00"
     },
     {
       "title": "Join us for #CoralsWeek 2026",
