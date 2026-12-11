@@ -38,6 +38,28 @@ DEDUP_WINDOW_SEC = 7 * 86400
 TARGET_W, TARGET_H = 1200, 675
 MAX_BYTES = 195_000
 
+def _load_local_env() -> None:
+    """Auto-load local workspace .env when running on desktop (no-op on GitHub Actions)."""
+    try:
+        for parent in Path(__file__).resolve().parents[:4]:
+            env_file = parent / ".env"
+            if env_file.is_file():
+                for raw_line in env_file.read_text(encoding="utf-8").splitlines():
+                    line = raw_line.strip()
+                    if not line or line.startswith("#") or "=" not in line:
+                        continue
+                    k, v = line.split("=", 1)
+                    k = k.strip()
+                    v = v.strip().strip('"').strip("'")
+                    if k and v and not os.environ.get(k, "").strip():
+                        os.environ[k] = v
+                break
+    except Exception:
+        pass
+
+
+_load_local_env()
+
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 GEMINI_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
 GEMINI_MODELS = [
