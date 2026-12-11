@@ -288,20 +288,61 @@
     }
   }
 
+  function isConfirmedBeehiivSignup(raw) {
+    const IGNORE_RE = /(resize|height|width|ready|loaded|load|init|iframe|mount|render|focus|blur|scroll|view|impression|open|close)/i;
+    const CONFIRMED_EVENT_RE = /^(beehiiv[:._-]?)?(form_submitted|subscribe_success|subscription_created|submitted|signup_success|sign_up_success|newsletter_subscribed)$/i;
+    const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    let obj = null;
+    if (typeof raw === "string") {
+      const str = raw.trim();
+      if (!str) return false;
+      if (str[0] === "{" || str[0] === "[") {
+        try {
+          const parsed = JSON.parse(str);
+          if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+            obj = parsed;
+          } else {
+            return false;
+          }
+        } catch (_) {
+          if (/https?:\/\//i.test(str) || IGNORE_RE.test(str)) return false;
+          return CONFIRMED_EVENT_RE.test(str);
+        }
+      } else {
+        if (/https?:\/\//i.test(str) || IGNORE_RE.test(str)) return false;
+        return CONFIRMED_EVENT_RE.test(str);
+      }
+    } else if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+      obj = raw;
+    } else {
+      return false;
+    }
+
+    const evName = String(obj.event || obj.type || obj.action || obj.eventName || obj.name || "").trim();
+    if (evName && IGNORE_RE.test(evName)) return false;
+    if (obj.success === false || String(obj.status || "").trim().toLowerCase() === "error") return false;
+    if (evName && CONFIRMED_EVENT_RE.test(evName)) return true;
+    if (!evName && ("height" in obj || "iframeHeight" in obj || "frameHeight" in obj || "width" in obj)) return false;
+
+    const sub = (obj.data && typeof obj.data === "object")
+      ? obj.data
+      : ((obj.payload && typeof obj.payload === "object") ? obj.payload : null);
+    const status = String(obj.status || (sub && sub.status) || "").trim().toLowerCase();
+    const okFlag = status === "success" || obj.success === true || (sub && sub.success === true);
+    const emailVal = String(obj.email || (sub && sub.email) || "").trim();
+    if (okFlag && EMAIL_RE.test(emailVal)) return true;
+
+    return false;
+  }
+
   function bindBeehiivTracking(box, category, placement) {
     if (!box || box.dataset.bhTracked === "1") return;
     box.dataset.bhTracked = "1";
     window.addEventListener("message", function (ev) {
-      if (!ev || !ev.origin || !/beehiiv\.com$/i.test(ev.origin)) return;
+      if (!ev || !ev.origin || !/^https:\/\/([a-z0-9-]+\.)?beehiiv\.com$/i.test(ev.origin)) return;
       if (window.__mwnNlSignupTracked) return;
-      let raw = ev.data;
-      let txt = "";
-      if (typeof raw === "string") {
-        txt = raw;
-      } else if (raw && typeof raw === "object") {
-        try { txt = JSON.stringify(raw); } catch (_) { txt = ""; }
-      }
-      if (!/(subscrib|signup|sign_up|submit|success|thank)/i.test(txt)) return;
+      if (!isConfirmedBeehiivSignup(ev.data)) return;
       window.__mwnNlSignupTracked = true;
       try { localStorage.setItem("mwn_newsletter_subscribed", "beehiiv"); } catch (_) {}
       const attr = getAttributionData();

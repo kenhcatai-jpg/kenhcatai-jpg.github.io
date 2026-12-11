@@ -756,7 +756,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     }});
     renderC();
   </script>
-  <script src="../newsletter.js?v=6" defer></script>
+  <script src="../newsletter.js?v=7" defer></script>
 </body>
 </html>
 """
