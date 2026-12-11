@@ -374,5 +374,29 @@
     "img_id": "0bdc7bf807",
     "status": "done",
     "fulfilled_at": 1796927771
+  },
+  {
+    "img_id": "5c2b2617d3",
+    "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+    "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+    "category": "World",
+    "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter. Colombian president Abelardo de la…",
+    "requires_real_photo": true,
+    "allows_ai_illustration": false,
+    "search_queries": [
+      "Colombian military operation",
+      "Colombian jungle camp",
+      "military helicopter Colombia"
+    ],
+    "context_queries": [
+      "military jungle camp",
+      "aerial military operation",
+      "city skyline architecture"
+    ],
+    "ai_prompt": "",
+    "target_path": "assets/images/5c2b2617d3.jpg",
+    "status": "pending",
+    "reason": "Round1-6Src REJECTED ALL (All candidates fail editorial standards due to graphic content, lack of proper context, or) -> Round2-Context-6Src",
+    "requested_at": 1796976368
   }
 ]
