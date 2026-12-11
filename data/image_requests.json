@@ -395,8 +395,14 @@
     ],
     "ai_prompt": "",
     "target_path": "assets/images/5c2b2617d3.jpg",
-    "status": "pending",
+    "status": "done",
     "reason": "Round1-6Src REJECTED ALL (All candidates fail editorial standards due to graphic content, lack of proper context, or) -> Round2-Context-6Src",
-    "requested_at": 1796976368
+    "requested_at": 1796976368,
+    "fulfilled_at": 1796985259
+  },
+  {
+    "img_id": "b977a5851a",
+    "status": "done",
+    "fulfilled_at": 1796985260
   }
 ]
