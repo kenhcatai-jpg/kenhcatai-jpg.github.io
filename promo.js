@@ -7,7 +7,7 @@
       tag: "NOAA WEATHER RADIO",
       price: "$64.95",
       why: "Solar & hand-crank NOAA weather radio with flashlight and USB phone charging for severe storms.",
-      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/image-1794988664634.jpg?v=1795588636",
+      img: "/assets/gear/tarnwild-cairn-solar-hand-crank-radio.webp",
       url: "https://elesurvivor.com/products/tarnwild-cairn%E2%84%A2-solar-hand-crank-radio"
     },
     "solarshield-solar-power-bank": {
@@ -16,7 +16,7 @@
       tag: "SOLAR POWER BANK",
       price: "$59.99",
       why: "Waterproof high-capacity solar power bank built to keep phones and alerts alive off-grid.",
-      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/hf_20260304_055104_b349943e-564c-4c5a-a9b5-44bf2bc0aba7.png?v=1795609890",
+      img: "/assets/gear/solarshield-solar-power-bank.webp",
       url: "https://elesurvivor.com/products/solarshield%E2%84%A2-solar-power-bank"
     },
     "auvely-emergency-power-bank": {
@@ -25,7 +25,7 @@
       tag: "BACKUP POWER",
       price: "$49.99",
       why: "Compact emergency power reserve for phones, NOAA alerts, and lights during multi-day outages.",
-      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+      img: "/assets/gear/auvely-emergency-power-bank.webp",
       url: "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank"
     },
     "portable-power-station-1024wh-1800w-home-rv-backup": {
@@ -34,7 +34,7 @@
       tag: "HOME BACKUP POWER",
       price: "$429.00",
       why: "1024Wh LiFePO4 1800W power station to run essentials, routers, and medical gear through long blackouts.",
-      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/https_3A_2F_2Fimg.ojtlnsa.com_2Fuploader_2F24bc4198467b647816f5a530a1955e87.jpg?v=1795601855",
+      img: "/assets/gear/portable-power-station-1024wh-1800w-home-rv-backup.webp",
       url: "https://elesurvivor.com/products/portable-power-station-1024wh-1800w-home-rv-backup"
     },
     "avero-stormstove": {
@@ -43,7 +43,7 @@
       tag: "HEAT & COOKING",
       price: "$59.99",
       why: "Compact off-grid stove for boiling water and warming meals during freezing grid blackouts.",
-      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
+      img: "/assets/gear/avero-stormstove.webp",
       url: "https://elesurvivor.com/products/avero-stormstove"
     },
     "voltsafe-4-in-1-jump-starter": {
@@ -52,7 +52,7 @@
       tag: "ROADSIDE & POWER",
       price: "$99.99",
       why: "4-in-1 car jump starter, tire inflator, LED floodlight, and USB power bank for roadside emergencies.",
-      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/copy_3733F04D-B7E9-4060-991A-A559C7C7EA39.jpg?v=1795703221",
+      img: "/assets/gear/voltsafe-4-in-1-jump-starter.webp",
       url: "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter"
     },
     "highcountry-cook-system": {
@@ -61,7 +61,7 @@
       tag: "OFF-GRID KITCHEN",
       price: "$199.00",
       why: "All-in-one camp and emergency cooking system for hot meals and safe boiled water anywhere.",
-      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
+      img: "/assets/gear/highcountry-cook-system.webp",
       url: "https://elesurvivor.com/products/highcountry-cook-system"
     },
     "double-helix-spare-bed": {
@@ -70,7 +70,7 @@
       tag: "CAMP & SHELTER",
       price: "$69.00",
       why: "Portable inflatable camp and emergency shelter bed for wilderness trips or sudden evacuations.",
-      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/1_52544670-a346-4700-9437-07281a80f6c4.png?v=1795706753",
+      img: "/assets/gear/double-helix-spare-bed.webp",
       url: "https://elesurvivor.com/products/double-helix%E2%84%A2-spare-bed"
     },
     "bysun-beacon": {
@@ -79,7 +79,7 @@
       tag: "30W SOLAR KIT",
       price: "$164.95",
       why: "Portable 30W solar generator and power bank for multi-day off-grid storms and extended blackouts.",
-      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/byson1_d3b50baa-e6ec-49ff-97d0-6846694b9716.jpg?v=1795603324",
+      img: "/assets/gear/bysun-beacon.webp",
       url: "https://elesurvivor.com/products/bysun-beacon"
     }
   };
@@ -101,6 +101,11 @@
     return p.indexOf("/alerts") !== -1 || p.endsWith("alerts.html") || Boolean(document.getElementById("gear-grid"));
   }
 
+  function isGuidesPage() {
+    const p = (window.location.pathname || "").toLowerCase();
+    return p.indexOf("/guides") !== -1;
+  }
+
   function getArticleText() {
     const h1 = document.querySelector(".article-main h1, h1");
     const metaDesc = document.querySelector('meta[name="description"]');
@@ -115,8 +120,15 @@
     if (!document.querySelector(".art-body")) return false;
     const metaSec = document.querySelector('meta[property="article:section"]');
     const sec = (metaSec && metaSec.content ? metaSec.content : "").trim().toLowerCase();
+    if (sec === "sport" || sec === "sports" || sec === "culture" || sec === "entertainment" || sec === "lifestyle") {
+      return false;
+    }
     if (sec === "earth" || sec === "readiness") return true;
-    return /\b(storm|tornado|hurricane|flood|blackout|outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|72-hour|backup power)\b/i.test(getArticleText());
+    return /\b(storm|tornado|hurricane|flood|blackout|outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|readiness|72-hour|backup power|generator|substation|ercot|nerc|ferc|fema|noaa|evacuation|boil water)\b/i.test(getArticleText());
+  }
+
+  function isRelevantPage() {
+    return isAlertsPage() || isGuidesPage() || isEmergencyArticle();
   }
 
   function detectTopicCategory() {
@@ -399,6 +411,7 @@
   }
 
   function init() {
+    if (!isRelevantPage()) return;
     products = pickProducts();
     idx = 0;
     mountDesktopRail();

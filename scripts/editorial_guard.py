@@ -132,7 +132,8 @@ def check_article_quality(
         reasons.append(f"too few paragraphs ({len(clean_paras)} < {min_paragraphs})")
         return reasons
 
-    joined = " ".join(clean_paras)
+    readable_parts = [re.sub(r"^(?:###?\s+|[-*]\s+)", "", p).strip() for p in clean_paras]
+    joined = " ".join(readable_parts)
     words = len(joined.split())
     if words < min_words:
         reasons.append(f"too short ({words} words < {min_words})")
@@ -153,23 +154,25 @@ def check_article_quality(
     if re.search(r"rel\s*=\s*[\"']sponsored|</?code>|<a\s+href=|<script\b", joined, re.I):
         reasons.append("raw HTML code/attribute leak found in prose")
 
-    lead_low = clean_paras[0].lower()
-    if any(lead_low.startswith(pfx) for pfx in _THROAT_CLEARING_PREFIXES):
-        reasons.append("vague throat-clearing lead in paragraph 1")
+    prose_paras = [p for p in clean_paras if not p.startswith(("## ", "### ", "- ", "* "))]
+    if prose_paras:
+        lead_low = prose_paras[0].lower()
+        if any(lead_low.startswith(pfx) for pfx in _THROAT_CLEARING_PREFIXES):
+            reasons.append("vague throat-clearing lead in paragraph 1")
 
-    if require_source:
-        first_two = " ".join(clean_paras[:2])
-        candidates = [require_source] + list(extra_sources or [])
-        if not any(_source_mentioned(first_two, s) for s in candidates if s):
-            reasons.append(f"missing source attribution ({require_source}) in paragraphs 1-2")
+        if require_source:
+            first_two = " ".join(prose_paras[:2])
+            candidates = [require_source] + list(extra_sources or [])
+            if not any(_source_mentioned(first_two, s) for s in candidates if s):
+                reasons.append(f"missing source attribution ({require_source}) in paragraphs 1-2")
 
-    last_para = clean_paras[-1]
-    matched_closings = [label for label, pat in _BANNED_CLOSING_PATTERNS if pat.search(last_para)]
-    if matched_closings:
-        reasons.append(
-            f"formulaic closing cliché in final paragraph: {', '.join(matched_closings[:3])} "
-            "(end with a concrete fact, stakeholder reaction, or specific upcoming date/decision instead)"
-        )
+        last_para = prose_paras[-1]
+        matched_closings = [label for label, pat in _BANNED_CLOSING_PATTERNS if pat.search(last_para)]
+        if matched_closings:
+            reasons.append(
+                f"formulaic closing cliché in final paragraph: {', '.join(matched_closings[:3])} "
+                "(end with a concrete fact, stakeholder reaction, or specific upcoming date/decision instead)"
+            )
 
     return reasons
 
@@ -705,6 +708,75 @@ _CATEGORY_BASELINES = {
 
 _SECONDARY_CATS = {"Culture", "Sport", "Sports", "Entertainment", "Lifestyle"}
 
+PILLAR_US_WEATHER_EMERGENCY_PATTERNS = _compile_patterns((
+    r"\bsevere\s+weather\b", r"\bwinter\s+storm\b", r"\bblizzard\b", r"\bice\s+storm\b",
+    r"\bsnowstorm\b", r"\bnor'?easter\b", r"\barctic\s+blast\b", r"\bpolar\s+vortex\b",
+    r"\bfreeze\s+warning\b", r"\bwind\s+chill\b", r"\btornado(?:es)?\b", r"\btwister\b",
+    r"\bhurricane\b", r"\btropical\s+storm\b", r"\bstorm\s+surge\b", r"\bflash\s+flood(?:ing|s)?\b",
+    r"\bflood\s+warning\b", r"\bwildfire(?:s)?\b", r"\bred\s+flag\s+warning\b",
+    r"\bheat\s*wave\b", r"\bexcessive\s+heat\b", r"\bearthquake\b", r"\btsunami\b",
+    r"\bderecho\b", r"\bnoaa\b", r"\bnational\s+weather\s+service\b", r"\bnws\b",
+    r"\bfema\b", r"\bevacuation(?:s)?\b", r"\bstate\s+of\s+emergency\b", r"\bboil\s+water\b",
+    r"\bpreparedness\b", r"\b72-hour\b", r"\breadiness\b",
+))
+
+PILLAR_POWER_GRID_INFRA_PATTERNS = _compile_patterns((
+    r"\bpower\s+outage(?:s)?\b", r"\bblackout(?:s)?\b", r"\brolling\s+blackout(?:s)?\b",
+    r"\bpower\s+grid\b", r"\belectric\s+grid\b", r"\bgrid\s+(?:failure|strain|emergency|collapse|reliability|operator)\b",
+    r"\bercot\b", r"\bnerc\b", r"\bferc\b", r"\bpjm\b", r"\bcaiso\b", r"\bsubstation\b",
+    r"\btransformer\b", r"\butility\s+(?:rate|bills?|outage|emergency)\b",
+    r"\btransmission\s+line\b", r"\benergy\s+storage\b", r"\bbattery\s+storage\b",
+    r"\bpower\s+plant\b", r"\beia\b", r"\bdoe\b", r"\bpipeline\b", r"\bwater\s+main\b",
+    r"\bbridge\s+(?:collapse|repair|closure)\b", r"\brail\s+infrastructure\b", r"\bwithout\s+power\b",
+))
+
+PILLAR_US_ECONOMY_HOUSEHOLD_PATTERNS = _compile_patterns((
+    r"\binflation\b", r"\bcpi\b", r"\bfederal\s+reserve\b", r"\bfed\s+(?:rate|chair|cut|hike|meeting)\b",
+    r"\binterest\s+rate(?:s)?\b", r"\bmortgage\s+rate(?:s)?\b", r"\bhousing\s+(?:prices?|market|costs?)\b",
+    r"\bhome\s+prices?\b", r"\brent\s+(?:prices?|increase|hike)\b",
+    r"\b(?:grocery|food|gas|fuel|energy|electricity)\s+prices?\b", r"\bcost\s+of\s+living\b",
+    r"\bhousehold\s+(?:budget|debt|income|spending)\b", r"\btariff(?:s)?\b",
+    r"\bjobs\s+report\b", r"\bunemployment\b", r"\blayoffs?\b", r"\bwages?\b",
+    r"\bsocial\s+security\b", r"\bmedicare\b", r"\bmedicaid\b", r"\birs\b",
+    r"\btax(?:es)?\b", r"\bcredit\s+card\s+debt\b", r"\bconsumer\s+spending\b",
+    r"\brecession\b", r"\bwall\s+street\b", r"\bs&p\s+500\b", r"\btreasury\s+yield\b",
+    r"\bu\.?s\.?\s+economy\b",
+))
+
+PILLAR_US_TECH_AI_CYBER_PATTERNS = _compile_patterns((
+    r"\bartificial\s+intelligence\b", r"\bai\s+(?:model|regulation|safety|chip|agent|boom|datacenter|data\s+center)\b",
+    r"\bopenai\b", r"\banthropic\b", r"\bgoogle\b", r"\bmeta\b", r"\bmicrosoft\b",
+    r"\bapple\b", r"\bnvidia\b", r"\bamazon\b", r"\bsemiconductor(?:s)?\b", r"\bchip\s+export\b",
+    r"\bdata\s+center(?:s)?\b", r"\bcybersecurity\b", r"\bcyberattack(?:s)?\b", r"\bransomware\b",
+    r"\bdata\s+breach\b", r"\bzero-day\b", r"\bcisa\b", r"\bfcc\b", r"\bftc\b",
+    r"\bantitrust\b", r"\bprivacy\b", r"\bcloud\s+outage\b", r"\bautonomous\s+vehicle(?:s)?\b",
+    r"\bspacex\b", r"\bnasa\b", r"\bquantum\s+computing\b",
+))
+
+HARD_REJECT_OFFTOPIC_PATTERNS = (
+    DEMOTE_SPORT_ENTERTAINMENT_PATTERNS
+    + DEMOTE_MINOR_LOCAL_PATTERNS
+    + DEMOTE_FOREIGN_LOCAL_PATTERNS
+    + _compile_patterns((
+        r"\bzoo\b", r"\bpanda\b", r"\bkoala\b", r"\bkangaroo\b", r"\bpenguin\b",
+        r"\bviral\s+video\b", r"\btiktok\s+trend\b", r"\broyal\s+family\b",
+        r"\bprince\s+harry\b", r"\bmeghan\s+markle\b", r"\bkate\s+middleton\b",
+        r"\beurovision\b", r"\blove\s+island\b", r"\bdating\b",
+    ))
+)
+
+US_GEO_ENTITY_PATTERNS = _compile_patterns((
+    r"\bu\.?s\.?\b", r"\bunited\s+states\b", r"\bamerican(?:s)?\b", r"\bwashington\b",
+    r"\bcongress\b", r"\bsenate\b", r"\bwhite\s+house\b", r"\bfederal\b", r"\bfed\b",
+    r"\bnoaa\b", r"\bnws\b", r"\bfema\b", r"\bdoe\b", r"\beia\b", r"\bcisa\b",
+    r"\bfcc\b", r"\bftc\b", r"\bnasa\b", r"\birs\b", r"\bpentagon\b", r"\bercot\b",
+    r"\bcaiso\b", r"\bpjm\b", r"\bcalifornia\b", r"\btexas\b", r"\bflorida\b",
+    r"\bnew\s+york\b", r"\bwall\s+street\b", r"\bopenai\b", r"\bnvidia\b",
+    r"\bapple\b", r"\bgoogle\b", r"\bmicrosoft\b", r"\bamazon\b", r"\bmeta\b", r"\bspacex\b",
+))
+
+_NON_US_SOURCES = {"BBC World", "BBC Business", "BBC Science", "The Guardian", "The Register"}
+
 
 def _count_pattern_hits(text: str, patterns: tuple[re.Pattern, ...]) -> int:
     if not text:
@@ -712,8 +784,40 @@ def _count_pattern_hits(text: str, patterns: tuple[re.Pattern, ...]) -> int:
     return sum(1 for pat in patterns if pat.search(text))
 
 
+def is_eligible_core_niche(item: dict) -> tuple[bool, list[str], str]:
+    """Hard niche gate: only allow the 4 core U.S. pillars; reject off-topic fluff."""
+    cat = str(item.get("category") or "World").strip()
+    if cat in _SECONDARY_CATS:
+        return False, [], "secondary_category"
+    title = str(item.get("title") or "")
+    summary = str(item.get("summary") or "")
+    combined = f"{title} {summary}".strip()
+    if _count_pattern_hits(combined, HARD_REJECT_OFFTOPIC_PATTERNS) > 0:
+        return False, [], "offtopic_fluff"
+
+    matched_pillars: list[str] = []
+    for name, pats in (
+        ("us_weather_emergency", PILLAR_US_WEATHER_EMERGENCY_PATTERNS),
+        ("power_grid_infra", PILLAR_POWER_GRID_INFRA_PATTERNS),
+        ("us_economy_household", PILLAR_US_ECONOMY_HOUSEHOLD_PATTERNS),
+        ("us_tech_ai_cyber", PILLAR_US_TECH_AI_CYBER_PATTERNS),
+    ):
+        if _count_pattern_hits(combined, pats) > 0:
+            matched_pillars.append(name)
+
+    if not matched_pillars:
+        return False, [], "no_core_pillar"
+
+    src = str(item.get("source") or "").strip()
+    if src in _NON_US_SOURCES and cat == "World":
+        if _count_pattern_hits(combined, US_GEO_ENTITY_PATTERNS) == 0:
+            return False, [], "non_us_scope"
+
+    return True, matched_pillars, "ok"
+
+
 def score_article_priority(item: dict, now_ts: float | None = None) -> dict:
-    """Score an article candidate for U.S. audience retention and Reels/Shorts potential."""
+    """Score an article candidate across the 4 core U.S. pillars."""
     title = str(item.get("title") or "")
     summary = str(item.get("summary") or "")
     category = str(item.get("category") or "World")
@@ -724,9 +828,10 @@ def score_article_priority(item: dict, now_ts: float | None = None) -> dict:
     demote_tags: list[str] = []
 
     pillar_specs = (
-        ("us_military_veterans", PRIORITY_US_MILITARY_PATTERNS, 30.0, 6.0, 48.0),
-        ("us_politics_legal", PRIORITY_US_POLITICS_LEGAL_PATTERNS, 26.0, 5.0, 42.0),
-        ("severe_weather_grid", PRIORITY_SEVERE_WEATHER_GRID_PATTERNS, 28.0, 6.0, 46.0),
+        ("us_weather_emergency", PILLAR_US_WEATHER_EMERGENCY_PATTERNS, 30.0, 6.0, 48.0),
+        ("power_grid_infra", PILLAR_POWER_GRID_INFRA_PATTERNS, 30.0, 6.0, 48.0),
+        ("us_economy_household", PILLAR_US_ECONOMY_HOUSEHOLD_PATTERNS, 28.0, 5.0, 44.0),
+        ("us_tech_ai_cyber", PILLAR_US_TECH_AI_CYBER_PATTERNS, 26.0, 5.0, 42.0),
     )
     for name, patterns, base_w, step_w, cap_w in pillar_specs:
         title_hits = _count_pattern_hits(title, patterns)

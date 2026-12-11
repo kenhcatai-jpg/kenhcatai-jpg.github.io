@@ -1,4 +1,4 @@
-const CACHE_VERSION = "mwn-pwa-v13";
+const CACHE_VERSION = "mwn-pwa-v14";
 const API_CACHE = "mwn-nws-api-v1";
 const IMG_CACHE = "mwn-img-v1";
 
@@ -138,7 +138,7 @@ self.addEventListener("fetch", (event) => {
 
   const path = url.pathname;
 
-  if (path.startsWith("/assets/images/")) {
+  if (path.startsWith("/assets/images/") || path.startsWith("/assets/gear/")) {
     event.respondWith(
       caches.open(IMG_CACHE).then(async (cache) => {
         const cached = await cache.match(event.request);

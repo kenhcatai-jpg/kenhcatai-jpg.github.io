@@ -30,7 +30,7 @@ PRODUCTS = {
         "power_wh": 1024,
         "best_for": "Fridges, routers, CPAP & medical gear during multi-day blackouts",
         "why": "1024Wh LiFePO4 1800W power station to run essentials, routers, and medical gear through long blackouts.",
-        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/https_3A_2F_2Fimg.ojtlnsa.com_2Fuploader_2F24bc4198467b647816f5a530a1955e87.jpg?v=1795601855",
+        "img": "/assets/gear/portable-power-station-1024wh-1800w-home-rv-backup.webp",
         "base_url": "https://elesurvivor.com/products/portable-power-station-1024wh-1800w-home-rv-backup",
     },
     "auvely": {
@@ -40,7 +40,7 @@ PRODUCTS = {
         "best_for": "Phones, NOAA weather radios & LED emergency lights",
         "spec": "~100 Wh class · Compact USB reserve",
         "why": "Keeps smartphones, NOAA alert radios, and medical sensors online when grid lines fail for 24–72+ hours.",
-        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+        "img": "/assets/gear/auvely-emergency-power-bank.webp",
         "base_url": "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank",
     },
     "voltsafe": {
@@ -50,7 +50,7 @@ PRODUCTS = {
         "best_for": "Dead car batteries, tire air, floodlight & USB power",
         "spec": "4-in-1 vehicle jump-start + ~80 Wh USB reserve",
         "why": "Starts dead vehicles in sub-zero freezes or hurricane evacuations while doubling as a high-output emergency USB battery and LED floodlight.",
-        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
+        "img": "/assets/gear/voltsafe-4-in-1-jump-starter.webp",
         "base_url": "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter",
     },
     "stormstove": {
@@ -60,7 +60,7 @@ PRODUCTS = {
         "best_for": "Boiling drinking water & warming 72-hour meals outdoors",
         "spec": "Compact portable stove · Zero grid dependency",
         "why": "Boils safe drinking water during boil-water advisories and heats hot meals when electric ranges are dark.",
-        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
+        "img": "/assets/gear/avero-stormstove.webp",
         "base_url": "https://elesurvivor.com/products/avero-stormstove",
     },
     "highcountry": {
@@ -70,7 +70,7 @@ PRODUCTS = {
         "best_for": "Multi-day family meal prep & high-volume water boiling",
         "spec": "All-in-one family storm cooking system",
         "why": "Built for households of 2–6 people needing reliable hot meals and water purification during extended hurricane or winter blackouts.",
-        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
+        "img": "/assets/gear/highcountry-cook-system.webp",
         "base_url": "https://elesurvivor.com/products/highcountry-cook-system",
     },
 }

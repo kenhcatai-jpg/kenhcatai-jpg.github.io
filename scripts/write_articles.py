@@ -7,6 +7,7 @@ Automated Newsroom Article Writer for MWN (runs in GitHub Actions).
 - Permanent article archive (no 120-article cap)
 - Multi-key rotation via GEMINI_API_KEYS on gemini-3-flash-preview
 """
+import argparse
 import json
 import os
 import random
@@ -24,8 +25,9 @@ RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_K
 API_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
 MODEL_CHAIN = eg.build_model_chain(MODEL)
-MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "6"))
-MAX_SECONDARY_PER_RUN = int(os.environ.get("MAX_SECONDARY_ARTICLES", "1"))
+MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "2"))
+MAX_DAILY_ARTICLES = int(os.environ.get("MAX_DAILY_ARTICLES", "18"))
+MAX_SECONDARY_PER_RUN = int(os.environ.get("MAX_SECONDARY_ARTICLES", "0"))
 CORE_CATEGORIES = ("Earth", "Innovation", "US & Canada", "Business", "World")
 SECONDARY_CATEGORIES = ("Culture", "Sport")
 WEB_HEALTH_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json"
@@ -229,15 +231,24 @@ def build_system_prompt(
     return f"""You are a senior human journalist at an independent American newsroom ({byline_hint}).
 Voice & Angle: {voice_guide}
 {sig_line}
-Write an original {target_paras}-paragraph news briefing (260 to 380 words total) based ONLY on the provided headline, source, category, and RSS summary.
+Write an in-depth, original U.S. newsroom report (480 to 680 words total; NEVER under 450 words) based ONLY on the provided headline, source, category, and RSS summary.
+
+REQUIRED STRUCTURE (use exact "## " section headings as separate strings in the "paragraphs" array):
+- Element 1 (Lead paragraph, NO heading): A crisp 1-2 sentence American newsroom lead (~35-45 words) stating the sharpest concrete development, named entity/number, and source attribution immediately.
+- Element 2: "## What Happened"
+- Elements 3-4 (or 3-5): 2 to 3 grounded factual paragraphs detailing what occurred, who is involved, and verified context strictly from the input.
+- Next: "## Why It Matters for U.S. Households"
+- Next 2 elements: 2 substantive analytical paragraphs explaining practical implications for U.S. households, wallets, power grids, safety, or technology using accurate general context without inventing any numbers.
+- Next: "## Key Takeaways & Practical Checklist"
+- Next 3-4 elements: 3 to 4 concrete bullet strings starting with "- " giving actionable takeaways or checklist steps for U.S. readers.
+- Final element: 1 concise closing paragraph ending with a concrete next milestone, policy/market trade-off, or stakeholder decision—NEVER open the final paragraph with "Watch for...", "Attention now turns/shifts...", "All eyes...", or "The focus shifts...".
 
 STRICT EDITORIAL RULES:
 1. NEVER invent quotes, statistics, dates, polling numbers, or names not present in the input. You may add accurate, concise general context that helps a U.S. reader understand why the story matters.
 {attr_rule}
-3. Inverted pyramid & human rhythm: Paragraph 1 (the lead) MUST be a crisp 1-2 sentence American newsroom lead (roughly 35-45 words max) stating the sharpest concrete development, named entity/number, and source attribution immediately (zero throat-clearing); place supporting context in Paragraph 2 onward. Mix short punchy sentences (8-12 words) with fuller analytical ones, using active voice and concrete verbs. No markdown (**bold**, bullets) inside paragraphs.
-4. End with a concrete next milestone, specific stakeholder trade-off, or grounded market/policy implication—NEVER open the final paragraph with "Watch for...", "Attention now turns/shifts...", "All eyes...", or "The focus shifts...".
-5. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "crucial", "game-changer", "moreover", "furthermore", "paramount", "realm", "empower", "in conclusion", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
-6. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "2 min read" or "3 min read"), and "paragraphs" (array of {target_paras} strings).
+3. Mix short punchy sentences (8-12 words) with fuller analytical ones, using active voice and concrete verbs. No inline markdown (**bold**, __italic__, `code`) inside paragraphs.
+4. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "crucial", "game-changer", "moreover", "furthermore", "paramount", "realm", "empower", "in conclusion", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
+5. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "3 min read" or "4 min read"), and "paragraphs" (array of strings matching the structure above, totaling 480-680 words).
 """
 
 
@@ -283,10 +294,10 @@ def generate_article(
         payload = json.dumps({
             "systemInstruction": {"parts": [{"text": sys_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-            "generationConfig": {"temperature": 0.72, "responseMimeType": "application/json"},
+            "generationConfig": {"temperature": 0.72, "maxOutputTokens": 2400, "responseMimeType": "application/json"},
         }).encode("utf-8")
 
-        parsed = eg.call_gemini_json(payload, API_KEYS, MODEL_CHAIN, key_idx, timeout=30)
+        parsed = eg.call_gemini_json(payload, API_KEYS, MODEL_CHAIN, key_idx, timeout=45)
 
         if not parsed or not isinstance(parsed.get("paragraphs"), list):
             if status_out is not None:
@@ -294,18 +305,20 @@ def generate_article(
             return None
 
         paras = [eg.strip_markdown(str(p)) for p in parsed["paragraphs"] if str(p).strip()]
+        target_min = 450 if attempt == 0 else 350
         failures = eg.check_article_quality(
             paras,
-            min_words=220,
+            min_words=target_min,
             require_source=primary_source,
             extra_sources=extra_names,
-            min_paragraphs=3,
+            min_paragraphs=6,
         )
         if not failures:
+            word_count = sum(len(re.sub(r"^(?:###?\s+|[-*]\s+)", "", p).split()) for p in paras)
             byline_default = PERSONAS.get(item.get("category", "World"), PERSONAS["World"])[0]
             return {
                 "byline": str(parsed.get("byline") or byline_default),
-                "read_time": str(parsed.get("read_time") or f"{max(2, len(paras) - 1)} min read"),
+                "read_time": f"{max(3, round(word_count / 200))} min read",
                 "paragraphs": paras,
                 "written_at": datetime.now(timezone.utc).isoformat(),
             }
@@ -426,6 +439,10 @@ def prioritize_unwritten(
 
 
 def main():
+    parser = argparse.ArgumentParser(description="MWN Automated Newsroom Article Writer")
+    parser.add_argument("--dry-run", action="store_true", help="Generate 1 sample article without writing files")
+    args = parser.parse_args()
+
     if not API_KEYS:
         print("No GEMINI_API_KEYS configured — skipping auto-article generation.")
         return
@@ -434,6 +451,16 @@ def main():
     news = json.loads(Path("data/news.json").read_text(encoding="utf-8"))
     art_path = Path("data/articles.json")
     articles_map = json.loads(art_path.read_text(encoding="utf-8")) if art_path.exists() else {}
+    now_ts = time.time()
+    written_last_24h = sum(
+        1 for rep in articles_map.values()
+        if isinstance(rep, dict) and (eg.parse_iso_ts(rep.get("written_at", "")) or 0) >= (now_ts - 86400)
+    )
+    effective_run_cap = min(MAX_NEW_PER_RUN, max(0, MAX_DAILY_ARTICLES - written_last_24h))
+    print(f"[DAILY-CAP] written_24h={written_last_24h}/{MAX_DAILY_ARTICLES} | run_cap={effective_run_cap}")
+    if not args.dry_run and effective_run_cap <= 0:
+        print("[DAILY-CAP] Daily article cap reached — skipping generation.")
+        return
     draft_path = media_engine.DRAFT_ARTICLES_PATH
     drafts: dict = {}
     if draft_path.exists():
@@ -499,19 +526,46 @@ def main():
 
     sec_order = get_secondary_rotation(news.get("articles", []), articles_map, drafts)
     print(f"[SECONDARY-ROTATION] order={sec_order}")
+    raw_unwritten = [a for a in news.get("articles", []) if a["url"] not in articles_map and a["url"] not in held_urls]
+    eligible_unwritten = []
+    skipped_offtopic = 0
+    for cand in raw_unwritten:
+        ok_niche, _, _ = eg.is_eligible_core_niche(cand)
+        if ok_niche:
+            eligible_unwritten.append(cand)
+        else:
+            skipped_offtopic += 1
+    print(f"[NICHE-FILTER] eligible={len(eligible_unwritten)} skipped_offtopic={skipped_offtopic}")
     unwritten = prioritize_unwritten(
-        [a for a in news.get("articles", []) if a["url"] not in articles_map and a["url"] not in held_urls],
+        eligible_unwritten,
         secondary_order=sec_order,
         reserve_secondary=MAX_SECONDARY_PER_RUN,
         ga4_ctx=ga4_ctx,
-        max_slots=MAX_NEW_PER_RUN,
+        max_slots=effective_run_cap or MAX_NEW_PER_RUN,
     )
+    if args.dry_run:
+        if not unwritten:
+            print("[DRY-RUN] No eligible candidates found.")
+            return
+        cand = unwritten[0]
+        _, pillars, _ = eg.is_eligible_core_niche(cand)
+        extra_sources = find_corroborating_sources(cand, news.get("articles", []))
+        rep = generate_article(cand, key_idx, top_signals, extra_sources=extra_sources, reels_signals=reels_signals, ga4_style_hint=ga4_style_hint)
+        if not rep:
+            print("[DRY-RUN] Failed to generate article.")
+            return
+        wc = sum(len(re.sub(r"^(?:###?\s+|[-*]\s+)", "", p).split()) for p in rep["paragraphs"])
+        headings = [p for p in rep["paragraphs"] if p.startswith("## ")]
+        print(f"[DRY-RUN] Title: {cand.get('title')}")
+        print(f"[DRY-RUN] Source: {cand.get('source')} | Category: {cand.get('category')} | Pillars: {pillars}")
+        print(f"[DRY-RUN] WordCount: {wc} | ReadTime: {rep['read_time']} | Headings: {headings}")
+        return
     for rank_i, cand in enumerate(unwritten[:6], 1):
         sc = eg.score_article_priority(cand, now_ts=now_ts)
         tag = f"pillars={sc['pillars']}" if sc["pillars"] else (f"demoted={sc['demotions']}" if sc["demotions"] else "standard")
         print(f"[PRIORITY-RANK] #{rank_i} score={sc['score']} {tag} ({cand.get('category', 'World')}) {cand.get('title', '')[:60]}")
     for item in unwritten:
-        if written >= MAX_NEW_PER_RUN:
+        if written >= effective_run_cap:
             break
         if key_idx[0] >= len(MODEL_CHAIN):
             print(f"[QUOTA-EXHAUSTED] All {len(API_KEYS)} Gemini API key(s) exhausted across {len(MODEL_CHAIN)} models.")

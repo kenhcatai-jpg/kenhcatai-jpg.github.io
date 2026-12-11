@@ -58,9 +58,6 @@ FEEDS = [
     {"category": "Earth", "source": "NOAA News", "url": "https://www.noaa.gov/rss.xml"},
     {"category": "Earth", "source": "NYT Climate", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml"},
     {"category": "Earth", "source": "Guardian US Environment", "url": "https://www.theguardian.com/us/environment/rss"},
-    {"category": "Culture", "source": "BBC Entertainment", "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"},
-    {"category": "Culture", "source": "The Guardian Culture", "url": "https://www.theguardian.com/culture/rss"},
-    {"category": "Sport", "source": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml"},
 ]
 
 RSS_BOILERPLATE_RE = re.compile(
