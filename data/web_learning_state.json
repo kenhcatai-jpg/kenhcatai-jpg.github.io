@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11T14:08:08.289204+00:00",
+  "updated_at": "2026-12-11T16:08:39.717744+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-11T20:11:35+07:00",
+  "ga4_updated_at": "2026-12-11T22:11:40+07:00",
   "topic_weights_updated_at": "2026-12-11T15:18:29+07:00",
-  "total_sessions_7d": 158,
+  "total_sessions_7d": 159,
   "threshold_sessions": 200,
   "mode": "ramp_up",
   "mode_label": "Chạy đà (<200 sessions)",
