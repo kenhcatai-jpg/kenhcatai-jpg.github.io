@@ -1,87 +1,96 @@
-/* EleSurvivor Native Partner Unit — Topic-Matched Static Cards from data/gear.json */
+/* EleSurvivor Native Partner Unit — 9-SKU Topic-Matched Static Cards & Hash-Rotated Fallback */
 (function () {
-  const FALLBACK_GEAR = {
-    scenarios: {
-      winter_freeze: [
-        {
-          title: "Avero StormStove",
-          tag: "HEAT & COOKING",
-          price: "$59.99",
-          why: "Compact off-grid stove for boiling water and warming meals during freezing blackouts.",
-          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
-          url: "https://elesurvivor.com/products/avero-stormstove"
-        },
-        {
-          title: "Auvely® Emergency Power Bank",
-          tag: "BACKUP POWER",
-          price: "$49.99",
-          why: "Keeps phones, NOAA radios, and medical sensors charged when sub-zero storms knock out lines.",
-          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
-          url: "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank"
-        },
-        {
-          title: "VoltSafe 4-in-1 Jump Starter",
-          tag: "VEHICLE & POWER",
-          price: "$99.99",
-          why: "Starts dead car batteries in deep freezes plus portable USB backup power.",
-          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
-          url: "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter"
-        }
-      ],
-      hurricane: [
-        {
-          title: "Auvely® Emergency Power Bank",
-          tag: "STORM POWER",
-          price: "$49.99",
-          why: "Essential phone & alert-radio backup during multi-day coastal hurricane outages.",
-          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
-          url: "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank"
-        },
-        {
-          title: "HIGHCOUNTRY COOK SYSTEM",
-          tag: "72H MEAL PREP",
-          price: "$199.00",
-          why: "All-in-one storm cooking kit for safe hot meals and water purification after flooding.",
-          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
-          url: "https://elesurvivor.com/products/highcountry-cook-system"
-        },
-        {
-          title: "VoltSafe 4-in-1 Jump Starter",
-          tag: "EVACUATION READY",
-          price: "$99.99",
-          why: "Keep your evacuation vehicle ready with jump-start, tire inflation, and emergency light.",
-          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/AE744687-BCF4-407F-8175-F20CCB475E58.jpg?v=1795703221",
-          url: "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter"
-        }
-      ],
-      grid_outage: [
-        {
-          title: "Auvely® Emergency Power Bank",
-          tag: "PHONE & LIGHT",
-          price: "$49.99",
-          why: "Compact reserve power for family communications during rolling blackouts.",
-          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
-          url: "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank"
-        },
-        {
-          title: "HIGHCOUNTRY COOK SYSTEM",
-          tag: "OFF-GRID KITCHEN",
-          price: "$199.00",
-          why: "Reliable cooking & boiling setup when electric ranges and gas lines are disrupted.",
-          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
-          url: "https://elesurvivor.com/products/highcountry-cook-system"
-        },
-        {
-          title: "Avero StormStove",
-          tag: "COMPACT STOVE",
-          price: "$59.99",
-          why: "Lightweight backup stove for 72-hour household blackout readiness.",
-          img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
-          url: "https://elesurvivor.com/products/avero-stormstove"
-        }
-      ]
+  const CATALOG = {
+    "tarnwild-cairn-solar-hand-crank-radio": {
+      handle: "tarnwild-cairn-solar-hand-crank-radio",
+      title: "Tarnwild Cairn™ – Solar Hand-Crank Radio",
+      tag: "NOAA WEATHER RADIO",
+      price: "$64.95",
+      why: "Solar & hand-crank NOAA weather radio with flashlight and USB phone charging for severe storms.",
+      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/image-1794988664634.jpg?v=1795588636",
+      url: "https://elesurvivor.com/products/tarnwild-cairn%E2%84%A2-solar-hand-crank-radio"
+    },
+    "solarshield-solar-power-bank": {
+      handle: "solarshield-solar-power-bank",
+      title: "SolarShield™ Solar Power Bank",
+      tag: "SOLAR POWER BANK",
+      price: "$59.99",
+      why: "Waterproof high-capacity solar power bank built to keep phones and alerts alive off-grid.",
+      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/hf_20260304_055104_b349943e-564c-4c5a-a9b5-44bf2bc0aba7.png?v=1795609890",
+      url: "https://elesurvivor.com/products/solarshield%E2%84%A2-solar-power-bank"
+    },
+    "auvely-emergency-power-bank": {
+      handle: "auvely-emergency-power-bank",
+      title: "Auvely® Emergency Power Bank",
+      tag: "BACKUP POWER",
+      price: "$49.99",
+      why: "Compact emergency power reserve for phones, NOAA alerts, and lights during multi-day outages.",
+      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/341a07d5-0daf-4ae9-92dd-3ffe4dac94c8.png?v=1795704919",
+      url: "https://elesurvivor.com/products/auvely%C2%AE-emergency-power-bank"
+    },
+    "portable-power-station-1024wh-1800w-home-rv-backup": {
+      handle: "portable-power-station-1024wh-1800w-home-rv-backup",
+      title: "Portable Power Station 1024Wh 1800W, Home & RV Backup",
+      tag: "HOME BACKUP POWER",
+      price: "$429.00",
+      why: "1024Wh LiFePO4 1800W power station to run essentials, routers, and medical gear through long blackouts.",
+      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/https_3A_2F_2Fimg.ojtlnsa.com_2Fuploader_2F24bc4198467b647816f5a530a1955e87.jpg?v=1795601855",
+      url: "https://elesurvivor.com/products/portable-power-station-1024wh-1800w-home-rv-backup"
+    },
+    "avero-stormstove": {
+      handle: "avero-stormstove",
+      title: "Avero StormStove",
+      tag: "HEAT & COOKING",
+      price: "$59.99",
+      why: "Compact off-grid stove for boiling water and warming meals during freezing grid blackouts.",
+      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/Edit-this-exact-image-Keep-everything-i.png?v=1795704252",
+      url: "https://elesurvivor.com/products/avero-stormstove"
+    },
+    "voltsafe-4-in-1-jump-starter": {
+      handle: "voltsafe-4-in-1-jump-starter",
+      title: "VoltSafe 4-in-1 Jump Starter",
+      tag: "ROADSIDE & POWER",
+      price: "$99.99",
+      why: "4-in-1 car jump starter, tire inflator, LED floodlight, and USB power bank for roadside emergencies.",
+      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/copy_3733F04D-B7E9-4060-991A-A559C7C7EA39.jpg?v=1795703221",
+      url: "https://elesurvivor.com/products/voltsafe-4-in-1-jump-starter"
+    },
+    "highcountry-cook-system": {
+      handle: "highcountry-cook-system",
+      title: "HIGHCOUNTRY COOK SYSTEM",
+      tag: "OFF-GRID KITCHEN",
+      price: "$199.00",
+      why: "All-in-one camp and emergency cooking system for hot meals and safe boiled water anywhere.",
+      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/RR_PDPCallouts_HighcountryCookSystems_Product.jpg?v=1795757228",
+      url: "https://elesurvivor.com/products/highcountry-cook-system"
+    },
+    "double-helix-spare-bed": {
+      handle: "double-helix-spare-bed",
+      title: "Double Helix™ Spare Bed",
+      tag: "CAMP & SHELTER",
+      price: "$69.00",
+      why: "Portable inflatable camp and emergency shelter bed for wilderness trips or sudden evacuations.",
+      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/1_52544670-a346-4700-9437-07281a80f6c4.png?v=1795706753",
+      url: "https://elesurvivor.com/products/double-helix%E2%84%A2-spare-bed"
+    },
+    "bysun-beacon": {
+      handle: "bysun-beacon",
+      title: "BYSUN BEACON",
+      tag: "30W SOLAR KIT",
+      price: "$164.95",
+      why: "Portable 30W solar generator and power bank for multi-day off-grid storms and extended blackouts.",
+      img: "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/byson1_d3b50baa-e6ec-49ff-97d0-6846694b9716.jpg?v=1795603324",
+      url: "https://elesurvivor.com/products/bysun-beacon"
     }
   };
+
+  const GENERAL_FALLBACK_HANDLES = [
+    "auvely-emergency-power-bank",
+    "solarshield-solar-power-bank",
+    "avero-stormstove",
+    "tarnwild-cairn-solar-hand-crank-radio",
+    "voltsafe-4-in-1-jump-starter"
+  ];
 
   let products = [];
   let idx = 0;
@@ -110,18 +119,37 @@
     return /\b(storm|tornado|hurricane|flood|blackout|outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|72-hour|backup power)\b/i.test(getArticleText());
   }
 
-  function detectTopicScenario() {
+  function detectTopicCategory() {
     const txt = getArticleText();
-    if (/\b(winter|freeze|blizzard|snowstorm|snow|ice storm|cold snap|sub-zero|polar|heating|hypothermia)\b/i.test(txt)) {
-      return { scenario: "winter_freeze", preferVehicle: false };
+    if (/\b(road|roads|roadside|highway|highways|interstate|car|cars|driver|drivers|driving|traffic|vehicle|vehicles|motorist|stranded)\b/i.test(txt)) {
+      return {
+        primary: ["voltsafe-4-in-1-jump-starter"],
+        secondary: ["auvely-emergency-power-bank", "tarnwild-cairn-solar-hand-crank-radio"]
+      };
     }
-    if (/\b(hurricane|tropical storm|cyclone|flood|tornado|coastal|evacuat|wildfire|severe storm)\b/i.test(txt)) {
-      return { scenario: "hurricane", preferVehicle: /\b(evacuat|highway|road|traffic|stranded)\b/i.test(txt) };
+    if (/\b(blackout|blackouts|power outage|outage|outages|grid|power grid|blizzard|blizzards|freeze|freezing|winter|ice storm|snowstorm|sub-zero|polar vortex|power cut|utility)\b/i.test(txt)) {
+      return {
+        primary: ["portable-power-station-1024wh-1800w-home-rv-backup", "avero-stormstove"],
+        secondary: ["bysun-beacon", "auvely-emergency-power-bank"]
+      };
     }
-    if (/\b(roadside|highway|car battery|jump starter|stranded|winter driving|vehicle)\b/i.test(txt)) {
-      return { scenario: "winter_freeze", preferVehicle: true };
+    if (isAlertsPage() || /\b(storm|storms|hurricane|hurricanes|tornado|tornadoes|flood|floods|flooding|weather|alert|alerts|noaa|cyclone|wildfire|severe)\b/i.test(txt)) {
+      return {
+        primary: [
+          "tarnwild-cairn-solar-hand-crank-radio",
+          "solarshield-solar-power-bank",
+          "auvely-emergency-power-bank"
+        ],
+        secondary: ["bysun-beacon"]
+      };
     }
-    return { scenario: "grid_outage", preferVehicle: false };
+    if (/\b(camp|camping|campsite|wilderness|park|parks|hiking|hike|hiker|outdoor|outdoors|backpacking|trail|trails)\b/i.test(txt)) {
+      return {
+        primary: ["highcountry-cook-system", "double-helix-spare-bed"],
+        secondary: ["solarshield-solar-power-bank", "bysun-beacon"]
+      };
+    }
+    return null;
   }
 
   function getArticleCampaign() {
@@ -140,16 +168,15 @@
     }
   }
 
-  function withUtm(url, medium) {
-    const base = cleanBaseUrl(url);
+  function withUtm(product, medium) {
+    const base = cleanBaseUrl(product && product.url);
     const camp = getArticleCampaign();
-    let qs = "utm_source=mwnwire&utm_medium=" + encodeURIComponent(medium) + "&utm_campaign=" + encodeURIComponent(camp);
-    try {
-      if (window.mwnAttribution && typeof window.mwnAttribution.buildContentTag === "function") {
-        const tag = window.mwnAttribution.buildContentTag(medium);
-        if (tag) qs += "&utm_content=" + encodeURIComponent(tag);
-      }
-    } catch (_) {}
+    const handle = (product && product.handle) || "unknown";
+    const qs =
+      "utm_source=mwnwire" +
+      "&utm_medium=" + encodeURIComponent(medium) +
+      "&utm_campaign=" + encodeURIComponent(camp) +
+      "&utm_content=" + encodeURIComponent(handle);
     return base + "?" + qs;
   }
 
@@ -163,50 +190,22 @@
     return h >>> 0;
   }
 
-  function buildGeneralNewsProducts(gearJson) {
-    const scenarios = (gearJson && gearJson.scenarios) || FALLBACK_GEAR.scenarios;
-    const pools = [
-      scenarios.grid_outage,
-      scenarios.winter_freeze,
-      scenarios.hurricane,
-      FALLBACK_GEAR.scenarios.winter_freeze,
-      FALLBACK_GEAR.scenarios.grid_outage
-    ];
-    const matchers = [
-      /auvely|power bank/i,
-      /avero|stormstove/i,
-      /voltsafe|jump/i
-    ];
-    return matchers.map(function (re) {
-      for (let i = 0; i < pools.length; i++) {
-        const arr = pools[i];
-        if (!Array.isArray(arr)) continue;
-        const found = arr.find(function (p) { return p && re.test(p.title || ""); });
-        if (found) return found;
-      }
-      return null;
-    }).filter(Boolean);
+  function toProducts(handles) {
+    return handles.map(function (h) { return CATALOG[h]; }).filter(Boolean);
   }
 
-  function pickProductsFromGear(gearJson) {
-    const scenarios = (gearJson && gearJson.scenarios) || FALLBACK_GEAR.scenarios;
-    const match = detectTopicScenario();
-    const isContextual = isEmergencyArticle() || isAlertsPage() || match.scenario !== "grid_outage" || match.preferVehicle;
-    if (isContextual) {
-      const list = (scenarios[match.scenario] || scenarios.grid_outage || []).slice();
-      if (match.preferVehicle) {
-        const vIdx = list.findIndex(function (p) { return /voltsafe|jump/i.test(p.title || ""); });
-        if (vIdx > 0) {
-          const picked = list.splice(vIdx, 1)[0];
-          list.unshift(picked);
-        }
-      }
-      return list.length ? list : FALLBACK_GEAR.scenarios.grid_outage.slice();
+  function pickProducts() {
+    const hash = hashPathname(window.location.pathname);
+    const topic = detectTopicCategory();
+    if (topic) {
+      const pList = toProducts(topic.primary);
+      const offset = pList.length ? (hash % pList.length) : 0;
+      const rotatedPrimary = pList.slice(offset).concat(pList.slice(0, offset));
+      return rotatedPrimary.concat(toProducts(topic.secondary));
     }
 
-    const pool = buildGeneralNewsProducts(gearJson);
-    if (!pool.length) return FALLBACK_GEAR.scenarios.grid_outage.slice();
-    const offset = hashPathname(window.location.pathname) % pool.length;
+    const pool = toProducts(GENERAL_FALLBACK_HANDLES);
+    const offset = hash % pool.length;
     return pool.slice(offset).concat(pool.slice(0, offset));
   }
 
@@ -221,6 +220,7 @@
         window.gtag("event", "elesurvivor_impression", {
           placement: placement,
           product_title: (product && product.title) || "",
+          product_handle: (product && product.handle) || "",
           campaign: getArticleCampaign(),
           origin_source: attr.utm_source || "(direct)",
           us_state: attr.us_state || "",
@@ -369,7 +369,7 @@
       el.textContent = p.why || "Field-tested gear for 72-hour blackouts, severe storms, and roadside emergencies.";
     });
     set("es-d-cta", function (el) {
-      el.href = withUtm(p.url, "sticky_sidebar");
+      el.href = withUtm(p, "sticky_sidebar");
       bindClickTracking(el, "sticky_sidebar");
     });
     set("es-d-dots", function (el) {
@@ -385,7 +385,7 @@
     set("es-m-title", function (el) { el.textContent = p.title; });
     set("es-m-sub", function (el) { el.textContent = p.price + " · " + (p.tag || "Ready for blackouts & storms"); });
     set("es-m-cta", function (el) {
-      el.href = withUtm(p.url, "mobile_in_article");
+      el.href = withUtm(p, "mobile_in_article");
       bindClickTracking(el, "mobile_in_article");
     });
 
@@ -393,28 +393,18 @@
     set("es-ms-title", function (el) { el.textContent = p.title; });
     set("es-ms-price", function (el) { el.textContent = p.price + " · EleSurvivor"; });
     set("es-ms-cta", function (el) {
-      el.href = withUtm(p.url, "mobile_bottom_bar");
+      el.href = withUtm(p, "mobile_bottom_bar");
       bindClickTracking(el, "mobile_bottom_bar");
     });
   }
 
   function init() {
-    products = pickProductsFromGear(FALLBACK_GEAR);
+    products = pickProducts();
+    idx = 0;
     mountDesktopRail();
     mountMobileInArticle();
     mountMobileStickyBar();
     render();
-
-    fetch("/data/gear.json")
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) {
-        if (d && d.scenarios) {
-          products = pickProductsFromGear(d);
-          idx = 0;
-          render();
-        }
-      })
-      .catch(function () {});
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
