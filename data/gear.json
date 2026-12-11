@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-12",
   "scenarios": {
     "winter_freeze": [
+      {
+        "title": "Portable Power Station 1024Wh 1800W, Home & RV Backup",
+        "tag": "WHOLE-HOME BACKUP",
+        "role": "power_station",
+        "power_wh": 1024,
+        "best_for": "Fridges, routers, CPAP & medical gear during multi-day blackouts",
+        "price": "$429.00",
+        "why": "1024Wh LiFePO4 1800W power station to run essentials, routers, and medical gear through long blackouts.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/https_3A_2F_2Fimg.ojtlnsa.com_2Fuploader_2F24bc4198467b647816f5a530a1955e87.jpg?v=1795601855",
+        "url": "https://elesurvivor.com/products/portable-power-station-1024wh-1800w-home-rv-backup?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=winter_freeze"
+      },
       {
         "title": "Auvely® Emergency Power Bank",
         "tag": "BACKUP POWER",
@@ -38,6 +49,17 @@
     ],
     "hurricane": [
       {
+        "title": "Portable Power Station 1024Wh 1800W, Home & RV Backup",
+        "tag": "WHOLE-HOME BACKUP",
+        "role": "power_station",
+        "power_wh": 1024,
+        "best_for": "Fridges, routers, CPAP & medical gear during multi-day blackouts",
+        "price": "$429.00",
+        "why": "1024Wh LiFePO4 1800W power station to run essentials, routers, and medical gear through long blackouts.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/https_3A_2F_2Fimg.ojtlnsa.com_2Fuploader_2F24bc4198467b647816f5a530a1955e87.jpg?v=1795601855",
+        "url": "https://elesurvivor.com/products/portable-power-station-1024wh-1800w-home-rv-backup?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=hurricane"
+      },
+      {
         "title": "Auvely® Emergency Power Bank",
         "tag": "STORM POWER",
         "role": "power",
@@ -72,6 +94,17 @@
       }
     ],
     "grid_outage": [
+      {
+        "title": "Portable Power Station 1024Wh 1800W, Home & RV Backup",
+        "tag": "WHOLE-HOME BACKUP",
+        "role": "power_station",
+        "power_wh": 1024,
+        "best_for": "Fridges, routers, CPAP & medical gear during multi-day blackouts",
+        "price": "$429.00",
+        "why": "1024Wh LiFePO4 1800W power station to run essentials, routers, and medical gear through long blackouts.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/https_3A_2F_2Fimg.ojtlnsa.com_2Fuploader_2F24bc4198467b647816f5a530a1955e87.jpg?v=1795601855",
+        "url": "https://elesurvivor.com/products/portable-power-station-1024wh-1800w-home-rv-backup?utm_source=mwnwire&utm_medium=pwa_tool&utm_campaign=grid_outage"
+      },
       {
         "title": "Auvely® Emergency Power Bank",
         "tag": "PHONE & LIGHT",

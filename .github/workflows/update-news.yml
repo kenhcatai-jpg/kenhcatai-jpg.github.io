@@ -2,6 +2,12 @@ name: Auto-Update News Wire, AI Reports & Static SEO
 
 on:
   workflow_dispatch:
+    inputs:
+      force_run:
+        description: "Force refresh even if updated < 90m ago"
+        required: false
+        type: boolean
+        default: false
 
 concurrency:
   group: mwn-site-write
@@ -29,7 +35,7 @@ jobs:
       - name: Watchdog freshness check (skip if already updated < 90m ago)
         id: guard
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.force_run }}" != "true" ]; then
             python3 - << 'EOF'
           import json, os, time
           from datetime import datetime

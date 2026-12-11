@@ -365,8 +365,7 @@
 
   initBehaviorTracking();
 
-  var isSub = window.location.pathname.indexOf("/articles/") !== -1;
-  var cfgUrl = (isSub ? "../" : "./") + "data/analytics_config.json";
+  var cfgUrl = "/data/analytics_config.json";
   fetch(cfgUrl)
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (cfg) {

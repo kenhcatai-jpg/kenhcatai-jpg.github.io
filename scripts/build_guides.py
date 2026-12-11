@@ -22,6 +22,17 @@ GROW_SCRIPT = '<script data-grow-initializer="">!(function(){window.growMe||((wi
 
 # Verified 100% EleSurvivor product catalog (matches data/gear.json)
 PRODUCTS = {
+    "power1024": {
+        "title": "Portable Power Station 1024Wh 1800W, Home & RV Backup",
+        "tag": "WHOLE-HOME BACKUP",
+        "price": "$429.00",
+        "spec": "1024Wh LiFePO4 · 1800W AC",
+        "power_wh": 1024,
+        "best_for": "Fridges, routers, CPAP & medical gear during multi-day blackouts",
+        "why": "1024Wh LiFePO4 1800W power station to run essentials, routers, and medical gear through long blackouts.",
+        "img": "https://cdn.shopify.com/s/files/1/0975/4899/2809/files/https_3A_2F_2Fimg.ojtlnsa.com_2Fuploader_2F24bc4198467b647816f5a530a1955e87.jpg?v=1795601855",
+        "base_url": "https://elesurvivor.com/products/portable-power-station-1024wh-1800w-home-rv-backup",
+    },
     "auvely": {
         "title": "Auvely® Emergency Power Bank",
         "tag": "BACKUP POWER",
@@ -71,7 +82,7 @@ GUIDES = [
         "title": "Best 72-Hour Blackout & Power Outage Kit (2026 U.S. Household Guide)",
         "desc": "A practical, no-fluff 72-hour power outage kit covering backup phone power, vehicle recovery, and off-grid water boiling for U.S. grid blackouts.",
         "scenario": "grid_outage",
-        "products": ["auvely", "voltsafe", "stormstove", "highcountry"],
+        "products": ["power1024", "auvely", "voltsafe", "stormstove", "highcountry"],
         "states": [("Texas", "texas"), ("California", "california"), ("Florida", "florida"), ("New York", "new-york")],
         "intro": "When rolling blackouts, summer heat domes, or severe storms knock out regional grids like ERCOT, CAISO, or PJM, the first 72 hours determine whether a household stays safe and informed or scrambles in the dark. This guide focuses strictly on high-impact essentials: communications power, vehicle mobility, and safe off-grid water boiling.",
         "sections": [
