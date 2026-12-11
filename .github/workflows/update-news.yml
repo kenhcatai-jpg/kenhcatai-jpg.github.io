@@ -89,3 +89,10 @@ jobs:
           else
             echo "No new updates."
           fi
+
+      - name: Ping IndexNow (Bing / Yahoo / DuckDuckGo)
+        if: steps.guard.outputs.run == 'true'
+        continue-on-error: true
+        run: |
+          sleep 20
+          python3 scripts/ping_indexnow.py
