@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-11T20:05:38.013277+00:00",
-  "total": 476,
+  "updated_at": "2026-12-11T22:05:32.459130+00:00",
+  "total": 493,
   "articles": [
+    {
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia CEO Jensen Huang recently told U.S. lawmakers he was uncertain whether he held an active security clearance, according to BBC Business.",
+      "image": "https://mwnwire.live/assets/images/78f73c8775.jpg?v=24e2b6f3",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-11T21:49:15+00:00",
+      "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_013.jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "card_summary": "Nvidia CEO Jensen Huang recently told U.S. lawmakers he was uncertain whether he held an active security clearance, according to BBC Business."
+    },
+    {
+      "title": "Court Orders Trump Administration to Release California Highway Funds",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html",
+      "summary": "A federal appeals court has ordered the Trump administration to release millions in withheld highway funds to California, ruling that the Department of…",
+      "image": "https://mwnwire.live/assets/images/bd9f82726c.jpg?v=e1b95556",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T21:42:44+00:00",
+      "image_credit": "Photo: Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Pinjarra_Traffic_Bridge_over_the_Murray_River,_September_2019_01.jpg",
+      "image_license_name": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "card_summary": "A federal appeals court has ordered the Trump administration to release millions in withheld highway funds to California, ruling that the Department of…"
+    },
     {
       "title": "Inside the Tumult at New York Public Radio",
       "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
@@ -9,9 +37,45 @@
       "image": "https://mwnwire.live/assets/images/620a90ef18.jpg?v=22460449",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-11T20:00:00+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@tjump?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Nik Shuliahin 💛💙</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "New York Public Radio dismissed its chief executive this week, marking the sixth leadership change in eight years for the iconic media institution."
+      "published_at": "2026-12-11T21:26:41+00:00",
+      "card_summary": "New York Public Radio dismissed its chief executive this week, marking the sixth leadership change in eight years for the iconic media institution.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@tjump?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Nik Shuliahin 💛💙</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Mississippi Passes State Legislative Redistricting Plan in Bid to Help Republicans",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
+      "summary": "Mississippi lawmakers have approved a new state legislative redistricting plan aimed at flipping seats to the Republican party, marking the second time…",
+      "image": "https://mwnwire.live/assets/images/fb2872ab7b.jpg?v=8cacaa6e",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T21:24:47+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@planner1963?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Pieter van de Sande</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Mississippi lawmakers have approved a new state legislative redistricting plan aimed at flipping seats to the Republican party, marking the second time…"
+    },
+    {
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ryanair confirmed a data breach affecting roughly 500,000 passengers, identifying a security failure that exposed personal information across its network.",
+      "image": "https://mwnwire.live/assets/images/1bbc58f49c.jpg?v=f9484d11",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-11T21:22:27+00:00",
+      "image_credit": "Photo: Visual Content / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/143601516@N03/29972713206",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "card_summary": "Ryanair confirmed a data breach affecting roughly 500,000 passengers, identifying a security failure that exposed personal information across its network."
+    },
+    {
+      "title": "5 reasons investors are freaking out about AI and fleeing stocks",
+      "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
+      "summary": "Wall Street is reeling as a massive sell-off hits artificial intelligence stocks, wiping out billions in market value as investors question if the tech…",
+      "image": "https://mwnwire.live/assets/images/1d92dc4229.jpg?v=95153615",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T20:33:43+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@smigielski?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Adam Śmigielski</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Wall Street is reeling as a massive sell-off hits artificial intelligence stocks, wiping out billions in market value as investors question if the tech…"
     },
     {
       "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
@@ -35,11 +99,11 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-11T18:43:54+00:00",
+      "card_summary": "Donald Trump’s inaugural committee transferred nearly $170 million in surplus funds to his presidential library foundation, according to a report by The…",
       "image_credit": "Photo: Michael Vadon / Openverse (CC BY-SA)",
       "image_source_url": "https://www.flickr.com/photos/80038275@N00/19767561122",
       "image_license_name": "CC BY-SA",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "card_summary": "Donald Trump’s inaugural committee transferred nearly $170 million in surplus funds to his presidential library foundation, according to a report by The…"
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
     },
     {
       "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
@@ -49,8 +113,8 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-11T18:38:08+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@asreynolds?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Alex Reynolds</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "The Canadian and Ontario governments are committing hundreds of millions of dollars to Stellantis to keep an automotive plant mothballed and its…"
+      "card_summary": "The Canadian and Ontario governments are committing hundreds of millions of dollars to Stellantis to keep an automotive plant mothballed and its…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@asreynolds?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Alex Reynolds</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
@@ -88,11 +152,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-11T18:14:15+00:00",
+      "card_summary": "Legal counsel for Federal Reserve Governor Lisa D. Cook is warning of a potential \"ambush\" as she prepares for a closed-door hearing next week, following…",
       "image_credit": "Photo: Federalreserve / Wikimedia Commons (Public Domain)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:NZ78649_(52094539833).jpg",
       "image_license_name": "Public Domain",
-      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "card_summary": "Legal counsel for Federal Reserve Governor Lisa D. Cook is warning of a potential \"ambush\" as she prepares for a closed-door hearing next week, following…"
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
       "title": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
@@ -107,6 +171,20 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Mark_Kelly_Official_Portrait_119th.jpg",
       "image_license_name": "Public Domain",
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "title": "Public Square: How a story about an election became a series about community",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+      "summary": "Wisconsin has long served as the ultimate political battleground, but photojournalist Joe Timmerman discovered that the real story of the 2024 election…",
+      "image": "https://mwnwire.live/assets/images/a2b7b599cd.jpg?v=4ef40362",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T17:55:20+00:00",
+      "image_credit": "Photo: Warren LeMay from Covington, KY, United St / Wikimedia Commons (CC BY-SA 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Wisconsin_State_Capitol,_Capitol_Square,_Madison,_WI_(52734365438).jpg",
+      "image_license_name": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "card_summary": "Wisconsin has long served as the ultimate political battleground, but photojournalist Joe Timmerman discovered that the real story of the 2024 election…"
     },
     {
       "title": "Oil Prices Drop to Lowest Level in Months",
@@ -4584,6 +4662,177 @@
       "image_credit": "Photo by <a href=\"https://unsplash.com/@ah360?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">stephen momot</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
+      "title": "At least 1 killed in shooting at Milwaukee Islamic center, sources say",
+      "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+      "summary": "At least one person was killed in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, and the gunman was wounded, law enforcement…",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T22:04:51+00:00"
+    },
+    {
+      "title": "Musk building wall taller than the Great Wall to hush data center",
+      "url": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
+      "summary": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T22:02:41+00:00"
+    },
+    {
+      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-11T22:01:54+00:00"
+    },
+    {
+      "title": "ICE buys immigration detention facilities from private prisons for billions of dollars",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6068135/ice-buys-immigration-detention-facilities-from-private-prisons-for-billions-of-dollars",
+      "summary": "ICE has been buying detention facilities for billions of dollars from private prison contractors. This comes amid a record number of deaths and a growing…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T21:55:56+00:00"
+    },
+    {
+      "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+      "summary": "The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T21:42:57+00:00"
+    },
+    {
+      "title": "Principal 401(k)s remain inaccessible. Customers are suing.",
+      "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
+      "summary": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T21:35:02+00:00"
+    },
+    {
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-11T21:30:00+00:00"
+    },
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-11T21:21:37+00:00"
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-11T21:09:39+00:00"
+    },
+    {
+      "title": "Berry crunch cereals sold nationwide recalled due to choking risk",
+      "url": "https://www.cbsnews.com/news/post-berry-crunch-cereal-recall-choking-hazard/",
+      "summary": "Post Consumer Brands is recalling a dozen cereal products after receiving several consumer reports of choking and dental injuries.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T21:08:27+00:00"
+    },
+    {
+      "title": "What the new hemp ban means for THC-infused products",
+      "url": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
+      "summary": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T21:02:33+00:00"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-11T20:57:05+00:00"
+    },
+    {
+      "title": "Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html",
+      "summary": "Democrats have yet to decide whether a dedicated committee is needed on U.S. competition with China when they assume control of Congress next month.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T20:55:06+00:00"
+    },
+    {
+      "title": "Police came to their house 55 times. No crime had been committed there.",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6011503/police-came-to-their-house-55-times-no-crime-had-been-committed-there",
+      "summary": "Patrick Tomlinson and his wife, Niki Robinson, were swatted — when police show up, armed, due to a fake call alleging a crime — 55 times in three years,…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T20:51:34+00:00"
+    },
+    {
+      "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+      "summary": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims,\" according to the…",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T20:51:10+00:00"
+    },
+    {
+      "title": "Matic is making a robot with arms",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-11T20:46:00+00:00"
+    },
+    {
+      "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
+      "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+      "summary": "Musician behind Somebody That I Used to Know is claiming that he has ‘not received a single dollar’ from 2025 hit. The musician Gotye has sued Doechii…",
+      "image": "",
+      "source": "The Guardian Culture",
+      "category": "Culture",
+      "published_at": "2026-12-11T20:24:34+00:00"
+    },
+    {
+      "title": "Man City auditor investigated by finance regulator",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation…",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-11T20:17:01+00:00"
+    },
+    {
+      "title": "In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash",
+      "url": "https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html",
+      "summary": "An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T20:05:47+00:00"
+    },
+    {
       "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
       "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
       "summary": "Where can you watch the fight, will the bars be open, and will there be trains?",
@@ -4593,18 +4842,18 @@
       "published_at": "2026-12-11T20:05:04+00:00"
     },
     {
-      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
-      "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-11T20:01:58+00:00"
-    },
-    {
       "title": "Resident Evil Requiem is half off for the first time for a few more hours",
       "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
       "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-11T20:00:00+00:00"
+    },
+    {
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you…",
       "image": "",
       "source": "The Verge",
       "category": "Innovation",
@@ -4620,15 +4869,6 @@
       "published_at": "2026-12-11T19:55:45+00:00"
     },
     {
-      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-11T19:53:47+00:00"
-    },
-    {
       "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
       "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
       "summary": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.",
@@ -4636,15 +4876,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-11T19:51:52+00:00"
-    },
-    {
-      "title": "In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash",
-      "url": "https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html",
-      "summary": "An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T19:48:51+00:00"
     },
     {
       "title": "This week on \"Sunday Morning\" (Dec. 13)",
@@ -4656,31 +4887,13 @@
       "published_at": "2026-12-11T19:44:15+00:00"
     },
     {
-      "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
-      "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
-      "summary": "By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.",
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO reported",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T19:32:35+00:00"
-    },
-    {
-      "title": "5 reasons investors are freaking out about AI and fleeing stocks",
-      "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
-      "summary": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T19:28:44+00:00"
-    },
-    {
-      "title": "Fire That Destroyed James Taylor’s Home Was Accidental, Officials Say",
-      "url": "https://www.nytimes.com/2026/12/11/us/james-taylor-fire-accidental.html",
-      "summary": "The blaze in the Berkshires this week consumed the home of the singer, a six-time Grammy winner with deep roots in Massachusetts.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T19:20:14+00:00"
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T19:31:02+00:00"
     },
     {
       "title": "Senate Moves Toward Passing Spending Bill to Avert Government Shutdown",
@@ -4710,15 +4923,6 @@
       "published_at": "2026-12-11T19:05:53+00:00"
     },
     {
-      "title": "Maps and charts show record number of measles cases in U.S. this year",
-      "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
-      "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't…",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T19:05:49+00:00"
-    },
-    {
       "title": "JK Rowling to skip world premiere of Harry Potter TV series amid backlash",
       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/jk-rowling-harry-potter-tv-series-premiere",
       "summary": "Author will not attend London unveiling of big-budget HBO series after protests at other events over her trans views. JK Rowling may be all over the…",
@@ -4744,24 +4948,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-11T18:56:18+00:00"
-    },
-    {
-      "title": "Musk building wall taller than the Great Wall to hush data center",
-      "url": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
-      "summary": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T18:54:01+00:00"
-    },
-    {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-11T18:47:24+00:00"
     },
     {
       "title": "This is Microsoft’s new Windows 11 wallpaper",
@@ -4800,22 +4986,13 @@
       "published_at": "2026-12-11T18:02:18+00:00"
     },
     {
-      "title": "Public Square: How a story about an election became a series about community",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-      "summary": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the…",
+      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+      "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+      "summary": "Repo slinger softens prompt language but leaves admins without an opt-out",
       "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T17:55:20+00:00"
-    },
-    {
-      "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-      "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
-      "summary": "Netflix will stream the 2030 and 2034 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg.…",
-      "image": "",
-      "source": "The Verge",
+      "source": "The Register",
       "category": "Innovation",
-      "published_at": "2026-12-11T17:49:08+00:00"
+      "published_at": "2026-12-11T17:56:49+00:00"
     },
     {
       "title": "England drawn with Colombia for 2027 Women's World Cup",
@@ -4834,6 +5011,15 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-11T17:16:48+00:00"
+    },
+    {
+      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "summary": "A rounding error for Microsoft. A big deal for open source developers",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T17:15:00+00:00"
     },
     {
       "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
@@ -4881,24 +5067,6 @@
       "published_at": "2026-12-11T16:57:15+00:00"
     },
     {
-      "title": "Visitor finds \"exceptionally rare\" Ice Age artifact at national park",
-      "url": "https://www.cbsnews.com/news/arches-national-park-utah-ice-age-artifact-discovery/",
-      "summary": "The discovery shows people who traveled through southeast Utah millennia ago made tools from local materials, the NPS said.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T16:46:47+00:00"
-    },
-    {
-      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-      "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
-      "summary": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-11T16:40:45+00:00"
-    },
-    {
       "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
       "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
       "summary": "In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”",
@@ -4906,6 +5074,15 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-11T16:29:23+00:00"
+    },
+    {
+      "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
+      "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+      "summary": "'Your system is failing, and yet you're getting more money'",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T16:25:00+00:00"
     },
     {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -4953,13 +5130,13 @@
       "published_at": "2026-12-11T16:00:10+00:00"
     },
     {
-      "title": "Coventry to file report over Man Utd delay",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
-      "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.",
+      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release…",
       "image": "",
-      "source": "BBC Sport",
-      "category": "Sport",
-      "published_at": "2026-12-11T15:59:58+00:00"
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T16:00:00+00:00"
     },
     {
       "title": "Jensen Huang had another bad day in Congress",
@@ -5007,6 +5184,15 @@
       "published_at": "2026-12-11T14:01:12+00:00"
     },
     {
+      "title": "VIP passports exposed by Swiss cheese border security",
+      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T14:01:00+00:00"
+    },
+    {
       "title": "NHS contract with Palantir to cost three times original estimate",
       "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
       "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
@@ -5023,6 +5209,15 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-11T13:44:26+00:00"
+    },
+    {
+      "title": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
+      "url": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
+      "summary": "Buyers spent $227.6B in Q3, with GPU-accelerated systems accounting for 57%",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T13:26:00+00:00"
     },
     {
       "title": "The Chips at the Center of Everything",
@@ -5070,6 +5265,15 @@
       "published_at": "2026-12-11T12:30:05+00:00"
     },
     {
+      "title": "Microsoft admits Bluetooth hands-free calling problems after latest update",
+      "url": "https://www.theregister.com/os-platforms/2026/12/11/microsoft-admits-bluetooth-hands-free-calling-problems-after-latest-update/5316040",
+      "summary": "Phone Link loses its voice as Redmond's 'days since last incident' counter stays at zero",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T12:30:00+00:00"
+    },
+    {
       "title": "The week’s best new tracks and the act you need to know: Floating’s unholy blast of post-punk death metal",
       "url": "https://www.theguardian.com/music/2026/dec/11/the-weeks-best-new-tracks-and-the-act-you-need-to-know-floatings-unholy-blast-of-post-punk-death-metal",
       "summary": "Expanded into a four-piece, the Swedish group have refined their collision of gothic darkness with ferocious guitar into a brain-scrambling hit of fresh…",
@@ -5106,15 +5310,6 @@
       "published_at": "2026-12-11T11:38:48+00:00"
     },
     {
-      "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
-      "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
-      "summary": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which…",
-      "image": "",
-      "source": "The Guardian Culture",
-      "category": "Culture",
-      "published_at": "2026-12-11T11:14:40+00:00"
-    },
-    {
       "title": "Clash over Beast Games filming new series in Rome's Colosseum",
       "url": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo?at_medium=RSS&at_campaign=rss",
       "summary": "YouTuber MrBeast's latest game show will see participants compete in the ancient Roman amphitheatre.",
@@ -5133,18 +5328,18 @@
       "published_at": "2026-12-11T10:00:46+00:00"
     },
     {
-      "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
-      "summary": "",
+      "title": "Hundreds of immigrants join in detention center hunger strikes",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
+      "summary": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to…",
       "image": "",
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-11T10:00:00+00:00"
     },
     {
-      "title": "Hundreds of immigrants join in detention center hunger strikes",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
-      "summary": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to…",
+      "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
+      "summary": "",
       "image": "",
       "source": "NPR National",
       "category": "US & Canada",
@@ -5158,6 +5353,15 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "207? 77? 42? Calculating how many points Man City could be deducted",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
+      "summary": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?",
+      "image": "",
+      "source": "BBC Sport",
+      "category": "Sport",
+      "published_at": "2026-12-11T09:48:36+00:00"
     },
     {
       "title": "A Kansas mayor detained by ICE faces fears of deportation",
@@ -5176,6 +5380,15 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-11T09:40:05+00:00"
+    },
+    {
+      "title": "GTA 6 sweeps 2026 Game Awards.. and Lady Gaga makes a surprise appearance",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.",
+      "image": "",
+      "source": "BBC Entertainment",
+      "category": "Culture",
+      "published_at": "2026-12-11T09:37:02+00:00"
     },
     {
       "title": "When the world stopped for Cardiff's first Battle of Britain",
@@ -5277,15 +5490,6 @@
       "published_at": "2026-12-10T22:40:57+00:00"
     },
     {
-      "title": "Judge rules that Mangione will face New York trial on murder, weapons charges",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070953/judge-rules-that-mangione-will-face-new-york-trial-on-murder-weapons-charges",
-      "summary": "A judge in Manhattan allowed New York's prosecution to move forward despite the fact that Mangione already pleaded guilty to federal stalking charges…",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T22:18:12+00:00"
-    },
-    {
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless…",
@@ -5331,15 +5535,6 @@
       "published_at": "2026-12-10T19:57:46+00:00"
     },
     {
-      "title": "Construction jobs shielded as visa rules tightened further",
-      "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-      "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-10T19:49:11+00:00"
-    },
-    {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
@@ -5383,15 +5578,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-10T16:39:55+00:00"
-    },
-    {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite,…",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-10T16:00:00+00:00"
     },
     {
       "title": "The AP1000 is ready. No one wants to go first after Vogtle.",
@@ -5806,15 +5992,6 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-11-23T15:27:57+00:00"
-    },
-    {
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-11-20T20:59:08+00:00"
     }
   ]
 }
