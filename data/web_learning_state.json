@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11T16:08:39.717744+00:00",
+  "updated_at": "2026-12-11T18:08:32.890959+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-11T22:11:40+07:00",
-  "topic_weights_updated_at": "2026-12-11T15:18:29+07:00",
-  "total_sessions_7d": 159,
+  "ga4_updated_at": "2026-12-12T00:11:36+07:00",
+  "topic_weights_updated_at": "2026-12-11T23:18:41+07:00",
+  "total_sessions_7d": 165,
   "threshold_sessions": 200,
   "mode": "ramp_up",
   "mode_label": "Chạy đà (<200 sessions)",
@@ -37,6 +37,14 @@
   ],
   "top_duration_samples": [
     {
+      "page_path": "/articles/nantuckets-christmas-stroll-has-turned-into-a-day-drinking-bange-d01f27.html",
+      "title": "Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger",
+      "lead": "Nantucket’s storied Christmas Stroll is trading its quiet, historic charm for high-octane chaos as wealthy tourists and social media influencers flood the islan",
+      "avg_duration_sec": 445.7,
+      "sessions": 1,
+      "engaged_sessions": 1
+    },
+    {
       "page_path": "/articles/chicago-med-star-marlyne-barrett-dies-aged-48-71184f.html",
       "title": "Chicago Med star Marlyne Barrett dies aged 48",
       "lead": "Marlyne Barrett, a veteran of American television known for her roles in Chicago Med and The Wire, has died at the age of 48. A representative for the actress c",
@@ -49,14 +57,6 @@
       "title": "Winter Blackout Readiness: How U.S. Households Can Survive 72 Hours Off-Grid",
       "lead": "Winter storms and freezing rain are more than just a commute nuisance for millions of Americans. When regional transmission lines fail under the weight of ice,",
       "avg_duration_sec": 161.3,
-      "sessions": 1,
-      "engaged_sessions": 1
-    },
-    {
-      "page_path": "/articles/dusty-baker-bruce-bochy-elected-to-baseball-s-hall-of-fame-5005a4.html",
-      "title": "Dusty Baker, Bruce Bochy elected to baseball's Hall of Fame",
-      "lead": "Dusty Baker and Bruce Bochy, two of the most successful and respected managers in modern baseball history, have been elected to the National Baseball Hall of Fa",
-      "avg_duration_sec": 56.6,
       "sessions": 1,
       "engaged_sessions": 1
     }
@@ -91,6 +91,6 @@
     "wrote": 6,
     "held": 0,
     "internal_links_inserted": 0,
-    "candidates": 147
+    "candidates": 151
   }
 }
