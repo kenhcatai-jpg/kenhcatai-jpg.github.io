@@ -323,6 +323,35 @@ _CARD_LEAK_RE = re.compile(
 )
 
 
+_ABBREV_RE = re.compile(
+    r"(?:[A-Za-z]\.){2,}"
+    r"|\b(?:Mr|Mrs|Ms|Dr|Jr|Sr|St|Mt|Gov|Sen|Rep|Pres|Gen|Col|Lt|Sgt|Adm|Maj|Capt|Rev|Prof|Inc|Corp|Ltd|Co|vs|No|Dept|Est|Fig|Jan|Feb|Mar|Apr|Aug|Sep|Sept|Oct|Nov|Dec)\."
+    r"|\bPh\.D\."
+    r"|\b[ap]\.m\."
+    r"|\b[A-Z]\.",
+    re.IGNORECASE,
+)
+
+_BROKEN_ABBREV_END_RE = re.compile(
+    r"(?:(?:[A-Za-z]\.){2,}|\b(?:Mr|Mrs|Ms|Dr|Jr|Sr|St|Mt|Gov|Sen|Rep|Pres|Gen|Col|Lt|Sgt|Adm|Maj|Capt|Rev|Prof|Inc|Corp|Ltd|Co|vs|No|Dept|Est|Fig|Ph\.D|[A-Z])\.)\s*$",
+    re.IGNORECASE,
+)
+
+
+def _split_sentences(text: str) -> list[str]:
+    txt = (text or "").strip()
+    if not txt:
+        return []
+    dot = "\x00"
+    protected = _ABBREV_RE.sub(lambda m: m.group(0).replace(".", dot), txt)
+    protected = re.sub(r"(?<=\d)\.(?=\d)", dot, protected)
+    return [
+        s.replace(dot, ".").strip()
+        for s in re.split(r'(?:(?<=[.!?])|(?<=[.!?]["”’\)\]]))\s+', protected)
+        if s.strip()
+    ]
+
+
 def sanitize_card_summary(text: str) -> str:
     s = strip_markdown(text or "")
     s = re.sub(r"\[([^\]]+)\]\((?:/(?:alerts|guides)/[^)]+)\)", r"\1", s)
@@ -344,7 +373,7 @@ def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = ""
         lead = sanitize_card_summary(fallback) or sanitize_card_summary(title)
     if not lead:
         return ""
-    sents = re.split(r"(?<=[.!?])\s+", lead)
+    sents = _split_sentences(lead)
     out = ""
     for sent in sents:
         sent = sent.strip()
@@ -373,7 +402,7 @@ def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = ""
 def make_meta_description(preferred: str = "", paragraphs: list[str] | None = None, title: str = "", max_len: int = 155) -> str:
     """Return a clean, complete meta description strictly <= max_len characters."""
     pref = sanitize_card_summary(preferred)
-    if pref and 50 <= len(pref) <= max_len:
+    if pref and 50 <= len(pref) <= max_len and not (paragraphs and _BROKEN_ABBREV_END_RE.search(pref)):
         if pref[-1] not in ".!?…":
             if len(pref) < max_len:
                 pref += "."
@@ -397,7 +426,7 @@ def fit_meta_description(
         clean = sanitize_card_summary(str(p or ""))
         if not clean or clean.startswith(("## ", "### ")):
             continue
-        for sent in re.split(r"(?<=[.!?])\s+", clean):
+        for sent in _split_sentences(clean):
             s = sent.strip()
             if len(s) >= 20:
                 body_pool.append(s)
