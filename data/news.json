@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-11T04:05:27.227624+00:00",
-  "total": 446,
+  "updated_at": "2026-12-11T06:05:35.093837+00:00",
+  "total": 449,
   "articles": [
+    {
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "summary": "Forensic researchers are analyzing human remains spanning 600 years of English history after archaeologists unearthed a series of skeletons at the Tower…",
+      "image": "https://mwnwire.live/assets/images/4a797861d4.jpg?v=0f1e2cec",
+      "source": "BBC Science",
+      "category": "Earth",
+      "published_at": "2026-12-11T06:02:24+00:00",
+      "image_credit": "Photo: [Duncan] from Nottingham, UK / Wikimedia Commons (CC BY 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_(8515883950).jpg",
+      "image_license_name": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "card_summary": "Forensic researchers are analyzing human remains spanning 600 years of English history after archaeologists unearthed a series of skeletons at the Tower…"
+    },
     {
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
@@ -38,11 +52,11 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-11T02:26:29+00:00",
+      "card_summary": "Senator Rand Paul escalated a long-running political feud by releasing hundreds of pages of private emails and text messages belonging to Dr.",
       "image_credit": "Photo: Christopher Michel / Wikimedia Commons (CC BY-SA 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Anthony_Fauci_in_2023_(3x4_cropped).jpg",
       "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "Senator Rand Paul escalated a long-running political feud by releasing hundreds of pages of private emails and text messages belonging to Dr."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "Don McLean, \"American Pie\" singer, dies at 81",
@@ -59,6 +73,20 @@
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
+      "title": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
+      "summary": "Former President Joe Biden returned to his roots as a frequent rail commuter this week, surprising travelers on a Northeast Corridor Acela train when he…",
+      "image": "https://mwnwire.live/assets/images/b94c1b63a8.jpg?v=6d79bc97",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T00:42:50+00:00",
+      "image_credit": "Photo: The White House / Wikimedia Commons (Public Domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:P20231106OC-0543.jpg",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "card_summary": "Former President Joe Biden returned to his roots as a frequent rail commuter this week, surprising travelers on a Northeast Corridor Acela train when he…"
+    },
+    {
       "title": "Thune says Senate will vote on House bill to avoid shutdown",
       "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
       "summary": "Senate Majority Leader John Thune confirmed the chamber will vote on a House-passed spending bill to prevent a government shutdown, signaling a move to…",
@@ -71,6 +99,17 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:John_Thune_117th_Congress_portrait.jpg",
       "image_license_name": "Public Domain",
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "title": "What's behind the government funding fight ahead of a looming shutdown",
+      "url": "https://www.cbsnews.com/video/whats-behind-government-funding-fight-ahead-looming-shutdown/",
+      "summary": "Congress is racing to avoid a partial government shutdown as a Friday night funding deadline threatens to halt paychecks for thousands of federal…",
+      "image": "https://mwnwire.live/assets/images/7417774004.jpg?v=1c4a1d40",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T00:30:17+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@someguy?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Andy Feliciotti</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Congress is racing to avoid a partial government shutdown as a Friday night funding deadline threatens to halt paychecks for thousands of federal…"
     },
     {
       "title": "Suspected AI cyberattacks hit state unemployment websites",
@@ -91,11 +130,22 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-10T23:43:05+00:00",
+      "card_summary": "Chinese social media users are demanding that high-profile public figures condemn the killing of New York chef Liang Jie Cai, according to BBC World.",
       "image_credit": "Photo: solenfeyissa / Pixabay",
       "image_source_url": "https://pixabay.com/photos/tiktok-social-media-videos-tik-tok-5409103/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Chinese social media users are demanding that high-profile public figures condemn the killing of New York chef Liang Jie Cai, according to BBC World."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
+      "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
+      "summary": "Thomas Markle Sr.",
+      "image": "https://mwnwire.live/assets/images/d076ea8887.jpg?v=da42b14e",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:43:04+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@melodyayresgriffiths?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Melody Ayres-Griffiths</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Thomas Markle Sr."
     },
     {
       "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
@@ -107,6 +157,20 @@
       "published_at": "2026-12-10T23:37:59+00:00",
       "card_summary": "A coordinated cyberattack has paralyzed unemployment benefit systems in multiple states, disrupting critical financial lifelines for thousands of…",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@silverkblack?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Vitaly Gariev</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html",
+      "summary": "Republican lawmakers are pushing a new defense policy provision that would block the Export-Import Bank from providing loans to companies tied to…",
+      "image": "https://mwnwire.live/assets/images/4c6b3d85a2.jpg?v=2a346288",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-10T23:15:04+00:00",
+      "image_credit": "Photo: Sgt Haley Fourmet Gustavsen / U.S. DoD / DVIDS",
+      "image_source_url": "https://www.dvidshub.net/image/10143262/potus-addresses-reagan-national-defense-forum-reagan-presidential-library-and-museum",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright",
+      "card_summary": "Republican lawmakers are pushing a new defense policy provision that would block the Export-Import Bank from providing loans to companies tied to…"
     },
     {
       "title": "Republicans Opposed to Nvidia’s Jensen Huang Mark a New Divide Within the Party",
@@ -121,6 +185,20 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_005.jpg",
       "image_license_name": "CC BY 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+      "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+      "summary": "Nvidia shares have wiped out all gains made since CEO Jensen Huang’s recent return to the helm as the semiconductor giant faces intensifying…",
+      "image": "https://mwnwire.live/assets/images/b644b0656f.jpg?v=43a7a331",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-10T22:39:27+00:00",
+      "image_credit": "Photo: Anderseidesvik / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "image_license_name": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "card_summary": "Nvidia shares have wiped out all gains made since CEO Jensen Huang’s recent return to the helm as the semiconductor giant faces intensifying…"
     },
     {
       "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
@@ -3931,6 +4009,69 @@
       "image_credit": "Photo by <a href=\"https://unsplash.com/@ah360?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">stephen momot</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
+      "title": "P802.3dj standard spins Ethernet to 1.6 terabits per second",
+      "url": "https://www.theregister.com/networks/2026/12/11/p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
+      "summary": "Looks good for AI and supercomputers if users can cope with heat and short cable runs",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T05:57:00+00:00"
+    },
+    {
+      "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+      "summary": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business. Get our…",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-11T05:39:56+00:00"
+    },
+    {
+      "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
+      "summary": "Annual report by Royal Horticultural Society predicts trend to continue as temperatures rise. Traditional English orchards generally contain apples and…",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-11T05:01:47+00:00"
+    },
+    {
+      "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
+      "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
+      "summary": "‘Incredible wins’ for student campaigns as survey finds most institutions have committed to divest from big oil. A growing number of UK universities have…",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-11T05:00:50+00:00"
+    },
+    {
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-11T04:44:15+00:00"
+    },
+    {
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by…",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-11T04:22:31+00:00"
+    },
+    {
+      "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
+      "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
+      "summary": "With survelliance of workloads and users built in, from the sound of fresh Jensen Huang testimony",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T03:57:07+00:00"
+    },
+    {
       "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
       "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
       "summary": "For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was…",
@@ -3938,6 +4079,15 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-11T03:33:54+00:00"
+    },
+    {
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-11T03:11:04+00:00"
     },
     {
       "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
@@ -4039,27 +4189,18 @@
       "published_at": "2026-12-11T00:44:21+00:00"
     },
     {
-      "title": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
-      "url": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
-      "summary": "The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T00:42:50+00:00"
-    },
-    {
-      "title": "What's behind the government funding fight ahead of a looming shutdown",
-      "url": "https://www.cbsnews.com/video/whats-behind-government-funding-fight-ahead-looming-shutdown/",
-      "summary": "Congress faces a Friday night deadline to fund the government or shut it down, which would deprive federal workers of a paycheck just weeks before…",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T00:30:17+00:00"
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-11T00:42:04+00:00"
     },
     {
       "title": "The Game Awards 2026: All the biggest news and trailers",
       "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-      "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s…",
+      "summary": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House…",
       "image": "",
       "source": "The Verge",
       "category": "Innovation",
@@ -4093,15 +4234,6 @@
       "published_at": "2026-12-11T00:12:22+00:00"
     },
     {
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-11T00:11:25+00:00"
-    },
-    {
       "title": "Why packaging is becoming collectable",
       "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
       "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
@@ -4122,7 +4254,7 @@
     {
       "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
       "url": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The French electro duo say Dire Straights and Miami Vice helped to shape the game's sonic landscape.",
+      "summary": "The French electro duo say Dire Straits and Miami Vice helped to shape the game's sonic landscape.",
       "image": "",
       "source": "BBC Entertainment",
       "category": "Culture",
@@ -4165,15 +4297,6 @@
       "published_at": "2026-12-10T23:55:41+00:00"
     },
     {
-      "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
-      "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
-      "summary": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T23:43:04+00:00"
-    },
-    {
       "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
       "summary": "PyTorch is victorious",
@@ -4181,15 +4304,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-10T23:26:11+00:00"
-    },
-    {
-      "title": "G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties",
-      "url": "https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html",
-      "summary": "A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-10T23:15:04+00:00"
     },
     {
       "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
@@ -4217,15 +4331,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-10T22:40:57+00:00"
-    },
-    {
-      "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-      "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-      "summary": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing…",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-10T22:39:27+00:00"
     },
     {
       "title": "Ex-UFC fighters charged with match-fixing",
@@ -4408,15 +4513,6 @@
       "published_at": "2026-12-10T19:28:58+00:00"
     },
     {
-      "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-      "summary": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim. It might not make for the most…",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-10T19:24:11+00:00"
-    },
-    {
       "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
       "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
       "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
@@ -4444,15 +4540,6 @@
       "published_at": "2026-12-10T18:49:39+00:00"
     },
     {
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-10T18:01:01+00:00"
-    },
-    {
       "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
       "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
       "summary": "Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.",
@@ -4478,15 +4565,6 @@
       "source": "BBC Sport",
       "category": "Sport",
       "published_at": "2026-12-10T17:35:20+00:00"
-    },
-    {
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-10T17:31:39+00:00"
     },
     {
       "title": "Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further",
@@ -4642,15 +4720,6 @@
       "published_at": "2026-12-10T14:17:21+00:00"
     },
     {
-      "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
-      "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
-      "summary": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIU. The UK has suffered its…",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-10T13:53:57+00:00"
-    },
-    {
       "title": "Hearn on beef with UFC boss White",
       "url": "https://www.bbc.co.uk/sport/boxing/videos/cmy86wq62pe1o?at_medium=RSS&at_campaign=rss",
       "summary": "Eddie Hearn explains what happened during a heated joint interview with co-promoter Dana White in the latest saga of his feud with the UFC president.",
@@ -4714,15 +4783,6 @@
       "published_at": "2026-12-10T12:48:14+00:00"
     },
     {
-      "title": "Next stop – the famous Dutch town of Aptio Setup Utility",
-      "url": "https://www.theregister.com/offbeat/2026/12/10/next-stop-the-famous-dutch-town-of-aptio-setup-utility/5315280",
-      "summary": "The sign on the bus goes bork, bork, bork",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-10T12:35:00+00:00"
-    },
-    {
       "title": "‘He radiated power, knowledge, and cool’: the final work of a legendary video game artist",
       "url": "https://www.theguardian.com/games/2026/dec/10/he-radiated-power-knowledge-and-cool-the-final-work-of-a-legendary-video-game-artist",
       "summary": "The late Viktor Antonov was the artist behind the extraordinary video game cities of Dishonored and Half-Life 2. On the release of his final game Guns of…",
@@ -4775,15 +4835,6 @@
       "source": "BBC Entertainment",
       "category": "Culture",
       "published_at": "2026-12-10T11:35:03+00:00"
-    },
-    {
-      "title": "Developer gives vintage Sun workstation a reason to boot again",
-      "url": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
-      "summary": "AI-assisted drivers bring accelerated graphics, easier Debian installation, and a BeOS-inspired desktop",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-10T11:28:00+00:00"
     },
     {
       "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
