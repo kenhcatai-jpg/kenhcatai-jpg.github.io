@@ -1,5 +1,11 @@
 /* Plug-and-play lightweight analytics loader (supports GA4 & GoatCounter) */
 (function () {
+  try {
+    if ((window.location.pathname || "").toLowerCase().indexOf("dashboard") !== -1) {
+      return;
+    }
+  } catch (e) {}
+
   // Always expose lightweight UTM & US-state attribution helper (first_touch 7d + session_touch)
   (function initAttribution() {
     if (window.mwnAttribution) return;
