@@ -1361,8 +1361,16 @@
       "1484406524758332": "fb_usfd",
       "1375529128986682": "fb_agw",
       "1489084377623417": "fb_atw",
-      "1382397188299767": "fb_mwnd",
+      "1460361837166267": "fb_msp",
       "1494306517102766": "fb_sd"
+    };
+    const PAGE_COLORS = {
+      fb_mwn: "#C8102E",
+      fb_usfd: "#2563EB",
+      fb_agw: "#F59E0B",
+      fb_atw: "#06B6D4",
+      fb_msp: "#10B981",
+      fb_sd: "#34D399"
     };
 
     function mergeReferrers(refs) {
@@ -1513,9 +1521,11 @@
 
       document.getElementById("top-pages").innerHTML = ranked.map(p => {
         const w = Math.max(4, Math.round((p.reach / maxP) * 100));
+        const refKey = p.channel ? "fb_" + String(p.channel).trim().toLowerCase() : (PAGE_ID_TO_REF[String(p.page_id)] || "");
+        const col = PAGE_COLORS[refKey] || "#38bdf8";
         return `<div class="h-row">
-          <a class="h-name" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a>
-          <div class="h-track"><div class="h-fill" style="width:${w}%"></div></div>
+          <a class="h-name" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${col};margin-right:6px;vertical-align:middle;"></span>${esc(p.name)} ↗</a>
+          <div class="h-track"><div class="h-fill" style="width:${w}%;background:${col};"></div></div>
           <div class="h-num">${fmt(p.reach)}</div>
         </div>`;
       }).join("");
@@ -1528,10 +1538,12 @@
       document.getElementById("pages-tbody").innerHTML = ranked.map((p, i) => {
         const refKey = p.channel ? "fb_" + String(p.channel).trim().toLowerCase() : (PAGE_ID_TO_REF[String(p.page_id)] || "");
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
+        const col = PAGE_COLORS[refKey] || "#38bdf8";
+        const chTag = refKey ? refKey.replace(/^fb_/, "").toUpperCase() : "";
         return `
         <tr>
           <td class="mono">${i + 1}</td>
-          <td><a class="page-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a></td>
+          <td><a class="page-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${col};margin-right:6px;vertical-align:middle;"></span>${esc(p.name)} ↗</a>${chTag ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${col};color:${col};margin-left:4px;">${esc(chTag)}</span>` : ""}</td>
           <td class="mono col-hide-xs">${esc(p.page_id)}</td>
           <td class="num">${fmt(p.reach)}</td>
           <td class="num">${fmt(p.views)}</td>
@@ -1718,6 +1730,12 @@
           });
         }
         const utmLabels = {
+          fb_mwn: "Meridian World News (fb_mwn)",
+          fb_usfd: "US Frontline Dispatch (fb_usfd)",
+          fb_agw: "American Grid Watch (fb_agw)",
+          fb_atw: "American Tech Wire (fb_atw)",
+          fb_msp: "Main Street Pulse (fb_msp)",
+          fb_sd: "Stateside Dispatch (fb_sd)",
           telegram: "Telegram (telegram)",
           instagram: "Instagram (instagram)",
           bsky: "Bluesky (bsky)",
