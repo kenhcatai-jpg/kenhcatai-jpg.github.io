@@ -926,7 +926,7 @@
       </div>
 
       <nav class="top-tabs" aria-label="Chuyển mục báo cáo">
-        <button class="pill active" id="tab-btn-fb" data-tab="fb">10 Fanpage</button>
+        <button class="pill active" id="tab-btn-fb" data-tab="fb">8 Fanpage</button>
         <button class="pill" id="tab-btn-web" data-tab="web">Website MWN</button>
         <button class="pill" id="tab-btn-yt" data-tab="yt">YouTube</button>
       </nav>
@@ -947,7 +947,7 @@
     <section id="tab-fb">
       <div class="header-row">
         <div class="header-copy">
-          <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (10 Fanpage)</h1>
+          <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (8 Fanpage)</h1>
           <p id="meta-line" class="sub">Đang tải dữ liệu trực tiếp…</p>
         </div>
         <div class="controls-wrap">
@@ -986,7 +986,7 @@
         <div class="kpi">
           <div class="kpi-label">Tổng Follower</div>
           <div id="k-fol" class="kpi-val">0</div>
-          <div id="k-fol-sub" class="kpi-sub">10 Fanpage</div>
+          <div id="k-fol-sub" class="kpi-sub">8 Fanpage</div>
         </div>
       </div>
 
@@ -1011,7 +1011,7 @@
       </div>
 
       <div class="panel">
-        <h2 id="fb-table-title">Chi tiết 10 Fanpage trong kỳ</h2>
+        <h2 id="fb-table-title">Chi tiết 8 Fanpage trong kỳ</h2>
         <div class="table-wrap desktop-table">
           <table>
             <thead>
@@ -1362,8 +1362,6 @@
     const pctStr = (v, tot) => tot > 0 ? `${Math.round((v / tot) * 100)}%` : "0%";
     const PAGE_ID_TO_REF = {
       "1531460410046280": "fb_mwn",
-      "1484406524758332": "fb_usfd",
-      "1375529128986682": "fb_agw",
       "1489084377623417": "fb_atw",
       "1460361837166267": "fb_msp",
       "1494306517102766": "fb_sd",
@@ -1372,10 +1370,10 @@
       "1514664931722380": "fb_ed",
       "1655842717605731": "fb_mwnd"
     };
+    const ACTIVE_PAGE_IDS = new Set(Object.keys(PAGE_ID_TO_REF));
+    const ACTIVE_FB_CHANNELS = new Set(["mwn", "atw", "msp", "sd", "am", "sr", "ed", "mwnd"]);
     const PAGE_COLORS = {
       fb_mwn: "#C8102E",
-      fb_usfd: "#2563EB",
-      fb_agw: "#F59E0B",
       fb_atw: "#06B6D4",
       fb_msp: "#10B981",
       fb_sd: "#34D399",
@@ -1457,7 +1455,11 @@
     /* -------- TAB 1: FANPAGE REACH -------- */
     function renderFB() {
       if (!fbData) return;
-      const pageCount = (fbData.pages || []).length;
+      const activePages = (fbData.pages || []).filter(p =>
+        ACTIVE_PAGE_IDS.has(String(p.page_id || "")) ||
+        ACTIVE_FB_CHANNELS.has(String(p.channel || "").trim().toLowerCase())
+      );
+      const pageCount = activePages.length;
       if (pageCount > 0) {
         document.getElementById("tab-btn-fb").textContent = `${pageCount} Fanpage`;
         const fbTitle = document.getElementById("fb-title");
@@ -1547,7 +1549,7 @@
 
       const pageMap = {};
       const latestByPage = (latest && latest.by_page) || {};
-      (fbData.pages || []).forEach(p => {
+      activePages.forEach(p => {
         const snap = latestByPage[p.page_id];
         const dReach = snap ? Number(snap.daily_reach ?? snap.reach ?? 0) : Number(p.daily_reach ?? p.reach ?? 0);
         const dViews = snap ? Number(snap.daily_views ?? snap.views ?? 0) : Number(p.daily_views ?? p.views ?? 0);
@@ -1785,7 +1787,10 @@
         if (fbData && Array.isArray(fbData.pages)) {
           const latestSnap = (fbData.daily || []).slice(-1)[0] || {};
           const byPage = latestSnap.by_page || {};
-          fbData.pages.forEach(p => {
+          fbData.pages.filter(p =>
+            ACTIVE_PAGE_IDS.has(String(p.page_id || "")) ||
+            ACTIVE_FB_CHANNELS.has(String(p.channel || "").trim().toLowerCase())
+          ).forEach(p => {
             const key = p.channel ? ("fb_" + String(p.channel).trim().toLowerCase()) : (PAGE_ID_TO_REF[String(p.page_id)] || "");
             const snap = byPage[p.page_id || ("pending_" + p.channel)];
             if (key) reachByUtm[key] = Number((snap ? (snap.lifetime_reach ?? snap.daily_reach ?? snap.reach) : (p.lifetime_reach ?? p.daily_reach ?? p.reach)) || 0);
@@ -1793,8 +1798,6 @@
         }
         const utmLabels = {
           fb_mwn: "Meridian World News (fb_mwn)",
-          fb_usfd: "US Frontline Dispatch (fb_usfd)",
-          fb_agw: "American Grid Watch (fb_agw)",
           fb_atw: "American Tech Wire (fb_atw)",
           fb_msp: "Main Street Pulse (fb_msp)",
           fb_sd: "Stateside Dispatch (fb_sd)",
@@ -1808,7 +1811,7 @@
           youtube: "YouTube (youtube)"
         };
         const ALWAYS_SHOW_UTMS = [
-          "fb_mwn", "fb_usfd", "fb_agw", "fb_atw", "fb_msp", "fb_sd",
+          "fb_mwn", "fb_atw", "fb_msp", "fb_sd",
           "fb_am", "fb_sr", "fb_ed", "fb_mwnd",
           "telegram", "instagram"
         ];
@@ -1817,7 +1820,7 @@
         delete utmRaw.pinterest;
         ALWAYS_SHOW_UTMS.forEach(ch => { if (!utmRaw[ch]) utmRaw[ch] = zeroUtm(); });
         const extraUtmEntries = Object.entries(utmRaw)
-          .filter(([ch, v]) => !ALWAYS_SHOW_UTMS.includes(ch) && ((v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0));
+          .filter(([ch, v]) => !ch.startsWith("fb_") && !ALWAYS_SHOW_UTMS.includes(ch) && ((v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0));
         const utmEntries = [
           ...ALWAYS_SHOW_UTMS.map(ch => [ch, utmRaw[ch]]),
           ...extraUtmEntries
@@ -1832,7 +1835,7 @@
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
-            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed";
+            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed" || ch === "fb_mwnd";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isC2 ? "#22d3ee" : "#94a3b8"};color:${isC2 ? "#22d3ee" : "#94a3b8"};">${isC2 ? "Cụm 2" : "Cụm 1"}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<tr>
@@ -1856,7 +1859,7 @@
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
-            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed";
+            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed" || ch === "fb_mwnd";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isC2 ? "#22d3ee" : "#94a3b8"};color:${isC2 ? "#22d3ee" : "#94a3b8"};">${isC2 ? "Cụm 2" : "Cụm 1"}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<div class="m-card">
