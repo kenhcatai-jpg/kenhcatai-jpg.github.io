@@ -221,6 +221,26 @@
     return pool.slice(offset).concat(pool.slice(0, offset));
   }
 
+  const SESSION_PRODUCT_KEY = "es_session_product";
+
+  function pickSessionRandomProducts() {
+    const handles = Object.keys(CATALOG);
+    if (!handles.length) return [];
+    let chosen = "";
+    try {
+      const saved = sessionStorage.getItem(SESSION_PRODUCT_KEY);
+      if (saved && CATALOG[saved]) {
+        chosen = saved;
+      } else {
+        chosen = handles[Math.floor(Math.random() * handles.length)];
+        sessionStorage.setItem(SESSION_PRODUCT_KEY, chosen);
+      }
+    } catch (_) {
+      chosen = handles[Math.floor(Math.random() * handles.length)];
+    }
+    return CATALOG[chosen] ? [CATALOG[chosen]] : [];
+  }
+
   function trackImpression(placement, product) {
     if (impressionsSent[placement]) return;
     impressionsSent[placement] = true;
@@ -348,7 +368,9 @@
   function mountMobileStickyBar() {
     // Do not overlap alerts.html gear cards or interactive controls
     if (isAlertsPage()) return;
-    if (sessionStorage.getItem("es_bar_closed") === "1") return;
+    try {
+      if (sessionStorage.getItem("es_bar_closed") === "1") return;
+    } catch (_) {}
     if (document.getElementById("es-mob-sticky")) return;
     const bar = document.createElement("div");
     bar.id = "es-mob-sticky";
@@ -363,7 +385,9 @@
       <button type="button" class="es-close" aria-label="Close">×</button>`;
     bar.querySelector(".es-close").addEventListener("click", function () {
       bar.remove();
-      sessionStorage.setItem("es_bar_closed", "1");
+      try {
+        sessionStorage.setItem("es_bar_closed", "1");
+      } catch (_) {}
     });
     document.body.appendChild(bar);
     observeImpression(bar, "mobile_bottom_bar");
@@ -385,6 +409,10 @@
       bindClickTracking(el, "sticky_sidebar");
     });
     set("es-d-dots", function (el) {
+      if (products.length <= 1) {
+        el.innerHTML = "";
+        return;
+      }
       el.innerHTML = products.map(function (_, i) {
         return '<button type="button" class="es-dot ' + (i === idx ? "active" : "") + '" data-i="' + i + '" aria-label="Product ' + (i + 1) + '"></button>';
       }).join("");
@@ -411,12 +439,22 @@
   }
 
   function init() {
-    if (!isRelevantPage()) return;
-    products = pickProducts();
-    idx = 0;
-    mountDesktopRail();
-    mountMobileInArticle();
-    mountMobileStickyBar();
+    const relevant = isRelevantPage();
+    const isArticle = Boolean(document.querySelector(".art-body"));
+    if (!relevant && !isArticle) return;
+
+    if (relevant) {
+      products = pickProducts();
+      idx = 0;
+      mountDesktopRail();
+      mountMobileInArticle();
+      mountMobileStickyBar();
+    } else {
+      products = pickSessionRandomProducts();
+      idx = 0;
+      mountDesktopRail();
+      mountMobileStickyBar();
+    }
     render();
   }
 
