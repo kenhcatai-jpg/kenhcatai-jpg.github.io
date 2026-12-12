@@ -33,6 +33,42 @@ SECONDARY_CATEGORIES = ("Culture", "Sport")
 WEB_HEALTH_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json"
 WINNING_STRATEGY_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/winning_strategy.json"
 
+_DEFAULT_OPS_RULES = {
+    "seo_rules": {"internal_links_per_article": 2},
+    "gemini_prompt_directives": {
+        "article_structure": (
+            "Lead with concrete U.S. impact, include state/household specifics, "
+            "weave 2 contextual internal links naturally mid-body, and never fabricate statistics or quotes."
+        ),
+    },
+}
+
+
+def load_ops_rules() -> dict:
+    for cand in (
+        Path("data/ops_rules.json"),
+        Path(__file__).resolve().parent.parent / "data" / "ops_rules.json",
+    ):
+        try:
+            if cand.exists():
+                data = json.loads(cand.read_text(encoding="utf-8"))
+                if isinstance(data, dict):
+                    return data
+        except Exception:
+            continue
+    return dict(_DEFAULT_OPS_RULES)
+
+
+OPS_RULES = load_ops_rules()
+ARTICLE_STRUCTURE_DIRECTIVE = str(
+    (OPS_RULES.get("gemini_prompt_directives") or {}).get("article_structure")
+    or _DEFAULT_OPS_RULES["gemini_prompt_directives"]["article_structure"]
+).strip()
+INTERNAL_LINKS_PER_ARTICLE = max(
+    0,
+    int((OPS_RULES.get("seo_rules") or {}).get("internal_links_per_article", 2)),
+)
+
 PERSONAS = {
     "US & Canada": (
         "MWN Washington & National Desk",
@@ -231,6 +267,7 @@ def build_system_prompt(
         )
     return f"""You are a senior human journalist at an independent American newsroom ({byline_hint}).
 Voice & Angle: {voice_guide}
+{f"Ops Structure Directive: {ARTICLE_STRUCTURE_DIRECTIVE}" if ARTICLE_STRUCTURE_DIRECTIVE else ""}
 {sig_line}
 Write an in-depth, original U.S. newsroom report ({word_range[0]} to {word_range[1]} words total) based ONLY on the provided headline, source, category, and Source Context.
 
@@ -542,9 +579,10 @@ def inject_contextual_internal_links(
     news_articles: list[dict],
     articles_map: dict,
     slugs_map: dict,
+    max_links: int = INTERNAL_LINKS_PER_ARTICLE,
 ) -> tuple[list[str], list[dict]]:
-    """Inject up to 2 contextual internal links into prose body paragraphs without breaking structure."""
-    if not paragraphs:
+    """Inject up to max_links contextual internal links into prose body paragraphs without breaking structure."""
+    if not paragraphs or max_links <= 0:
         return paragraphs, []
     prose_idxs = [
         i for i, p in enumerate(paragraphs)
@@ -573,7 +611,7 @@ def inject_contextual_internal_links(
         idx2 = prose_idxs[0] if idx1 != prose_idxs[0] else prose_idxs[-1]
     slot_indices = [idx1, idx2] if len(prose_idxs) >= 2 else [idx1]
 
-    for slot_i, link_info in zip(slot_indices, candidates):
+    for slot_i, link_info in zip(slot_indices[:max_links], candidates[:max_links]):
         kind = link_info["kind"]
         anchor = link_info["anchor"]
         href = link_info["href"]
