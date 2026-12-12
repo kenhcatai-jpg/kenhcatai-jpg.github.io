@@ -313,8 +313,8 @@ def strip_html_text(s: str) -> str:
 
 
 _ALLOWED_CREDIT_LINK_RE = re.compile(
-    r'<a\s+href="(https://(?:www\.)?(?:unsplash\.com|commons\.wikimedia\.org|wikimedia\.org|openverse\.org)(?:/[^\s"<>]*)?)"'
-    r'(?:\s+target="_blank")?(?:\s+rel="noopener(?:\s+nofollow)?")?\s*>([^<]+)</a>',
+    r'<a\s+href=(?:"|\')?(https://(?:www\.)?(?:unsplash\.com|commons\.wikimedia\.org|wikimedia\.org|openverse\.org)(?:/[^\s"\'<>]*)?)(?:"|\')?'
+    r'(?:\s+target=(?:"_blank"|\'_blank\'|_blank))?(?:\s+rel=(?:"noopener(?:\s+nofollow)?"|\'noopener(?:\s+nofollow)?\'|noopener))?\s*>([^<]+)</a>',
     re.I,
 )
 
