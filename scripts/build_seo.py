@@ -519,8 +519,11 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         )
     rel_html = "\n".join(build_related_card(r, rslug) for r, rslug in related)
     img_abs = a.get("image") if (a.get("image") or "").startswith("https://") else f"{BASE_URL}/assets/og-mwn-clean.png"
+    img_ext = Path(img_abs.split("?", 1)[0]).suffix.lower()
+    img_mime = {".webp": "image/webp", ".png": "image/png", ".gif": "image/gif"}.get(img_ext, "image/jpeg")
     og_img = "\n  ".join([
         f'<meta property="og:image" content="{esc(img_abs)}" />',
+        f'<meta property="og:image:type" content="{img_mime}" />',
         '<meta property="og:image:width" content="1200" />',
         '<meta property="og:image:height" content="675" />',
         f'<meta property="og:image:alt" content="{esc(a["title"])}" />',
