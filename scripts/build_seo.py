@@ -263,11 +263,13 @@ def clean_inline_md(s: str) -> str:
     return s
 
 
-_INTERNAL_LINK_RE = re.compile(r"\[([^\[\]]+)\]\((/(?:alerts|guides)/[a-z0-9-]+\.html)\)")
+_INTERNAL_LINK_RE = re.compile(
+    r"\[([^\[\]]+)\]\((/(?:alerts(?:/[a-z0-9-]+)?|guides/[a-z0-9-]+|articles/[a-z0-9-]+)\.html)\)"
+)
 
 
 def render_paragraph_html(text: str) -> str:
-    """Escape text and safely render allowlisted internal /alerts/ and /guides/ links."""
+    """Escape text and safely render allowlisted internal /alerts/, /guides/, and /articles/ links."""
     s = text or ""
     out: list[str] = []
     pos = 0
@@ -275,8 +277,9 @@ def render_paragraph_html(text: str) -> str:
         if m.start() > pos:
             out.append(esc(s[pos:m.start()]))
         label = esc(m.group(1))
-        href = esc(m.group(2))
-        out.append(f'<a href="..{href}" class="inline-internal-link">{label}</a>')
+        raw_href = m.group(2)
+        rel_href = raw_href[len("/articles/"):] if raw_href.startswith("/articles/") else f"..{raw_href}"
+        out.append(f'<a href="{esc(rel_href)}" class="inline-internal-link">{label}</a>')
         pos = m.end()
     if pos < len(s):
         out.append(esc(s[pos:]))

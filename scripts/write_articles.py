@@ -456,6 +456,141 @@ def prioritize_unwritten(
     return ordered
 
 
+def _select_related_article_link(
+    item: dict,
+    news_articles: list[dict],
+    articles_map: dict,
+    slugs_map: dict,
+) -> dict | None:
+    """Pick 1 latest published related article in the same category (or newest overall)."""
+    cur_url = str(item.get("url") or "")
+    cur_cat = str(item.get("category") or "").strip()
+    cur_tokens = _sig_tokens(item.get("title", ""))
+
+    same_cat: list[tuple[str, int, str, str]] = []
+    any_cat: list[tuple[str, int, str, str]] = []
+
+    for cand in news_articles or []:
+        if not isinstance(cand, dict):
+            continue
+        c_url = str(cand.get("url") or "")
+        if not c_url or c_url == cur_url or c_url not in articles_map:
+            continue
+        rel_slug = str(slugs_map.get(c_url) or "").strip().lstrip("/")
+        if not (rel_slug.startswith("articles/") and rel_slug.endswith(".html")):
+            continue
+        c_title = str(cand.get("title") or "").strip()
+        if not c_title or eg.is_stub_title(c_title):
+            continue
+        ts = str(cand.get("published_at") or (articles_map.get(c_url) or {}).get("written_at") or "")
+        overlap = len(cur_tokens & _sig_tokens(c_title)) if cur_tokens else 0
+        entry = (ts, overlap, "/" + rel_slug, c_title)
+        if str(cand.get("category") or "").strip() == cur_cat:
+            same_cat.append(entry)
+        any_cat.append(entry)
+
+    pool = same_cat or any_cat
+    if not pool:
+        return None
+    pool.sort(key=lambda x: x[0], reverse=True)
+    top_pool = pool[:10]
+    best = max(top_pool, key=lambda x: (1 if x[1] > 0 else 0, x[1], x[0]))
+    clean_title = re.sub(r"[\[\]]", "", best[3]).strip().rstrip(".!?")
+    if len(clean_title) > 95:
+        clean_title = clean_title[:92].rsplit(" ", 1)[0].rstrip(",;:-") + "…"
+    return {
+        "kind": "related_article",
+        "href": best[2],
+        "anchor": clean_title,
+    }
+
+
+def _select_alert_or_guide_link(item: dict, paragraphs: list[str]) -> dict:
+    """Pick 1 U.S. state alert page, preparedness guide, or federal /alerts.html hub link."""
+    full_text = " ".join([
+        str(item.get("title") or ""),
+        str(item.get("summary") or ""),
+        " ".join(str(p or "") for p in (paragraphs or [])),
+    ])
+    for state_name, href, pat in ga4_learning.US_STATE_ALERTS:
+        if pat.search(full_text):
+            return {
+                "kind": "state_alert",
+                "matched": state_name,
+                "href": href,
+                "anchor": f"live {state_name} weather alerts and 72-hour blackout checklist",
+            }
+    for guide_key, href, anchor, pat in ga4_learning.GUIDE_TARGETS:
+        if pat.search(full_text):
+            return {
+                "kind": "guide",
+                "matched": guide_key,
+                "href": href,
+                "anchor": anchor,
+            }
+    return {
+        "kind": "alerts_hub",
+        "matched": "federal",
+        "href": "/alerts.html",
+        "anchor": "live U.S. severe weather alerts and 72-hour preparedness tracker",
+    }
+
+
+def inject_contextual_internal_links(
+    item: dict,
+    paragraphs: list[str],
+    news_articles: list[dict],
+    articles_map: dict,
+    slugs_map: dict,
+) -> tuple[list[str], list[dict]]:
+    """Inject up to 2 contextual internal links into prose body paragraphs without breaking structure."""
+    if not paragraphs:
+        return paragraphs, []
+    prose_idxs = [
+        i for i, p in enumerate(paragraphs)
+        if i > 0 and str(p).strip() and not str(p).strip().startswith(("## ", "### ", "- ", "* ", "|"))
+    ]
+    if not prose_idxs:
+        return paragraphs, []
+
+    joined = " ".join(str(p) for p in paragraphs)
+    candidates: list[dict] = []
+    rel_link = _select_related_article_link(item, news_articles, articles_map, slugs_map)
+    if rel_link and rel_link["href"] not in joined:
+        candidates.append(rel_link)
+    alert_link = _select_alert_or_guide_link(item, paragraphs)
+    if alert_link and alert_link["href"] not in joined:
+        candidates.append(alert_link)
+
+    if not candidates:
+        return paragraphs, []
+
+    updated = list(paragraphs)
+    inserted: list[dict] = []
+    idx1 = prose_idxs[max(0, len(prose_idxs) // 2 - 1)]
+    idx2 = prose_idxs[-1]
+    if len(prose_idxs) >= 2 and idx2 == idx1:
+        idx2 = prose_idxs[0] if idx1 != prose_idxs[0] else prose_idxs[-1]
+    slot_indices = [idx1, idx2] if len(prose_idxs) >= 2 else [idx1]
+
+    for slot_i, link_info in zip(slot_indices, candidates):
+        kind = link_info["kind"]
+        anchor = link_info["anchor"]
+        href = link_info["href"]
+        if kind == "related_article":
+            sentence = f"For related coverage, read our report on [{anchor}]({href})."
+        elif kind == "state_alert":
+            sentence = f"Affected residents can track local updates via our [{anchor}]({href})."
+        elif kind == "guide":
+            sentence = f"Households preparing for service disruptions can review our [{anchor}]({href})."
+        else:
+            sentence = f"Readers nationwide can monitor federal advisories via our [{anchor}]({href})."
+        updated[slot_i] = str(updated[slot_i]).rstrip() + " " + sentence
+        inserted.append(link_info)
+
+    return updated, inserted
+
+
 def main():
     parser = argparse.ArgumentParser(description="MWN Automated Newsroom Article Writer")
     parser.add_argument("--dry-run", action="store_true", help="Generate sample article(s) without writing files")
@@ -640,12 +775,17 @@ def main():
                 elif gen_status.get("reason") != "quota_exhausted":
                     api_errors += 1
             if rep:
-                link_info = ga4_learning.select_internal_link(item, rep.get("paragraphs") or [])
-                if link_info:
-                    rep["paragraphs"], inserted = ga4_learning.inject_internal_link(rep["paragraphs"], link_info)
-                    if inserted:
-                        rep["internal_link"] = link_info
-                        internal_links_inserted += 1
+                rep["paragraphs"], inserted_links = inject_contextual_internal_links(
+                    item,
+                    rep.get("paragraphs") or [],
+                    news.get("articles", []),
+                    articles_map,
+                    slugs_map,
+                )
+                if inserted_links:
+                    rep["internal_links"] = inserted_links
+                    rep["internal_link"] = inserted_links[0]
+                    internal_links_inserted += len(inserted_links)
                 if extra_sources:
                     rep["corroborating_sources"] = [
                         {"source": _clean_source_name(s.get("source", "")), "url": s.get("url", "")}
