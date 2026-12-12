@@ -167,7 +167,7 @@ document.getElementById("art-comment-form").addEventListener("submit", (e) => {
 function goHome(e) {
   if (e) e.preventDefault();
   history.pushState({}, "", "./");
-  document.title = "MWN — Breaking News, US, World, Business, Innovation, Culture & Sport";
+  document.title = "MWN — Breaking News, US, World, Business, Innovation, Earth & Readiness";
   selectCategory("Home");
 }
 
@@ -227,7 +227,6 @@ function renderHome() {
     ["strip-innovation", "Innovation"],
     ["strip-earth", "Earth"],
     ["strip-readiness", "Readiness"],
-    ["strip-culture", "Culture"],
   ];
   strips.forEach(([elId, cat]) => {
     const items = withIdx.filter((x) => x.a.category === cat && x.a.image).slice(0, 4);
