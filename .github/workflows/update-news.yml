@@ -72,7 +72,6 @@ jobs:
           python3 scripts/fetch_feeds.py
           python3 scripts/write_articles.py
           python3 scripts/build_keyword_plan.py --refresh-if-stale 24 || true
-          python3 scripts/write_evergreen_seo.py || true
           python3 scripts/build_seo.py
 
       - name: Commit updated wire, articles, static HTML, sitemap & RSS

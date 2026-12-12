@@ -681,6 +681,11 @@ def cmd_publish_local(
     meta_desc = eg.fit_meta_description(raw_meta, paras, headline, min_len=140, max_len=155)
     byline = str(parsed.get("byline") or "MWN U.S. Readiness Desk").strip() or "MWN U.S. Readiness Desk"
     keyword = str(parsed.get("keyword") or args.topic or headline).strip()
+    if not args.force and build_keyword_plan.is_commercial_keyword(keyword):
+        print("[EVERGREEN REJECT] Commercial/product-review keyword blocked (reserved for elesurvivor.com).", file=sys.stderr)
+        return 1
+    secondary_kws = [str(x).strip() for x in (parsed.get("secondary_keywords") or []) if str(x).strip()][:5]
+    target_slug = str(parsed.get("target_slug") or build_keyword_plan.keyword_slug(keyword)).strip()
     mode = str(parsed.get("mode") or "antigravity_evergreen").strip()
     pillar = str(parsed.get("pillar") or "").strip()
     backlog_id = str(parsed.get("backlog_id") or "").strip()
@@ -725,6 +730,7 @@ def cmd_publish_local(
         "summary": meta_desc,
         "card_summary": meta_desc,
         "url": synthetic_url,
+        "seo_slug": target_slug,
         "source": "MWN Readiness Desk",
         "category": "Readiness",
         "published_at": now_dt.isoformat(),
@@ -744,7 +750,10 @@ def cmd_publish_local(
         "evergreen_seo": {
             "mode": mode,
             "keyword": keyword,
+            "secondary_keywords": secondary_kws,
+            "target_slug": target_slug,
             "pillar": pillar,
+            "pillar_guide": default_guide,
             "gsc_position": parsed.get("gsc_position"),
             "gsc_impressions": parsed.get("gsc_impressions"),
         },
@@ -777,12 +786,15 @@ def cmd_publish_local(
         "url": synthetic_url,
         "headline": headline,
         "keyword": keyword,
+        "target_slug": target_slug,
+        "secondary_keywords": secondary_kws,
         "mode": mode,
         "pillar": pillar,
         "word_count": word_cnt,
         "meta_len": len(meta_desc),
     })
     save_state(state)
+    build_keyword_plan.mark_keyword_published(keyword, synthetic_url)
     print(f"[EVERGREEN OK] Published {synthetic_url} | mode={mode} | words={word_cnt} | meta={len(meta_desc)}c")
     return 0
 
