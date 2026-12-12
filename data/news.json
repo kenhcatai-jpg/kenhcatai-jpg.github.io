@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:05:30.961875+00:00",
+  "updated_at": "2026-12-12T06:05:24.196634+00:00",
   "total": 428,
   "articles": [
     {
@@ -4437,16 +4437,6 @@
       "published_at": "2026-12-11T16:07:57+00:00"
     },
     {
-      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
-      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
-      "summary": "A rounding error for Microsoft. A big deal for open source developers",
-      "raw_context": "GitHub says it traced a \"hidden billing bug\" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a \"$1,000 fee on a $1,000 donation,\" detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a \"review\" by the Microsoft-owned code shack had found that fewer than \"20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay).\". She added that: \"The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended,\"…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T17:15:00+00:00"
-    },
-    {
       "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
       "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
       "summary": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coast.…",
@@ -4467,6 +4457,26 @@
       "published_at": "2026-11-30T20:10:35+00:00"
     },
     {
+      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "summary": "A rounding error for Microsoft. A big deal for open source developers",
+      "raw_context": "GitHub says it traced a \"hidden billing bug\" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a \"$1,000 fee on a $1,000 donation,\" detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a \"review\" by the Microsoft-owned code shack had found that fewer than \"20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay).\". She added that: \"The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended,\"…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T17:15:00+00:00"
+    },
+    {
+      "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
+      "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
+      "summary": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows…",
+      "raw_context": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-10T16:59:31+00:00"
+    },
+    {
       "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
       "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
       "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light”…",
@@ -4485,16 +4495,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-11T00:55:42+00:00"
-    },
-    {
-      "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
-      "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
-      "summary": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows…",
-      "raw_context": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-10T16:59:31+00:00"
     },
     {
       "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
@@ -4707,6 +4707,16 @@
       "published_at": "2026-12-11T22:11:27+00:00"
     },
     {
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "raw_context": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-12T06:02:14+00:00"
+    },
+    {
       "title": "Police came to their house 55 times. No crime had been committed there.",
       "url": "https://www.npr.org/2026/12/11/nx-s1-6011503/police-came-to-their-house-55-times-no-crime-had-been-committed-there",
       "summary": "Patrick Tomlinson and his wife, Niki Robinson, were swatted — when police show up, armed, due to a fake call alleging a crime — 55 times in three years,…",
@@ -4747,16 +4757,6 @@
       "published_at": "2026-12-11T22:21:56+00:00"
     },
     {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "raw_context": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-11T22:08:16+00:00"
-    },
-    {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -4787,20 +4787,20 @@
       "published_at": "2026-12-11T21:30:00+00:00"
     },
     {
-      "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
-      "summary": "",
-      "raw_context": "",
+      "title": "Hundreds of immigrants join in detention center hunger strikes",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
+      "summary": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to…",
+      "raw_context": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists. (Image credit: Michael M. Santiago).",
       "image": "",
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-11T10:00:00+00:00"
     },
     {
-      "title": "Hundreds of immigrants join in detention center hunger strikes",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
-      "summary": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to…",
-      "raw_context": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists. (Image credit: Michael M. Santiago).",
+      "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
+      "summary": "",
+      "raw_context": "",
       "image": "",
       "source": "NPR National",
       "category": "US & Canada",
@@ -5287,16 +5287,6 @@
       "published_at": "2026-12-10T20:12:34+00:00"
     },
     {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "raw_context": "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware. Microsoft patched the vulnerability on Tuesday as part of its monthly update cycle. Tracked as CVE-2026-142748 and under the name NemesIIS, the flaw affects Microsoft IIS ASP.NET, a web framework built on the Microsoft .NET Framework. Developers use it to build custom applications. ASP.NET is included in virtually all versions of Windows as part of the .NET Framework. The vulnerability stems from a series of logic flaws that can be exploited to inject malicious Visual Basic code into ASP.NET-generated source code. The vulnerability, which carries a severity rating of 9.8 out of a possible 10, was discovered by Searchlight Security, which over the past month has used OpenAI's Daybreak models to review IIS security. Read…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-10T21:02:53+00:00"
-    },
-    {
       "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
       "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
       "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers. Tell us: are you affected by UK’s ban on entries…",
@@ -5335,6 +5325,16 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-10T06:00:20+00:00"
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "raw_context": "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware. Microsoft patched the vulnerability on Tuesday as part of its monthly update cycle. Tracked as CVE-2026-142748 and under the name NemesIIS, the flaw affects Microsoft IIS ASP.NET, a web framework built on the Microsoft .NET Framework. Developers use it to build custom applications. ASP.NET is included in virtually all versions of Windows as part of the .NET Framework. The vulnerability stems from a series of logic flaws that can be exploited to inject malicious Visual Basic code into ASP.NET-generated source code. The vulnerability, which carries a severity rating of 9.8 out of a possible 10, was discovered by Searchlight Security, which over the past month has used OpenAI's Daybreak models to review IIS security. Read…",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-10T21:02:53+00:00"
     },
     {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
