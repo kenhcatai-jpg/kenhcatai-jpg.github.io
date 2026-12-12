@@ -732,7 +732,8 @@ def cmd_publish_local(
 
     today_utc = now_dt.strftime("%Y-%m-%d")
     uid = hashlib.md5(f"evergreen:{today_utc}:{keyword}".encode("utf-8")).hexdigest()[:8]
-    synthetic_url = f"https://mwnwire.live/readiness/evergreen-{today_utc}-{uid}"
+    article_slug = build_seo.slugify(str(target_slug or headline), f"evergreen:{today_utc}:{uid}")
+    synthetic_url = f"https://mwnwire.live/articles/{article_slug}.html"
     img_id = hashlib.md5(synthetic_url.encode("utf-8")).hexdigest()[:10]
     out_img_path = Path(f"assets/images/{img_id}.webp")
 
@@ -928,9 +929,9 @@ def main() -> int:
 
     today_utc = now_dt.strftime("%Y-%m-%d")
     uid = hashlib.md5(f"evergreen:{today_utc}:{topic['keyword']}".encode("utf-8")).hexdigest()[:8]
-    synthetic_url = f"https://mwnwire.live/readiness/evergreen-{today_utc}-{uid}"
-
     target_slug = str(topic.get("target_slug") or build_keyword_plan.keyword_slug(topic["keyword"]))
+    article_slug = build_seo.slugify(str(target_slug or headline), f"evergreen:{today_utc}:{uid}")
+    synthetic_url = f"https://mwnwire.live/articles/{article_slug}.html"
     item = {
         "title": headline,
         "summary": art["meta_description"],

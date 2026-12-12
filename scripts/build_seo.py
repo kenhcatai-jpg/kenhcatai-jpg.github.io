@@ -230,6 +230,16 @@ def version_local_image(img_url: str) -> str:
     return img_url
 
 
+def _parse_iso_utc(ts: str | None) -> datetime | None:
+    if not ts:
+        return None
+    try:
+        dt = datetime.fromisoformat(str(ts).strip().replace("Z", "+00:00"))
+        return dt.astimezone(timezone.utc) if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
 def to_rfc822(iso_str: str | None, fallback_dt: datetime) -> str:
     """Convert an ISO-8601 timestamp to strict RFC-822 (GMT) format."""
     dt = fallback_dt
@@ -537,7 +547,14 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     orig_badge = '<span class="orig-tag">MWN REPORT</span>' if rep else ""
 
     meta_desc = eg.fit_meta_description(a.get("summary", ""), paragraphs, a.get("title", ""), min_len=140, max_len=155)
-    date_modified = (rep or {}).get("written_at") or a["published_at"]
+    date_published = a["published_at"]
+    raw_modified = (rep or {}).get("written_at") or date_published
+    pub_dt = _parse_iso_utc(date_published)
+    mod_dt = _parse_iso_utc(raw_modified)
+    if pub_dt is not None and (mod_dt is None or mod_dt < pub_dt):
+        date_modified = date_published
+    else:
+        date_modified = raw_modified
     raw_schema_type = str((rep or {}).get("schema_type") or "NewsArticle").strip()
     schema_type = raw_schema_type if raw_schema_type in ("NewsArticle", "Article") else "NewsArticle"
     ld_json = json.dumps({
@@ -863,6 +880,9 @@ def main():
             existing_rel = slug_map.get(a["url"], "")
             if existing_rel.startswith("articles/") and existing_rel.endswith(".html"):
                 slug = existing_rel[len("articles/"):-len(".html")]
+            elif a["url"].startswith(f"{BASE_URL}/articles/") and a["url"].endswith(".html"):
+                slug = a["url"][len(f"{BASE_URL}/articles/"):-len(".html")]
+                slug_map[a["url"]] = f"articles/{slug}.html"
             else:
                 rep_obj = reports.get(a["url"]) or {}
                 seo_slug = (

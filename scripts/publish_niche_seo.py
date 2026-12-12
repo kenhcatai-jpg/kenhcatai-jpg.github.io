@@ -20,6 +20,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import build_keyword_plan
+import build_seo
 import editorial_guard as eg
 import media_engine
 
@@ -208,7 +209,8 @@ def cmd_publish(args: argparse.Namespace) -> int:
         return 1
 
     uid = hashlib.md5(f"{today_utc}:{source_url}".encode("utf-8")).hexdigest()[:8]
-    synthetic_url = f"https://mwnwire.live/readiness/{today_utc}-{uid}"
+    article_slug = build_seo.slugify(str(target_slug or headline), f"niche:{today_utc}:{uid}")
+    synthetic_url = f"https://mwnwire.live/articles/{article_slug}.html"
     img_id = hashlib.md5(synthetic_url.encode("utf-8")).hexdigest()[:10]
     out_img_path = Path(f"assets/images/{img_id}.webp")
 
