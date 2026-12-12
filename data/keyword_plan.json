@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:33:42.819678+00:00",
+  "updated_at": "2026-12-12T18:35:48.266846+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -42,7 +42,9 @@
       "photo_query": "how to prepare for winter blackout winter storm snow power lines neighborhood",
       "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
       "priority_score": 91.3,
-      "status": "queued"
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/how-to-prepare-for-winter-blackout-850a38.html",
+      "published_at": "2026-12-12T18:35:48.266846+00:00"
     },
     {
       "id": "how-to-heat-home-during-winter-power-outage",
