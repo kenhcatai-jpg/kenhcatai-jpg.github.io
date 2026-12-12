@@ -1,4 +1,4 @@
-const CACHE_VERSION = "mwn-pwa-v14";
+const CACHE_VERSION = "mwn-pwa-v15";
 const API_CACHE = "mwn-nws-api-v1";
 const IMG_CACHE = "mwn-img-v1";
 
@@ -7,22 +7,17 @@ const PRECACHE_URLS = [
   "/alerts.html",
   "/styles.css",
   "/analytics.js",
-  "/promo.js",
   "/newsletter.js",
-  "/pwa.js",
   "/pwa.js?v=4",
   "/manifest.webmanifest",
   "/brand/icon-192.png",
   "/brand/icon-512.png",
-  "/brand/apple-touch-icon.png",
-  "/data/gear.json",
-  "/data/newsletter_config.json",
-  "/data/home_feed.json",
-  "/data/slugs.json"
+  "/brand/apple-touch-icon.png"
 ];
 
 const NETWORK_FIRST_PATHS = new Set([
   "/alerts.html",
+  "/promo.js",
   "/data/home_feed.json",
   "/data/news.json",
   "/data/gear.json",
@@ -34,7 +29,6 @@ const SWR_PATHS = new Set([
   "/styles.css",
   "/app.js",
   "/analytics.js",
-  "/promo.js",
   "/newsletter.js",
   "/pwa.js",
   "/manifest.webmanifest",

@@ -270,8 +270,35 @@ function selectCategory(cat) {
       });
     document.getElementById("cat-title").textContent = q ? `Search: "${q}" (${filtered.length})` : `${cat} (${filtered.length})`;
     document.getElementById("cat-grid").innerHTML = filtered.slice(0, 32).map((x) => cardHtml(x.a, x.i, true)).join("");
-    if (!fullArchiveLoaded) {
-      ensureFullArchive()
+
+    let loadMoreWrap = document.getElementById("cat-load-more-wrap");
+    if (!fullArchiveLoaded && !q) {
+      if (!loadMoreWrap) {
+        loadMoreWrap = document.createElement("div");
+        loadMoreWrap.id = "cat-load-more-wrap";
+        loadMoreWrap.style.textAlign = "center";
+        document.getElementById("category-view").appendChild(loadMoreWrap);
+      }
+      loadMoreWrap.innerHTML = `<button id="cat-load-more" class="strip-more" style="margin-top:20px;">Load full ${esc(cat)} archive →</button>`;
+      loadMoreWrap.querySelector("#cat-load-more").addEventListener("click", (ev) => {
+        const btn = ev.currentTarget;
+        btn.disabled = true;
+        btn.textContent = "Loading full archive…";
+        ensureFullArchive(false)
+          .then(() => {
+            if (activeCategory === cat) selectCategory(cat);
+          })
+          .catch(() => {
+            btn.disabled = false;
+            btn.textContent = `Load full ${cat} archive →`;
+          });
+      });
+    } else if (loadMoreWrap) {
+      loadMoreWrap.remove();
+    }
+
+    if (q && !fullArchiveLoaded) {
+      ensureFullArchive(false)
         .then(() => {
           const curQ = document.getElementById("search-input").value.trim().toLowerCase();
           if (activeCategory === cat && curQ === q) {
@@ -305,28 +332,32 @@ window.addEventListener("popstate", () => {
   }
 });
 
-async function ensureFullArchive() {
-  if (fullArchiveLoaded) return;
+async function ensureFullArchive(includeFullReports = false) {
+  if (fullArchiveLoaded && (!includeFullReports || Object.keys(fullReports).length)) return;
   if (fullArchivePromise) return fullArchivePromise;
   const v = Date.now();
   fullArchivePromise = (async () => {
-    const [newsRes, artRes, slugRes] = await Promise.all([
+    const reqs = [
       fetch("data/news.json?v=" + v),
-      fetch("data/articles.json?v=" + v).catch(() => null),
       fetch("data/slugs.json?v=" + v).catch(() => null),
-    ]);
-    const data = await newsRes.json();
-    if (artRes && artRes.ok) {
-      fullReports = await artRes.json();
+    ];
+    if (includeFullReports && !Object.keys(fullReports).length) {
+      reqs.push(fetch("data/articles.json?v=" + v).catch(() => null));
     }
+    const [newsRes, slugRes, artRes] = await Promise.all(reqs);
+    const data = await newsRes.json();
     if (slugRes && slugRes.ok) {
       slugMap = await slugRes.json();
     }
+    if (artRes && artRes.ok) {
+      fullReports = await artRes.json();
+    }
     const rawArticles = data.articles || [];
-    const withReports = rawArticles.filter((a) => Boolean(fullReports[a.url]));
-    allArticles = withReports.length ? withReports : rawArticles;
+    const withLinks = rawArticles.filter((a) => Boolean(slugMap[a.url] || fullReports[a.url]));
+    allArticles = withLinks.length ? withLinks : rawArticles;
     lastUpdatedAt = data.updated_at || lastUpdatedAt;
     fullArchiveLoaded = true;
+    fullArchivePromise = null;
   })().catch((err) => {
     fullArchivePromise = null;
     throw err;
@@ -378,7 +409,7 @@ async function init() {
   }
 
   if (!loadedSlim) {
-    await ensureFullArchive();
+    await ensureFullArchive(s !== null);
   }
 
   updateSyncStatus(lastUpdatedAt);
