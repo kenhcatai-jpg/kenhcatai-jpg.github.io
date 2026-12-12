@@ -206,6 +206,8 @@
     return handles.map(function (h) { return CATALOG[h]; }).filter(Boolean);
   }
 
+  const SESSION_PRODUCT_KEY = "es_session_product";
+
   function pickProducts() {
     const hash = hashPathname(window.location.pathname);
     const topic = detectTopicCategory();
@@ -216,29 +218,22 @@
       return rotatedPrimary.concat(toProducts(topic.secondary));
     }
 
-    const pool = toProducts(GENERAL_FALLBACK_HANDLES);
-    const offset = hash % pool.length;
-    return pool.slice(offset).concat(pool.slice(0, offset));
-  }
-
-  const SESSION_PRODUCT_KEY = "es_session_product";
-
-  function pickSessionRandomProducts() {
     const handles = Object.keys(CATALOG);
     if (!handles.length) return [];
-    let chosen = "";
+    let startIdx = 0;
     try {
       const saved = sessionStorage.getItem(SESSION_PRODUCT_KEY);
       if (saved && CATALOG[saved]) {
-        chosen = saved;
+        startIdx = handles.indexOf(saved);
       } else {
-        chosen = handles[Math.floor(Math.random() * handles.length)];
-        sessionStorage.setItem(SESSION_PRODUCT_KEY, chosen);
+        startIdx = Math.floor(Math.random() * handles.length);
+        sessionStorage.setItem(SESSION_PRODUCT_KEY, handles[startIdx]);
       }
     } catch (_) {
-      chosen = handles[Math.floor(Math.random() * handles.length)];
+      startIdx = Math.floor(Math.random() * handles.length);
     }
-    return CATALOG[chosen] ? [CATALOG[chosen]] : [];
+    if (startIdx < 0) startIdx = 0;
+    return toProducts(handles.slice(startIdx).concat(handles.slice(0, startIdx)));
   }
 
   function trackImpression(placement, product) {
@@ -439,22 +434,13 @@
   }
 
   function init() {
-    const relevant = isRelevantPage();
-    const isArticle = Boolean(document.querySelector(".art-body"));
-    if (!relevant && !isArticle) return;
-
-    if (relevant) {
-      products = pickProducts();
-      idx = 0;
-      mountDesktopRail();
-      mountMobileInArticle();
-      mountMobileStickyBar();
-    } else {
-      products = pickSessionRandomProducts();
-      idx = 0;
-      mountDesktopRail();
-      mountMobileStickyBar();
-    }
+    const hasArticle = Boolean(document.querySelector(".art-body"));
+    if (!isRelevantPage() && !hasArticle) return;
+    products = pickProducts();
+    idx = 0;
+    mountDesktopRail();
+    mountMobileInArticle();
+    mountMobileStickyBar();
     render();
   }
 
