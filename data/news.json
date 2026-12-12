@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-12T20:05:31.729058+00:00",
-  "total": 404,
+  "updated_at": "2026-12-12T22:05:27.237767+00:00",
+  "total": 408,
   "articles": [
+    {
+      "title": "The Electrical Grid That Couldn’t Stay Current",
+      "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+      "summary": "PJM Interconnection, the largest power network in the United States, faces a severe operational crisis as it struggles to integrate new energy sources…",
+      "raw_context": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
+      "image": "https://mwnwire.live/assets/images/7eb9d04943.webp?v=51f08580",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-12T21:22:22+00:00",
+      "image_credit": "Photo: Novoklimov / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Switchyard_of_electric_substation_750kV.png",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "card_summary": "PJM Interconnection, the largest power network in the United States, faces a severe operational crisis as it struggles to integrate new energy sources…"
+    },
     {
       "title": "How to Prepare for Winter Blackout Outages: Heat, Pipes and Backup Power",
       "summary": "Learn how to prepare for winter blackout events with FEMA single-room heating, pipe protection, safe apartment backup power, and 72-hour supply timelines.",
@@ -445,11 +460,11 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-11T14:07:04+00:00",
+      "card_summary": "Texas grid officials report that a majority of proposed data centers across the state currently lack signed end-use customers, according to a recent…",
       "image_credit": "Photo: motleypixel / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/16894864@N05/6239564720",
       "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "card_summary": "Texas grid officials report that a majority of proposed data centers across the state currently lack signed end-use customers, according to a recent…"
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
@@ -480,6 +495,21 @@
       "image_source_url": "https://pixabay.com/photos/gasoline-prices-petrol-fuel-206098/",
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "FERC to flex new transmission powers, but staffing could pose challenge",
+      "url": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
+      "summary": "The Federal Energy Regulatory Commission is preparing to exercise expanded authority over the nation's high-voltage power lines under a new federal…",
+      "raw_context": ". The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
+      "image": "https://mwnwire.live/assets/images/9be83ec226.webp?v=c1ca74e0",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-11T13:44:26+00:00",
+      "image_credit": "Photo: ajay_suresh / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Federal_Energy_Regulatory_Commission_(FERC)_(55267116765).jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "card_summary": "The Federal Energy Regulatory Commission is preparing to exercise expanded authority over the nation's high-voltage power lines under a new federal…"
     },
     {
       "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
@@ -3906,6 +3936,86 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Milwaukee Islamic center comes together after targeted shooting",
+      "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
+      "summary": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
+      "raw_context": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T21:24:20+00:00"
+    },
+    {
+      "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+      "summary": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+      "raw_context": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T21:23:59+00:00"
+    },
+    {
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "raw_context": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-12T21:08:28+00:00"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "raw_context": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-12T20:50:56+00:00"
+    },
+    {
+      "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
+      "url": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
+      "summary": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
+      "raw_context": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T20:33:33+00:00"
+    },
+    {
+      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+      "summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+      "raw_context": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA. (Image credit: Tayfun Coskun/Anadolu).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T20:20:28+00:00"
+    },
+    {
+      "title": "Mother of Victim Brutally Murdered by Christa Pike Dies",
+      "url": "https://www.nytimes.com/2026/12/12/us/may-martinez-daughter-victim-christa-pike.html",
+      "summary": "Ms. Martinez had worked for years to protect the memory of her daughter, Colleen Slemmer, and traveled to Nashville, where she witnessed the botched…",
+      "raw_context": "Ms. Martinez had worked for years to protect the memory of her daughter, Colleen Slemmer, and traveled to Nashville, where she witnessed the botched execution.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T20:15:30+00:00"
+    },
+    {
+      "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
+      "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
+      "summary": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies,…",
+      "raw_context": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-12T20:09:35+00:00"
+    },
+    {
       "title": "Jacky Liang's family arrives in U.S. as supporters rally nationwide",
       "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
       "summary": "More than 100 rallies were held across the U.S. Saturday in support of Jacky Liang, the organizing nonprofit said.",
@@ -3918,8 +4028,8 @@
     {
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "raw_context": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "raw_context": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
       "image": "",
       "source": "BBC World",
       "category": "World",
@@ -3956,16 +4066,6 @@
       "published_at": "2026-12-12T19:03:04+00:00"
     },
     {
-      "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
-      "url": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
-      "summary": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
-      "raw_context": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T19:00:01+00:00"
-    },
-    {
       "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
       "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
       "summary": "One person was killed and another wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman…",
@@ -3996,16 +4096,6 @@
       "published_at": "2026-12-12T18:21:12+00:00"
     },
     {
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "raw_context": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-12T18:15:40+00:00"
-    },
-    {
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures…",
@@ -4033,7 +4123,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-12T17:59:33+00:00"
+      "published_at": "2026-12-12T17:59:34+00:00"
     },
     {
       "title": "OpenAI reportedly sees major revenue slowdown",
@@ -4156,16 +4246,6 @@
       "published_at": "2026-12-12T13:47:17+00:00"
     },
     {
-      "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
-      "summary": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
-      "raw_context": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T13:25:48+00:00"
-    },
-    {
       "title": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
       "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
       "summary": "Larger and more expensive parties fit into a wider spending trend.",
@@ -4173,7 +4253,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-12T13:00:06+00:00"
+      "published_at": "2026-12-12T13:00:07+00:00"
     },
     {
       "title": "Time to get back into Fortnite",
@@ -4223,7 +4303,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-12T12:26:26+00:00"
+      "published_at": "2026-12-12T12:26:00+00:00"
     },
     {
       "title": "AI fan films have none of their low-budget predecessors’ human charm",
@@ -4254,16 +4334,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-12T10:01:53+00:00"
-    },
-    {
-      "title": "The Electrical Grid That Couldn’t Stay Current",
-      "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
-      "summary": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new…",
-      "raw_context": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-12T10:01:52+00:00"
     },
     {
       "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
@@ -4311,8 +4381,8 @@
       "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and…",
       "raw_context": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
+      "source": "NYT Business",
+      "category": "Business",
       "published_at": "2026-12-12T10:00:09+00:00"
     },
     {
@@ -4586,16 +4656,6 @@
       "published_at": "2026-12-11T13:44:53+00:00"
     },
     {
-      "title": "FERC to flex new transmission powers, but staffing could pose challenge",
-      "url": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
-      "summary": ". The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from…",
-      "raw_context": ". The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-11T13:44:26+00:00"
-    },
-    {
       "title": "The Chips at the Center of Everything",
       "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
       "summary": "“What exactly is a microchip?”",
@@ -4654,16 +4714,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-11T10:00:00+00:00"
-    },
-    {
-      "title": "A Kansas mayor detained by ICE faces fears of deportation",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6068022/a-kansas-mayor-detained-by-ice-faces-fears-of-deportation",
-      "summary": "Joe Ceballos was mayor of Coldwater, Kansas, until the state charged him with voter fraud. He was later detained by ICE and now fears deportation. He…",
-      "raw_context": "Joe Ceballos was mayor of Coldwater, Kansas, until the state charged him with voter fraud. He was later detained by ICE and now fears deportation. He spoke to his friend for StoryCorps.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T09:40:42+00:00"
     },
     {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
