@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/ryanair-reports-data-breach-affecting-half-a-million-passengers-1bbc58.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:14:55+00:00</news:publication_date>
+      <news:title>Ryanair and Jet2 hit by data breach on 575,000 passengers</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/1bbc58f49c.jpg?v=f9484d11</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/hack-exposes-passport-details-of-prince-harry-bill-gates-and-mor-3c64be.html</loc>
     <news:news>
       <news:publication>
@@ -12,20 +26,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/3c64bea6ac.jpg?v=72c05978</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/ryanair-reports-data-breach-affecting-half-a-million-passengers-1bbc58.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:37:42+00:00</news:publication_date>
-      <news:title>Ryanair and Jet2 hit by data breach on 575,000 passengers</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/1bbc58f49c.jpg?v=f9484d11</image:loc>
     </image:image>
   </url>
   <url>
@@ -1286,34 +1286,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/7952a0dd2d.jpg?v=e8c40958</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/fbi-director-kash-patel-made-unannounced-russia-visit-us-confirm-772eb9.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:20:41+00:00</news:publication_date>
-      <news:title>FBI Director Kash Patel made unannounced Russia visit, US confirms</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/772eb95f8e.jpg?v=56d03482</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/do-high-interest-rates-actually-bring-down-prices-256f34.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:43:20+00:00</news:publication_date>
-      <news:title>Do High Interest Rates Actually Bring Down Prices?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/256f34bd93.jpg?v=b7d7f392</image:loc>
     </image:image>
   </url>
 </urlset>

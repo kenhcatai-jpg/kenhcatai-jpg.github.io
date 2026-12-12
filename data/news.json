@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-12T10:05:36.625945+00:00",
-  "total": 428,
+  "updated_at": "2026-12-12T12:05:23.754304+00:00",
+  "total": 430,
   "articles": [
-    {
-      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-      "summary": "A security researcher successfully breached the border control systems of six nations, exposing the sensitive passport details of high-profile figures…",
-      "raw_context": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-      "image": "https://mwnwire.live/assets/images/3c64bea6ac.jpg?v=72c05978",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-12T09:02:33+00:00",
-      "card_summary": "A security researcher successfully breached the border control systems of six nations, exposing the sensitive passport details of high-profile figures…",
-      "image_credit": "Photo: 10 Downing Street / Wikimedia Commons (OGL 3)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bill_Gates_and_CEO_of_the_Bill_%26_Melinda_Gates_Foundation_Mark_Suzman_at_10_Downing_Street,_London,_UK_on_17_October_2024.jpg",
-      "image_license_name": "OGL 3",
-      "image_license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3"
-    },
     {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
@@ -25,12 +10,27 @@
       "image": "https://mwnwire.live/assets/images/1bbc58f49c.jpg?v=f9484d11",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-12T07:37:42+00:00",
+      "published_at": "2026-12-12T11:14:55+00:00",
       "card_summary": "Ryanair confirmed a data breach affecting roughly 500,000 passengers, identifying a security failure that exposed personal information across its network.",
       "image_credit": "Photo: Visual Content / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/143601516@N03/29972713206",
       "image_license_name": "CC BY",
       "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "summary": "A security researcher successfully breached the border control systems of six nations, exposing the sensitive passport details of high-profile figures…",
+      "raw_context": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+      "image": "https://mwnwire.live/assets/images/3c64bea6ac.jpg?v=72c05978",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-12T09:02:33+00:00",
+      "card_summary": "A security researcher successfully breached the border control systems of six nations, exposing the sensitive passport details of high-profile figures…",
+      "image_credit": "Photo: 10 Downing Street / Wikimedia Commons (OGL 3)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bill_Gates_and_CEO_of_the_Bill_%26_Melinda_Gates_Foundation_Mark_Suzman_at_10_Downing_Street,_London,_UK_on_17_October_2024.jpg",
+      "image_license_name": "OGL 3",
+      "image_license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3"
     },
     {
       "title": "Eastern Storm Flash Flood Risk: How Deep Is Too Deep to Drive Through Flood Water",
@@ -4307,6 +4307,16 @@
       "published_at": "2026-12-11T14:07:04+00:00"
     },
     {
+      "title": "The Electrical Grid That Couldn’t Stay Current",
+      "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+      "summary": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new…",
+      "raw_context": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-12T10:01:52+00:00"
+    },
+    {
       "title": "Musk building wall taller than the Great Wall to hush data center",
       "url": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
       "summary": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
@@ -4387,6 +4397,26 @@
       "published_at": "2026-12-11T19:00:00+00:00"
     },
     {
+      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+      "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+      "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+      "raw_context": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-12T10:01:37+00:00"
+    },
+    {
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
+      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-12T10:01:04+00:00"
+    },
+    {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
@@ -4395,16 +4425,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-11T16:10:27+00:00"
-    },
-    {
-      "title": "Iran War Could Usher in a New Energy World Order",
-      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
-      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-12T10:01:04+00:00"
     },
     {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -4477,16 +4497,6 @@
       "published_at": "2026-11-30T20:10:35+00:00"
     },
     {
-      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
-      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
-      "summary": "A rounding error for Microsoft. A big deal for open source developers",
-      "raw_context": "GitHub says it traced a \"hidden billing bug\" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a \"$1,000 fee on a $1,000 donation,\" detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a \"review\" by the Microsoft-owned code shack had found that fewer than \"20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay).\". She added that: \"The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended,\"…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T17:15:00+00:00"
-    },
-    {
       "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
       "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
       "summary": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows…",
@@ -4495,6 +4505,16 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-10T16:59:31+00:00"
+    },
+    {
+      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "summary": "A rounding error for Microsoft. A big deal for open source developers",
+      "raw_context": "GitHub says it traced a \"hidden billing bug\" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a \"$1,000 fee on a $1,000 donation,\" detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a \"review\" by the Microsoft-owned code shack had found that fewer than \"20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay).\". She added that: \"The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended,\"…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T17:15:00+00:00"
     },
     {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -4647,6 +4667,26 @@
       "published_at": "2026-12-12T03:35:00+00:00"
     },
     {
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "raw_context": "A number of people are dead and hundreds injured, local officials say.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-12T11:33:13+00:00"
+    },
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "raw_context": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-12T11:25:39+00:00"
+    },
+    {
       "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
       "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
       "summary": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among…",
@@ -4685,6 +4725,16 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-12T01:42:29+00:00"
+    },
+    {
+      "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
+      "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
+      "summary": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
+      "raw_context": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-12T10:01:52+00:00"
     },
     {
       "title": "12/11: CBS Evening News",
@@ -4897,16 +4947,6 @@
       "published_at": "2026-12-11T17:03:26+00:00"
     },
     {
-      "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
-      "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
-      "summary": "In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”",
-      "raw_context": "In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-11T16:29:23+00:00"
-    },
-    {
       "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
       "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
       "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or…",
@@ -4915,16 +4955,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-11T18:09:24+00:00"
-    },
-    {
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "raw_context": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-11T15:11:21+00:00"
     },
     {
       "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
@@ -4987,16 +5017,6 @@
       "published_at": "2026-12-11T15:59:27+00:00"
     },
     {
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-      "raw_context": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-11T12:32:25+00:00"
-    },
-    {
       "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
       "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
       "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a…",
@@ -5025,16 +5045,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-11T14:01:00+00:00"
-    },
-    {
-      "title": "The Chips at the Center of Everything",
-      "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
-      "summary": "“What exactly is a microchip?”",
-      "raw_context": "“What exactly is a microchip?”",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-11T12:56:05+00:00"
     },
     {
       "title": "Judge rules that Mangione will face New York trial on murder, weapons charges",
@@ -5255,6 +5265,16 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-11-23T21:46:34+00:00"
+    },
+    {
+      "title": "The Chips at the Center of Everything",
+      "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
+      "summary": "“What exactly is a microchip?”",
+      "raw_context": "“What exactly is a microchip?”",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-11T12:56:05+00:00"
     },
     {
       "title": "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
