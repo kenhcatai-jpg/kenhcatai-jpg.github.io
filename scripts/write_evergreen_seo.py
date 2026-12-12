@@ -581,7 +581,7 @@ def _inject_guide_link(paragraphs: list[str], guide_href: str, full_text: str) -
     updated = list(paragraphs)
     target_idx = len(updated) - 1
     for idx in range(len(updated) - 1, -1, -1):
-        if not updated[idx].startswith(("## ", "### ", "- ", "* ")):
+        if not updated[idx].startswith(("## ", "### ", "- ", "* ", "|")) and "\n|" not in updated[idx]:
             target_idx = idx
             break
     updated[target_idx] = updated[target_idx].rstrip() + " " + sentence
@@ -636,6 +636,26 @@ def generate_evergreen_article(topic: dict, key_idx: list[int]) -> dict | None:
     return None
 
 
+def _used_seo_slugs(state: dict) -> set[str]:
+    slugs: set[str] = set()
+    for p in state.get("published") or []:
+        for k in (p.get("target_slug", ""), p.get("keyword", "")):
+            if k:
+                slugs.add(build_keyword_plan.keyword_slug(str(k)))
+    if NICHE_LOG_PATH.exists():
+        try:
+            niche_log = json.loads(NICHE_LOG_PATH.read_text(encoding="utf-8"))
+            if isinstance(niche_log, list):
+                for x in niche_log:
+                    if isinstance(x, dict):
+                        for k in (x.get("target_slug", ""), x.get("primary_keyword", "")):
+                            if k:
+                                slugs.add(build_keyword_plan.keyword_slug(str(k)))
+        except Exception:
+            pass
+    return slugs
+
+
 def cmd_publish_local(
     args: argparse.Namespace,
     state: dict,
@@ -686,6 +706,9 @@ def cmd_publish_local(
         return 1
     secondary_kws = [str(x).strip() for x in (parsed.get("secondary_keywords") or []) if str(x).strip()][:5]
     target_slug = str(parsed.get("target_slug") or build_keyword_plan.keyword_slug(keyword)).strip()
+    if not args.force and target_slug and target_slug in _used_seo_slugs(state):
+        print(f"[EVERGREEN REJECT] Duplicate SEO slug across pipelines: {target_slug}", file=sys.stderr)
+        return 1
     mode = str(parsed.get("mode") or "antigravity_evergreen").strip()
     pillar = str(parsed.get("pillar") or "").strip()
     backlog_id = str(parsed.get("backlog_id") or "").strip()
@@ -714,12 +737,25 @@ def cmd_publish_local(
     out_img_path = Path(f"assets/images/{img_id}.jpg")
 
     raw_bytes = img_in_path.read_bytes()
+    if not args.force and media_engine._is_duplicate_media(
+        args.source_url or "",
+        raw_bytes,
+        media_engine._load_used_history(),
+        media_engine._load_used_urls(),
+    ):
+        print(f"[EVERGREEN REJECT] Duplicate image detected in 7-day history: {img_in_path}", file=sys.stderr)
+        return 1
     if not media_engine._process_and_save(raw_bytes, out_img_path, is_portrait_bias=False, apply_grade=True):
         print(f"[EVERGREEN ERR] Failed to process image: {img_in_path}", file=sys.stderr)
         return 1
 
     saved_bytes = out_img_path.read_bytes()
-    media_engine._record_used_media(args.source_url or f"antigravity://{img_id}", saved_bytes, img_id)
+    media_engine._record_used_media(
+        args.source_url or f"antigravity://{img_id}",
+        raw_bytes,
+        img_id,
+        out_raw=saved_bytes,
+    )
 
     img_ver = hashlib.md5(saved_bytes).hexdigest()[:8]
     pub_img = f"https://mwnwire.live/assets/images/{img_id}.jpg?v={img_ver}"

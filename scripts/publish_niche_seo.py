@@ -213,12 +213,25 @@ def cmd_publish(args: argparse.Namespace) -> int:
     out_img_path = Path(f"assets/images/{img_id}.jpg")
 
     raw_bytes = img_in_path.read_bytes()
+    if not args.force and media_engine._is_duplicate_media(
+        args.source_url or "",
+        raw_bytes,
+        media_engine._load_used_history(),
+        media_engine._load_used_urls(),
+    ):
+        print(f"[NICHE SEO REJECT] Duplicate image detected in 7-day history: {img_in_path}", file=sys.stderr)
+        return 1
     if not media_engine._process_and_save(raw_bytes, out_img_path, is_portrait_bias=False, apply_grade=True):
         print(f"[NICHE SEO ERR] Failed to process image: {img_in_path}", file=sys.stderr)
         return 1
 
     saved_bytes = out_img_path.read_bytes()
-    media_engine._record_used_media(args.source_url or f"antigravity://{img_id}", saved_bytes, img_id)
+    media_engine._record_used_media(
+        args.source_url or f"antigravity://{img_id}",
+        raw_bytes,
+        img_id,
+        out_raw=saved_bytes,
+    )
 
     now_iso = datetime.now(timezone.utc).isoformat()
     img_ver = hashlib.md5(saved_bytes).hexdigest()[:8]
