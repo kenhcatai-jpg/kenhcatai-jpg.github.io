@@ -1,39 +1,40 @@
 {
-  "updated_at": "2026-12-11T22:08:20.559587+00:00",
+  "updated_at": "2026-12-12T20:06:38.284702+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-12T04:11:47+07:00",
-  "topic_weights_updated_at": "2026-12-11T23:18:41+07:00",
-  "total_sessions_7d": 188,
+  "ga4_updated_at": "2026-12-13T02:11:38+07:00",
+  "topic_weights_updated_at": "2026-12-13T00:53:44+07:00",
+  "total_sessions_7d": 237,
   "threshold_sessions": 200,
-  "mode": "ramp_up",
-  "mode_label": "Chạy đà (<200 sessions)",
+  "mode": "full_70_30",
+  "mode_label": "Tối ưu đầy đủ (70/30)",
   "policy": {
     "exploit_ratio": 0.7,
     "explore_ratio": 0.3,
     "min_diversity_ratio": 0.3,
     "weight_bounds": [
-      0.8,
-      1.2
+      0.6,
+      1.8
     ]
   },
   "applied_category_weights": {
-    "Readiness": 1.12,
-    "Earth": 1.05,
-    "Business": 1.2,
-    "US & Canada": 1.2,
-    "Innovation": 1.2,
-    "World": 0.96,
+    "Readiness": 1.1,
+    "Earth": 1.03,
+    "Business": 1.55,
+    "US & Canada": 1.6,
+    "Innovation": 1.22,
+    "World": 0.99,
     "Culture": 0.93,
     "Sport": 0.9
   },
   "top_categories": [
+    "US & Canada",
     "Business",
-    "US & Canada"
+    "Innovation"
   ],
   "top_duration_samples": [
     {
@@ -46,7 +47,7 @@
     },
     {
       "page_path": "/articles/chicago-med-star-marlyne-barrett-dies-aged-48-71184f.html",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "title": "Chicago Med Star Marlyne Barrett Dies Aged 48",
       "lead": "Marlyne Barrett, a veteran of American television known for her roles in Chicago Med and The Wire, has died at the age of 48. A representative for the actress c",
       "avg_duration_sec": 286.6,
       "sessions": 2,
@@ -88,9 +89,9 @@
     }
   ],
   "last_run_summary": {
-    "wrote": 6,
+    "wrote": 2,
     "held": 0,
-    "internal_links_inserted": 2,
-    "candidates": 154
+    "internal_links_inserted": 4,
+    "candidates": 30
   }
 }
