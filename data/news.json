@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T16:05:29.412649+00:00",
-  "total": 432,
+  "updated_at": "2026-12-12T18:05:32.877215+00:00",
+  "total": 427,
   "articles": [
     {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -4327,6 +4327,36 @@
       "published_at": "2026-12-12T10:01:52+00:00"
     },
     {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures…",
+      "raw_context": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new…",
+      "raw_context": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows. \"It measures queries, not communities.\". Gi … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-12T17:24:57+00:00"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "raw_context": "OpenAI reportedly missed most of its revenue targets in November.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-12T17:27:55+00:00"
+    },
+    {
       "title": "FERC to flex new transmission powers, but staffing could pose challenge",
       "url": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
       "summary": ". The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from…",
@@ -4335,26 +4365,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-11T13:44:26+00:00"
-    },
-    {
-      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-      "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-      "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
-      "raw_context": "The de facto framework for AI development, PyTorch enjoys wide support but has traditionally delivered mediocre performance. However, Meta, the company behind the open source machine learning framework, and Nvidia are working hard to change that. In a blog post published on Thursday, the duo detailed several improvements which demonstrate major speedups for training Meta's open-weight Muse Spark Open model release. The optimizations are primarily centered around TorchTitan, an open source PyTorch training library, and were validated against both Nvidia's last-gen GB300 NVL72 and current-gen Vera Rubin NVL72 rack systems, where they claim to have achieved a 2x to 4x speedup over the baseline when using 64 of the GPUs. The other eight presumably functioned as hot spares, as Meta has previously discussed. These improvements came in several forms, with the majority aimed at taking better advantage of the machines' large compute domains and speedy GPU-to-CPU interconnects, which provide…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T21:56:04+00:00"
-    },
-    {
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-      "raw_context": "A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.”. Both…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T21:14:28+00:00"
     },
     {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -4375,16 +4385,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-12T10:00:09+00:00"
-    },
-    {
-      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO reported",
-      "raw_context": "The Microsoft IIS vulns keep coming, with Redmond issuing an emergency patch for another critical flaw already under attack. The US and Australian governments have both issued patch warnings, with Australia calling for “urgent action.”. “Microsoft rates this vulnerability Critical, and we are aware of active exploitation,” Redmond warned . “We strongly recommend that customers install the update promptly, starting with Internet-facing IIS servers and systems that host sensitive or business-critical applications.”. Redmond disclosed the newer vulnerability, CVE-2026-105519 , on Thursday and also released an out-of-band security update to fix the bug in its Internet Information Services (IIS) web server software. To exploit the flaw, the affected application must use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint, which aren’t present in every deployment. But assuming they are, unauthenticated attackers can send a network request to an…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T19:31:02+00:00"
     },
     {
       "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
@@ -4477,16 +4477,6 @@
       "published_at": "2026-12-10T16:59:31+00:00"
     },
     {
-      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
-      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
-      "summary": "A rounding error for Microsoft. A big deal for open source developers",
-      "raw_context": "GitHub says it traced a \"hidden billing bug\" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a \"$1,000 fee on a $1,000 donation,\" detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a \"review\" by the Microsoft-owned code shack had found that fewer than \"20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay).\". She added that: \"The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended,\"…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T17:15:00+00:00"
-    },
-    {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came…",
@@ -4505,16 +4495,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-10T23:03:46+00:00"
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless…",
-      "raw_context": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-10T21:14:59+00:00"
     },
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -4567,6 +4547,46 @@
       "published_at": "2026-12-10T11:00:26+00:00"
     },
     {
+      "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
+      "url": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
+      "summary": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
+      "raw_context": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T18:03:16+00:00"
+    },
+    {
+      "title": "Government shutdown averted as Trump signs short-term funding bill",
+      "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+      "summary": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown.",
+      "raw_context": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T18:02:33+00:00"
+    },
+    {
+      "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
+      "summary": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the…",
+      "raw_context": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T17:59:33+00:00"
+    },
+    {
+      "title": "ICE Claims Authority to Investigate Its Own Shootings",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+      "summary": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration…",
+      "raw_context": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T17:57:53+00:00"
+    },
+    {
       "title": "In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols",
       "url": "https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html",
       "summary": "The street patrols do not just involve F.B.I. investigators who work in or near the city. They are also pulling in personnel from other cities and…",
@@ -4577,16 +4597,6 @@
       "published_at": "2026-12-12T15:50:34+00:00"
     },
     {
-      "title": "ICE Claims Authority to Investigate Its Own Shootings",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
-      "summary": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration…",
-      "raw_context": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T15:35:57+00:00"
-    },
-    {
       "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
       "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
       "summary": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror. Death Valley national park, famed for…",
@@ -4595,6 +4605,16 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-12T15:00:37+00:00"
+    },
+    {
+      "title": "12/12: CBS Saturday Morning",
+      "url": "https://www.cbsnews.com/video/121226-cbs-saturday-morning/",
+      "summary": "A factory explosion in Serbia wounded hundreds. Plus, a shooting at a Milwaukee Islamic center was a targeted attack, police say. All this and more.",
+      "raw_context": "A factory explosion in Serbia wounded hundreds. Plus, a shooting at a Milwaukee Islamic center was a targeted attack, police say. All this and more.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T14:00:00+00:00"
     },
     {
       "title": "We traced the path of a bootleg weight-loss drug. Here's where it led.",
@@ -4667,6 +4687,16 @@
       "published_at": "2026-12-12T10:00:26+00:00"
     },
     {
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "raw_context": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-12T18:04:30+00:00"
+    },
+    {
       "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
       "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
       "summary": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’. Women involved in the…",
@@ -4677,14 +4707,34 @@
       "published_at": "2026-12-12T09:00:31+00:00"
     },
     {
-      "title": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 1,600 people have been injured, and at least 11 killed, in the blasts at the explosives factory, emergency services say.",
-      "raw_context": "More than 1,600 people have been injured, and at least 11 killed, in the blasts at the explosives factory, emergency services say.",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "raw_context": "Bart De Wever quits after months of failed negotiations over the country's budget.",
       "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-12T15:35:50+00:00"
+      "published_at": "2026-12-12T17:15:24+00:00"
+    },
+    {
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to…",
+      "raw_context": "This is what a Switch 2 looks like with a glossy glass protector attached to its screen. | Image: Cameron Faulkner / The Verge A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors on my console at an alarming rate, more than any sane person should, and here are the most important takeaways: Do not buy a flimsy plastic screen protector. They are a waste of money and won’t protect your console. It’s impossible to tell different brands’ protectors apart once they’re on your screen; product packaging and the installation process are the biggest differences (and key factors that increase cost). Some protectors are glossy and some anti-reflective, each with its own trade-offs. For my money, glossy is the way to go. The matte…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X,…",
+      "raw_context": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X , the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today. Your secret recovery phrase is not affected. Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. This followed users reporting online that their accounts had been drained. Galaxy said that it had identified 22 Taproot addresses … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-12T17:20:14+00:00"
     },
     {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
@@ -4747,6 +4797,16 @@
       "published_at": "2026-12-12T03:35:00+00:00"
     },
     {
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "raw_context": "A number of people are dead and hundreds injured, local officials say.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-12T11:33:13+00:00"
+    },
+    {
       "title": "Teenage Engineering’s KO-Amp is almost a knockout",
       "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
       "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a…",
@@ -4755,16 +4815,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-12T14:00:00+00:00"
-    },
-    {
-      "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
-      "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
-      "summary": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among…",
-      "raw_context": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T02:18:53+00:00"
     },
     {
       "title": "Woman delivers annual card to trooper who arrested her for DUI",
@@ -4837,6 +4887,16 @@
       "published_at": "2026-12-12T07:42:08+00:00"
     },
     {
+      "title": "Lego owner set to take over UK theme park giant",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+      "raw_context": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-12T07:25:38+00:00"
+    },
+    {
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
       "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
@@ -4845,16 +4905,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-12T06:02:14+00:00"
-    },
-    {
-      "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
-      "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
-      "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version",
-      "raw_context": "With Linux 7.4, Android's Binder driver exists only in Rust. It is the clearest sign yet that Rust has moved from the kernel's fringe into code that billions of devices depend on. A year ago, Rust stopped being an experimental language in Linux . Now with the forthcoming Xmas release of Linux 7.4 , the Rust version of Android Binder is replacing the C version. Not sitting to one side, not an optional version. It's replacing it lock, stock, and two smoking barrels. That's a huge honking deal. Why? Because Binder is Android's inter-process communication (IPC) driver. Binder handles every Android screen touch, permission check and cross-app message. In the pull request, Linux kernel stable maintainer Greg Kroah-Hartman wrote that the Rust version \"is stable and will be used going forward in a few billion devices. Great job.\" . Why did Binder become the first major Linux system written in C to be replaced by its Rust twin? Carlos Llamas, a prominent Google Android Kernel Software…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-12T08:33:00+00:00"
     },
     {
       "title": "Police came to their house 55 times. No crime had been committed there.",
@@ -4897,16 +4947,6 @@
       "published_at": "2026-12-12T00:11:21+00:00"
     },
     {
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-      "raw_context": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-11T19:32:10+00:00"
-    },
-    {
       "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
       "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
       "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside…",
@@ -4915,16 +4955,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-11T21:30:00+00:00"
-    },
-    {
-      "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
-      "summary": "",
-      "raw_context": "",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T10:00:00+00:00"
     },
     {
       "title": "Hundreds of immigrants join in detention center hunger strikes",
@@ -4941,6 +4971,16 @@
       "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
       "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for…",
       "raw_context": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles. (Image credit: Bill Chappell/NPR).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
+      "summary": "",
+      "raw_context": "",
       "image": "",
       "source": "NPR National",
       "category": "US & Canada",
@@ -4965,46 +5005,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-11T09:40:42+00:00"
-    },
-    {
-      "title": "Matic is making a robot with arms",
-      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot…",
-      "raw_context": "Matic, the robot vacuum maker, is planning to launch a new robot next spring.﻿ | Image: Matic Robots The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\". An accompanying image reveals the robot is about the size of a small child, with an oblong body and long white arms that can navigate your house to tidy up toys and other clutter. Codenamed Droid, a full reveal, along with a new name, is promised in spring 2027. \"Droid is the next step towards the autonomous housekeeper that eliminates drudgery of home chores,\" Mehul Nariyawala, president and co-found … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-11T20:46:00+00:00"
-    },
-    {
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-      "raw_context": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-11T17:48:41+00:00"
-    },
-    {
-      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until…",
-      "raw_context": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the best games of 2026 that only just recently dropped temporarily to $39.99. Sony is offering the digital version of the game for $39.89 on the PlayStation Store , and so is Nintendo . Not to be left out, the Steam PC version is a touch cheaper than the already-low price by way of Newegg . The auto-applying code ( EPF57257 , just in case) brings it down to $31.99. I recently took advantage of this deal. Resident Evil Requiem. Where to Buy: $69.99 $34.99 at Amazon (PS5) . $69.99 $34.99 at Amazon (Nintendo Switch 2) . Requiem has an interesting dual protagonist structure that makes it different from previous mainline Resident Evil games, and their respective sections vary up the…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-11T20:00:00+00:00"
-    },
-    {
-      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-      "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
-      "summary": "Repo slinger softens prompt language but leaves admins without an opt-out",
-      "raw_context": "GitLab is quietly directing users' AI agents to",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T17:56:49+00:00"
     },
     {
       "title": "The AP1000 is ready. No one wants to go first after Vogtle.",
@@ -5227,16 +5227,6 @@
       "published_at": "2026-12-11T13:44:53+00:00"
     },
     {
-      "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
-      "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
-      "summary": "'Your system is failing, and yet you're getting more money'",
-      "raw_context": "Larry Ellison blamed inconsistent procedures across Veterans Affairs hospitals for Oracle's troubled electronic health records rollout, as US lawmakers challenge a roughly $17 billion increase in the project's contract ceiling. The ceiling increase was agreed in August 2026, taking the contract's maximum value to approximately $26.94 billion. Appearing before the House Veterans' Affairs Committee, Oracle's co-founder, chairman, and CTO said the company had needed two years to redesign the system. Lawmakers questioned why Oracle hadn't understood the problems when it bought original contractor Cerner. Oracle acquired Cerner for $28.3 billion in June 2022. A Senate committee heard in July 2022 that the system was harming patients and the VA delayed pending deployments in October that year. In April 2023, the project was indefinitely suspended . However, in February 2025, the project was restarted with a $330 million payment to Oracle. The system is currently live in 11 percent of VA…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T16:25:00+00:00"
-    },
-    {
       "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
       "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security…",
@@ -5245,16 +5235,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-11T16:05:06+00:00"
-    },
-    {
-      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release…",
-      "raw_context": "Enterprises have been swift to embrace AI-based software development tools as the high speed at which they generate code promises to boost productivity considerably. Developers are coding much more now than before the emergence of AI tooling, says Sahil Mohan Bansal, senior product manager at CodeRabbit , the governance platform for agentic software. But a big problem today is that while code generation may have become significantly faster, this has not necessarily translated into swifter software delivery. This is because most organizations have not updated and automated the rest of their software development lifecycle (SDLC) to the same extent. The upshot is the creation of bottlenecks further downstream, which is putting the brakes on how much code developers can ultimately ship. \"There simply aren't enough human hours in the day to keep up with the volume, the explosion of the code that human engineers need to understand, test, validate, and secure.\" Bansal explains. \"The world…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T16:00:00+00:00"
     },
     {
       "title": "Jensen Huang had another bad day in Congress",
@@ -5287,16 +5267,6 @@
       "published_at": "2026-12-11T11:48:18+00:00"
     },
     {
-      "title": "VIP passports exposed by Swiss cheese border security",
-      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-      "raw_context": "Security flaws in six countries' immigration systems exposed passport scans and travel records belonging to world leaders, tech bosses, royals, and other travelers, according to researcher Eaton Zveare. Zveare said the passport scans of former UK prime ministers Sir Tony Blair and Boris Johnson – as well as UK royals Harry Mountbatten-Windsor, Meghan Markle, and Edward Mountbatten-Windsor – were among the cache exposed by the security flaws. Asked about the exposed British passport records, a UK government spokesperson told The Register : \"We are urgently investigating a potential breach of British nationals' data from international databases. While that investigation continues, it would be inappropriate to comment further.\". Also affected were tech magnates Sam Altman and Bill Gates, European politicians Emmanuel Macron, Frank-Walter Steinmeier, and António Costa, and Indian prime minister Narendra Modi, all of whom had their visa applications exposed, revealing passport and contact…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T14:01:00+00:00"
-    },
-    {
       "title": "The Chips at the Center of Everything",
       "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
       "summary": "“What exactly is a microchip?”",
@@ -5305,16 +5275,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-11T12:56:05+00:00"
-    },
-    {
-      "title": "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
-      "url": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html",
-      "summary": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.",
-      "raw_context": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-11T10:00:46+00:00"
     },
     {
       "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
@@ -5377,6 +5337,16 @@
       "published_at": "2026-12-10T06:00:20+00:00"
     },
     {
+      "title": "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
+      "url": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html",
+      "summary": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.",
+      "raw_context": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-11T10:00:46+00:00"
+    },
+    {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
@@ -5385,16 +5355,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-10T21:02:53+00:00"
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "raw_context": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-10T18:49:39+00:00"
     },
     {
       "title": "This Was the Year A.I. in Documentaries Became (Worryingly) Widespread",
@@ -5454,7 +5414,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-12T14:39:10+00:00"
+      "published_at": "2026-12-12T17:01:22+00:00"
     },
     {
       "title": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
@@ -5465,16 +5425,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-12T15:24:18+00:00"
-    },
-    {
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you…",
-      "raw_context": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. Open this post in the browser to view the embed. This year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings , Play-Doh flowers , sleek beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptio … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-11T20:00:00+00:00"
     }
   ]
 }
