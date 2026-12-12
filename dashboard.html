@@ -963,7 +963,7 @@
       <div class="kpi-grid">
         <div class="kpi kpi-hero">
           <div class="kpi-hero-main">
-            <div class="kpi-label">Reach 10 bài gần nhất</div>
+            <div class="kpi-label" id="k-reach-lbl">Reach 10 bài gần nhất</div>
             <div id="k-reach" class="kpi-val">0</div>
           </div>
           <div id="k-range-lbl" class="kpi-sub">Snapshot mới nhất</div>
@@ -974,14 +974,14 @@
           <div id="k-delta" class="kpi-sub muted">Cập nhật 3 lần/ngày</div>
         </div>
         <div class="kpi">
-          <div class="kpi-label">Lượt xem 10 bài</div>
+          <div class="kpi-label" id="k-views-lbl">Lượt xem 10 bài</div>
           <div id="k-views" class="kpi-val">0</div>
-          <div class="kpi-sub muted">Không cộng dồn trùng lặp</div>
+          <div id="k-views-sub" class="kpi-sub muted">Không cộng dồn trùng lặp</div>
         </div>
         <div class="kpi">
-          <div class="kpi-label">Tương tác 10 bài</div>
+          <div class="kpi-label" id="k-eng-lbl">Tương tác 10 bài</div>
           <div id="k-eng" class="kpi-val">0</div>
-          <div class="kpi-sub muted">Like · Comment · Share</div>
+          <div id="k-eng-sub" class="kpi-sub muted">Like · Comment · Share</div>
         </div>
         <div class="kpi">
           <div class="kpi-label">Tổng Follower</div>
@@ -993,7 +993,10 @@
       <div class="charts-grid">
         <div class="panel">
           <h2>
-            <span>Reach &amp; Traffic Web theo ngày</span>
+            <span class="panel-title-wrap">
+              <span>Reach &amp; Traffic Web theo ngày</span>
+              <span id="fb-mode-badge" class="badge sky hidden" title="Chế độ Daily Delta: tính lượng Reach/Views/Tương tác phát sinh mới trong ngày trên 30 bài gần nhất/page; các ngày lịch sử cũ giữ nguyên snapshot top 10.">Daily Delta</span>
+            </span>
             <span class="chart-legend">
               <span class="legend-item"><span class="legend-dot purple"></span>Reach</span>
               <span class="legend-item"><span class="legend-dot green"></span>Kéo về Web</span>
@@ -1016,7 +1019,8 @@
                 <th>#</th>
                 <th>Fanpage</th>
                 <th class="col-hide-xs">Page ID</th>
-                <th class="num">Reach</th>
+                <th class="num">Reach hôm nay</th>
+                <th class="num">Lũy kế 30 bài</th>
                 <th class="num">Lượt xem</th>
                 <th class="num">Tương tác</th>
                 <th class="num">Follower</th>
@@ -1459,39 +1463,68 @@
       const slice = fbDays >= 9999 ? dailyAll : dailyAll.slice(-fbDays);
       const firstD = fmtShortDate(slice[0]?.date);
       const lastD = fmtShortDate(slice[slice.length - 1]?.date);
-      document.getElementById("meta-line").textContent =
-        `Cập nhật ${fmtTimestamp(fbData.updated_at)} · Tích lũy ${dailyAll.length} ngày (${firstD} → ${lastD}) · Tự làm mới 3 lần/ngày`;
+      const dayReach = d => Number((d && (d.daily_reach ?? d.reach)) || 0);
+      const dayViews = d => Number((d && (d.daily_views ?? d.views)) || 0);
+      const dayEng = d => Number((d && (d.daily_engagement ?? d.engagement)) || 0);
 
       const latest = slice[slice.length - 1] || { date: "-", reach: 0, views: 0, engagement: 0, followers: 0 };
       const prev = slice[slice.length - 2] || null;
-      const delta = prev ? ((latest.reach || 0) - (prev.reach || 0)) : 0;
-      const peakReach = slice.length ? Math.max(...slice.map(d => Number(d.reach || 0))) : 0;
+      const isDeltaMode = fbData.metric_mode === "daily_delta" || latest.metric_mode === "daily_delta";
 
-      document.getElementById("k-reach").textContent = fmt(latest.reach || 0);
+      document.getElementById("meta-line").textContent =
+        `Cập nhật ${fmtTimestamp(fbData.updated_at)} · Tích lũy ${dailyAll.length} ngày (${firstD} → ${lastD}) · Tự làm mới 3 lần/ngày` +
+        (isDeltaMode ? " · Chế độ đo: Daily Delta (phát sinh mới/ngày, quét 30 bài/page)" : "");
+
+      const modeBadge = document.getElementById("fb-mode-badge");
+      if (modeBadge) modeBadge.classList.toggle("hidden", !isDeltaMode);
+
+      const latestReach = dayReach(latest);
+      const latestViews = dayViews(latest);
+      const latestEng = dayEng(latest);
+      const delta = prev ? (latestReach - dayReach(prev)) : 0;
+      const peakReach = slice.length ? Math.max(...slice.map(dayReach)) : 0;
+
+      const reachLblEl = document.getElementById("k-reach-lbl");
+      const viewsLblEl = document.getElementById("k-views-lbl");
+      const viewsSubEl = document.getElementById("k-views-sub");
+      const engLblEl = document.getElementById("k-eng-lbl");
+      const engSubEl = document.getElementById("k-eng-sub");
+      if (isDeltaMode) {
+        if (reachLblEl) reachLblEl.textContent = "Reach phát sinh hôm nay";
+        if (viewsLblEl) viewsLblEl.textContent = "Lượt xem hôm nay";
+        if (viewsSubEl) viewsSubEl.textContent = latest.lifetime_views != null ? `Lũy kế 30 bài: ${fmt(latest.lifetime_views)}` : "Phát sinh mới trong ngày";
+        if (engLblEl) engLblEl.textContent = "Tương tác hôm nay";
+        if (engSubEl) engSubEl.textContent = latest.lifetime_engagement != null ? `Lũy kế 30 bài: ${fmt(latest.lifetime_engagement)}` : "Like · Comment · Share";
+      }
+
+      document.getElementById("k-reach").textContent = fmt(latestReach);
       document.getElementById("k-range-lbl").textContent = `Đỉnh ${fbDays >= 9999 ? "toàn kỳ" : fbDays + " ngày"}: ${fmt(peakReach)}`;
       document.getElementById("k-latest-lbl").textContent = `Biến động · ${fmtShortDate(latest.date)}`;
-      document.getElementById("k-latest").textContent = prev ? `${delta >= 0 ? "+" : ""}${fmt(delta)}` : fmt(latest.reach || 0);
+      document.getElementById("k-latest").textContent = prev ? `${delta >= 0 ? "+" : ""}${fmt(delta)}` : fmt(latestReach);
       const deltaEl = document.getElementById("k-delta");
       deltaEl.textContent = prev ? "So với ngày liền trước" : "Ngày đầu ghi nhận";
       deltaEl.className = "kpi-sub " + (!prev ? "muted" : delta >= 0 ? "" : "neg");
-      document.getElementById("k-views").textContent = fmt(latest.views || 0);
-      document.getElementById("k-eng").textContent = fmt(latest.engagement || 0);
+      document.getElementById("k-views").textContent = fmt(latestViews);
+      document.getElementById("k-eng").textContent = fmt(latestEng);
       document.getElementById("k-fol").textContent = fmt(latest.followers || 0);
 
       const webDailyMap = {};
       ((webData && webData.traffic && webData.traffic.fb_daily) || []).forEach(d => {
         if (d && d.date) webDailyMap[d.date] = (webDailyMap[d.date] || 0) + Number(d.visits || 0);
       });
-      const maxR = Math.max(1, ...slice.map(d => Number(d.reach || 0)));
+      const maxR = Math.max(1, ...slice.map(dayReach));
       const maxW = Math.max(1, ...slice.map(d => webDailyMap[d.date] || 0));
       document.getElementById("daily-chart").innerHTML = slice.map(d => {
-        const reach = Number(d.reach || 0);
+        const reach = dayReach(d);
         const webVisits = webDailyMap[d.date] || 0;
         const reachPct = reach > 0 ? Math.max(6, Math.round((reach / maxR) * 82)) : 2;
         const webPct = webVisits > 0 ? Math.max(6, Math.round((webVisits / maxW) * 82)) : 2;
+        const reachTip = d.metric_mode === "daily_delta"
+          ? `${d.date} · Reach phát sinh mới: ${fmt(reach)}${d.lifetime_reach != null ? ` · Lũy kế 30 bài: ${fmt(d.lifetime_reach)}` : ""}`
+          : `${d.date} · Reach (snapshot top 10 cũ): ${fmt(reach)}`;
         return `<div class="bar-col dual">
           <div class="bar-pair">
-            <div class="bar-sub" title="${esc(d.date)} · Reach: ${fmt(reach)}">
+            <div class="bar-sub" title="${esc(reachTip)}">
               <div class="bar-val reach-val">${fmt(reach)}</div>
               <div class="bar-rect" style="height:${reachPct}%"></div>
             </div>
@@ -1508,25 +1541,38 @@
       const latestByPage = (latest && latest.by_page) || {};
       (fbData.pages || []).forEach(p => {
         const snap = latestByPage[p.page_id];
+        const dReach = snap ? Number(snap.daily_reach ?? snap.reach ?? 0) : Number(p.daily_reach ?? p.reach ?? 0);
+        const dViews = snap ? Number(snap.daily_views ?? snap.views ?? 0) : Number(p.daily_views ?? p.views ?? 0);
+        const dEng = snap ? Number(snap.daily_engagement ?? snap.engagement ?? 0) : Number(p.daily_engagement ?? p.engagement ?? 0);
+        const lReach = snap && snap.lifetime_reach != null ? Number(snap.lifetime_reach) : (p.lifetime_reach != null ? Number(p.lifetime_reach) : null);
+        const lViews = snap && snap.lifetime_views != null ? Number(snap.lifetime_views) : (p.lifetime_views != null ? Number(p.lifetime_views) : null);
+        const lEng = snap && snap.lifetime_engagement != null ? Number(snap.lifetime_engagement) : (p.lifetime_engagement != null ? Number(p.lifetime_engagement) : null);
         pageMap[p.page_id] = {
           ...p,
-          reach: snap ? (snap.reach || 0) : (p.reach || 0),
-          views: snap ? (snap.views || 0) : (p.views || 0),
-          engagement: snap ? (snap.engagement || 0) : (p.engagement || 0),
+          reach: dReach,
+          views: dViews,
+          engagement: dEng,
+          daily_reach: dReach,
+          daily_views: dViews,
+          daily_engagement: dEng,
+          lifetime_reach: lReach,
+          lifetime_views: lViews,
+          lifetime_engagement: lEng,
           followers: snap && snap.followers != null ? snap.followers : (p.followers || 0),
         };
       });
-      const ranked = Object.values(pageMap).sort((a, b) => b.reach - a.reach || b.followers - a.followers);
-      const maxP = Math.max(1, ...ranked.map(p => p.reach));
+      const ranked = Object.values(pageMap).sort((a, b) => b.daily_reach - a.daily_reach || (b.lifetime_reach || 0) - (a.lifetime_reach || 0) || b.followers - a.followers);
+      const maxP = Math.max(1, ...ranked.map(p => p.daily_reach));
 
       document.getElementById("top-pages").innerHTML = ranked.map(p => {
-        const w = Math.max(4, Math.round((p.reach / maxP) * 100));
+        const w = p.daily_reach > 0 ? Math.max(4, Math.round((p.daily_reach / maxP) * 100)) : 2;
         const refKey = p.channel ? "fb_" + String(p.channel).trim().toLowerCase() : (PAGE_ID_TO_REF[String(p.page_id)] || "");
         const col = PAGE_COLORS[refKey] || "#38bdf8";
-        return `<div class="h-row">
+        const tip = p.lifetime_reach != null ? `Reach hôm nay: ${fmt(p.daily_reach)} · Lũy kế 30 bài: ${fmt(p.lifetime_reach)}` : `Reach: ${fmt(p.daily_reach)}`;
+        return `<div class="h-row" title="${esc(tip)}">
           <a class="h-name" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${col};margin-right:6px;vertical-align:middle;"></span>${esc(p.name)} ↗</a>
           <div class="h-track"><div class="h-fill" style="width:${w}%;background:${col};"></div></div>
-          <div class="h-num">${fmt(p.reach)}</div>
+          <div class="h-num">${fmt(p.daily_reach)}</div>
         </div>`;
       }).join("");
 
@@ -1540,14 +1586,17 @@
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
         const col = PAGE_COLORS[refKey] || "#38bdf8";
         const chTag = refKey ? refKey.replace(/^fb_/, "").toUpperCase() : "";
+        const lifeReachTxt = p.lifetime_reach != null ? fmt(p.lifetime_reach) : "—";
+        const lifeTip = p.lifetime_reach != null ? `Lũy kế 30 bài: ${fmt(p.lifetime_reach)} reach · ${fmt(p.lifetime_views || 0)} views · ${fmt(p.lifetime_engagement || 0)} tương tác` : "";
         return `
         <tr>
           <td class="mono">${i + 1}</td>
           <td><a class="page-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${col};margin-right:6px;vertical-align:middle;"></span>${esc(p.name)} ↗</a>${chTag ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${col};color:${col};margin-left:4px;">${esc(chTag)}</span>` : ""}</td>
           <td class="mono col-hide-xs">${esc(p.page_id)}</td>
-          <td class="num">${fmt(p.reach)}</td>
-          <td class="num">${fmt(p.views)}</td>
-          <td class="num">${fmt(p.engagement)}</td>
+          <td class="num">${fmt(p.daily_reach)}</td>
+          <td class="num muted" title="${esc(lifeTip)}">${lifeReachTxt}</td>
+          <td class="num">${fmt(p.daily_views)}</td>
+          <td class="num">${fmt(p.daily_engagement)}</td>
           <td class="num">${fmt(p.followers)}</td>
           <td class="num" style="color:${webClicks > 0 ? 'var(--green)' : 'var(--muted)'}">${fmt(webClicks)}</td>
           <td class="num"><a class="open-btn" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Mở ↗</a></td>
@@ -1559,15 +1608,17 @@
         fbMobileCards.innerHTML = ranked.map((p, i) => {
           const refKey = p.channel ? "fb_" + String(p.channel).trim().toLowerCase() : (PAGE_ID_TO_REF[String(p.page_id)] || "");
           const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
+          const lifeReachTxt = p.lifetime_reach != null ? fmt(p.lifetime_reach) : "—";
           return `<div class="m-card">
             <div class="m-card-head">
               <a class="m-card-title" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span class="m-card-rank">#${i + 1}</span>${esc(p.name)}</a>
               <a class="open-btn" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Mở ↗</a>
             </div>
             <div class="m-card-metrics">
-              <div class="m-metric"><div class="m-metric-lbl">Reach</div><div class="m-metric-val">${fmt(p.reach)}</div></div>
-              <div class="m-metric"><div class="m-metric-lbl">Lượt xem</div><div class="m-metric-val">${fmt(p.views)}</div></div>
-              <div class="m-metric"><div class="m-metric-lbl">Tương tác</div><div class="m-metric-val">${fmt(p.engagement)}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Reach hôm nay</div><div class="m-metric-val">${fmt(p.daily_reach)}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Lũy kế 30 bài</div><div class="m-metric-val muted">${lifeReachTxt}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Lượt xem</div><div class="m-metric-val">${fmt(p.daily_views)}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Tương tác</div><div class="m-metric-val">${fmt(p.daily_engagement)}</div></div>
               <div class="m-metric"><div class="m-metric-lbl">Follower</div><div class="m-metric-val">${fmt(p.followers)}</div></div>
               <div class="m-metric"><div class="m-metric-lbl">Kéo về Web</div><div class="m-metric-val ${webClicks > 0 ? "green" : "muted"}">${fmt(webClicks)}</div></div>
             </div>
@@ -1726,7 +1777,7 @@
           fbData.pages.forEach(p => {
             const key = p.channel ? ("fb_" + String(p.channel).trim().toLowerCase()) : (PAGE_ID_TO_REF[String(p.page_id)] || "");
             const snap = byPage[p.page_id];
-            if (key) reachByUtm[key] = Number((snap ? snap.reach : p.reach) || 0);
+            if (key) reachByUtm[key] = Number((snap ? (snap.lifetime_reach ?? snap.daily_reach ?? snap.reach) : (p.lifetime_reach ?? p.daily_reach ?? p.reach)) || 0);
           });
         }
         const utmLabels = {
