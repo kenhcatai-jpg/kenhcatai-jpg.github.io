@@ -196,12 +196,15 @@ def fetch_feed(feed: dict) -> list[dict]:
         if _is_low_quality_headline(title):
             continue
         link = (item.findtext("link") or "").strip()
-        desc = clean_text(item.findtext("description") or "", 155)
+        raw_desc = item.findtext("description") or ""
+        raw_enc = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or ""
+        desc = clean_text(raw_desc, 155)
+        raw_context = clean_text(raw_enc if len(raw_enc) > len(raw_desc) else raw_desc, 1000)
         pub = parse_date(item.findtext("pubDate") or "")
         img = extract_image(item)
         if title and not is_stub_title(title) and link.startswith("http"):
             items.append({
-                "title": title, "url": link, "summary": desc, "image": img,
+                "title": title, "url": link, "summary": desc, "raw_context": raw_context, "image": img,
                 "source": feed["source"], "category": feed["category"], "published_at": pub,
             })
     if not items:
@@ -212,12 +215,15 @@ def fetch_feed(feed: dict) -> list[dict]:
                 continue
             link_el = entry.find("atom:link[@rel='alternate']", ns) or entry.find("atom:link", ns)
             link = (link_el.attrib.get("href", "") if link_el is not None else "").strip()
-            desc = clean_text(entry.findtext("atom:summary", "", ns) or entry.findtext("atom:content", "", ns), 155)
+            atom_sum = entry.findtext("atom:summary", "", ns) or ""
+            atom_cnt = entry.findtext("atom:content", "", ns) or ""
+            desc = clean_text(atom_sum or atom_cnt, 155)
+            raw_context = clean_text(atom_cnt if len(atom_cnt) > len(atom_sum) else atom_sum, 1000)
             pub = parse_date(entry.findtext("atom:published", "", ns) or entry.findtext("atom:updated", "", ns))
             img = extract_image(entry)
             if title and not is_stub_title(title) and link.startswith("http"):
                 items.append({
-                    "title": title, "url": link, "summary": desc, "image": img,
+                    "title": title, "url": link, "summary": desc, "raw_context": raw_context, "image": img,
                     "source": feed["source"], "category": feed["category"], "published_at": pub,
                 })
     return items
@@ -263,6 +269,8 @@ def main():
         if prev and prev.get("card_summary"):
             it["card_summary"] = prev["card_summary"]
             it["summary"] = prev["card_summary"]
+        if prev and not it.get("raw_context") and prev.get("raw_context"):
+            it["raw_context"] = prev["raw_context"]
         if prev and str(prev.get("image", "")).startswith("https://mwnwire.live/"):
             it["image"] = prev["image"]
             for k in ("image_credit", "image_source_url", "image_license_name", "image_license_url"):

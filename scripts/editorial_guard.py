@@ -117,6 +117,76 @@ def _source_mentioned(text: str, source_name: str) -> bool:
     return False
 
 
+_FACT_NUMBER_WHITELIST = {
+    "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10",
+    "12", "24", "30", "32", "40", "48", "60", "72", "100", "911",
+    "2024", "2025", "2026", "2027",
+}
+
+
+def _extract_numeric_tokens(text: str) -> set[str]:
+    nums: set[str] = set()
+    for m in re.finditer(r"\b\d[\d,]*(?:\.\d+)?\b", text or ""):
+        norm = m.group(0).replace(",", "").rstrip(".")
+        if norm:
+            nums.add(norm)
+    return nums
+
+
+def check_factual_grounding(paragraphs: list[str], source_text: str) -> list[str]:
+    """Verify no fabricated long quotes or unverified numbers in Lead / What Happened."""
+    reasons: list[str] = []
+    src = source_text or ""
+    src_low = re.sub(r"\s+", " ", src).lower()
+
+    # Rule A: No fabricated direct quotes (>= 5 words)
+    full_text = " ".join(paragraphs or [])
+    for qm in re.finditer(r'["\u201c]([^"\u201d]{12,})["\u201d]', full_text):
+        quote_str = re.sub(r"\s+", " ", qm.group(1)).strip()
+        q_words = re.findall(r"[a-z0-9]+", quote_str.lower())
+        if len(q_words) < 5:
+            continue
+        if quote_str.lower() in src_low:
+            continue
+        sig_q = [w for w in q_words if len(w) >= 4]
+        if sig_q:
+            hits = sum(1 for w in sig_q if re.search(r"\b" + re.escape(w) + r"\b", src_low))
+            if hits / len(sig_q) >= 0.75:
+                continue
+        reasons.append(f'fabricated direct quote not found in source: "{quote_str[:60]}"')
+        break
+
+    # Rule B: Numeric grounding in Lead + ## What Happened only
+    factual_slice: list[str] = []
+    for p in paragraphs or []:
+        s = p.strip()
+        if re.match(r"^##\s+(?:Why It Matters|Key Takeaways)", s, re.I):
+            break
+        if s.startswith(("## ", "### ")):
+            continue
+        factual_slice.append(s)
+
+    if factual_slice:
+        factual_text = " ".join(factual_slice)
+        src_nums = _extract_numeric_tokens(src)
+        unverified: list[str] = []
+        for m in re.finditer(r"(?:\$\s*)?\b\d[\d,]*(?:\.\d+)?(?:\s*%|(?:\s+percent))?", factual_text, re.I):
+            raw_tok = m.group(0).strip()
+            norm = re.sub(r"[\s$,%a-zA-Z]+", "", raw_tok).rstrip(".")
+            if not norm:
+                continue
+            if norm in _FACT_NUMBER_WHITELIST or norm in src_nums:
+                continue
+            if raw_tok not in unverified:
+                unverified.append(raw_tok)
+        if unverified:
+            reasons.append(
+                f"unverified number(s) in Lead/What Happened not present in source: {', '.join(unverified[:5])}"
+            )
+
+    return reasons
+
+
 def check_article_quality(
     paragraphs: list[str],
     *,
@@ -124,6 +194,7 @@ def check_article_quality(
     require_source: str | None = None,
     extra_sources: list[str] | None = None,
     min_paragraphs: int = 3,
+    source_text: str | None = None,
 ) -> list[str]:
     """Return list of quality-gate failure reasons; empty list means PASS."""
     reasons: list[str] = []
@@ -173,6 +244,9 @@ def check_article_quality(
                 f"formulaic closing cliché in final paragraph: {', '.join(matched_closings[:3])} "
                 "(end with a concrete fact, stakeholder reaction, or specific upcoming date/decision instead)"
             )
+
+    if source_text:
+        reasons.extend(check_factual_grounding(clean_paras, source_text))
 
     return reasons
 
@@ -275,7 +349,17 @@ def call_gemini_json(
                     with urllib.request.urlopen(req, timeout=timeout) as resp:
                         data = json.loads(resp.read().decode("utf-8"))
                     raw = data["candidates"][0]["content"]["parts"][0]["text"]
-                    return json.loads(raw)
+                    try:
+                        return json.loads(raw)
+                    except json.JSONDecodeError as je:
+                        if attempt < 3:
+                            print(f"[{pfx}RETRY-JSON] {model} Key #{key_idx + 1} truncated/invalid JSON ({je}), retrying...")
+                            time.sleep(2 * attempt)
+                            continue
+                        print(f"[{pfx}JSON-ERR] {model} Key #{key_idx + 1} invalid JSON after 3 attempts, trying next model...")
+                        hit_5xx = True
+                        overloaded_5xx = True
+                        break
                 except urllib.error.HTTPError as e:
                     if e.code in (500, 502, 503, 504):
                         if attempt < 3:
@@ -294,6 +378,17 @@ def call_gemini_json(
                             state[1] = key_idx
                         break
                     if e.code in (400, 404):
+                        err_body = ""
+                        try:
+                            err_body = e.read().decode("utf-8", errors="ignore").lower()
+                        except Exception:
+                            pass
+                        if e.code == 400 and ("api_key_invalid" in err_body or "api key not valid" in err_body or "permission" in err_body):
+                            print(f"[{pfx}ROTATE-400] {model} Key #{key_idx + 1} invalid/denied, switching to next key...")
+                            key_idx += 1
+                            if temp_model_idx == state[0]:
+                                state[1] = key_idx
+                            break
                         print(f"[{pfx}MODEL-SKIP] {model} returned HTTP {e.code}, falling back...")
                         key_idx = len(api_keys)
                         break

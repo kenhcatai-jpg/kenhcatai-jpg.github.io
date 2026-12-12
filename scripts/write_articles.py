@@ -206,6 +206,7 @@ def build_system_prompt(
     top_signals: list[str] | None = None,
     reels_signals: dict | None = None,
     ga4_style_hint: str = "",
+    word_range: tuple[int, int] = (480, 650),
 ) -> str:
     byline_hint, voice_guide = PERSONAS.get(category, PERSONAS["World"])
     sig_parts: list[str] = []
@@ -231,7 +232,7 @@ def build_system_prompt(
     return f"""You are a senior human journalist at an independent American newsroom ({byline_hint}).
 Voice & Angle: {voice_guide}
 {sig_line}
-Write an in-depth, original U.S. newsroom report (480 to 680 words total; NEVER under 450 words) based ONLY on the provided headline, source, category, and RSS summary.
+Write an in-depth, original U.S. newsroom report ({word_range[0]} to {word_range[1]} words total) based ONLY on the provided headline, source, category, and Source Context.
 
 REQUIRED STRUCTURE (use exact "## " section headings as separate strings in the "paragraphs" array):
 - Element 1 (Lead paragraph, NO heading): A crisp 1-2 sentence American newsroom lead (~35-45 words) stating the sharpest concrete development, named entity/number, and source attribution immediately.
@@ -244,11 +245,11 @@ REQUIRED STRUCTURE (use exact "## " section headings as separate strings in the 
 - Final element: 1 concise closing paragraph ending with a concrete next milestone, policy/market trade-off, or stakeholder decision—NEVER open the final paragraph with "Watch for...", "Attention now turns/shifts...", "All eyes...", or "The focus shifts...".
 
 STRICT EDITORIAL RULES:
-1. NEVER invent quotes, statistics, dates, polling numbers, or names not present in the input. You may add accurate, concise general context that helps a U.S. reader understand why the story matters.
+1. NEVER invent quotes, statistics, dates, polling numbers, or names not present in the input. NEVER use direct quotation marks ("...") unless quoting exact words from the input. NEVER introduce numbers, dollar amounts, or percentages in the Lead or "What Happened" section that are not in the input. You may add accurate, concise general context that helps a U.S. reader understand why the story matters.
 {attr_rule}
 3. Mix short punchy sentences (8-12 words) with fuller analytical ones, using active voice and concrete verbs. No inline markdown (**bold**, __italic__, `code`) inside paragraphs.
 4. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "crucial", "game-changer", "moreover", "furthermore", "paramount", "realm", "empower", "in conclusion", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
-5. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "3 min read" or "4 min read"), and "paragraphs" (array of strings matching the structure above, totaling 480-680 words).
+5. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "3 min read" or "4 min read"), and "paragraphs" (array of strings matching the structure above, totaling {word_range[0]}-{word_range[1]} words).
 """
 
 
@@ -264,6 +265,14 @@ def generate_article(
     target_paras = random.choice([4, 4, 5])
     primary_source = _clean_source_name(item.get("source", ""))
     extra_names = [_clean_source_name(s.get("source", "")) for s in (extra_sources or [])]
+    primary_context = (item.get("raw_context") or item.get("summary") or "").strip()
+    is_rich = len(extra_sources or []) >= 1 or len(primary_context) >= 320
+    word_range = (480, 650) if is_rich else (360, 460)
+    tier_label = "rich" if is_rich else "standard"
+    if status_out is not None:
+        status_out["tier"] = tier_label
+        status_out["context_len"] = len(primary_context)
+
     sys_prompt = build_system_prompt(
         item.get("category", "World"),
         target_paras,
@@ -272,18 +281,20 @@ def generate_article(
         top_signals,
         reels_signals,
         ga4_style_hint=ga4_style_hint,
+        word_range=word_range,
     )
     base_user_text = (
         f"Category: {item['category']}\n"
         f"Source: {primary_source}\n"
         f"Headline: {item['title']}\n"
-        f"RSS Summary: {item.get('summary', '')}\n"
+        f"Source Context: {primary_context}\n"
     )
     for idx, ex in enumerate(extra_sources or [], 1):
+        ex_ctx = (ex.get("raw_context") or ex.get("summary") or "").strip()
         base_user_text += (
             f"\nCorroborating Source {idx}: {_clean_source_name(ex.get('source', ''))}\n"
             f"Headline {idx}: {ex.get('title', '')}\n"
-            f"RSS Summary {idx}: {ex.get('summary', '')}\n"
+            f"Source Context {idx}: {ex_ctx}\n"
         )
 
     retry_feedback = ""
@@ -294,7 +305,7 @@ def generate_article(
         payload = json.dumps({
             "systemInstruction": {"parts": [{"text": sys_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-            "generationConfig": {"temperature": 0.72, "maxOutputTokens": 2400, "responseMimeType": "application/json"},
+            "generationConfig": {"temperature": 0.72, "maxOutputTokens": 4096, "responseMimeType": "application/json"},
         }).encode("utf-8")
 
         parsed = eg.call_gemini_json(payload, API_KEYS, MODEL_CHAIN, key_idx, timeout=45)
@@ -305,16 +316,20 @@ def generate_article(
             return None
 
         paras = [eg.strip_markdown(str(p)) for p in parsed["paragraphs"] if str(p).strip()]
-        target_min = 450 if attempt == 0 else 350
+        target_min = (450 if is_rich else 350) if attempt == 0 else (380 if is_rich else 350)
         failures = eg.check_article_quality(
             paras,
             min_words=target_min,
             require_source=primary_source,
             extra_sources=extra_names,
             min_paragraphs=6,
+            source_text=base_user_text,
         )
         if not failures:
             word_count = sum(len(re.sub(r"^(?:###?\s+|[-*]\s+)", "", p).split()) for p in paras)
+            if status_out is not None:
+                status_out["attempts"] = attempt + 1
+                status_out["word_count"] = word_count
             byline_default = PERSONAS.get(item.get("category", "World"), PERSONAS["World"])[0]
             return {
                 "byline": str(parsed.get("byline") or byline_default),
@@ -322,6 +337,9 @@ def generate_article(
                 "paragraphs": paras,
                 "written_at": datetime.now(timezone.utc).isoformat(),
             }
+        if status_out is not None and any("quote" in f or "unverified number" in f for f in failures):
+            status_out["fact_check_hit"] = True
+            status_out["fact_check_reasons"] = [f for f in failures if "quote" in f or "unverified number" in f]
         if attempt == 0:
             retry_feedback = "; ".join(failures)
             print(f"[QUALITY-RETRY] {item['title'][:55]} | {retry_feedback}")
@@ -440,7 +458,8 @@ def prioritize_unwritten(
 
 def main():
     parser = argparse.ArgumentParser(description="MWN Automated Newsroom Article Writer")
-    parser.add_argument("--dry-run", action="store_true", help="Generate 1 sample article without writing files")
+    parser.add_argument("--dry-run", action="store_true", help="Generate sample article(s) without writing files")
+    parser.add_argument("--dry-run-count", type=int, default=1, help="Number of articles to test in --dry-run mode")
     args = parser.parse_args()
 
     if not API_KEYS:
@@ -547,18 +566,35 @@ def main():
         if not unwritten:
             print("[DRY-RUN] No eligible candidates found.")
             return
-        cand = unwritten[0]
-        _, pillars, _ = eg.is_eligible_core_niche(cand)
-        extra_sources = find_corroborating_sources(cand, news.get("articles", []))
-        rep = generate_article(cand, key_idx, top_signals, extra_sources=extra_sources, reels_signals=reels_signals, ga4_style_hint=ga4_style_hint)
-        if not rep:
-            print("[DRY-RUN] Failed to generate article.")
-            return
-        wc = sum(len(re.sub(r"^(?:###?\s+|[-*]\s+)", "", p).split()) for p in rep["paragraphs"])
-        headings = [p for p in rep["paragraphs"] if p.startswith("## ")]
-        print(f"[DRY-RUN] Title: {cand.get('title')}")
-        print(f"[DRY-RUN] Source: {cand.get('source')} | Category: {cand.get('category')} | Pillars: {pillars}")
-        print(f"[DRY-RUN] WordCount: {wc} | ReadTime: {rep['read_time']} | Headings: {headings}")
+        sample_cands = unwritten[: max(1, args.dry_run_count)]
+        passed_1st, passed_retry, rejected, fc_hits = 0, 0, 0, 0
+        sample_printed = False
+        for i, cand in enumerate(sample_cands, 1):
+            _, pillars, _ = eg.is_eligible_core_niche(cand)
+            extra_sources = find_corroborating_sources(cand, news.get("articles", []))
+            st: dict = {}
+            rep = generate_article(cand, key_idx, top_signals, extra_sources=extra_sources, reels_signals=reels_signals, status_out=st, ga4_style_hint=ga4_style_hint)
+            if st.get("fact_check_hit"):
+                fc_hits += 1
+            if not rep:
+                rejected += 1
+                print(f"[DRY-RUN #{i}] REJECTED | tier={st.get('tier')} ctx={st.get('context_len')} | reason={st.get('reason')} | {cand.get('title', '')[:65]}")
+                continue
+            att = st.get("attempts", 1)
+            if att == 1:
+                passed_1st += 1
+            else:
+                passed_retry += 1
+            wc = st.get("word_count", 0)
+            print(f"[DRY-RUN #{i}] PASS (attempt={att}, fc_hit={bool(st.get('fact_check_hit'))}) | tier={st.get('tier')} ctx={st.get('context_len')} | words={wc} | pillars={pillars} | {cand.get('title', '')[:60]}")
+            if not sample_printed:
+                sample_printed = True
+                print("\n--- SAMPLE ARTICLE EXCERPT ---")
+                print(f"Title: {cand.get('title')}\nSource: {cand.get('source')} | Words: {wc}")
+                for p in rep["paragraphs"]:
+                    print(p)
+                print("--- END SAMPLE ---\n")
+        print(f"[DRY-RUN-STATS] total={len(sample_cands)} pass_1st={passed_1st} pass_retry={passed_retry} rejected={rejected} fact_check_hits={fc_hits}")
         return
     for rank_i, cand in enumerate(unwritten[:6], 1):
         sc = eg.score_article_priority(cand, now_ts=now_ts)
