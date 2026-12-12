@@ -734,7 +734,7 @@ def cmd_publish_local(
     uid = hashlib.md5(f"evergreen:{today_utc}:{keyword}".encode("utf-8")).hexdigest()[:8]
     synthetic_url = f"https://mwnwire.live/readiness/evergreen-{today_utc}-{uid}"
     img_id = hashlib.md5(synthetic_url.encode("utf-8")).hexdigest()[:10]
-    out_img_path = Path(f"assets/images/{img_id}.jpg")
+    out_img_path = Path(f"assets/images/{img_id}.webp")
 
     raw_bytes = img_in_path.read_bytes()
     if not args.force and media_engine._is_duplicate_media(
@@ -758,7 +758,7 @@ def cmd_publish_local(
     )
 
     img_ver = hashlib.md5(saved_bytes).hexdigest()[:8]
-    pub_img = f"https://mwnwire.live/assets/images/{img_id}.jpg?v={img_ver}"
+    pub_img = f"https://mwnwire.live/assets/images/{img_id}.webp?v={img_ver}"
     word_cnt = sum(len(p.split()) for p in paras)
 
     item = {

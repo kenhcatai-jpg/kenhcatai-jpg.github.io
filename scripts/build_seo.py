@@ -911,6 +911,14 @@ def main():
         except Exception:
             age_hours = 9999.0
         if age_hours <= 48.0 and len(news_urls_xml) < 1000:
+            img_loc = a.get("image") or ""
+            img_xml = (
+                f"    <image:image>\n"
+                f"      <image:loc>{esc(img_loc)}</image:loc>\n"
+                f"    </image:image>\n"
+                if img_loc.startswith("https://")
+                else ""
+            )
             news_urls_xml.append(
                 f"  <url>\n"
                 f"    <loc>{BASE_URL}/articles/{slug}.html</loc>\n"
@@ -922,13 +930,16 @@ def main():
                 f"      <news:publication_date>{esc(lastmod)}</news:publication_date>\n"
                 f"      <news:title>{esc(a['title'])}</news:title>\n"
                 f"    </news:news>\n"
+                f"{img_xml}"
                 f"  </url>"
             )
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls_xml) + "\n</urlset>\n"
     Path("sitemap.xml").write_text(sitemap, encoding="utf-8")
     news_sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" '
+        'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
         + "\n".join(news_urls_xml) + "\n</urlset>\n"
     )
     Path("news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")

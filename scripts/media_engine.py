@@ -102,7 +102,7 @@ def _scan_asset_hashes(exclude_id: str = "") -> tuple[set[str], list[int]]:
         sha_set: set[str] = set()
         dhash_list: list[int] = []
         if ASSETS_DIR.exists():
-            for fp in ASSETS_DIR.glob("*.jpg"):
+            for fp in (*ASSETS_DIR.glob("*.jpg"), *ASSETS_DIR.glob("*.webp")):
                 if exclude_id and fp.stem == exclude_id:
                     continue
                 try:
@@ -855,16 +855,25 @@ def _process_and_save(raw: bytes, out_path: Path, is_portrait_bias: bool = False
             im = ImageEnhance.Sharpness(im).enhance(1.08)
 
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        for q in (84, 78, 72, 66, 58, 52, 46, 40, 34):
-            buf = io.BytesIO()
-            save_kw = {"format": "JPEG", "quality": q, "optimize": True, "progressive": True}
-            if q <= 66:
-                save_kw["subsampling"] = "4:2:0"
-            im.save(buf, **save_kw)
-            data = buf.getvalue()
-            if len(data) <= MAX_BYTES or q == 34:
-                out_path.write_bytes(data)
-                return True
+        if out_path.suffix.lower() == ".webp":
+            for q in (80, 74, 68, 60, 52, 44):
+                buf = io.BytesIO()
+                im.save(buf, format="WEBP", quality=q, method=6)
+                data = buf.getvalue()
+                if len(data) <= MAX_BYTES or q == 44:
+                    out_path.write_bytes(data)
+                    return True
+        else:
+            for q in (84, 78, 72, 66, 58, 52, 46, 40, 34):
+                buf = io.BytesIO()
+                save_kw = {"format": "JPEG", "quality": q, "optimize": True, "progressive": True}
+                if q <= 66:
+                    save_kw["subsampling"] = "4:2:0"
+                im.save(buf, **save_kw)
+                data = buf.getvalue()
+                if len(data) <= MAX_BYTES or q == 34:
+                    out_path.write_bytes(data)
+                    return True
     except Exception:
         return False
     return False
@@ -1988,14 +1997,19 @@ def ensure_clean_image(
     """
     url_key = item.get("url") or item.get("title") or "story"
     img_id = hashlib.md5(url_key.encode("utf-8")).hexdigest()[:10]
-    rel_path = f"assets/images/{img_id}.jpg"
+    rel_path = f"assets/images/{img_id}.webp"
     out_path = Path(rel_path)
+    legacy_path = Path(f"assets/images/{img_id}.jpg")
     pub_url = f"{SITE_BASE}/{rel_path}"
 
     cred = (item.get("image_credit") or "").strip()
+    cur_img = str(item.get("image", ""))
     is_graphic_cred = "graphic:" in cred.lower() or "mwn editorial desk" in cred.lower()
-    if not force and not is_graphic_cred and out_path.exists() and out_path.stat().st_size > 12_000 and str(item.get("image", "")).startswith(f"{SITE_BASE}/assets/images/"):
-        return pub_url, cred or "Photo: Wikimedia Commons (Public Domain)", {"route": "cached", "vision": "reused local", "final_source": cred or "Photo: Wikimedia Commons (Public Domain)", "is_fallback": False, "img_id": img_id}
+    if not force and not is_graphic_cred and cur_img.startswith(f"{SITE_BASE}/assets/images/"):
+        if out_path.exists() and out_path.stat().st_size > 4_000:
+            return cur_img, cred or "Photo: Wikimedia Commons (Public Domain)", {"route": "cached", "vision": "reused local", "final_source": cred or "Photo: Wikimedia Commons (Public Domain)", "is_fallback": False, "img_id": img_id}
+        if legacy_path.exists() and legacy_path.stat().st_size > 12_000:
+            return cur_img, cred or "Photo: Wikimedia Commons (Public Domain)", {"route": "cached", "vision": "reused local", "final_source": cred or "Photo: Wikimedia Commons (Public Domain)", "is_fallback": False, "img_id": img_id}
 
     title = item.get("title", "")
     summary = item.get("summary", "")
@@ -2010,7 +2024,7 @@ def ensure_clean_image(
     context_queries = [q for q in (plan.get("context_queries") or []) if isinstance(q, str) and q.strip()][:3]
     ai_prompt = plan.get("ai_prompt") or title
 
-    if credit and out_path.exists() and out_path.stat().st_size > 10_000:
+    if credit and out_path.exists() and out_path.stat().st_size > 4_000:
         _mark_image_request_resolved(img_id)
         v_hash = hashlib.md5(out_path.read_bytes()).hexdigest()[:8]
         pub_url = f"{SITE_BASE}/{rel_path}?v={v_hash}"

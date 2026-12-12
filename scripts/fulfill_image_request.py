@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Two-way Antigravity <-> mwnwire.live image fulfillment helper.
-Converts a generated illustration into 1200x675 (<195KB) JPEG at assets/images/<img_id>.jpg,
+Converts a generated illustration into 1200x675 (<195KB) WebP at assets/images/<img_id>.webp,
 records its 7-day dHash, updates data/news.json + data/articles.json, and marks data/image_requests.json done.
 """
 import argparse
@@ -23,11 +23,11 @@ def _lookup_article_context(img_id: str, news: dict, arts: dict, drafts: dict, r
     for item in news.get("articles", []):
         u = item.get("url", "")
         uid = hashlib.md5((u or item.get("title") or "story").encode("utf-8")).hexdigest()[:10]
-        if uid == img_id or f"/{img_id}.jpg" in str(item.get("image", "")):
+        if uid == img_id or any(f"/{img_id}.{ext}" in str(item.get("image", "")) for ext in ("webp", "jpg")):
             return item.get("title", ""), item.get("summary", ""), item.get("category", "World")
     for u, art in arts.items():
         uid = hashlib.md5(u.encode("utf-8")).hexdigest()[:10]
-        if uid == img_id or f"/{img_id}.jpg" in str(art.get("image", "")):
+        if uid == img_id or any(f"/{img_id}.{ext}" in str(art.get("image", "")) for ext in ("webp", "jpg")):
             return art.get("title", ""), art.get("summary", ""), art.get("category", "World")
     return "", "", "World"
 
@@ -48,7 +48,7 @@ def main():
     if not args.source and not args.auto_search:
         raise SystemExit("Either --source or --auto-search is required.")
 
-    out_path = Path(f"assets/images/{args.img_id}.jpg")
+    out_path = Path(f"assets/images/{args.img_id}.webp")
     news_path = Path("data/news.json")
     arts_path = Path("data/articles.json")
     news = json.loads(news_path.read_text(encoding="utf-8"))
@@ -89,7 +89,7 @@ def main():
                 )
             except Exception as exc:
                 vision_note = f"search error: {type(exc).__name__}"
-        if found_credit and out_path.exists() and out_path.stat().st_size > 10_000:
+        if found_credit and out_path.exists() and out_path.stat().st_size > 4_000:
             args.credit = found_credit
             args.source_url = (found_meta.get("image_source_url") or "").strip()
             args.license_name = (found_meta.get("image_license_name") or "").strip()
@@ -119,7 +119,7 @@ def main():
     if not auto_found:
         media_engine._record_used_media(f"antigravity://{args.img_id}", saved_bytes, args.img_id)
     v_hash = hashlib.md5(saved_bytes).hexdigest()[:8]
-    pub_url = f"{media_engine.SITE_BASE}/assets/images/{args.img_id}.jpg?v={v_hash}"
+    pub_url = f"{media_engine.SITE_BASE}/assets/images/{args.img_id}.webp?v={v_hash}"
 
     updated = 0
     promoted = False
@@ -168,13 +168,13 @@ def main():
         for item in news.get("articles", []):
             u = item.get("url", "")
             uid = hashlib.md5((u or item.get("title") or "story").encode("utf-8")).hexdigest()[:10]
-            if uid == args.img_id or f"/{args.img_id}.jpg" in str(item.get("image", "")):
+            if uid == args.img_id or any(f"/{args.img_id}.{ext}" in str(item.get("image", "")) for ext in ("webp", "jpg")):
                 _apply_tasl(item)
                 updated += 1
 
         for u, art in arts.items():
             uid = hashlib.md5(u.encode("utf-8")).hexdigest()[:10]
-            if uid == args.img_id or f"/{args.img_id}.jpg" in str(art.get("image", "")):
+            if uid == args.img_id or any(f"/{args.img_id}.{ext}" in str(art.get("image", "")) for ext in ("webp", "jpg")):
                 _apply_tasl(art)
                 updated += 1
 
@@ -191,7 +191,7 @@ def main():
         reqs.append({"img_id": args.img_id, "status": "done", "fulfilled_at": int(time.time())})
     req_path.write_text(json.dumps(reqs[-100:], indent=2, ensure_ascii=False), encoding="utf-8")
 
-    print(f"FULFILLED {args.img_id}.jpg ({len(saved_bytes) // 1024} KB) | updated={updated} records | PROMOTED_DRAFT={promoted} | credit={args.credit}")
+    print(f"FULFILLED {args.img_id}.webp ({len(saved_bytes) // 1024} KB) | updated={updated} records | PROMOTED_DRAFT={promoted} | credit={args.credit}")
 
 
 if __name__ == "__main__":
