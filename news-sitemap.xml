@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/ryanair-reports-data-breach-affecting-half-a-million-passengers-1bbc58.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:37:42+00:00</news:publication_date>
+      <news:title>Ryanair and Jet2 hit by data breach on 575,000 passengers</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/1bbc58f49c.jpg?v=f9484d11</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/how-deep-is-too-deep-to-drive-through-flood-water-d1e920.html</loc>
     <news:news>
       <news:publication>
@@ -26,20 +40,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/716cdea7bc.jpg?v=0403ff75</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/ryanair-reports-data-breach-affecting-half-a-million-passengers-1bbc58.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T00:28:04+00:00</news:publication_date>
-      <news:title>Ryanair reports data breach, affecting half a million passengers</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/1bbc58f49c.jpg?v=f9484d11</image:loc>
     </image:image>
   </url>
   <url>
@@ -1412,20 +1412,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/93b57efb75.jpg?v=9ec25771</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-c-6f18d4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:29:00+00:00</news:publication_date>
-      <news:title>Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/6f18d44723.jpg?v=34011e0e</image:loc>
     </image:image>
   </url>
 </urlset>
