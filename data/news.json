@@ -1,15 +1,30 @@
 {
-  "updated_at": "2026-12-12T08:05:35.340009+00:00",
-  "total": 418,
+  "updated_at": "2026-12-12T10:05:36.625945+00:00",
+  "total": 428,
   "articles": [
+    {
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "summary": "A security researcher successfully breached the border control systems of six nations, exposing the sensitive passport details of high-profile figures…",
+      "raw_context": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+      "image": "https://mwnwire.live/assets/images/3c64bea6ac.jpg?v=72c05978",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-12T09:02:33+00:00",
+      "card_summary": "A security researcher successfully breached the border control systems of six nations, exposing the sensitive passport details of high-profile figures…",
+      "image_credit": "Photo: 10 Downing Street / Wikimedia Commons (OGL 3)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bill_Gates_and_CEO_of_the_Bill_%26_Melinda_Gates_Foundation_Mark_Suzman_at_10_Downing_Street,_London,_UK_on_17_October_2024.jpg",
+      "image_license_name": "OGL 3",
+      "image_license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3"
+    },
     {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "summary": "Ryanair confirmed a data breach affecting roughly 500,000 passengers, identifying a security failure that exposed personal information across its network.",
       "raw_context": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
       "image": "https://mwnwire.live/assets/images/1bbc58f49c.jpg?v=f9484d11",
-      "source": "BBC Business",
-      "category": "Business",
+      "source": "BBC World",
+      "category": "World",
       "published_at": "2026-12-12T07:37:42+00:00",
       "card_summary": "Ryanair confirmed a data breach affecting roughly 500,000 passengers, identifying a security failure that exposed personal information across its network.",
       "image_credit": "Photo: Visual Content / Openverse (CC BY)",
@@ -127,21 +142,6 @@
       "published_at": "2026-12-11T20:33:43+00:00",
       "card_summary": "Wall Street is reeling as a massive sell-off hits artificial intelligence stocks, wiping out billions in market value as investors question if the tech…",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@smigielski?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Adam Śmigielski</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
-    },
-    {
-      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-      "summary": "A security researcher successfully breached the border control systems of six nations, exposing the sensitive passport details of high-profile figures…",
-      "raw_context": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-      "image": "https://mwnwire.live/assets/images/3c64bea6ac.jpg?v=72c05978",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-11T19:37:27+00:00",
-      "card_summary": "A security researcher successfully breached the border control systems of six nations, exposing the sensitive passport details of high-profile figures…",
-      "image_credit": "Photo: 10 Downing Street / Wikimedia Commons (OGL 3)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bill_Gates_and_CEO_of_the_Bill_%26_Melinda_Gates_Foundation_Mark_Suzman_at_10_Downing_Street,_London,_UK_on_17_October_2024.jpg",
-      "image_license_name": "OGL 3",
-      "image_license_url": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3"
     },
     {
       "title": "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
@@ -319,8 +319,8 @@
       "summary": "Carnival Corporation has agreed to pay a $10.1 million penalty following thousands of wastewater violations recorded over the last decade, according to…",
       "raw_context": "Over the past decade, the popular cruise ship company committed thousands of offenses.",
       "image": "https://mwnwire.live/assets/images/ed856c1ab7.jpg?v=48f8d2f7",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Climate",
+      "category": "Earth",
       "published_at": "2026-12-11T15:55:49+00:00",
       "card_summary": "Carnival Corporation has agreed to pay a $10.1 million penalty following thousands of wastewater violations recorded over the last decade, according to…",
       "image_credit": "Photo: U.S. Navy photo by Mass Communication Spec / Wikimedia Commons (Public Domain)",
@@ -4327,6 +4327,26 @@
       "published_at": "2026-12-11T13:44:26+00:00"
     },
     {
+      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+      "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+      "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
+      "raw_context": "The de facto framework for AI development, PyTorch enjoys wide support but has traditionally delivered mediocre performance. However, Meta, the company behind the open source machine learning framework, and Nvidia are working hard to change that. In a blog post published on Thursday, the duo detailed several improvements which demonstrate major speedups for training Meta's open-weight Muse Spark Open model release. The optimizations are primarily centered around TorchTitan, an open source PyTorch training library, and were validated against both Nvidia's last-gen GB300 NVL72 and current-gen Vera Rubin NVL72 rack systems, where they claim to have achieved a 2x to 4x speedup over the baseline when using 64 of the GPUs. The other eight presumably functioned as hot spares, as Meta has previously discussed. These improvements came in several forms, with the majority aimed at taking better advantage of the machines' large compute domains and speedy GPU-to-CPU interconnects, which provide…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T21:56:04+00:00"
+    },
+    {
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+      "raw_context": "A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.”. Both…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T21:14:28+00:00"
+    },
+    {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
@@ -4335,6 +4355,26 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-11T20:57:05+00:00"
+    },
+    {
+      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and…",
+      "raw_context": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T10:00:09+00:00"
+    },
+    {
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO reported",
+      "raw_context": "The Microsoft IIS vulns keep coming, with Redmond issuing an emergency patch for another critical flaw already under attack. The US and Australian governments have both issued patch warnings, with Australia calling for “urgent action.”. “Microsoft rates this vulnerability Critical, and we are aware of active exploitation,” Redmond warned . “We strongly recommend that customers install the update promptly, starting with Internet-facing IIS servers and systems that host sensitive or business-critical applications.”. Redmond disclosed the newer vulnerability, CVE-2026-105519 , on Thursday and also released an out-of-band security update to fix the bug in its Internet Information Services (IIS) web server software. To exploit the flaw, the affected application must use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint, which aren’t present in every deployment. But assuming they are, unauthenticated attackers can send a network request to an…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T19:31:02+00:00"
     },
     {
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -4355,6 +4395,16 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-11T16:10:27+00:00"
+    },
+    {
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
+      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-12T10:01:04+00:00"
     },
     {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -4427,6 +4477,16 @@
       "published_at": "2026-11-30T20:10:35+00:00"
     },
     {
+      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "summary": "A rounding error for Microsoft. A big deal for open source developers",
+      "raw_context": "GitHub says it traced a \"hidden billing bug\" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a \"$1,000 fee on a $1,000 donation,\" detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a \"review\" by the Microsoft-owned code shack had found that fewer than \"20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay).\". She added that: \"The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended,\"…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T17:15:00+00:00"
+    },
+    {
       "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
       "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
       "summary": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows…",
@@ -4435,16 +4495,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-10T16:59:31+00:00"
-    },
-    {
-      "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
-      "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-      "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light”…",
-      "raw_context": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-11T01:27:12+00:00"
     },
     {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -4527,6 +4577,46 @@
       "published_at": "2026-12-10T11:00:26+00:00"
     },
     {
+      "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+      "summary": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+      "raw_context": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T10:02:03+00:00"
+    },
+    {
+      "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+      "summary": "Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.",
+      "raw_context": "Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T10:01:26+00:00"
+    },
+    {
+      "title": "Trump Expands Use of Political Appointees Across Federal Government",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+      "summary": "In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian…",
+      "raw_context": "In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T10:00:26+00:00"
+    },
+    {
+      "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+      "summary": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’. Women involved in the…",
+      "raw_context": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’. Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video. Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-12T09:00:31+00:00"
+    },
+    {
       "title": "What to Know About the Attack on a Milwaukee Mosque",
       "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html",
       "summary": "One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic…",
@@ -4597,46 +4687,6 @@
       "published_at": "2026-12-12T01:42:29+00:00"
     },
     {
-      "title": "How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations",
-      "url": "https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-with-iran-has-shaped-us-israel-relations.html",
-      "summary": "In 1996, Chief Washington Correspondent Peter Baker began reporting on the White House, and Benjamin Netanyahu started his first term as Israel’s prime…",
-      "raw_context": "In 1996, Chief Washington Correspondent Peter Baker began reporting on the White House, and Benjamin Netanyahu started his first term as Israel’s prime minister. Since then, Mr. Netanyahu has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T01:23:26+00:00"
-    },
-    {
-      "title": "Witnesses recount what they saw and heard during the shooting.",
-      "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/witnesses-recount-what-they-saw-and-heard-during-the-shooting",
-      "summary": "",
-      "raw_context": "",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T00:58:04+00:00"
-    },
-    {
-      "title": "Attackers Increasingly Use Livestreams to Broadcast Their Violence",
-      "url": "https://www.nytimes.com/2026/12/11/us/mass-attackers-livestreaming-violence.html",
-      "summary": "The shooting in Milwaukee on Friday followed a pattern of assailants posting their attacks online. Some have become totemic for those who want to kill in…",
-      "raw_context": "The shooting in Milwaukee on Friday followed a pattern of assailants posting their attacks online. Some have become totemic for those who want to kill in public.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T00:33:21+00:00"
-    },
-    {
-      "title": "The ‘targeted attack’ in Milwaukee recalls a 2012 shooting.",
-      "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/the-targeted-attack-in-milwaukee-recalls-a-2012-shooting",
-      "summary": "",
-      "raw_context": "",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T00:21:48+00:00"
-    },
-    {
       "title": "12/11: CBS Evening News",
       "url": "https://www.cbsnews.com/video/121126-cbs-evening-news/",
       "summary": "1 killed in Milwaukee Islamic center attack; Senate expected to pass government funding bill.",
@@ -4645,6 +4695,16 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-11T23:30:00+00:00"
+    },
+    {
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "raw_context": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-12T07:42:08+00:00"
     },
     {
       "title": "Principal 401(k)s remain inaccessible. Customers are suing.",
@@ -4665,6 +4725,16 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-12T06:02:14+00:00"
+    },
+    {
+      "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+      "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+      "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version",
+      "raw_context": "With Linux 7.4, Android's Binder driver exists only in Rust. It is the clearest sign yet that Rust has moved from the kernel's fringe into code that billions of devices depend on. A year ago, Rust stopped being an experimental language in Linux . Now with the forthcoming Xmas release of Linux 7.4 , the Rust version of Android Binder is replacing the C version. Not sitting to one side, not an optional version. It's replacing it lock, stock, and two smoking barrels. That's a huge honking deal. Why? Because Binder is Android's inter-process communication (IPC) driver. Binder handles every Android screen touch, permission check and cross-app message. In the pull request, Linux kernel stable maintainer Greg Kroah-Hartman wrote that the Rust version \"is stable and will be used going forward in a few billion devices. Great job.\" . Why did Binder become the first major Linux system written in C to be replaced by its Rust twin? Carlos Llamas, a prominent Google Android Kernel Software…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-12T08:33:00+00:00"
     },
     {
       "title": "Police came to their house 55 times. No crime had been committed there.",
@@ -4697,16 +4767,6 @@
       "published_at": "2026-12-12T03:54:14+00:00"
     },
     {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "raw_context": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-11T22:21:56+00:00"
-    },
-    {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -4717,14 +4777,14 @@
       "published_at": "2026-12-12T00:11:21+00:00"
     },
     {
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of…",
-      "raw_context": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "raw_context": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
       "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-11T20:56:01+00:00"
+      "published_at": "2026-12-11T19:32:10+00:00"
     },
     {
       "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
@@ -4797,6 +4857,16 @@
       "published_at": "2026-12-11T20:46:00+00:00"
     },
     {
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "raw_context": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-11T17:48:41+00:00"
+    },
+    {
       "title": "Resident Evil Requiem is half off for the first time for a few more hours",
       "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
       "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until…",
@@ -4857,6 +4927,16 @@
       "published_at": "2026-12-11T15:11:21+00:00"
     },
     {
+      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+      "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+      "summary": "Repo slinger softens prompt language but leaves admins without an opt-out",
+      "raw_context": "GitLab is quietly directing users' AI agents to",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T17:56:49+00:00"
+    },
+    {
       "title": "NHS contract with Palantir to cost three times original estimate",
       "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
       "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
@@ -4867,6 +4947,16 @@
       "published_at": "2026-12-11T13:44:53+00:00"
     },
     {
+      "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
+      "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+      "summary": "'Your system is failing, and yet you're getting more money'",
+      "raw_context": "Larry Ellison blamed inconsistent procedures across Veterans Affairs hospitals for Oracle's troubled electronic health records rollout, as US lawmakers challenge a roughly $17 billion increase in the project's contract ceiling. The ceiling increase was agreed in August 2026, taking the contract's maximum value to approximately $26.94 billion. Appearing before the House Veterans' Affairs Committee, Oracle's co-founder, chairman, and CTO said the company had needed two years to redesign the system. Lawmakers questioned why Oracle hadn't understood the problems when it bought original contractor Cerner. Oracle acquired Cerner for $28.3 billion in June 2022. A Senate committee heard in July 2022 that the system was harming patients and the VA delayed pending deployments in October that year. In April 2023, the project was indefinitely suspended . However, in February 2025, the project was restarted with a $330 million payment to Oracle. The system is currently live in 11 percent of VA…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T16:25:00+00:00"
+    },
+    {
       "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
       "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security…",
@@ -4875,6 +4965,16 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-11T16:05:06+00:00"
+    },
+    {
+      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release…",
+      "raw_context": "Enterprises have been swift to embrace AI-based software development tools as the high speed at which they generate code promises to boost productivity considerably. Developers are coding much more now than before the emergence of AI tooling, says Sahil Mohan Bansal, senior product manager at CodeRabbit , the governance platform for agentic software. But a big problem today is that while code generation may have become significantly faster, this has not necessarily translated into swifter software delivery. This is because most organizations have not updated and automated the rest of their software development lifecycle (SDLC) to the same extent. The upshot is the creation of bottlenecks further downstream, which is putting the brakes on how much code developers can ultimately ship. \"There simply aren't enough human hours in the day to keep up with the volume, the explosion of the code that human engineers need to understand, test, validate, and secure.\" Bansal explains. \"The world…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T16:00:00+00:00"
     },
     {
       "title": "Jensen Huang had another bad day in Congress",
@@ -4917,6 +5017,16 @@
       "published_at": "2026-12-11T11:48:18+00:00"
     },
     {
+      "title": "VIP passports exposed by Swiss cheese border security",
+      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
+      "raw_context": "Security flaws in six countries' immigration systems exposed passport scans and travel records belonging to world leaders, tech bosses, royals, and other travelers, according to researcher Eaton Zveare. Zveare said the passport scans of former UK prime ministers Sir Tony Blair and Boris Johnson – as well as UK royals Harry Mountbatten-Windsor, Meghan Markle, and Edward Mountbatten-Windsor – were among the cache exposed by the security flaws. Asked about the exposed British passport records, a UK government spokesperson told The Register : \"We are urgently investigating a potential breach of British nationals' data from international databases. While that investigation continues, it would be inappropriate to comment further.\". Also affected were tech magnates Sam Altman and Bill Gates, European politicians Emmanuel Macron, Frank-Walter Steinmeier, and António Costa, and Indian prime minister Narendra Modi, all of whom had their visa applications exposed, revealing passport and contact…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T14:01:00+00:00"
+    },
+    {
       "title": "The Chips at the Center of Everything",
       "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
       "summary": "“What exactly is a microchip?”",
@@ -4925,16 +5035,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-11T12:56:05+00:00"
-    },
-    {
-      "title": "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
-      "url": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html",
-      "summary": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.",
-      "raw_context": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-11T10:00:46+00:00"
     },
     {
       "title": "Judge rules that Mangione will face New York trial on murder, weapons charges",
@@ -5157,14 +5257,14 @@
       "published_at": "2026-11-23T21:46:34+00:00"
     },
     {
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "raw_context": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "title": "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
+      "url": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html",
+      "summary": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.",
+      "raw_context": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-11T00:42:04+00:00"
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-11T10:00:46+00:00"
     },
     {
       "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
