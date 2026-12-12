@@ -926,7 +926,7 @@
       </div>
 
       <nav class="top-tabs" aria-label="Chuyển mục báo cáo">
-        <button class="pill active" id="tab-btn-fb" data-tab="fb">9 Fanpage</button>
+        <button class="pill active" id="tab-btn-fb" data-tab="fb">10 Fanpage</button>
         <button class="pill" id="tab-btn-web" data-tab="web">Website MWN</button>
         <button class="pill" id="tab-btn-yt" data-tab="yt">YouTube</button>
       </nav>
@@ -947,7 +947,7 @@
     <section id="tab-fb">
       <div class="header-row">
         <div class="header-copy">
-          <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (9 Fanpage)</h1>
+          <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (10 Fanpage)</h1>
           <p id="meta-line" class="sub">Đang tải dữ liệu trực tiếp…</p>
         </div>
         <div class="controls-wrap">
@@ -986,7 +986,7 @@
         <div class="kpi">
           <div class="kpi-label">Tổng Follower</div>
           <div id="k-fol" class="kpi-val">0</div>
-          <div id="k-fol-sub" class="kpi-sub">9 Fanpage</div>
+          <div id="k-fol-sub" class="kpi-sub">10 Fanpage</div>
         </div>
       </div>
 
@@ -1011,7 +1011,7 @@
       </div>
 
       <div class="panel">
-        <h2 id="fb-table-title">Chi tiết 9 Fanpage trong kỳ</h2>
+        <h2 id="fb-table-title">Chi tiết 10 Fanpage trong kỳ</h2>
         <div class="table-wrap desktop-table">
           <table>
             <thead>
@@ -1369,7 +1369,8 @@
       "1494306517102766": "fb_sd",
       "1523656500824745": "fb_am",
       "1515558098297111": "fb_sr",
-      "1514664931722380": "fb_ed"
+      "1514664931722380": "fb_ed",
+      "1655842717605731": "fb_mwnd"
     };
     const PAGE_COLORS = {
       fb_mwn: "#C8102E",
@@ -1380,7 +1381,8 @@
       fb_sd: "#34D399",
       fb_am: "#16A34A",
       fb_sr: "#06B6D4",
-      fb_ed: "#EAB308"
+      fb_ed: "#EAB308",
+      fb_mwnd: "#E11D48"
     };
 
     function mergeReferrers(refs) {
@@ -1592,7 +1594,7 @@
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
         const col = PAGE_COLORS[refKey] || "#38bdf8";
         const chTag = refKey ? refKey.replace(/^fb_/, "").toUpperCase() : "";
-        const grp = p.account_group || (["am", "sr", "ed"].includes(p.channel) ? "acc2" : "acc1");
+        const grp = p.account_group || (["am", "sr", "ed", "mwnd"].includes(p.channel) ? "acc2" : "acc1");
         const grpLabel = grp === "acc2" ? "Cụm 2" : "Cụm 1";
         const grpCol = grp === "acc2" ? "#22d3ee" : "#94a3b8";
         const lifeReachTxt = p.lifetime_reach != null ? fmt(p.lifetime_reach) : "—";
@@ -1799,6 +1801,7 @@
           fb_am: "Atlas Macro (fb_am)",
           fb_sr: "Stormline Ready (fb_sr)",
           fb_ed: "Everyday Dollar (fb_ed)",
+          fb_mwnd: "MWN Dispatch (fb_mwnd)",
           telegram: "Telegram (telegram)",
           instagram: "Instagram (instagram)",
           bsky: "Bluesky (bsky)",
@@ -1806,7 +1809,7 @@
         };
         const ALWAYS_SHOW_UTMS = [
           "fb_mwn", "fb_usfd", "fb_agw", "fb_atw", "fb_msp", "fb_sd",
-          "fb_am", "fb_sr", "fb_ed",
+          "fb_am", "fb_sr", "fb_ed", "fb_mwnd",
           "telegram", "instagram"
         ];
         const zeroUtm = () => ({ sessions: 0, engaged_sessions: 0, avg_duration_sec: 0, elesurvivor_clicks: 0, newsletter_signups: 0, pwa_install_clicks: 0, conversions: 0, custom_conversions: 0 });
