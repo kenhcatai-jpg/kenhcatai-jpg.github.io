@@ -871,6 +871,8 @@ HARD_REJECT_OFFTOPIC_PATTERNS = (
         r"\bviral\s+video\b", r"\btiktok\s+trend\b", r"\broyal\s+family\b",
         r"\bprince\s+harry\b", r"\bmeghan\s+markle\b", r"\bkate\s+middleton\b",
         r"\beurovision\b", r"\blove\s+island\b", r"\bdating\b",
+        r"\bcomedian\b", r"\btv\s+hoax\b", r"\bprank\b", r"\btruman\s+show\b",
+        r"\bshark\s+attack\b", r"\bbutchery\b", r"\buntitled\s+goose\b", r"\bspider-verse\b",
     ))
 )
 
@@ -945,6 +947,121 @@ def is_offtopic_earth_junk(item: dict) -> bool:
         has_us_weather = bool(re.search(r"\b(?:el\s+ni[nñ]o|hurricane|tornado|wildfire|power\s+grid|blackout|atlantic|pacific)\b", combined, re.I))
         if not (has_us or has_us_weather):
             return True
+    return False
+
+
+UNIVERSAL_JUNK_PATTERNS = _compile_patterns((
+    # Animals / wildlife fluff / archaeology / fossils
+    r"\belephants?\b",
+    r"\belephant\s+butchery\b",
+    r"\bbutchery\b",
+    r"\bzoo\b",
+    r"\bpanda\b",
+    r"\bkoala\b",
+    r"\bkangaroo\b",
+    r"\bpenguin\b",
+    r"\bsnails?\b",
+    r"\btigers?\b",
+    r"\bdormouse\b",
+    r"\botters?\b",
+    r"\bdolphins?\b",
+    r"\bwhales?\b",
+    r"\bseabirds?\b",
+    r"\bshark\s+attack\b",
+    r"\bdinosaurs?\b",
+    r"\bfossils?\b",
+    r"\barchaeolog\w*\b",
+    r"\bearly\s+humans\b",
+    r"\bancient\s+skeletons?\b",
+    # Entertainment / comedy / hoax / celebrity / games / lifestyle magazine
+    r"\bcomedian\b",
+    r"\btv\s+hoax\b",
+    r"\bprank\b",
+    r"\btruman\s+show\b",
+    r"\bcelebrity\b",
+    r"\bcelebrities\b",
+    r"\bmichael\s+caine\b",
+    r"\bhollywood\b",
+    r"\bemmys?\b",
+    r"\boscars?\b",
+    r"\blove\s+island\b",
+    r"\beurovision\b",
+    r"\bkids['’]?\s+meals?\b",
+    r"\buntitled\s+goose(?:\s+game)?\b",
+    r"\bspider-verse\b",
+    r"\bnew\s+movie\s+supervillain\b",
+    r"faces\s+a\s+new\s+challenge:\s+retirement",
+    r"\bwork\s+socials?\b",
+    r"\bchristmas\s+part(?:y|ies)\b",
+    r"\bpackaging\s+is\s+becoming\s+collectable\b",
+    # Pure sports
+    r"\bpremier\s+league\b",
+    r"\bsix\s+nations\b",
+    r"\baustralian\s+open\b",
+    r"\bman\s+city\b",
+    r"\bmanchester\s+(?:united|city)\b",
+    r"\barteta\b",
+    r"\bpochettino\b",
+    r"\bfernandes\b",
+    r"\bmcilroy\b",
+    r"\bguardians\s+pitchers?\b",
+    r"\bnfl\s+game\b",
+))
+
+_UNIVERSAL_EXEMPT_PATTERNS = _compile_patterns((
+    # US national security / defense
+    r"\bnational\s+security\b",
+    r"\bpentagon\b",
+    r"\bu\.?s\.?\s+(?:military|army|navy|air\s+force|defense|intelligence)\b",
+    r"\bdepartment\s+of\s+defense\b",
+    r"\bhomeland\s+security\b",
+    # Cyber breach / cybersecurity
+    r"\bcyber\s*attack\w*\b",
+    r"\bcyber\s*breach\w*\b",
+    r"\bcybersecurity\b",
+    r"\bdata\s+breach\b",
+    r"\bransomware\b",
+    r"\bzero-day\b",
+    r"\bhack\s+exposes\b",
+    r"\bbreached\b",
+    r"\bsecurity\s+researcher\b",
+    r"\bcisa\b",
+    # Power grid
+    r"\bpower\s+grid\b",
+    r"\belectric\s+grid\b",
+    r"\bpower\s+outage(?:s)?\b",
+    r"\bblackout(?:s)?\b",
+    r"\bercot\b",
+    r"\bnerc\b",
+    r"\bferc\b",
+    # Severe weather
+    r"\bsevere\s+weather\b",
+    r"\bwinter\s+storm\b",
+    r"\bblizzard\b",
+    r"\btornado(?:es)?\b",
+    r"\bhurricane\b",
+    r"\bwildfire(?:s)?\b",
+    r"\bflash\s+flood(?:ing|s)?\b",
+    r"\bfema\b",
+    r"\bnoaa\b",
+    r"\bnational\s+weather\s+service\b",
+    # SpaceX
+    r"\bspacex\b",
+))
+
+
+def is_universal_offtopic_junk(item: dict) -> bool:
+    """Return True if an item is off-topic junk across any category, unless exempt."""
+    cat = str(item.get("category") or "").strip()
+    title = str(item.get("title") or "")
+    summary = str(item.get("summary") or "")
+    combined = f"{title} {summary}".strip()
+    if _count_pattern_hits(combined, _UNIVERSAL_EXEMPT_PATTERNS) > 0:
+        return False
+    if cat in {"Sport", "Culture"}:
+        return True
+    if _count_pattern_hits(combined, UNIVERSAL_JUNK_PATTERNS) > 0:
+        return True
     return False
 
 

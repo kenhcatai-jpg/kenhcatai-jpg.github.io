@@ -876,7 +876,7 @@ def main():
 
     selected = []
     for idx, a in enumerate(articles):
-        if a["url"] in reports:
+        if a["url"] in reports and not (isinstance(reports.get(a["url"]), dict) and reports[a["url"]].get("noindex")):
             existing_rel = slug_map.get(a["url"], "")
             if existing_rel.startswith("articles/") and existing_rel.endswith(".html"):
                 slug = existing_rel[len("articles/"):-len(".html")]
@@ -900,6 +900,23 @@ def main():
         if len(related) < 4:
             related += [(ra, rslug) for ra, rslug in selected if rslug != slug and (ra, rslug) not in related][: 4 - len(related)]
         (out_dir / f"{slug}.html").write_text(build_article_html(a, slug, reports.get(a["url"]), related), encoding="utf-8")
+
+    for u, rep in reports.items():
+        if isinstance(rep, dict) and rep.get("noindex"):
+            rel = slug_map.get(u, "")
+            if rel:
+                html_path = Path(rel)
+                if html_path.exists():
+                    txt = html_path.read_text(encoding="utf-8")
+                    new_txt = re.sub(
+                        r'<meta\s+name="robots"\s+content="[^"]*"\s*/?>',
+                        '<meta name="robots" content="noindex, follow" />',
+                        txt,
+                        count=1,
+                        flags=re.IGNORECASE,
+                    )
+                    if new_txt != txt:
+                        html_path.write_text(new_txt, encoding="utf-8")
 
     Path("data/slugs.json").write_text(json.dumps(slug_map, indent=2), encoding="utf-8")
 
