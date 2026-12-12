@@ -926,7 +926,7 @@
       </div>
 
       <nav class="top-tabs" aria-label="Chuyển mục báo cáo">
-        <button class="pill active" id="tab-btn-fb" data-tab="fb">6 Fanpage</button>
+        <button class="pill active" id="tab-btn-fb" data-tab="fb">8 Fanpage</button>
         <button class="pill" id="tab-btn-web" data-tab="web">Website MWN</button>
         <button class="pill" id="tab-btn-yt" data-tab="yt">YouTube</button>
       </nav>
@@ -947,7 +947,7 @@
     <section id="tab-fb">
       <div class="header-row">
         <div class="header-copy">
-          <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (6 Fanpage)</h1>
+          <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (8 Fanpage)</h1>
           <p id="meta-line" class="sub">Đang tải dữ liệu trực tiếp…</p>
         </div>
         <div class="controls-wrap">
@@ -986,7 +986,7 @@
         <div class="kpi">
           <div class="kpi-label">Tổng Follower</div>
           <div id="k-fol" class="kpi-val">0</div>
-          <div id="k-fol-sub" class="kpi-sub">6 Fanpage</div>
+          <div id="k-fol-sub" class="kpi-sub">8 Fanpage</div>
         </div>
       </div>
 
@@ -1011,7 +1011,7 @@
       </div>
 
       <div class="panel">
-        <h2 id="fb-table-title">Chi tiết 6 Fanpage trong kỳ</h2>
+        <h2 id="fb-table-title">Chi tiết 8 Fanpage trong kỳ</h2>
         <div class="table-wrap desktop-table">
           <table>
             <thead>
@@ -1366,7 +1366,9 @@
       "1375529128986682": "fb_agw",
       "1489084377623417": "fb_atw",
       "1460361837166267": "fb_msp",
-      "1494306517102766": "fb_sd"
+      "1494306517102766": "fb_sd",
+      "61596988290717": "fb_am",
+      "61597030409065": "fb_sr"
     };
     const PAGE_COLORS = {
       fb_mwn: "#C8102E",
@@ -1374,7 +1376,9 @@
       fb_agw: "#F59E0B",
       fb_atw: "#06B6D4",
       fb_msp: "#10B981",
-      fb_sd: "#34D399"
+      fb_sd: "#34D399",
+      fb_am: "#16A34A",
+      fb_sr: "#06B6D4"
     };
 
     function mergeReferrers(refs) {
@@ -1586,12 +1590,15 @@
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
         const col = PAGE_COLORS[refKey] || "#38bdf8";
         const chTag = refKey ? refKey.replace(/^fb_/, "").toUpperCase() : "";
+        const grp = p.account_group || ((p.channel === "am" || p.channel === "sr") ? "acc2" : "acc1");
+        const grpLabel = grp === "acc2" ? "Cụm 2" : "Cụm 1";
+        const grpCol = grp === "acc2" ? "#22d3ee" : "#94a3b8";
         const lifeReachTxt = p.lifetime_reach != null ? fmt(p.lifetime_reach) : "—";
         const lifeTip = p.lifetime_reach != null ? `Lũy kế 30 bài: ${fmt(p.lifetime_reach)} reach · ${fmt(p.lifetime_views || 0)} views · ${fmt(p.lifetime_engagement || 0)} tương tác` : "";
         return `
         <tr>
           <td class="mono">${i + 1}</td>
-          <td><a class="page-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${col};margin-right:6px;vertical-align:middle;"></span>${esc(p.name)} ↗</a>${chTag ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${col};color:${col};margin-left:4px;">${esc(chTag)}</span>` : ""}</td>
+          <td><a class="page-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${col};margin-right:6px;vertical-align:middle;"></span>${esc(p.name)} ↗</a>${chTag ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${col};color:${col};margin-left:4px;">${esc(chTag)}</span>` : ""} <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${grpCol};color:${grpCol};margin-left:3px;">${grpLabel}</span></td>
           <td class="mono col-hide-xs">${esc(p.page_id)}</td>
           <td class="num">${fmt(p.daily_reach)}</td>
           <td class="num muted" title="${esc(lifeTip)}">${lifeReachTxt}</td>
@@ -1787,6 +1794,8 @@
           fb_atw: "American Tech Wire (fb_atw)",
           fb_msp: "Main Street Pulse (fb_msp)",
           fb_sd: "Stateside Dispatch (fb_sd)",
+          fb_am: "Atlas Macro (fb_am)",
+          fb_sr: "Stormline Ready (fb_sr)",
           telegram: "Telegram (telegram)",
           instagram: "Instagram (instagram)",
           bsky: "Bluesky (bsky)",
