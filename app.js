@@ -249,7 +249,7 @@ function renderHome() {
   `).join("");
 }
 
-function selectCategory(cat) {
+function selectCategory(cat, shouldScroll = true) {
   activeCategory = cat;
   document.getElementById("article-view").style.display = "none";
   document.querySelectorAll("#category-tabs .nav-link").forEach((b) => b.classList.toggle("active", b.dataset.cat === cat));
@@ -272,43 +272,47 @@ function selectCategory(cat) {
     document.getElementById("cat-grid").innerHTML = filtered.slice(0, 32).map((x) => cardHtml(x.a, x.i, true)).join("");
 
     let loadMoreWrap = document.getElementById("cat-load-more-wrap");
-    if (!fullArchiveLoaded && !q) {
-      if (!loadMoreWrap) {
-        loadMoreWrap = document.createElement("div");
-        loadMoreWrap.id = "cat-load-more-wrap";
-        loadMoreWrap.style.textAlign = "center";
-        document.getElementById("category-view").appendChild(loadMoreWrap);
-      }
-      loadMoreWrap.innerHTML = `<button id="cat-load-more" class="strip-more" style="margin-top:20px;">Load full ${esc(cat)} archive →</button>`;
-      loadMoreWrap.querySelector("#cat-load-more").addEventListener("click", (ev) => {
-        const btn = ev.currentTarget;
-        btn.disabled = true;
-        btn.textContent = "Loading full archive…";
-        ensureFullArchive(false)
-          .then(() => {
-            if (activeCategory === cat) selectCategory(cat);
-          })
-          .catch(() => {
-            btn.disabled = false;
-            btn.textContent = `Load full ${cat} archive →`;
-          });
-      });
-    } else if (loadMoreWrap) {
+    if (loadMoreWrap) {
       loadMoreWrap.remove();
     }
 
-    if (q && !fullArchiveLoaded) {
+    if ((q || cat !== "Home") && !fullArchiveLoaded) {
       ensureFullArchive(false)
         .then(() => {
           const curQ = document.getElementById("search-input").value.trim().toLowerCase();
           if (activeCategory === cat && curQ === q) {
-            selectCategory(cat);
+            selectCategory(cat, false);
           }
         })
-        .catch(() => {});
+        .catch(() => {
+          const curQ = document.getElementById("search-input").value.trim().toLowerCase();
+          if (!q && !curQ && activeCategory === cat && !fullArchiveLoaded) {
+            let wrap = document.getElementById("cat-load-more-wrap");
+            if (!wrap) {
+              wrap = document.createElement("div");
+              wrap.id = "cat-load-more-wrap";
+              wrap.style.textAlign = "center";
+              document.getElementById("category-view").appendChild(wrap);
+            }
+            wrap.innerHTML = `<button id="cat-load-more" class="strip-more" style="margin-top:20px;">Load full ${esc(cat)} archive →</button>`;
+            wrap.querySelector("#cat-load-more").addEventListener("click", (ev) => {
+              const btn = ev.currentTarget;
+              btn.disabled = true;
+              btn.textContent = "Loading full archive…";
+              ensureFullArchive(false)
+                .then(() => {
+                  if (activeCategory === cat) selectCategory(cat, false);
+                })
+                .catch(() => {
+                  btn.disabled = false;
+                  btn.textContent = `Load full ${cat} archive →`;
+                });
+            });
+          }
+        });
     }
   }
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (shouldScroll) window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 function resolveCategoryParam(raw) {

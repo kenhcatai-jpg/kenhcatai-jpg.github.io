@@ -156,7 +156,7 @@ def build_home_feed(
     selected: list[tuple[dict, str]],
     updated_at: str,
     max_recent: int = 50,
-    strip_min_per_cat: int = 4,
+    strip_min_per_cat: int = 8,
 ) -> dict:
     """Build a slim homepage feed (~50 newest full reports + strip category backfill)."""
     chosen: list[tuple[dict, str]] = list(selected[:max_recent])
