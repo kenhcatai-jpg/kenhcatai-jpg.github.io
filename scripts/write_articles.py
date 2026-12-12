@@ -46,8 +46,8 @@ _DEFAULT_OPS_RULES = {
 
 def load_ops_rules() -> dict:
     for cand in (
-        Path("data/ops_rules.json"),
-        Path(__file__).resolve().parent.parent / "data" / "ops_rules.json",
+        Path("data/web_ops_rules.json"),
+        Path(__file__).resolve().parent.parent / "data" / "web_ops_rules.json",
     ):
         try:
             if cand.exists():

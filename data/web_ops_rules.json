@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-12",
+  "seo_rules": {
+    "internal_links_per_article": 2,
+    "internal_link_targets": ["related_article", "state_alert_or_guide"],
+    "state_alert_pages_count": 51,
+    "ramp_policy": {
+      "min_days_between_increases": 14,
+      "step_increase_pct_min": 30,
+      "step_increase_pct_max": 50,
+      "require_human_approval": true,
+      "throttle_down_if_7d_clicks_drop_pct": 35,
+      "priority_expansion_categories": ["Readiness", "Personal Finance", "Earth", "Business"]
+    }
+  },
+  "gemini_prompt_directives": {
+    "article_structure": "Lead with concrete U.S. impact, include state/household specifics, weave 2 contextual internal links naturally mid-body, and never fabricate statistics or quotes."
+  }
+}
