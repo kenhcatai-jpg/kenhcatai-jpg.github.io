@@ -854,6 +854,20 @@ HARD_REJECT_OFFTOPIC_PATTERNS = (
     + DEMOTE_FOREIGN_LOCAL_PATTERNS
     + _compile_patterns((
         r"\bzoo\b", r"\bpanda\b", r"\bkoala\b", r"\bkangaroo\b", r"\bpenguin\b",
+        r"\bsnails?\b", r"\btigers?\b", r"\belephants?\b", r"\bdormouse\b", r"\botters?\b",
+        r"\bsalmon\b", r"\bbison\b", r"\bwolves\b", r"\bwolf\b", r"\biguanas?\b",
+        r"\bdolphins?\b", r"\bwhales?\b", r"\bseabirds?\b", r"\bchicks\b", r"\bwildlife\b",
+        r"\bcoralsweek\b", r"\bseafood\b", r"\brecreational\s+fishing\b",
+        r"\bdavid\s+attenborough\b", r"\bchildren['’]?s\s+book\b", r"\bsea\s+creatures\b",
+        r"\bskeletons?\b", r"\barchaeolog\w*\b", r"\bfossils?\b", r"\bdinosaurs?\b",
+        r"\btower\s+of\s+london\b", r"\bmeteor\s+shower\b", r"\blife\s+beyond\s+earth\b",
+        r"\bghost\s+particles\b", r"\bspace\s+telescope\b", r"\bearly\s+humans\b",
+        r"\bndis\b", r"\bmyefo\b", r"\bjim\s+chalmers\b", r"\baustralia(?:n)?\b",
+        r"\btasmania\w*\b", r"\bbom\s+website\b", r"\bgreat\s+britain\b",
+        r"\briver\s+thames\b", r"\bholyhead\b", r"\bmet\s+office\b", r"\bengland\b",
+        r"\buk\s+(?:temperate|climate)\b", r"\biceland\b", r"\bpoland\b",
+        r"\bnepal\b", r"\bindia(?:n)?\b", r"\bguardian\s+readers\b",
+        r"\bcharity\s+appeal\b", r"\bbaaja\s+law\b", r"\btest\s+noaa\b",
         r"\bviral\s+video\b", r"\btiktok\s+trend\b", r"\broyal\s+family\b",
         r"\bprince\s+harry\b", r"\bmeghan\s+markle\b", r"\bkate\s+middleton\b",
         r"\beurovision\b", r"\blove\s+island\b", r"\bdating\b",
@@ -904,11 +918,34 @@ def is_eligible_core_niche(item: dict) -> tuple[bool, list[str], str]:
         return False, [], "no_core_pillar"
 
     src = str(item.get("source") or "").strip()
-    if src in _NON_US_SOURCES and cat == "World":
-        if _count_pattern_hits(combined, US_GEO_ENTITY_PATTERNS) == 0:
+    if src in _NON_US_SOURCES and cat in ("World", "Earth"):
+        has_us = _count_pattern_hits(combined, US_GEO_ENTITY_PATTERNS) > 0
+        if cat == "Earth":
+            has_us_weather = bool(re.search(r"\b(?:el\s+ni[nñ]o|hurricane|tornado|wildfire|power\s+grid|blackout|atlantic|pacific)\b", combined, re.I))
+            if not (has_us or has_us_weather):
+                return False, [], "non_us_scope"
+        elif not has_us:
             return False, [], "non_us_scope"
 
     return True, matched_pillars, "ok"
+
+
+def is_offtopic_earth_junk(item: dict) -> bool:
+    """Return True if an Earth item is wildlife/archaeology/foreign-politics fluff."""
+    if str(item.get("category") or "").strip() != "Earth":
+        return False
+    title = str(item.get("title") or "")
+    summary = str(item.get("summary") or "")
+    combined = f"{title} {summary}".strip()
+    if _count_pattern_hits(combined, HARD_REJECT_OFFTOPIC_PATTERNS) > 0:
+        return True
+    src = str(item.get("source") or "").strip()
+    if src in _NON_US_SOURCES:
+        has_us = _count_pattern_hits(combined, US_GEO_ENTITY_PATTERNS) > 0
+        has_us_weather = bool(re.search(r"\b(?:el\s+ni[nñ]o|hurricane|tornado|wildfire|power\s+grid|blackout|atlantic|pacific)\b", combined, re.I))
+        if not (has_us or has_us_weather):
+            return True
+    return False
 
 
 def score_article_priority(item: dict, now_ts: float | None = None) -> dict:

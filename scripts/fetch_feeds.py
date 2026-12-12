@@ -257,9 +257,14 @@ def main():
                 }
         except Exception:
             held_urls = set()
-    all_items = [it for it in all_items if it.get("url") not in held_urls]
+    articles_map = json.loads(art_path.read_text(encoding="utf-8")) if art_path.exists() else {}
+    noindex_urls = {
+        u for u, rep in articles_map.items()
+        if isinstance(rep, dict) and rep.get("noindex")
+    }
+    written_urls = set(articles_map.keys())
+    all_items = [it for it in all_items if it.get("url") not in held_urls and it.get("url") not in noindex_urls and not eg.is_offtopic_earth_junk(it)]
     seen = {it.get("url") for it in all_items if it.get("url")}
-    written_urls = set(json.loads(art_path.read_text(encoding="utf-8")).keys()) if art_path.exists() else set()
     prev_articles = json.loads(p.read_text(encoding="utf-8")).get("articles", []) if p.exists() else []
     prev_by_url = {old_it.get("url"): old_it for old_it in prev_articles if old_it.get("url")}
     # Never hotlink external publisher images: preserve clean local assets/images for published articles, clear external hotlinks on fresh wire
@@ -280,7 +285,7 @@ def main():
             it["image"] = ""
     for old_it in prev_articles:
         u = old_it.get("url")
-        if u in written_urls and u not in seen and u not in held_urls:
+        if u in written_urls and u not in seen and u not in held_urls and u not in noindex_urls:
             seen.add(u)
             all_items.append(old_it)
 
