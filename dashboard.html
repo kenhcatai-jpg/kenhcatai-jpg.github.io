@@ -1784,7 +1784,7 @@
           const byPage = latestSnap.by_page || {};
           fbData.pages.forEach(p => {
             const key = p.channel ? ("fb_" + String(p.channel).trim().toLowerCase()) : (PAGE_ID_TO_REF[String(p.page_id)] || "");
-            const snap = byPage[p.page_id];
+            const snap = byPage[p.page_id || ("pending_" + p.channel)];
             if (key) reachByUtm[key] = Number((snap ? (snap.lifetime_reach ?? snap.daily_reach ?? snap.reach) : (p.lifetime_reach ?? p.daily_reach ?? p.reach)) || 0);
           });
         }
@@ -1803,12 +1803,21 @@
           bsky: "Bluesky (bsky)",
           youtube: "YouTube (youtube)"
         };
+        const ALWAYS_SHOW_UTMS = [
+          "fb_mwn", "fb_usfd", "fb_agw", "fb_atw", "fb_msp", "fb_sd",
+          "fb_am", "fb_sr", "fb_ed",
+          "telegram", "instagram"
+        ];
+        const zeroUtm = () => ({ sessions: 0, engaged_sessions: 0, avg_duration_sec: 0, elesurvivor_clicks: 0, newsletter_signups: 0, pwa_install_clicks: 0, conversions: 0, custom_conversions: 0 });
         const utmRaw = { ...(ga4.utm_channels || {}) };
         delete utmRaw.pinterest;
-        if (!utmRaw.telegram) utmRaw.telegram = { sessions: 0, engaged_sessions: 0, avg_duration_sec: 0, elesurvivor_clicks: 0, newsletter_signups: 0, pwa_install_clicks: 0, conversions: 0, custom_conversions: 0 };
-        if (!utmRaw.instagram) utmRaw.instagram = { sessions: 0, engaged_sessions: 0, avg_duration_sec: 0, elesurvivor_clicks: 0, newsletter_signups: 0, pwa_install_clicks: 0, conversions: 0, custom_conversions: 0 };
-        const utmEntries = Object.entries(utmRaw)
-          .filter(([ch, v]) => ch === "telegram" || ch === "instagram" || (v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0);
+        ALWAYS_SHOW_UTMS.forEach(ch => { if (!utmRaw[ch]) utmRaw[ch] = zeroUtm(); });
+        const extraUtmEntries = Object.entries(utmRaw)
+          .filter(([ch, v]) => !ALWAYS_SHOW_UTMS.includes(ch) && ((v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0));
+        const utmEntries = [
+          ...ALWAYS_SHOW_UTMS.map(ch => [ch, utmRaw[ch]]),
+          ...extraUtmEntries
+        ];
         const utmRows = utmEntries
           .map(([ch, v]) => {
             const ele = Number(v.elesurvivor_clicks || 0);
@@ -1818,8 +1827,12 @@
             const chReach = reachByUtm[ch] || 0;
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
             const chLabel = utmLabels[ch] || ch;
+            const isFb = ch.startsWith("fb_");
+            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed";
+            const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isC2 ? "#22d3ee" : "#94a3b8"};color:${isC2 ? "#22d3ee" : "#94a3b8"};">${isC2 ? "Cụm 2" : "Cụm 1"}</span>` : "";
+            const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<tr>
-              <td class="mono">${esc(chLabel)}</td>
+              <td class="mono">${esc(chLabel)}${grpTag}${noTrafficTag}</td>
               <td class="num">${fmt(v.engaged_sessions || 0)}</td>
               <td class="num">${Math.round(v.avg_duration_sec || 0)}s</td>
               <td class="num">${fmt(ele)}</td>
@@ -1838,9 +1851,13 @@
             const chReach = reachByUtm[ch] || 0;
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
             const chLabel = utmLabels[ch] || ch;
+            const isFb = ch.startsWith("fb_");
+            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed";
+            const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isC2 ? "#22d3ee" : "#94a3b8"};color:${isC2 ? "#22d3ee" : "#94a3b8"};">${isC2 ? "Cụm 2" : "Cụm 1"}</span>` : "";
+            const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<div class="m-card">
               <div class="m-card-head">
-                <span class="mono" style="color:var(--text);font-weight:700;">${esc(chLabel)}</span>
+                <span class="mono" style="color:var(--text);font-weight:700;">${esc(chLabel)}${grpTag}${noTrafficTag}</span>
                 <span class="badge ${convTotal > 0 ? "" : "sky"}">CĐ: ${fmt(convTotal)} (${per1k})</span>
               </div>
               <div class="m-card-metrics">
