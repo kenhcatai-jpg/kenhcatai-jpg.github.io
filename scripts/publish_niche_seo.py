@@ -19,6 +19,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+import build_keyword_plan
 import editorial_guard as eg
 import media_engine
 
@@ -57,10 +58,40 @@ def _recent_readiness_topics(log: list[dict]) -> list[tuple[str, float | None]]:
     topics: list[tuple[str, float | None]] = []
     for x in log:
         ts = eg.parse_iso_ts(f"{x.get('date', '')}T12:00:00+00:00") if x.get("date") else None
-        for t in (x.get("event_title", ""), x.get("headline", "")):
+        for t in (x.get("primary_keyword", ""), x.get("event_title", ""), x.get("headline", "")):
             if t:
                 topics.append((t, ts))
+    eg_path = Path("data/evergreen_seo_state.json")
+    if eg_path.exists():
+        try:
+            eg_state = json.loads(eg_path.read_text(encoding="utf-8"))
+            for p in eg_state.get("published") or []:
+                ts = eg.parse_iso_ts(str(p.get("published_at") or ""))
+                for t in (p.get("keyword", ""), p.get("headline", "")):
+                    if t:
+                        topics.append((str(t), ts))
+        except Exception:
+            pass
     return topics
+
+
+def _used_seo_slugs(log: list[dict]) -> set[str]:
+    slugs: set[str] = set()
+    for x in log:
+        for k in (x.get("target_slug", ""), x.get("primary_keyword", "")):
+            if k:
+                slugs.add(build_keyword_plan.keyword_slug(str(k)))
+    eg_path = Path("data/evergreen_seo_state.json")
+    if eg_path.exists():
+        try:
+            eg_state = json.loads(eg_path.read_text(encoding="utf-8"))
+            for p in eg_state.get("published") or []:
+                for k in (p.get("target_slug", ""), p.get("keyword", "")):
+                    if k:
+                        slugs.add(build_keyword_plan.keyword_slug(str(k)))
+        except Exception:
+            pass
+    return slugs
 
 
 def cmd_status() -> int:
@@ -102,11 +133,17 @@ def cmd_status() -> int:
         candidates.append((score_story(a), a))
 
     candidates.sort(key=lambda x: x[0], reverse=True)
+    plan = build_keyword_plan.load_keyword_plan()
+    queued_kws = [k for k in (plan.get("keywords") or []) if k.get("status") == "queued"]
     print(f"NEEDS_ARTICLE {today_utc}")
     for idx, (sc, a) in enumerate(candidates[:8], start=1):
         print(f"{idx}. [score={sc}] ({a.get('category', '')}) [{a.get('source', '')}] {a.get('title', '')}")
         print(f"   url: {a.get('url', '')}")
         print(f"   summary: {a.get('summary', '')}")
+    if queued_kws:
+        print("\nTOP_KEYWORD_PLAN_TARGETS:")
+        for idx, k in enumerate(queued_kws[:5], start=1):
+            print(f"  {idx}. {k.get('primary_keyword')} | slug={k.get('target_slug')} | pillar={k.get('pillar_guide')}")
     return 0
 
 
@@ -151,8 +188,21 @@ def cmd_publish(args: argparse.Namespace) -> int:
         print("[NICHE SEO REJECT] Summary contains raw HTML code/attribute leak.", file=sys.stderr)
         return 1
 
+    primary_kw = str(payload.get("primary_keyword") or payload.get("keyword") or "").strip()
+    secondary_kws = [str(x).strip() for x in (payload.get("secondary_keywords") or []) if str(x).strip()][:5]
+    cluster_id = str(payload.get("cluster") or "").strip()
+    pillar_guide = str(payload.get("pillar_guide") or "").strip()
+    target_slug = str(payload.get("target_slug") or (build_keyword_plan.keyword_slug(primary_kw) if primary_kw else "")).strip()
+
+    if primary_kw and build_keyword_plan.is_commercial_keyword(primary_kw):
+        print("[NICHE SEO REJECT] Commercial/product-review keyword blocked (reserved for elesurvivor.com).", file=sys.stderr)
+        return 1
+    if not args.force and target_slug and target_slug in _used_seo_slugs(log):
+        print(f"[NICHE SEO REJECT] Duplicate SEO slug across pipelines: {target_slug}", file=sys.stderr)
+        return 1
+
     paras = [eg.strip_markdown(p) for p in raw_paras if isinstance(p, str) and len(p.strip()) > 10]
-    failures = eg.check_article_quality(paras, min_words=750, min_paragraphs=6)
+    failures = eg.check_article_quality(paras, min_words=800, min_paragraphs=6)
     if failures:
         print(f"[NICHE SEO REJECT] Quality gate failed: {'; '.join(failures)}", file=sys.stderr)
         return 1
@@ -185,6 +235,8 @@ def cmd_publish(args: argparse.Namespace) -> int:
         "image": pub_img,
         "image_credit": credit,
     }
+    if target_slug:
+        new_entry["seo_slug"] = target_slug
     report_obj = {
         "byline": byline,
         "read_time": f"{max(2, round(word_cnt / 200))} min read",
@@ -193,6 +245,13 @@ def cmd_publish(args: argparse.Namespace) -> int:
         "image": pub_img,
         "image_credit": credit,
         "niche_source_url": source_url,
+        "niche_seo": {
+            "primary_keyword": primary_kw,
+            "secondary_keywords": secondary_kws,
+            "cluster": cluster_id,
+            "pillar_guide": pillar_guide,
+            "target_slug": target_slug,
+        },
     }
     tasl = {
         "image_source_url": (args.source_url or "").strip(),
@@ -223,9 +282,13 @@ def cmd_publish(args: argparse.Namespace) -> int:
         "source_url": source_url,
         "headline": headline[:110],
         "event_title": event_title,
+        "primary_keyword": primary_kw,
+        "target_slug": target_slug,
     }
     log.append(log_entry)
     log_path.write_text(json.dumps(log[-365:], indent=2, ensure_ascii=False), encoding="utf-8")
+    if primary_kw:
+        build_keyword_plan.mark_keyword_published(primary_kw, synthetic_url)
 
     print(f"[NICHE SEO OK] Published {synthetic_url} | words={word_cnt} | img={pub_img}")
     return 0

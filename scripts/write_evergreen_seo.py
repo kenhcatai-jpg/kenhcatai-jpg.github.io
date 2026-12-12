@@ -22,6 +22,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+import build_keyword_plan
 import build_seo
 import editorial_guard as eg
 import ga4_learning
@@ -37,13 +38,13 @@ NICHE_LOG_PATH = Path("data/niche_seo_log.json")
 DRAFT_PATH = Path("data/draft_articles.json")
 
 MAX_PER_WEEK = 3
-MIN_INTERVAL_HOURS = 48.0
-CATCHUP_INTERVAL_HOURS = 72.0
+MIN_INTERVAL_HOURS = 44.0
+CATCHUP_INTERVAL_HOURS = 60.0
 PREFERRED_WEEKDAYS_UTC = (1, 3, 5)  # Tue, Thu, Sat
 
-GSC_POS_MIN = 8.0
-GSC_POS_MAX = 25.0
-GSC_MIN_IMPRESSIONS = int(os.environ.get("GSC_MIN_IMPRESSIONS", "10"))
+GSC_POS_MIN = 5.0
+GSC_POS_MAX = 30.0
+GSC_MIN_IMPRESSIONS = int(os.environ.get("GSC_MIN_IMPRESSIONS", "2"))
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 API_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
@@ -363,7 +364,7 @@ def select_gsc_opportunity(
             if not isinstance(row, dict):
                 continue
             q = re.sub(r"\s+", " ", str(row.get("query") or "").strip())
-            if not q or len(q) < 6 or _BRAND_QUERY_RE.search(q):
+            if not q or len(q) < 6 or _BRAND_QUERY_RE.search(q) or build_keyword_plan.is_commercial_keyword(q):
                 continue
             key = q.lower()
             impr = int(row.get("impressions") or 0)
@@ -472,6 +473,41 @@ def select_topic(
             "official_refs": "FEMA, NWS, USDA, or CDC U.S. household preparedness baselines",
         }
     existing_titles = _collect_existing_titles(state)
+    plan = build_keyword_plan.load_keyword_plan()
+    if not plan.get("keywords"):
+        plan = build_keyword_plan.refresh_keyword_plan(max_age_hours=24.0)
+    used_kws = {str(p.get("keyword") or "").strip().lower() for p in (state.get("published") or [])}
+    used_slugs = {build_keyword_plan.keyword_slug(k) for k in used_kws if k}
+    now_ts = time.time()
+    for item in plan.get("keywords") or []:
+        if item.get("status") != "queued":
+            continue
+        kw = str(item.get("primary_keyword") or "").strip()
+        slug = str(item.get("target_slug") or build_keyword_plan.keyword_slug(kw))
+        if not kw or kw.lower() in used_kws or slug in used_slugs:
+            continue
+        if build_keyword_plan.is_commercial_keyword(kw):
+            continue
+        is_dup, _ = eg.is_duplicate_topic(kw, now_ts, existing_titles, window_hours=24.0 * 30.0)
+        if is_dup:
+            continue
+        return {
+            "mode": f"keyword_plan_{item.get('source', 'google')}",
+            "backlog_id": "",
+            "pillar": item.get("cluster", "blackout_72h"),
+            "cluster": item.get("cluster", "blackout_72h"),
+            "keyword": kw,
+            "target_slug": slug,
+            "secondary_keywords": list(item.get("secondary_keywords") or [])[:5],
+            "question_title": item.get("suggested_title") or kw.title(),
+            "default_guide": item.get("pillar_guide") or "/guides/best-72-hour-blackout-power-outage-kit.html",
+            "example_states": [s.replace("-", " ").title() for s in (item.get("target_alert_states") or ["texas", "florida"])],
+            "photo_query": item.get("photo_query") or f"{kw} emergency preparedness",
+            "official_refs": item.get("official_refs") or "FEMA, NWS, USDA, or CDC U.S. household preparedness baselines",
+            "position": item.get("gsc_position"),
+            "impressions": item.get("gsc_impressions"),
+        }
+
     gsc_pick = select_gsc_opportunity(gsc_data, topic_weights, existing_titles, state)
     if gsc_pick:
         return gsc_pick
@@ -480,22 +516,25 @@ def select_topic(
 
 def _build_evergreen_prompt(topic: dict) -> str:
     states_hint = ", ".join(topic.get("example_states") or ["Texas", "Florida"])
+    sec_kws = ", ".join(topic.get("secondary_keywords") or []) or "none"
     return f"""You are a senior U.S. consumer readiness & emergency preparedness editor at Meridian World News (MWN).
-Write an original, deeply practical evergreen SEO guide in American English targeting the search query:
+Write an original, deeply practical evergreen SEO guide in American English targeting the primary search query:
 "{topic['keyword']}"
+Secondary Google Suggest Keywords (weave 3-5 naturally into H2/H3/body): {sec_kws}
 
-Target Word Count: 900 to 1,200 words total across "paragraphs".
+Target Word Count: 800 to 1,200 words total across "paragraphs".
 Official Baselines to Ground In: {topic.get('official_refs', 'FEMA, NWS, USDA, CDC')} (never invent fake statistics, polls, or quotes).
+ANTI-CANNIBALIZATION RULE: Keep strictly Informational / Problem-Aware / State-Readiness. NEVER write product reviews, brand rankings, prices, or shopping/buying guides.
 
 STRICT STRUCTURE & SEO RULES:
-1. "headline": Natural U.S. question-style or search-intent title (<= 105 characters) that directly matches what Americans type into Google.
-2. "meta_description": Strictly 140 to 155 characters, complete sentence(s), high-CTR summary with zero truncation.
+1. "headline": Natural U.S. question-style or search-intent H1 (<= 105 characters) that includes "{topic['keyword']}" naturally.
+2. "meta_description": Strictly 140 to 155 characters, including "{topic['keyword']}" naturally, complete sentence(s), zero truncation.
 3. "paragraphs": Array of 11 to 16 strings formatted for our static HTML renderer:
-   - Paragraph 0 (Featured Snippet Lead): Answer the core question directly in 2-3 crisp sentences (45-65 words total). Zero throat-clearing.
-   - Include 4 to 5 clear H2 sections using "## Section Title" (e.g., "## Quick Answer & Official Thresholds", "## Step-by-Step Household Action Plan", "## Sizing & Equipment Checklist", "## Common Mistakes to Avoid").
-   - Include at least 2 H3 subsections using "### Subsection Title".
-   - Include practical bullet points using "- Bullet item" where checklists or numbers help readability.
-   - Where genuinely relevant to U.S. grid/weather patterns, naturally mention 1-2 applicable U.S. states (such as {states_hint}) so readers can check state-level alerts.
+   - Paragraph 0 (Featured Snippet Lead): Answer "{topic['keyword']}" directly in 2-3 crisp sentences (45-65 words total). Zero throat-clearing.
+   - Include 4 to 5 clear H2 sections using "## Section Title" and at least 2 H3 subsections using "### Subsection Title".
+   - Include 1 concise Markdown pipe table (3-5 rows using "| Column | Column |" + "| --- | --- |" separator) summarizing thresholds, timelines, or action steps.
+   - Include practical checklist bullet points using "- Bullet item".
+   - Naturally mention 1-2 applicable U.S. states (such as {states_hint}) so readers can check state-level alerts.
    - Zero raw markdown bold (**), zero HTML tags, zero banned AI clichés ("delve", "tapestry", "landscape", "crucial", "moreover", "furthermore", "paramount", "in conclusion", "it is worth noting").
 4. "faqs": Array of 3 to 4 objects {{"q": "...", "a": "..."}} answering closely related follow-up questions Americans ask (40-75 words per answer).
 5. Return ONLY valid JSON with keys: "headline", "meta_description", "byline" (use "MWN U.S. Readiness Desk"), "paragraphs", "faqs".
@@ -505,7 +544,7 @@ STRICT STRUCTURE & SEO RULES:
 def _validate_evergreen_payload(parsed: dict) -> tuple[list[str], list[str], list[dict]]:
     raw_paras = parsed.get("paragraphs") or []
     paras = [eg.strip_markdown(str(p)) for p in raw_paras if str(p).strip()]
-    failures = eg.check_article_quality(paras, min_words=850, min_paragraphs=8)
+    failures = eg.check_article_quality(paras, min_words=800, min_paragraphs=8)
 
     h2_count = sum(1 for p in paras if p.startswith("## "))
     h3_count = sum(1 for p in paras if p.startswith("### "))
@@ -843,11 +882,13 @@ def main() -> int:
     uid = hashlib.md5(f"evergreen:{today_utc}:{topic['keyword']}".encode("utf-8")).hexdigest()[:8]
     synthetic_url = f"https://mwnwire.live/readiness/evergreen-{today_utc}-{uid}"
 
+    target_slug = str(topic.get("target_slug") or build_keyword_plan.keyword_slug(topic["keyword"]))
     item = {
         "title": headline,
         "summary": art["meta_description"],
         "card_summary": art["meta_description"],
         "url": synthetic_url,
+        "seo_slug": target_slug,
         "source": "MWN Readiness Desk",
         "category": "Readiness",
         "published_at": now_dt.isoformat(),
@@ -867,7 +908,10 @@ def main() -> int:
         "evergreen_seo": {
             "mode": topic["mode"],
             "keyword": topic["keyword"],
+            "secondary_keywords": topic.get("secondary_keywords") or [],
+            "target_slug": target_slug,
             "pillar": topic.get("pillar", ""),
+            "pillar_guide": topic.get("default_guide", ""),
             "gsc_position": topic.get("position"),
             "gsc_impressions": topic.get("impressions"),
         },
@@ -918,12 +962,15 @@ def main() -> int:
         "url": synthetic_url,
         "headline": headline,
         "keyword": topic["keyword"],
+        "target_slug": target_slug,
+        "secondary_keywords": topic.get("secondary_keywords") or [],
         "mode": topic["mode"],
         "pillar": topic.get("pillar", ""),
         "word_count": word_cnt,
         "meta_len": len(art["meta_description"]),
     })
     save_state(state)
+    build_keyword_plan.mark_keyword_published(topic["keyword"], synthetic_url)
     print(f"[EVERGREEN OK] Published {synthetic_url} | mode={topic['mode']} | words={word_cnt} | meta={len(art['meta_description'])}c")
     return 0
 

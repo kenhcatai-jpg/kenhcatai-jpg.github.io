@@ -1,0 +1,694 @@
+{
+  "updated_at": "2026-12-12T00:23:30.925982+00:00",
+  "policy": {
+    "mwn_intent": [
+      "informational_problem_aware",
+      "state_season_readiness"
+    ],
+    "excluded_commercial_for": "elesurvivor.com",
+    "gsc_thresholds": {
+      "pos_min": 5.0,
+      "pos_max": 30.0,
+      "min_impressions": 2
+    }
+  },
+  "stats": {
+    "total": 27,
+    "queued": 26,
+    "published": 1,
+    "excluded_commercial": 2
+  },
+  "keywords": [
+    {
+      "id": "how-to-prepare-for-winter-blackout",
+      "target_slug": "how-to-prepare-for-winter-blackout",
+      "primary_keyword": "how to prepare for winter blackout",
+      "secondary_keywords": [
+        "how to prepare for winter power outage",
+        "how to prepare for power outage winter storm",
+        "how to prepare home for winter power outage",
+        "how to prepare for possible winter power outage",
+        "how to prepare for winter power outage in apartment"
+      ],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "winter_freeze",
+      "pillar_guide": "/guides/winter-freeze-ice-storm-home-survival-kit.html",
+      "target_alert_states": [
+        "texas",
+        "minnesota"
+      ],
+      "suggested_title": "How To Prepare For Winter Blackout?",
+      "photo_query": "how to prepare for winter blackout winter storm snow power lines neighborhood",
+      "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
+      "priority_score": 91.3,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-heat-home-during-winter-power-outage",
+      "target_slug": "how-to-heat-home-during-winter-power-outage",
+      "primary_keyword": "how to heat home during winter power outage",
+      "secondary_keywords": [
+        "how to keep your house warm during a winter power outage",
+        "how long will a house stay warm without power",
+        "ways to heat home during power outage",
+        "how to stay warm when the power goes out in winter",
+        "how to heat my house when the power goes out"
+      ],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "winter_freeze",
+      "pillar_guide": "/guides/winter-freeze-ice-storm-home-survival-kit.html",
+      "target_alert_states": [
+        "texas",
+        "minnesota"
+      ],
+      "suggested_title": "How To Heat Home During Winter Power Outage?",
+      "photo_query": "how to heat home during winter power outage winter storm snow power lines neighborhood",
+      "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
+      "priority_score": 86.35,
+      "status": "queued"
+    },
+    {
+      "id": "how-long-does-food-last-without-power",
+      "target_slug": "how-long-does-food-last-without-power",
+      "primary_keyword": "how long does food last without power",
+      "secondary_keywords": [
+        "how long does food last without power in fridge",
+        "how long does food last without power in freezer",
+        "how long will food last without power",
+        "how long can food last without power in refrigerator",
+        "how long can food last without power in freezer"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_alert_states": [
+        "texas",
+        "california"
+      ],
+      "suggested_title": "How Long Does Food Last Without Power?",
+      "photo_query": "how long does food last without power home power outage flashlight emergency preparedness",
+      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
+      "priority_score": 82.5,
+      "status": "queued"
+    },
+    {
+      "id": "what-to-pack-for-emergency-evacuation",
+      "target_slug": "what-to-pack-for-emergency-evacuation",
+      "primary_keyword": "what to pack for emergency evacuation",
+      "secondary_keywords": [
+        "what to pack for fire evacuation",
+        "what to pack for fire evacuation bag",
+        "what to take for emergency evacuation",
+        "what to take for fire evacuation",
+        "what to bring for fire evacuation"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "hurricane_gobag",
+      "pillar_guide": "/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html",
+      "target_alert_states": [
+        "florida",
+        "louisiana"
+      ],
+      "suggested_title": "What To Pack For Emergency Evacuation?",
+      "photo_query": "what to pack for emergency evacuation emergency evacuation go bag backpack flashlight",
+      "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
+      "priority_score": 82.5,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-boil-water-during-power-outage",
+      "target_slug": "how-to-boil-water-during-power-outage",
+      "primary_keyword": "how to boil water during power outage",
+      "secondary_keywords": [
+        "how to heat water during power outage",
+        "how to boil water in power cut",
+        "how to heat water when power is out",
+        "how to heat water in a power cut",
+        "how to boil water when power is out"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "water_filtration",
+      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
+      "target_alert_states": [
+        "louisiana",
+        "arizona"
+      ],
+      "suggested_title": "How To Boil Water During Power Outage?",
+      "photo_query": "how to boil water during power outage emergency drinking water storage bottles",
+      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
+      "priority_score": 79.2,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-prepare-for-a-power-outage",
+      "target_slug": "how-to-prepare-for-a-power-outage",
+      "primary_keyword": "how to prepare for a power outage",
+      "secondary_keywords": [
+        "how to prepare for a power outage in winter",
+        "how to prepare for a power outage in an apartment",
+        "how to prepare for a power outage at home",
+        "what do you need to prepare for power outage",
+        "what to do to prepare for power outage"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_alert_states": [
+        "texas",
+        "california"
+      ],
+      "suggested_title": "How To Prepare For A Power Outage?",
+      "photo_query": "how to prepare for a power outage home power outage flashlight emergency preparedness",
+      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
+      "priority_score": 77.55,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-open-electric-garage-door-during-power-outage",
+      "target_slug": "how-to-open-electric-garage-door-during-power-outage",
+      "primary_keyword": "how to open electric garage door during power outage",
+      "secondary_keywords": [
+        "how to open electric garage door in power outage",
+        "how to open automatic garage door during power outage",
+        "how to open electric garage door in power cut",
+        "how to open electric garage door when power is out from outside",
+        "how to.open electric garage door when electricity is out"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_alert_states": [
+        "texas",
+        "california"
+      ],
+      "suggested_title": "How To Open Electric Garage Door During Power Outage?",
+      "photo_query": "how to open electric garage door during power outage home power outage flashlight emergenc",
+      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
+      "priority_score": 75.9,
+      "status": "queued"
+    },
+    {
+      "id": "storm-outage-tips-by-state",
+      "target_slug": "storm-outage-tips-by-state",
+      "primary_keyword": "storm outage tips by state",
+      "secondary_keywords": [
+        "how long does food last without power",
+        "how long does food last without power in fridge",
+        "how long does food last without power in freezer",
+        "how long will food last without power",
+        "how long can food last without power in refrigerator"
+      ],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_alert_states": [
+        "texas",
+        "california"
+      ],
+      "suggested_title": "Storm Outage Tips By State: Practical U.S. Household Guide",
+      "photo_query": "storm outage tips by state home power outage flashlight emergency preparedness",
+      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
+      "priority_score": 74.8,
+      "status": "queued"
+    },
+    {
+      "id": "texas-winter-blackout-preparation",
+      "target_slug": "texas-winter-blackout-preparation",
+      "primary_keyword": "texas winter blackout preparation",
+      "secondary_keywords": [
+        "how to prepare for winter blackout",
+        "how to prepare for winter power outage",
+        "how to prepare for power outage winter storm",
+        "how to prepare home for winter power outage",
+        "how to prepare for possible winter power outage"
+      ],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "winter_freeze",
+      "pillar_guide": "/guides/winter-freeze-ice-storm-home-survival-kit.html",
+      "target_alert_states": [
+        "texas"
+      ],
+      "suggested_title": "Texas Winter Blackout Preparation: Practical U.S. Household Guide",
+      "photo_query": "texas winter blackout preparation winter storm snow power lines neighborhood",
+      "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
+      "priority_score": 74.8,
+      "status": "queued"
+    },
+    {
+      "id": "florida-hurricane-power-outage-checklist",
+      "target_slug": "florida-hurricane-power-outage-checklist",
+      "primary_keyword": "florida hurricane power outage checklist",
+      "secondary_keywords": [
+        "what to pack for emergency evacuation",
+        "what to pack for fire evacuation",
+        "what to pack for fire evacuation bag",
+        "what to take for emergency evacuation",
+        "what to take for fire evacuation"
+      ],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "hurricane_gobag",
+      "pillar_guide": "/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html",
+      "target_alert_states": [
+        "florida"
+      ],
+      "suggested_title": "Florida Hurricane Power Outage Checklist: Practical U.S. Household Guide",
+      "photo_query": "florida hurricane power outage checklist emergency evacuation go bag backpack flashlight",
+      "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
+      "priority_score": 74.8,
+      "status": "queued"
+    },
+    {
+      "id": "california-wildfire-evacuation-checklist",
+      "target_slug": "california-wildfire-evacuation-checklist",
+      "primary_keyword": "california wildfire evacuation checklist",
+      "secondary_keywords": [
+        "what to pack for emergency evacuation",
+        "what to pack for fire evacuation",
+        "what to pack for fire evacuation bag",
+        "what to take for emergency evacuation",
+        "what to take for fire evacuation"
+      ],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "hurricane_gobag",
+      "pillar_guide": "/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html",
+      "target_alert_states": [
+        "california"
+      ],
+      "suggested_title": "California Wildfire Evacuation Checklist: Practical U.S. Household Guide",
+      "photo_query": "california wildfire evacuation checklist emergency evacuation go bag backpack flashlight",
+      "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
+      "priority_score": 74.8,
+      "status": "queued"
+    },
+    {
+      "id": "ercot-rolling-blackout-tips",
+      "target_slug": "ercot-rolling-blackout-tips",
+      "primary_keyword": "ercot rolling blackout tips",
+      "secondary_keywords": [
+        "how to run cpap during power outage",
+        "how to power cpap during power outage",
+        "how to use cpap during power outage",
+        "what to do with cpap when power goes out",
+        "how to use cpap when power is out"
+      ],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "solar_power_bank",
+      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
+      "target_alert_states": [
+        "california",
+        "texas"
+      ],
+      "suggested_title": "Ercot Rolling Blackout Tips: Practical U.S. Household Guide",
+      "photo_query": "ercot rolling blackout tips portable solar panel charging power bank outdoor",
+      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 74.8,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-run-cpap-during-power-outage",
+      "target_slug": "how-to-run-cpap-during-power-outage",
+      "primary_keyword": "how to run cpap during power outage",
+      "secondary_keywords": [
+        "how to power cpap during power outage",
+        "how to use cpap during power outage",
+        "what to do with cpap when power goes out",
+        "how to use cpap when power is out"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "solar_power_bank",
+      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
+      "target_alert_states": [
+        "california",
+        "texas"
+      ],
+      "suggested_title": "How To Run Cpap During Power Outage?",
+      "photo_query": "how to run cpap during power outage portable solar panel charging power bank outdoor",
+      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 74.25,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-keep-insulin-cold-during-power-outage",
+      "target_slug": "how-to-keep-insulin-cold-during-power-outage",
+      "primary_keyword": "how to keep insulin cold during power outage",
+      "secondary_keywords": [
+        "how to keep insulin cool during power outage",
+        "how to keep insulin cold when power is out",
+        "how to keep insulin cold without electricity",
+        "how long does food last without power",
+        "how long does food last without power in fridge"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_alert_states": [
+        "texas",
+        "california"
+      ],
+      "suggested_title": "How To Keep Insulin Cold During Power Outage?",
+      "photo_query": "how to keep insulin cold during power outage home power outage flashlight emergency prepar",
+      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
+      "priority_score": 72.6,
+      "status": "queued"
+    },
+    {
+      "id": "what-to-keep-in-car-during-snow-storm",
+      "target_slug": "what-to-keep-in-car-during-snow-storm",
+      "primary_keyword": "what to keep in car during snow storm",
+      "secondary_keywords": [
+        "what should you keep in your car in winter",
+        "what to keep in your car for winter",
+        "how to prepare for winter blackout",
+        "how to prepare for winter power outage",
+        "how to prepare for power outage winter storm"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "winter_freeze",
+      "pillar_guide": "/guides/winter-freeze-ice-storm-home-survival-kit.html",
+      "target_alert_states": [
+        "texas",
+        "minnesota"
+      ],
+      "suggested_title": "What To Keep In Car During Snow Storm?",
+      "photo_query": "what to keep in car during snow storm winter storm snow power lines neighborhood",
+      "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
+      "priority_score": 70.95,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-thaw-frozen-pipes-safely",
+      "target_slug": "how-to-thaw-frozen-pipes-safely",
+      "primary_keyword": "how to thaw frozen pipes safely",
+      "secondary_keywords": [
+        "how to safely unthaw frozen pipes",
+        "how to safely thaw frozen water pipes",
+        "how to prepare for winter blackout",
+        "how to prepare for winter power outage",
+        "how to prepare for power outage winter storm"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "winter_freeze",
+      "pillar_guide": "/guides/winter-freeze-ice-storm-home-survival-kit.html",
+      "target_alert_states": [
+        "texas",
+        "minnesota"
+      ],
+      "suggested_title": "How To Thaw Frozen Pipes Safely?",
+      "photo_query": "how to thaw frozen pipes safely winter storm snow power lines neighborhood",
+      "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
+      "priority_score": 70.95,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-make-baby-formula-in-a-power-cut",
+      "target_slug": "how-to-make-baby-formula-in-a-power-cut",
+      "primary_keyword": "how to make baby formula in a power cut",
+      "secondary_keywords": [
+        "how to prepare formula when out",
+        "how to prepare formula milk in advance",
+        "how to boil water during power outage",
+        "how to heat water during power outage",
+        "how to boil water in power cut"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "water_filtration",
+      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
+      "target_alert_states": [
+        "louisiana",
+        "arizona"
+      ],
+      "suggested_title": "How To Make Baby Formula In A Power Cut?",
+      "photo_query": "how to make baby formula in a power cut emergency drinking water storage bottles",
+      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
+      "priority_score": 70.95,
+      "status": "queued"
+    },
+    {
+      "id": "home-backup-power-checklist",
+      "target_slug": "home-backup-power-checklist",
+      "primary_keyword": "home backup power checklist",
+      "secondary_keywords": [
+        "how long does food last without power",
+        "how long does food last without power in fridge",
+        "how long does food last without power in freezer",
+        "how long will food last without power",
+        "how long can food last without power in refrigerator"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_alert_states": [
+        "texas",
+        "california"
+      ],
+      "suggested_title": "Home Backup Power Checklist: Practical U.S. Household Guide",
+      "photo_query": "home backup power checklist home power outage flashlight emergency preparedness",
+      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
+      "priority_score": 66.0,
+      "status": "queued"
+    },
+    {
+      "id": "rolling-blackout-preparation-tips",
+      "target_slug": "rolling-blackout-preparation-tips",
+      "primary_keyword": "rolling blackout preparation tips",
+      "secondary_keywords": [
+        "how long does food last without power",
+        "how long does food last without power in fridge",
+        "how long does food last without power in freezer",
+        "how long will food last without power",
+        "how long can food last without power in refrigerator"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_alert_states": [
+        "texas",
+        "california"
+      ],
+      "suggested_title": "Rolling Blackout Preparation Tips: Practical U.S. Household Guide",
+      "photo_query": "rolling blackout preparation tips home power outage flashlight emergency preparedness",
+      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
+      "priority_score": 66.0,
+      "status": "queued"
+    },
+    {
+      "id": "72-hour-blackout-kit-for-apartment",
+      "target_slug": "72-hour-blackout-kit-for-apartment",
+      "primary_keyword": "72 hour blackout kit for apartment",
+      "secondary_keywords": [
+        "how long does food last without power",
+        "how long does food last without power in fridge",
+        "how long does food last without power in freezer",
+        "how long will food last without power",
+        "how long can food last without power in refrigerator"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_alert_states": [
+        "texas",
+        "california"
+      ],
+      "suggested_title": "72 Hour Blackout Kit For Apartment: Practical U.S. Household Guide",
+      "photo_query": "72 hour blackout kit for apartment home power outage flashlight emergency preparedness",
+      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
+      "priority_score": 66.0,
+      "status": "queued"
+    },
+    {
+      "id": "hurricane-evacuation-go-bag-checklist",
+      "target_slug": "hurricane-evacuation-go-bag-checklist",
+      "primary_keyword": "hurricane evacuation go bag checklist",
+      "secondary_keywords": [
+        "what to pack for emergency evacuation",
+        "what to pack for fire evacuation",
+        "what to pack for fire evacuation bag",
+        "what to take for emergency evacuation",
+        "what to take for fire evacuation"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "hurricane_gobag",
+      "pillar_guide": "/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html",
+      "target_alert_states": [
+        "florida",
+        "louisiana"
+      ],
+      "suggested_title": "Hurricane Evacuation Go Bag Checklist: Practical U.S. Household Guide",
+      "photo_query": "hurricane evacuation go bag checklist emergency evacuation go bag backpack flashlight",
+      "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
+      "priority_score": 66.0,
+      "status": "queued"
+    },
+    {
+      "id": "how-deep-is-too-deep-to-drive-through-flood-water",
+      "target_slug": "how-deep-is-too-deep-to-drive-through-flood-water",
+      "primary_keyword": "how deep is too deep to drive through flood water",
+      "secondary_keywords": [
+        "what to pack for emergency evacuation",
+        "what to pack for fire evacuation",
+        "what to pack for fire evacuation bag",
+        "what to take for emergency evacuation",
+        "what to take for fire evacuation"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "hurricane_gobag",
+      "pillar_guide": "/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html",
+      "target_alert_states": [
+        "florida",
+        "louisiana"
+      ],
+      "suggested_title": "How Deep Is Too Deep To Drive Through Flood Water?",
+      "photo_query": "how deep is too deep to drive through flood water emergency evacuation go bag backpack fla",
+      "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
+      "priority_score": 66.0,
+      "status": "queued"
+    },
+    {
+      "id": "how-much-emergency-water-to-store-per-person",
+      "target_slug": "how-much-emergency-water-to-store-per-person",
+      "primary_keyword": "how much emergency water to store per person",
+      "secondary_keywords": [
+        "how to boil water during power outage",
+        "how to heat water during power outage",
+        "how to boil water in power cut",
+        "how to heat water when power is out",
+        "how to heat water in a power cut"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "water_filtration",
+      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
+      "target_alert_states": [
+        "louisiana",
+        "arizona"
+      ],
+      "suggested_title": "How Much Emergency Water To Store Per Person?",
+      "photo_query": "how much emergency water to store per person emergency drinking water storage bottles",
+      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
+      "priority_score": 66.0,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-purify-water-in-an-emergency-without-power",
+      "target_slug": "how-to-purify-water-in-an-emergency-without-power",
+      "primary_keyword": "how to purify water in an emergency without power",
+      "secondary_keywords": [
+        "how to boil water during power outage",
+        "how to heat water during power outage",
+        "how to boil water in power cut",
+        "how to heat water when power is out",
+        "how to heat water in a power cut"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "water_filtration",
+      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
+      "target_alert_states": [
+        "louisiana",
+        "arizona"
+      ],
+      "suggested_title": "How To Purify Water In An Emergency Without Power?",
+      "photo_query": "how to purify water in an emergency without power emergency drinking water storage bottles",
+      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
+      "priority_score": 66.0,
+      "status": "queued"
+    },
+    {
+      "id": "how-many-watts-solar-panel-to-charge-power-bank",
+      "target_slug": "how-many-watts-solar-panel-to-charge-power-bank",
+      "primary_keyword": "how many watts solar panel to charge power bank",
+      "secondary_keywords": [
+        "how to run cpap during power outage",
+        "how to power cpap during power outage",
+        "how to use cpap during power outage",
+        "what to do with cpap when power goes out",
+        "how to use cpap when power is out"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "solar_power_bank",
+      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
+      "target_alert_states": [
+        "california",
+        "texas"
+      ],
+      "suggested_title": "How Many Watts Solar Panel To Charge Power Bank?",
+      "photo_query": "how many watts solar panel to charge power bank portable solar panel charging power bank o",
+      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 66.0,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-make-cell-phone-battery-last-during-power-outage",
+      "target_slug": "how-to-make-cell-phone-battery-last-during-power-outage",
+      "primary_keyword": "how to make cell phone battery last during power outage",
+      "secondary_keywords": [
+        "how to run cpap during power outage",
+        "how to power cpap during power outage",
+        "how to use cpap during power outage",
+        "what to do with cpap when power goes out",
+        "how to use cpap when power is out"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "solar_power_bank",
+      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
+      "target_alert_states": [
+        "california",
+        "texas"
+      ],
+      "suggested_title": "How To Make Cell Phone Battery Last During Power Outage?",
+      "photo_query": "how to make cell phone battery last during power outage portable solar panel charging powe",
+      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 66.0,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-keep-pipes-from-freezing-without-power",
+      "target_slug": "how-to-keep-pipes-from-freezing-without-power",
+      "primary_keyword": "how to keep pipes from freezing without power",
+      "secondary_keywords": [
+        "how to keep pipes from freezing without power reddit",
+        "how to keep pipes from freezing without power in winter",
+        "how to keep pipes from freezing without power on a well",
+        "how to keep pipes from freezing without power diy",
+        "how to keep pipes from freezing without power well water"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "winter_freeze",
+      "pillar_guide": "/guides/winter-freeze-ice-storm-home-survival-kit.html",
+      "target_alert_states": [
+        "texas",
+        "minnesota"
+      ],
+      "suggested_title": "How To Keep Pipes From Freezing Without Power?",
+      "photo_query": "how to keep pipes from freezing without power winter storm snow power lines neighborhood",
+      "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
+      "priority_score": 82.5,
+      "status": "published"
+    }
+  ]
+}

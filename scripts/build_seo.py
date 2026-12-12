@@ -376,6 +376,38 @@ def _credit_has_license(cred_text: str, lic_name: str) -> bool:
     return False
 
 
+def _render_table_html(rows: list[str]) -> str:
+    parsed_rows: list[list[str]] = []
+    for r in rows:
+        cells = [c.strip() for c in r.strip().strip("|").split("|")]
+        if cells and all(re.fullmatch(r":?-{2,}:?", c or "") for c in cells):
+            continue
+        if cells:
+            parsed_rows.append(cells)
+    if not parsed_rows:
+        return ""
+    header = parsed_rows[0]
+    body = parsed_rows[1:]
+    th_html = "".join(
+        f'<th style="text-align:left;padding:10px 12px;border-bottom:2px solid #cbd5e1;background:#f8fafc;font-weight:700;color:#0f172a;">{render_paragraph_html(c)}</th>'
+        for c in header
+    )
+    body_html = ""
+    for row in body:
+        tds = "".join(
+            f'<td style="padding:9px 12px;border-bottom:1px solid #e2e8f0;color:#1e293b;vertical-align:top;">{render_paragraph_html(c)}</td>'
+            for c in row
+        )
+        body_html += f"<tr>{tds}</tr>"
+    return (
+        '<div style="overflow-x:auto;margin:18px 0;">'
+        '<table style="width:100%;border-collapse:collapse;font-size:0.94rem;border:1px solid #e2e8f0;">'
+        f"<thead><tr>{th_html}</tr></thead>"
+        f"<tbody>{body_html}</tbody>"
+        "</table></div>"
+    )
+
+
 def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple[dict, str]]) -> str:
     url = f"{BASE_URL}/articles/{slug}.html"
     byline = rep.get("byline", "MWN News Desk") if rep else "MWN News Desk"
@@ -398,11 +430,24 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
 
     chunks = []
     in_ul = False
+    table_rows: list[str] = []
     p_idx = 0
     for raw_p in paragraphs:
         p = clean_inline_md((raw_p or "").strip())
         if not p:
             continue
+        lines = [ln.strip() for ln in p.splitlines() if ln.strip()]
+        if lines and all(ln.startswith("|") and ln.endswith("|") for ln in lines):
+            if in_ul:
+                chunks.append("</ul>")
+                in_ul = False
+            table_rows.extend(lines)
+            continue
+        if table_rows:
+            t_html = _render_table_html(table_rows)
+            if t_html:
+                chunks.append(t_html)
+            table_rows = []
         if p.startswith("## "):
             if in_ul:
                 chunks.append("</ul>")
@@ -448,6 +493,10 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
                             linked_done.add(st_slug)
                 chunks.append(f"<p>{p_html}</p>")
             p_idx += 1
+    if table_rows:
+        t_html = _render_table_html(table_rows)
+        if t_html:
+            chunks.append(t_html)
     if in_ul:
         chunks.append("</ul>")
     body_html = "\n".join(chunks)
@@ -809,7 +858,14 @@ def main():
             if existing_rel.startswith("articles/") and existing_rel.endswith(".html"):
                 slug = existing_rel[len("articles/"):-len(".html")]
             else:
-                slug = slugify(a["title"], a["url"])
+                rep_obj = reports.get(a["url"]) or {}
+                seo_slug = (
+                    a.get("seo_slug")
+                    or (rep_obj.get("evergreen_seo") or {}).get("target_slug")
+                    or (rep_obj.get("niche_seo") or {}).get("target_slug")
+                    or a["title"]
+                )
+                slug = slugify(str(seo_slug), a["url"])
                 slug_map[a["url"]] = f"articles/{slug}.html"
             selected.append((a, slug))
 
