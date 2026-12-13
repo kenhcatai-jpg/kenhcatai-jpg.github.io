@@ -1197,10 +1197,14 @@
     <section id="tab-yt" class="hidden">
       <div class="header-row">
         <div class="header-copy">
-          <h1>Báo cáo kênh YouTube — Meridian World News (@mwnwire)</h1>
+          <h1 id="yt-header-title">Báo cáo kênh YouTube — Meridian World News (@mwnwire)</h1>
           <p id="yt-meta-line" class="sub">Đang tải dữ liệu YouTube &amp; GA4…</p>
         </div>
         <div class="controls-wrap">
+          <div class="range-group" id="yt-channel-switcher">
+            <button class="rbtn active" data-yt-ch="mwnwire">Meridian World News (@mwnwire)</button>
+            <button class="rbtn" data-yt-ch="folded_world">Folded World (@FoldedWorldv1)</button>
+          </div>
           <div class="range-group" id="filter-group-yt">
             <button class="rbtn active" data-fmt="all">Tất cả</button>
             <button class="rbtn" data-fmt="16:9">Video 16:9</button>
@@ -1355,6 +1359,7 @@
     let webDays = 7;
     let gscWin = "28d";
     let ytFormatFilter = "all";
+    let ytActiveChannel = "mwnwire";
     let excludeVnTraffic = false;
     try { excludeVnTraffic = localStorage.getItem("mwn_dash_exclude_vn") === "1"; } catch (e) {}
 
@@ -1369,13 +1374,14 @@
       "1515558098297111": "fb_sr",
       "1514664931722380": "fb_ed",
       "1655842717605731": "fb_mwnd",
+      "1509029975620907": "fb_fw",
       "1438934415976685": "fb_ss",
       "1392553343951123": "fb_cc",
       "1452019097996971": "fb_hg",
       "1530560513468874": "fb_pc"
     };
     const ACTIVE_PAGE_IDS = new Set(Object.keys(PAGE_ID_TO_REF));
-    const ACTIVE_FB_CHANNELS = new Set(["mwn", "atw", "msp", "sd", "am", "sr", "ed", "mwnd", "ss", "cc", "hg", "pc"]);
+    const ACTIVE_FB_CHANNELS = new Set(["mwn", "atw", "msp", "sd", "am", "sr", "ed", "mwnd", "fw", "ss", "cc", "hg", "pc"]);
     const PAGE_COLORS = {
       fb_mwn: "#C8102E",
       fb_atw: "#06B6D4",
@@ -1385,6 +1391,7 @@
       fb_sr: "#06B6D4",
       fb_ed: "#EAB308",
       fb_mwnd: "#E11D48",
+      fb_fw: "#D97706",
       fb_ss: "#38BDF8",
       fb_cc: "#F59E0B",
       fb_hg: "#2DD4BF",
@@ -1604,7 +1611,7 @@
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
         const col = PAGE_COLORS[refKey] || "#38bdf8";
         const chTag = refKey ? refKey.replace(/^fb_/, "").toUpperCase() : "";
-        const grp = p.account_group || (["am", "sr", "ed", "mwnd"].includes(p.channel) ? "acc2" : (["ss", "cc", "hg", "pc"].includes(p.channel) ? "acc3" : "acc1"));
+        const grp = p.account_group || (["am", "sr", "ed", "mwnd", "fw"].includes(p.channel) ? "acc2" : (["ss", "cc", "hg", "pc"].includes(p.channel) ? "acc3" : "acc1"));
         const grpLabel = grp === "acc3" ? "Cluster 3 (acc3)" : (grp === "acc2" ? "Cụm 2" : "Cụm 1");
         const grpCol = grp === "acc3" ? "#a78bfa" : (grp === "acc2" ? "#22d3ee" : "#94a3b8");
         const lifeReachTxt = p.lifetime_reach != null ? fmt(p.lifetime_reach) : "—";
@@ -1813,6 +1820,7 @@
           fb_sr: "Stormline Ready (fb_sr)",
           fb_ed: "Everyday Dollar (fb_ed)",
           fb_mwnd: "MWN Dispatch (fb_mwnd)",
+          fb_fw: "Folded World (fb_fw)",
           fb_ss: "Silicon Shift (fb_ss)",
           fb_cc: "Clear Cents Daily (fb_cc)",
           fb_hg: "Home Grid Guide (fb_hg)",
@@ -1824,7 +1832,7 @@
         };
         const ALWAYS_SHOW_UTMS = [
           "fb_mwn", "fb_atw", "fb_msp", "fb_sd",
-          "fb_am", "fb_sr", "fb_ed", "fb_mwnd",
+          "fb_am", "fb_sr", "fb_ed", "fb_mwnd", "fb_fw",
           "fb_ss", "fb_cc", "fb_hg", "fb_pc",
           "telegram", "instagram"
         ];
@@ -1848,7 +1856,7 @@
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
-            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed" || ch === "fb_mwnd";
+            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed" || ch === "fb_mwnd" || ch === "fb_fw";
             const isC3 = ch === "fb_ss" || ch === "fb_cc" || ch === "fb_hg" || ch === "fb_pc";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isC3 ? "#a78bfa" : (isC2 ? "#22d3ee" : "#94a3b8")};color:${isC3 ? "#a78bfa" : (isC2 ? "#22d3ee" : "#94a3b8")};">${isC3 ? "Cluster 3 (acc3)" : (isC2 ? "Cụm 2" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
@@ -1873,7 +1881,7 @@
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
-            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed" || ch === "fb_mwnd";
+            const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed" || ch === "fb_mwnd" || ch === "fb_fw";
             const isC3 = ch === "fb_ss" || ch === "fb_cc" || ch === "fb_hg" || ch === "fb_pc";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isC3 ? "#a78bfa" : (isC2 ? "#22d3ee" : "#94a3b8")};color:${isC3 ? "#a78bfa" : (isC2 ? "#22d3ee" : "#94a3b8")};">${isC3 ? "Cluster 3 (acc3)" : (isC2 ? "Cụm 2" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
@@ -2064,15 +2072,22 @@
       });
     }
 
-    /* -------- TAB 3: YOUTUBE (@mwnwire) -------- */
+    /* -------- TAB 3: YOUTUBE (@mwnwire / @FoldedWorldv1) -------- */
     function renderYT() {
       if (!ytData) return;
-      const ov = ytData.overview || {};
-      const src = ytData.sources || {};
+      const chBlock = (ytData.channels && ytData.channels[ytActiveChannel]) || ytData;
+      const chInfo = chBlock.channel || {};
+      const chTitle = chInfo.title || (ytActiveChannel === "folded_world" ? "Folded World" : "Meridian World News");
+      const chHandle = chInfo.handle || (ytActiveChannel === "folded_world" ? "@FoldedWorldv1" : "@mwnwire");
+      const titleEl = document.getElementById("yt-header-title");
+      if (titleEl) titleEl.textContent = `Báo cáo kênh YouTube — ${chTitle} (${chHandle})`;
+
+      const ov = chBlock.overview || {};
+      const src = chBlock.sources || ytData.sources || {};
       const yaOk = src.youtube_analytics && src.youtube_analytics.connected;
       const gaOk = src.ga4 && src.ga4.connected;
       document.getElementById("yt-meta-line").textContent =
-        `Cập nhật ${fmtTimestamp(ytData.updated_at)} · YouTube Analytics: ${yaOk ? "OK" : "Chờ"} · GA4: ${gaOk ? "OK" : "Chờ"} · Làm mới 2 lần/ngày`;
+        `Cập nhật ${fmtTimestamp(ytData.updated_at)} · YouTube Analytics: ${yaOk ? "OK" : (ytActiveChannel === "folded_world" ? "Data API" : "Chờ")} · GA4: ${gaOk ? "OK" : "Chờ"} · Làm mới 2 lần/ngày`;
 
       document.getElementById("yt-subs").textContent = fmt(ov.subscribers_total || 0);
       const gained = Number(ov.subscribers_gained_28d || 0);
@@ -2091,7 +2106,7 @@
       document.getElementById("yt-alerts").textContent = fmt(ov.alerts_visits_28d || 0);
       document.getElementById("yt-alerts-sub").textContent = `${fmt(ov.alerts_users_28d || 0)} người dùng · ${fmt(ov.alerts_pageviews_28d || 0)} PV`;
 
-      const daily = ytData.daily_28d || [];
+      const daily = chBlock.daily_28d || [];
       if (daily.length) {
         const maxV = Math.max(1, ...daily.map(d => d.views || 0));
         document.getElementById("yt-daily-chart").innerHTML = daily.map(d => {
@@ -2107,10 +2122,10 @@
           `<div class="empty-state">Chưa có lượt xem theo ngày trong 28 ngày gần nhất.</div>`;
       }
 
-      const allVids = ytData.videos || [];
+      const allVids = chBlock.videos || [];
       const longVids = allVids.filter(v => v.format !== "9:16");
       const shortVids = allVids.filter(v => v.format === "9:16");
-      const camps = (ytData.ga4_youtube_campaigns || []).slice(0, 4);
+      const camps = (chBlock.ga4_youtube_campaigns || []).slice(0, 4);
       const summaryItems = [
         { name: `Video dài 16:9 (${longVids.length} tập)`, visits: longVids.reduce((s, v) => s + (v.views || 0), 0), cls: "sky" },
         { name: `Shorts 9:16 (${shortVids.length} clip)`, visits: shortVids.reduce((s, v) => s + (v.views || 0), 0), cls: "purple" },
@@ -2128,8 +2143,8 @@
       const tbody = document.getElementById("yt-videos-tbody");
       const ytMobileCards = document.getElementById("yt-videos-mobile-cards");
       if (!filtered.length) {
-        tbody.innerHTML = `<tr><td colspan="9" style="color:var(--muted);text-align:center;padding:24px;">Chưa có video nào được ghi nhận trên kênh @mwnwire.</td></tr>`;
-        if (ytMobileCards) ytMobileCards.innerHTML = `<div class="empty-state">Chưa có video nào được ghi nhận trên kênh @mwnwire.</div>`;
+        tbody.innerHTML = `<tr><td colspan="9" style="color:var(--muted);text-align:center;padding:24px;">Chưa có video nào được ghi nhận trên kênh ${esc(chHandle)}.</td></tr>`;
+        if (ytMobileCards) ytMobileCards.innerHTML = `<div class="empty-state">Chưa có video nào được ghi nhận trên kênh ${esc(chHandle)}.</div>`;
         return;
       }
 
@@ -2181,6 +2196,15 @@
         }).join("");
       }
     }
+
+    document.querySelectorAll("#yt-channel-switcher .rbtn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#yt-channel-switcher .rbtn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        ytActiveChannel = btn.dataset.ytCh || "mwnwire";
+        renderYT();
+      });
+    });
 
     document.querySelectorAll("#filter-group-yt .rbtn").forEach(btn => {
       btn.addEventListener("click", () => {
