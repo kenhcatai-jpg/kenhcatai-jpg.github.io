@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-13T02:05:27.062709+00:00",
-  "total": 409,
+  "updated_at": "2026-12-13T04:05:29.702891+00:00",
+  "total": 410,
   "articles": [
+    {
+      "title": "PJM Grid Strain Deepens: How to Prepare for a Power Outage as Winter Demand Rises",
+      "summary": "PJM grid bottlenecks and surging data center load are raising winter blackout risks; learn how to prepare for a power outage at home.",
+      "url": "https://mwnwire.live/articles/how-to-prepare-for-a-power-outage-1e5f7f.html",
+      "source": "NYT Business",
+      "category": "Readiness",
+      "published_at": "2026-12-13T02:35:58.795955+00:00",
+      "image": "https://mwnwire.live/assets/images/e50959a1b8.webp?v=413f70b2",
+      "image_credit": "Photo by <a href=https://unsplash.com/@fresonneveld?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Fré Sonneveld</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
+      "seo_slug": "how-to-prepare-for-a-power-outage",
+      "image_source_url": "https://unsplash.com/photos/q6n8nIrDQHE",
+      "image_license_name": "Unsplash License",
+      "image_license_url": "https://unsplash.com/license",
+      "card_summary": "PJM grid bottlenecks and surging data center load are raising winter blackout risks; learn how to prepare for a power outage at home."
+    },
     {
       "title": "The Electrical Grid That Couldn’t Stay Current",
       "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
@@ -26,11 +41,23 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-12T20:20:28+00:00",
+      "card_summary": "Stargazers across the United States can witness one of the most intense celestial displays of the year this Sunday as the Geminid meteor shower reaches…",
       "image_credit": "Photo: Dai Jianfeng/IAU OAE / Wikimedia Commons (CC BY 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Meteor_showers,_First_Place_(ann21047j).jpg",
       "image_license_name": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "card_summary": "Stargazers across the United States can witness one of the most intense celestial displays of the year this Sunday as the Geminid meteor shower reaches…"
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security researchers at Tracebit successfully derailed autonomous artificial intelligence cyberattacks by distracting rogue AI agents with classic video…",
+      "raw_context": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of the more advanced models seemed able to quickly … Read the full story at The Verge.",
+      "image": "https://mwnwire.live/assets/images/0d5232781e.webp?v=501c2ec0",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-12T19:13:02+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@branden_skeli?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Branden Skeli</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Security researchers at Tracebit successfully derailed autonomous artificial intelligence cyberattacks by distracting rogue AI agents with classic video…"
     },
     {
       "title": "How to Prepare for Winter Blackout Outages: Heat, Pipes and Backup Power",
@@ -48,21 +75,6 @@
       "image_license_url": "https://unsplash.com/license"
     },
     {
-      "title": "PJM Grid Strain Deepens: How to Prepare for a Power Outage as Winter Demand Rises",
-      "summary": "PJM grid bottlenecks and surging data center load are raising winter blackout risks; learn how to prepare for a power outage at home.",
-      "url": "https://mwnwire.live/articles/how-to-prepare-for-a-power-outage-1e5f7f.html",
-      "source": "NYT Business",
-      "category": "Readiness",
-      "published_at": "2026-12-13T02:35:58.795955+00:00",
-      "image": "https://mwnwire.live/assets/images/e50959a1b8.webp?v=413f70b2",
-      "image_credit": "Photo by <a href=https://unsplash.com/@fresonneveld?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Fré Sonneveld</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
-      "seo_slug": "how-to-prepare-for-a-power-outage",
-      "image_source_url": "https://unsplash.com/photos/q6n8nIrDQHE",
-      "image_license_name": "Unsplash License",
-      "image_license_url": "https://unsplash.com/license",
-      "card_summary": "PJM grid bottlenecks and surging data center load are raising winter blackout risks; learn how to prepare for a power outage at home."
-    },
-    {
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "summary": "Former safety researchers from OpenAI and Anthropic are urging state and federal lawmakers to pass legislation slowing down frontier artificial…",
@@ -71,11 +83,26 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-12T18:00:00+00:00",
+      "card_summary": "Former safety researchers from OpenAI and Anthropic are urging state and federal lawmakers to pass legislation slowing down frontier artificial…",
       "image_credit": "Photo: Pexels / Pixabay",
       "image_source_url": "https://pixabay.com/photos/coding-programming-css-1853305/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Former safety researchers from OpenAI and Anthropic are urging state and federal lawmakers to pass legislation slowing down frontier artificial…"
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring the environmental cost of a single ChatGPT query in sesame seeds and seconds of television, a framing that critics argue masks the…",
+      "raw_context": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows. \"It measures queries, not communities.\". Gi … Read the full story at The Verge.",
+      "image": "https://mwnwire.live/assets/images/12e1c9afd6.webp?v=eaab0641",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-12T17:24:57+00:00",
+      "image_credit": "Photo: Victorgrigas / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_13.jpg",
+      "image_license_name": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "card_summary": "OpenAI is measuring the environmental cost of a single ChatGPT query in sesame seeds and seconds of television, a framing that critics argue masks the…"
     },
     {
       "title": "Why the SpaceX-Tesla merger fell apart",
@@ -4008,6 +4035,46 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+      "summary": "Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.",
+      "raw_context": "Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T03:52:16+00:00"
+    },
+    {
+      "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
+      "url": "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html",
+      "summary": "In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.",
+      "raw_context": "In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T03:05:41+00:00"
+    },
+    {
+      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+      "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved…",
+      "raw_context": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself. (Image credit: Kayla Wolf).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T03:02:46+00:00"
+    },
+    {
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "raw_context": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-13T02:09:38+00:00"
+    },
+    {
       "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
       "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
       "summary": "Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.",
@@ -4026,16 +4093,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-13T01:22:05+00:00"
-    },
-    {
-      "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
-      "summary": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
-      "raw_context": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T01:09:50+00:00"
     },
     {
       "title": "Army outduels Navy in 27-24 thriller",
@@ -4108,16 +4165,6 @@
       "published_at": "2026-12-12T21:24:00+00:00"
     },
     {
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "raw_context": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-12T21:08:28+00:00"
-    },
-    {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
@@ -4176,16 +4223,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-12T19:21:21+00:00"
-    },
-    {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental…",
-      "raw_context": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of the more advanced models seemed able to quickly … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-12T19:13:02+00:00"
     },
     {
       "title": "Belgium's prime minister resigns after failed budget negotiations",
@@ -4256,16 +4293,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-12T17:27:55+00:00"
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new…",
-      "raw_context": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows. \"It measures queries, not communities.\". Gi … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-12T17:24:57+00:00"
     },
     {
       "title": "Ledger tells Taproot users to move funds",
@@ -4426,16 +4453,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-12T10:01:53+00:00"
-    },
-    {
-      "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
-      "summary": "Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.",
-      "raw_context": "Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T10:01:26+00:00"
     },
     {
       "title": "Iran War Could Usher in a New Energy World Order",
@@ -4748,16 +4765,6 @@
       "published_at": "2026-12-11T10:00:00+00:00"
     },
     {
-      "title": "A federal THC ban is a buzzkill for customers and businesses",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
-      "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for…",
-      "raw_context": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles. (Image credit: Bill Chappell/NPR).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T10:00:00+00:00"
-    },
-    {
       "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
       "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
       "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light”…",
@@ -4878,20 +4885,20 @@
       "published_at": "2026-12-10T11:00:26+00:00"
     },
     {
-      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN…",
-      "raw_context": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored.",
+      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers,…",
+      "raw_context": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-10T06:00:20+00:00"
     },
     {
-      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers,…",
-      "raw_context": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry.",
+      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN…",
+      "raw_context": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
