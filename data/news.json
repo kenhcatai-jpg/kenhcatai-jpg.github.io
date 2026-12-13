@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T22:05:27.237767+00:00",
-  "total": 408,
+  "updated_at": "2026-12-13T00:05:26.440260+00:00",
+  "total": 409,
   "articles": [
     {
       "title": "The Electrical Grid That Couldn’t Stay Current",
@@ -11,11 +11,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-12T21:22:22+00:00",
+      "card_summary": "PJM Interconnection, the largest power network in the United States, faces a severe operational crisis as it struggles to integrate new energy sources…",
       "image_credit": "Photo: Novoklimov / Wikimedia Commons (CC BY 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Switchyard_of_electric_substation_750kV.png",
       "image_license_name": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "card_summary": "PJM Interconnection, the largest power network in the United States, faces a severe operational crisis as it struggles to integrate new energy sources…"
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "title": "How to Prepare for Winter Blackout Outages: Heat, Pipes and Backup Power",
@@ -33,19 +33,46 @@
       "image_license_url": "https://unsplash.com/license"
     },
     {
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "summary": "Elon Musk’s proposal to merge Tesla and SpaceX collapsed after the financial figures failed to justify the union, according to reporting from The Verge.",
+      "raw_context": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal might be announced. Sean and I got into why the deal fell apart, which mostly comes down to the numbers, and then the much bigger question of what happens to Tesla now. The car business that used to fund everything is struggling, and Tesla is basically eating itself from the inside out to build robotaxis and Optimus robots, all while trying to figure out how to pay for some very expensive AI ambitions. And of course, we had to talk a little about Elon himself, who has been strangely quiet about all of this. Before we get going, a quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson,…",
+      "image": "https://mwnwire.live/assets/images/8a0b861029.webp?v=4600bf36",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "image_credit": "Photo: Maurizio Pesce from Milan, Italia / Wikimedia Commons (CC BY 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Elon_Musk,_Tesla_Factory,_Fremont_(CA,_USA)_(8765031426).jpg",
+      "image_license_name": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "card_summary": "Elon Musk’s proposal to merge Tesla and SpaceX collapsed after the financial figures failed to justify the union, according to reporting from The Verge."
+    },
+    {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "summary": "Ryanair confirmed a data breach affecting roughly 500,000 passengers, identifying a security failure that exposed personal information across its network.",
       "raw_context": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
       "image": "https://mwnwire.live/assets/images/1bbc58f49c.jpg?v=f9484d11",
-      "source": "BBC World",
-      "category": "World",
+      "source": "BBC Business",
+      "category": "Business",
       "published_at": "2026-12-12T11:14:55+00:00",
       "card_summary": "Ryanair confirmed a data breach affecting roughly 500,000 passengers, identifying a security failure that exposed personal information across its network.",
       "image_credit": "Photo: Visual Content / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/143601516@N03/29972713206",
       "image_license_name": "CC BY",
       "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+      "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+      "summary": "Tightened semiconductor restrictions and trade tariffs targeting Southeast Asia are creating a strategic opening for Mexico to become a primary…",
+      "raw_context": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+      "image": "https://mwnwire.live/assets/images/135290701e.webp?v=ecfae46d",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-12T10:01:38+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@compregrupo?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Compre Grupo</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Tightened semiconductor restrictions and trade tariffs targeting Southeast Asia are creating a strategic opening for Mexico to become a primary…"
     },
     {
       "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
@@ -505,11 +532,11 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-11T13:44:26+00:00",
+      "card_summary": "The Federal Energy Regulatory Commission is preparing to exercise expanded authority over the nation's high-voltage power lines under a new federal…",
       "image_credit": "Photo: ajay_suresh / Wikimedia Commons (CC BY 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Federal_Energy_Regulatory_Commission_(FERC)_(55267116765).jpg",
       "image_license_name": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "card_summary": "The Federal Energy Regulatory Commission is preparing to exercise expanded authority over the nation's high-voltage power lines under a new federal…"
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
@@ -3936,6 +3963,56 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+      "url": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+      "summary": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a…",
+      "raw_context": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-12T23:53:21+00:00"
+    },
+    {
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public…",
+      "raw_context": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-12T23:17:00+00:00"
+    },
+    {
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "raw_context": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-12T22:59:55+00:00"
+    },
+    {
+      "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
+      "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
+      "summary": "Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.",
+      "raw_context": "Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T22:59:18+00:00"
+    },
+    {
+      "title": "Milwaukee's Muslim community reeling after mosque shooting",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6074594/milwaukees-muslim-community-reeling-after-mosque-shooting",
+      "summary": "The deadly attack outside a mosque in Milwaukee on Friday highlights the worsening climate of threats and harassment directed at Muslims in the U.S.",
+      "raw_context": "The deadly attack outside a mosque in Milwaukee on Friday highlights the worsening climate of threats and harassment directed at Muslims in the U.S.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T22:28:11+00:00"
+    },
+    {
       "title": "Milwaukee Islamic center comes together after targeted shooting",
       "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
       "summary": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
@@ -3943,7 +4020,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-12T21:24:20+00:00"
+      "published_at": "2026-12-12T21:24:00+00:00"
     },
     {
       "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
@@ -3974,16 +4051,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-12T20:50:56+00:00"
-    },
-    {
-      "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
-      "url": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
-      "summary": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
-      "raw_context": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T20:33:33+00:00"
     },
     {
       "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
@@ -4076,7 +4143,7 @@
       "published_at": "2026-12-12T18:42:24+00:00"
     },
     {
-      "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
       "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
       "summary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a…",
       "raw_context": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death. (Image credit: Madison Swart).",
@@ -4184,26 +4251,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-12T15:00:37+00:00"
-    },
-    {
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one…",
-      "raw_context": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal might be announced. Sean and I got into why the deal fell apart, which mostly comes down to the numbers, and then the much bigger question of what happens to Tesla now. The car business that used to fund everything is struggling, and Tesla is basically eating itself from the inside out to build robotaxis and Optimus robots, all while trying to figure out how to pay for some very expensive AI ambitions. And of course, we had to talk a little about Elon himself, who has been strangely quiet about all of this. Before we get going, a quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson,…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-12T15:00:00+00:00"
-    },
-    {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "raw_context": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-12T14:21:38+00:00"
     },
     {
       "title": "12/12: CBS Saturday Morning",
@@ -4336,16 +4383,6 @@
       "published_at": "2026-12-12T10:01:53+00:00"
     },
     {
-      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-      "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-      "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
-      "raw_context": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-12T10:01:38+00:00"
-    },
-    {
       "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
       "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
       "summary": "Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.",
@@ -4424,16 +4461,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-12T07:25:38+00:00"
-    },
-    {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "raw_context": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-12T06:02:14+00:00"
     },
     {
       "title": "Supreme Court halts order reinstating deportation protections for some",
@@ -4706,14 +4733,14 @@
       "published_at": "2026-12-11T10:00:00+00:00"
     },
     {
-      "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
-      "summary": "",
-      "raw_context": "",
+      "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+      "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+      "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light”…",
+      "raw_context": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
       "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T10:00:00+00:00"
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-11T01:27:12+00:00"
     },
     {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -4826,16 +4853,6 @@
       "published_at": "2026-12-10T11:00:26+00:00"
     },
     {
-      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers,…",
-      "raw_context": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-10T06:00:20+00:00"
-    },
-    {
       "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
       "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
       "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN…",
@@ -4846,14 +4863,14 @@
       "published_at": "2026-12-10T06:00:20+00:00"
     },
     {
-      "title": "This Was the Year A.I. in Documentaries Became (Worryingly) Widespread",
-      "url": "https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html",
-      "summary": "The altered images can be distracting or puzzling but never seem essential. The filmmakers say such tools create deeper connections for the audience. Do…",
-      "raw_context": "The altered images can be distracting or puzzling but never seem essential. The filmmakers say such tools create deeper connections for the audience. Do they?",
+      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers,…",
+      "raw_context": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry.",
       "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-10T05:56:46+00:00"
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-10T06:00:20+00:00"
     },
     {
       "title": "Global Warming Surpassed a Grim Marker in November",
