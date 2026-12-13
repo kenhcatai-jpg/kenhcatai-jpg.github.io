@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-13T16:05:27.046750+00:00",
-  "total": 412,
+  "updated_at": "2026-12-13T18:05:28.339537+00:00",
+  "total": 414,
   "articles": [
+    {
+      "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+      "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+      "summary": "European regulators are tightening their grip on Nvidia’s dominance as the continent attempts to shield its homegrown tech industry from the escalating…",
+      "raw_context": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
+      "image": "https://mwnwire.live/assets/images/0bdc7bf807.jpg?v=9329fe6f",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-13T16:23:19+00:00",
+      "card_summary": "European regulators are tightening their grip on Nvidia’s dominance as the continent attempts to shield its homegrown tech industry from the escalating…",
+      "image_credit": "Photo: Trougnouf (Benoit Brummer) / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
     {
       "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
       "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
@@ -49,7 +64,7 @@
       "image": "https://mwnwire.live/assets/images/5231297def.webp?v=c704a586",
       "source": "NYT Tech",
       "category": "Innovation",
-      "published_at": "2026-12-12T23:53:21+00:00",
+      "published_at": "2026-12-12T23:53:22+00:00",
       "card_summary": "San Francisco residents gathered on Saturday to compete in a look-alike contest honoring Nvidia CEO Jensen Huang, signaling his transformation from a…",
       "image_credit": "Photo: Anders Eidesvik / Openverse (CC BY)",
       "image_source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203197545",
@@ -64,7 +79,7 @@
       "image": "https://mwnwire.live/assets/images/7eb9d04943.webp?v=51f08580",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-12T21:22:22+00:00",
+      "published_at": "2026-12-12T21:22:23+00:00",
       "card_summary": "PJM Interconnection, the largest power network in the United States, faces a severe operational crisis as it struggles to integrate new energy sources…",
       "image_credit": "Photo: Novoklimov / Wikimedia Commons (CC BY 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Switchyard_of_electric_substation_750kV.png",
@@ -1310,21 +1325,6 @@
       "published_at": "2026-12-10T17:00:00+00:00",
       "card_summary": "Virginia has become the first state to mandate that utilities release granular grid utilization data, providing the most detailed look at power…",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@matthewhenry?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Matthew Henry</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
-    },
-    {
-      "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-      "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-      "summary": "European regulators are tightening their grip on Nvidia’s dominance as the continent attempts to shield its homegrown tech industry from the escalating…",
-      "raw_context": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
-      "image": "https://mwnwire.live/assets/images/0bdc7bf807.jpg?v=9329fe6f",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-10T16:44:48+00:00",
-      "card_summary": "European regulators are tightening their grip on Nvidia’s dominance as the continent attempts to shield its homegrown tech industry from the escalating…",
-      "image_credit": "Photo: Trougnouf (Benoit Brummer) / Wikimedia Commons (CC BY 4.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
-      "image_license_name": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "title": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
@@ -4202,16 +4202,6 @@
       "published_at": "2026-12-10T16:59:31+00:00"
     },
     {
-      "title": "Iran War Could Usher in a New Energy World Order",
-      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
-      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-12T10:01:04+00:00"
-    },
-    {
       "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
       "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
       "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence…",
@@ -4282,6 +4272,16 @@
       "published_at": "2026-11-24T12:30:05+00:00"
     },
     {
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
+      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-12T10:01:04+00:00"
+    },
+    {
       "title": "Chileans turn on far-right president who took power after election landslide",
       "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
       "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts. Breaking the wave? Latin America’s ‘orange’…",
@@ -4310,6 +4310,56 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-11T17:15:00+00:00"
+    },
+    {
+      "title": "Milwaukee Islamic center comes together after targeted shooting",
+      "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
+      "summary": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
+      "raw_context": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T16:50:54+00:00"
+    },
+    {
+      "title": "A New Mayor and New Promises for L.A., With the Same Thorny Challenges",
+      "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
+      "summary": "Nithya Raman will be sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.",
+      "raw_context": "Nithya Raman will be sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T16:35:23+00:00"
+    },
+    {
+      "title": "Trump Wants ‘Denuclearization.’ China Appears to Seek the Opposite.",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+      "summary": "As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is…",
+      "raw_context": "As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T16:23:15+00:00"
+    },
+    {
+      "title": "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
+      "url": "https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/",
+      "summary": "Lee Majors, who was among the biggest names in television and American pop culture in the 1970s and '80s, has died.",
+      "raw_context": "Lee Majors, who was among the biggest names in television and American pop culture in the 1970s and '80s, has died.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T16:19:15+00:00"
+    },
+    {
+      "title": "The Latest Citizen to Take On an Active Shooter Was Armed. Most Aren’t.",
+      "url": "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html",
+      "summary": "In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.",
+      "raw_context": "In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T16:15:17+00:00"
     },
     {
       "title": "Nature: Spearfish Canyon in South Dakota",
@@ -4372,16 +4422,6 @@
       "published_at": "2026-12-13T14:24:46+00:00"
     },
     {
-      "title": "Advent calendars: Making it Christmas every day",
-      "url": "https://www.cbsnews.com/video/advent-calendars-making-it-christmas-every-day/",
-      "summary": "Advent calendars originated in Germany and spread to England and America, where they grew into a favorite children's pastime in the days before…",
-      "raw_context": "Advent calendars originated in Germany and spread to England and America, where they grew into a favorite children's pastime in the days before Christmas. But today, Advent calendars are a nostalgic ritual for adults, offering daily treats from chocolates to skincare products, and even toys for pets. Correspondent Nancy Giles looks at how, regardless of age or faith, there is wonder to be had in the tradition of Advent calendars.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T14:24:07+00:00"
-    },
-    {
       "title": "Epstein Connected Dozens of Men to Women He Abused",
       "url": "https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html",
       "summary": "After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter…",
@@ -4442,6 +4482,16 @@
       "published_at": "2026-12-13T10:00:00+00:00"
     },
     {
+      "title": "TV actor Lee Majors dies aged 87",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "raw_context": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-13T16:43:12+00:00"
+    },
+    {
       "title": "Two Republicans Defeat Democratic Challengers in Louisiana Runoff Election",
       "url": "https://www.nytimes.com/2026/12/12/us/politics/louisiana-runoff-firment-miguez.html",
       "summary": "Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.",
@@ -4450,6 +4500,16 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-13T04:43:37+00:00"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "raw_context": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-13T16:00:00+00:00"
     },
     {
       "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
@@ -4490,16 +4550,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-13T15:00:00+00:00"
-    },
-    {
-      "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
-      "url": "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html",
-      "summary": "In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.",
-      "raw_context": "In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T03:05:41+00:00"
     },
     {
       "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
@@ -4552,16 +4602,6 @@
       "published_at": "2026-12-13T10:00:34+00:00"
     },
     {
-      "title": "Real-Life ‘Up’ House Travels 80 Miles by With Helium Balloons",
-      "url": "https://www.nytimes.com/2026/12/12/us/michelle-khare-up-house-balloons.html",
-      "summary": "A YouTube personality recreated the floating home from the 2009 animated movie in an unsuccessful attempt to set a world record.",
-      "raw_context": "A YouTube personality recreated the floating home from the 2009 animated movie in an unsuccessful attempt to set a world record.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T00:31:11+00:00"
-    },
-    {
       "title": "Milwaukee's Muslim community reeling after mosque shooting",
       "url": "https://www.npr.org/2026/12/12/nx-s1-6074594/milwaukees-muslim-community-reeling-after-mosque-shooting",
       "summary": "The deadly attack outside a mosque in Milwaukee on Friday highlights the worsening climate of threats and harassment directed at Muslims in the U.S.",
@@ -4600,16 +4640,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-13T08:33:00+00:00"
-    },
-    {
-      "title": "Mother of Victim Brutally Murdered by Christa Pike Dies",
-      "url": "https://www.nytimes.com/2026/12/12/us/may-martinez-daughter-victim-christa-pike.html",
-      "summary": "Ms. Martinez had worked for years to protect the memory of her daughter, Colleen Slemmer, and traveled to Nashville, where she witnessed the botched…",
-      "raw_context": "Ms. Martinez had worked for years to protect the memory of her daughter, Colleen Slemmer, and traveled to Nashville, where she witnessed the botched execution.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T20:15:30+00:00"
     },
     {
       "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
@@ -4750,26 +4780,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-12T09:00:31+00:00"
-    },
-    {
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to…",
-      "raw_context": "This is what a Switch 2 looks like with a glossy glass protector attached to its screen. | Image: Cameron Faulkner / The Verge A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors on my console at an alarming rate, more than any sane person should, and here are the most important takeaways: Do not buy a flimsy plastic screen protector. They are a waste of money and won’t protect your console. It’s impossible to tell different brands’ protectors apart once they’re on your screen; product packaging and the installation process are the biggest differences (and key factors that increase cost). Some protectors are glossy and some anti-reflective, each with its own trade-offs. For my money, glossy is the way to go. The matte…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-12T18:00:00+00:00"
-    },
-    {
-      "title": "Ledger tells Taproot users to move funds",
-      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X,…",
-      "raw_context": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X , the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today. Your secret recovery phrase is not affected. Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. This followed users reporting online that their accounts had been drained. Galaxy said that it had identified 22 Taproot addresses … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-12T17:20:14+00:00"
     },
     {
       "title": "Police came to their house 55 times. No crime had been committed there.",
@@ -4972,14 +4982,24 @@
       "published_at": "2026-11-24T19:25:33+00:00"
     },
     {
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-      "raw_context": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to…",
+      "raw_context": "This is what a Switch 2 looks like with a glossy glass protector attached to its screen. | Image: Cameron Faulkner / The Verge A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors on my console at an alarming rate, more than any sane person should, and here are the most important takeaways: Do not buy a flimsy plastic screen protector. They are a waste of money and won’t protect your console. It’s impossible to tell different brands’ protectors apart once they’re on your screen; product packaging and the installation process are the biggest differences (and key factors that increase cost). Some protectors are glossy and some anti-reflective, each with its own trade-offs. For my money, glossy is the way to go. The matte…",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-12T13:56:31+00:00"
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X,…",
+      "raw_context": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X , the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today. Your secret recovery phrase is not affected. Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. This followed users reporting online that their accounts had been drained. Galaxy said that it had identified 22 Taproot addresses … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-12T17:20:14+00:00"
     },
     {
       "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
@@ -5062,20 +5082,20 @@
       "published_at": "2026-12-10T12:00:27+00:00"
     },
     {
-      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN…",
-      "raw_context": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored.",
+      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers,…",
+      "raw_context": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-10T06:00:20+00:00"
     },
     {
-      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers,…",
-      "raw_context": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry.",
+      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN…",
+      "raw_context": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
