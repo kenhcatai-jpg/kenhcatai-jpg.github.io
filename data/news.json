@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T04:05:29.702891+00:00",
-  "total": 410,
+  "updated_at": "2026-12-13T06:05:25.420673+00:00",
+  "total": 409,
   "articles": [
     {
       "title": "PJM Grid Strain Deepens: How to Prepare for a Power Outage as Winter Demand Rises",
@@ -56,8 +56,8 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-12T19:13:02+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@branden_skeli?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Branden Skeli</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Security researchers at Tracebit successfully derailed autonomous artificial intelligence cyberattacks by distracting rogue AI agents with classic video…"
+      "card_summary": "Security researchers at Tracebit successfully derailed autonomous artificial intelligence cyberattacks by distracting rogue AI agents with classic video…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@branden_skeli?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Branden Skeli</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "How to Prepare for Winter Blackout Outages: Heat, Pipes and Backup Power",
@@ -90,6 +90,21 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI hit a major financial speedbump last month, missing most of its internal revenue projections for November according to reporting from TechCrunch…",
+      "raw_context": "OpenAI reportedly missed most of its revenue targets in November.",
+      "image": "https://mwnwire.live/assets/images/2b52324bc7.webp?v=2f1c380f",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-12T17:27:55+00:00",
+      "image_credit": "Photo: Daoducquan / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Data_Center_c%E1%BB%A7a_CMC_Telecom_(2).jpg",
+      "image_license_name": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "card_summary": "OpenAI hit a major financial speedbump last month, missing most of its internal revenue projections for November according to reporting from TechCrunch…"
+    },
+    {
       "title": "OpenAI’s new water and power numbers are missing the big picture",
       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "summary": "OpenAI is measuring the environmental cost of a single ChatGPT query in sesame seeds and seconds of television, a framing that critics argue masks the…",
@@ -98,11 +113,11 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-12T17:24:57+00:00",
+      "card_summary": "OpenAI is measuring the environmental cost of a single ChatGPT query in sesame seeds and seconds of television, a framing that critics argue masks the…",
       "image_credit": "Photo: Victorgrigas / Wikimedia Commons (CC BY-SA 3.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_13.jpg",
       "image_license_name": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "card_summary": "OpenAI is measuring the environmental cost of a single ChatGPT query in sesame seeds and seconds of television, a framing that critics argue masks the…"
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "title": "Why the SpaceX-Tesla merger fell apart",
@@ -232,6 +247,21 @@
       "published_at": "2026-12-11T22:35:58+00:00",
       "card_summary": "New York Public Radio dismissed its chief executive this week, marking the sixth leadership change in eight years for the iconic media institution.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@tjump?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Nik Shuliahin 💛💙</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+      "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+      "summary": "Meta and chip designer Nvidia have partnered to slash training times for massive artificial intelligence models using open source software, according to…",
+      "raw_context": "The de facto framework for AI development, PyTorch enjoys wide support but has traditionally delivered mediocre performance. However, Meta, the company behind the open source machine learning framework, and Nvidia are working hard to change that. In a blog post published on Thursday, the duo detailed several improvements which demonstrate major speedups for training Meta's open-weight Muse Spark Open model release. The optimizations are primarily centered around TorchTitan, an open source PyTorch training library, and were validated against both Nvidia's last-gen GB300 NVL72 and current-gen Vera Rubin NVL72 rack systems, where they claim to have achieved a 2x to 4x speedup over the baseline when using 64 of the GPUs. The other eight presumably functioned as hot spares, as Meta has previously discussed. These improvements came in several forms, with the majority aimed at taking better advantage of the machines' large compute domains and speedy GPU-to-CPU interconnects, which provide…",
+      "image": "https://mwnwire.live/assets/images/fedeafe8b3.webp?v=9151d3a9",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T21:56:04+00:00",
+      "image_credit": "Photo: 极客湾Geekerwan / Wikimedia Commons (CC BY 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:%E5%85%A8%E7%90%83%E9%A6%96%E5%BC%80Switch_2%E8%8A%AF%E7%89%87%EF%BC%81%E6%80%A7%E8%83%BD%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%BC%BA%EF%BC%9F-00.01.04.563.png",
+      "image_license_name": "CC BY 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
+      "card_summary": "Meta and chip designer Nvidia have partnered to slash training times for massive artificial intelligence models using open source software, according to…"
     },
     {
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
@@ -4035,6 +4065,36 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+      "summary": "The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.",
+      "raw_context": "The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T06:02:02+00:00"
+    },
+    {
+      "title": "Judge orders D.C. golf course and park to remain open indefinitely",
+      "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
+      "summary": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President…",
+      "raw_context": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T05:25:57+00:00"
+    },
+    {
+      "title": "GOP win last 2 House seats of midterms in Louisiana runoffs, CBS News projects",
+      "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+      "summary": "Democrats will enter the new Congress in January with 260 seats, compared to 175 for Republicans.",
+      "raw_context": "Democrats will enter the new Congress in January with 260 seats, compared to 175 for Republicans.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T04:47:00+00:00"
+    },
+    {
       "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
       "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
       "summary": "Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.",
@@ -4042,7 +4102,17 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-13T03:52:16+00:00"
+      "published_at": "2026-12-13T04:43:37+00:00"
+    },
+    {
+      "title": "Democrats flipped 49 House seats. Here's the breakdown.",
+      "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+      "summary": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered…",
+      "raw_context": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T04:37:06+00:00"
     },
     {
       "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
@@ -4255,16 +4325,6 @@
       "published_at": "2026-12-12T18:21:24+00:00"
     },
     {
-      "title": "ICE Claims Authority to Investigate Its Own Shootings",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
-      "summary": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration…",
-      "raw_context": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T18:21:12+00:00"
-    },
-    {
       "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
       "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
       "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to…",
@@ -4283,16 +4343,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-12T17:59:34+00:00"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "raw_context": "OpenAI reportedly missed most of its revenue targets in November.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-12T17:27:55+00:00"
     },
     {
       "title": "Ledger tells Taproot users to move funds",
@@ -4335,16 +4385,6 @@
       "published_at": "2026-12-12T15:00:37+00:00"
     },
     {
-      "title": "12/12: CBS Saturday Morning",
-      "url": "https://www.cbsnews.com/video/121226-cbs-saturday-morning/",
-      "summary": "A factory explosion in Serbia wounded hundreds. Plus, a shooting at a Milwaukee Islamic center was a targeted attack, police say. All this and more.",
-      "raw_context": "A factory explosion in Serbia wounded hundreds. Plus, a shooting at a Milwaukee Islamic center was a targeted attack, police say. All this and more.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T14:00:00+00:00"
-    },
-    {
       "title": "Teenage Engineering’s KO-Amp is almost a knockout",
       "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
       "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a…",
@@ -4363,16 +4403,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-12T13:56:31+00:00"
-    },
-    {
-      "title": "We traced the path of a bootleg weight-loss drug. Here's where it led.",
-      "url": "https://www.cbsnews.com/news/weight-loss-drug-retatrutide-source-investigation/",
-      "summary": "CBS News obtained vials of retatrutide to try to answer an elusive question: Where is it coming from?",
-      "raw_context": "CBS News obtained vials of retatrutide to try to answer an elusive question: Where is it coming from?",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T13:47:17+00:00"
     },
     {
       "title": "Time to get back into Fortnite",
@@ -4413,16 +4443,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-12T12:40:34+00:00"
-    },
-    {
-      "title": "Federal prosecutors seek life sentence for Luigi Mangione",
-      "url": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/",
-      "summary": "In a court filing, federal prosecutors called for a life sentence for the murder of UnitedHealthcare CEO Brian Thompson.",
-      "raw_context": "In a court filing, federal prosecutors called for a life sentence for the murder of UnitedHealthcare CEO Brian Thompson.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T12:26:00+00:00"
     },
     {
       "title": "AI fan films have none of their low-budget predecessors’ human charm",
@@ -4515,16 +4535,6 @@
       "published_at": "2026-12-12T07:25:38+00:00"
     },
     {
-      "title": "Supreme Court halts order reinstating deportation protections for some",
-      "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
-      "summary": "The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants.",
-      "raw_context": "The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T03:35:00+00:00"
-    },
-    {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -4553,16 +4563,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-11T22:01:55+00:00"
-    },
-    {
-      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-      "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-      "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
-      "raw_context": "The de facto framework for AI development, PyTorch enjoys wide support but has traditionally delivered mediocre performance. However, Meta, the company behind the open source machine learning framework, and Nvidia are working hard to change that. In a blog post published on Thursday, the duo detailed several improvements which demonstrate major speedups for training Meta's open-weight Muse Spark Open model release. The optimizations are primarily centered around TorchTitan, an open source PyTorch training library, and were validated against both Nvidia's last-gen GB300 NVL72 and current-gen Vera Rubin NVL72 rack systems, where they claim to have achieved a 2x to 4x speedup over the baseline when using 64 of the GPUs. The other eight presumably functioned as hot spares, as Meta has previously discussed. These improvements came in several forms, with the majority aimed at taking better advantage of the machines' large compute domains and speedy GPU-to-CPU interconnects, which provide…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T21:56:04+00:00"
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
