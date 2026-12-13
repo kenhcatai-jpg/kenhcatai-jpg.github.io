@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T06:05:25.420673+00:00",
-  "total": 409,
+  "updated_at": "2026-12-13T08:05:26.525153+00:00",
+  "total": 408,
   "articles": [
     {
       "title": "PJM Grid Strain Deepens: How to Prepare for a Power Outage as Winter Demand Rises",
@@ -18,6 +18,21 @@
       "card_summary": "PJM grid bottlenecks and surging data center load are raising winter blackout risks; learn how to prepare for a power outage at home."
     },
     {
+      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+      "url": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+      "summary": "San Francisco residents gathered on Saturday to compete in a look-alike contest honoring Nvidia CEO Jensen Huang, signaling his transformation from a…",
+      "raw_context": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
+      "image": "https://mwnwire.live/assets/images/5231297def.webp?v=c704a586",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-12T23:53:21+00:00",
+      "image_credit": "Photo: Anders Eidesvik / Openverse (CC BY)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203197545",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "card_summary": "San Francisco residents gathered on Saturday to compete in a look-alike contest honoring Nvidia CEO Jensen Huang, signaling his transformation from a…"
+    },
+    {
       "title": "The Electrical Grid That Couldn’t Stay Current",
       "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
       "summary": "PJM Interconnection, the largest power network in the United States, faces a severe operational crisis as it struggles to integrate new energy sources…",
@@ -31,6 +46,21 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Switchyard_of_electric_substation_750kV.png",
       "image_license_name": "CC BY 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "Google has reportedly paused its commercial relationship with data labeling startup Mercor, according to a recent report published by TechCrunch AI.",
+      "raw_context": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "image": "https://mwnwire.live/assets/images/a0075ef574.webp?v=e946a868",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-12T20:50:56+00:00",
+      "image_credit": "Photo: Heisenberg Media / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/88975472@N03/8409313926",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "card_summary": "Google has reportedly paused its commercial relationship with data labeling startup Mercor, according to a recent report published by TechCrunch AI."
     },
     {
       "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
@@ -98,11 +128,11 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-12T17:27:55+00:00",
+      "card_summary": "OpenAI hit a major financial speedbump last month, missing most of its internal revenue projections for November according to reporting from TechCrunch…",
       "image_credit": "Photo: Daoducquan / Wikimedia Commons (CC BY-SA 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Data_Center_c%E1%BB%A7a_CMC_Telecom_(2).jpg",
       "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "OpenAI hit a major financial speedbump last month, missing most of its internal revenue projections for November according to reporting from TechCrunch…"
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "OpenAI’s new water and power numbers are missing the big picture",
@@ -257,11 +287,11 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-11T21:56:04+00:00",
+      "card_summary": "Meta and chip designer Nvidia have partnered to slash training times for massive artificial intelligence models using open source software, according to…",
       "image_credit": "Photo: 极客湾Geekerwan / Wikimedia Commons (CC BY 3.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:%E5%85%A8%E7%90%83%E9%A6%96%E5%BC%80Switch_2%E8%8A%AF%E7%89%87%EF%BC%81%E6%80%A7%E8%83%BD%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%BC%BA%EF%BC%9F-00.01.04.563.png",
       "image_license_name": "CC BY 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/3.0",
-      "card_summary": "Meta and chip designer Nvidia have partnered to slash training times for massive artificial intelligence models using open source software, according to…"
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0"
     },
     {
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
@@ -4115,6 +4145,16 @@
       "published_at": "2026-12-13T04:37:06+00:00"
     },
     {
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to…",
+      "raw_context": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-13T04:13:21+00:00"
+    },
+    {
       "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
       "url": "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html",
       "summary": "In several shootings this year, armed bystanders, rather than professional law enforcement officers, have intervened to try to stop the violence.",
@@ -4133,16 +4173,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-13T03:02:46+00:00"
-    },
-    {
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "raw_context": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-13T02:09:38+00:00"
     },
     {
       "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
@@ -4195,14 +4225,14 @@
       "published_at": "2026-12-13T00:13:23+00:00"
     },
     {
-      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
-      "url": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
-      "summary": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a…",
-      "raw_context": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of…",
+      "raw_context": "Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
       "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-12T23:53:21+00:00"
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-13T00:02:27+00:00"
     },
     {
       "title": "500 applications and no luck: A top student's battle to find a job in China",
@@ -4233,16 +4263,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-12T21:24:00+00:00"
-    },
-    {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "raw_context": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-12T20:50:56+00:00"
     },
     {
       "title": "Mother of Victim Brutally Murdered by Christa Pike Dies",
@@ -4323,6 +4343,16 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-12T18:21:24+00:00"
+    },
+    {
+      "title": "ICE Claims Authority to Investigate Its Own Shootings",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+      "summary": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration…",
+      "raw_context": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-12T18:21:12+00:00"
     },
     {
       "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
@@ -4455,16 +4485,6 @@
       "published_at": "2026-12-12T12:00:00+00:00"
     },
     {
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "summary": "A number of people are dead and hundreds injured, local officials say.",
-      "raw_context": "A number of people are dead and hundreds injured, local officials say.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-12T11:33:13+00:00"
-    },
-    {
       "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
       "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
       "summary": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
@@ -4513,16 +4533,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-12T08:33:00+00:00"
-    },
-    {
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "raw_context": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-12T07:42:08+00:00"
     },
     {
       "title": "Lego owner set to take over UK theme park giant",
@@ -5183,16 +5193,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-11-24T12:30:05+00:00"
-    },
-    {
-      "title": "American vs. Chinese Mahjong: Why the Rivalry Is Stirring Controversy",
-      "url": "https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html",
-      "summary": "American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.",
-      "raw_context": "American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-11-23T21:46:34+00:00"
     }
   ]
 }

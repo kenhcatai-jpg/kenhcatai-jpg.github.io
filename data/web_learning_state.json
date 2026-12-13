@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-13T06:06:34.112649+00:00",
+  "updated_at": "2026-12-13T08:08:02.761581+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-13T12:11:38+07:00",
+  "ga4_updated_at": "2026-12-13T14:11:37+07:00",
   "topic_weights_updated_at": "2026-12-13T07:25:41+07:00",
-  "total_sessions_7d": 269,
+  "total_sessions_7d": 270,
   "threshold_sessions": 200,
   "mode": "full_70_30",
   "mode_label": "Tối ưu đầy đủ (70/30)",
@@ -92,6 +92,6 @@
     "wrote": 2,
     "held": 0,
     "internal_links_inserted": 4,
-    "candidates": 24
+    "candidates": 22
   }
 }
