@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-13T08:05:26.525153+00:00",
-  "total": 408,
+  "updated_at": "2026-12-13T10:05:24.540166+00:00",
+  "total": 412,
   "articles": [
+    {
+      "title": "Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’",
+      "url": "https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html",
+      "summary": "American teenagers are increasingly weaponizing the term That’s A.I. to dismiss anything they find inauthentic or socially awkward, according to NYT…",
+      "raw_context": "Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.",
+      "image": "https://mwnwire.live/assets/images/d2a72abafb.webp?v=951a5f11",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-13T10:00:39+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@creativechristians?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Creative Christians</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "American teenagers are increasingly weaponizing the term That’s A.I. to dismiss anything they find inauthentic or socially awkward, according to NYT…"
+    },
     {
       "title": "PJM Grid Strain Deepens: How to Prepare for a Power Outage as Winter Demand Rises",
       "summary": "PJM grid bottlenecks and surging data center load are raising winter blackout risks; learn how to prepare for a power outage at home.",
@@ -26,11 +38,11 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-12T23:53:21+00:00",
+      "card_summary": "San Francisco residents gathered on Saturday to compete in a look-alike contest honoring Nvidia CEO Jensen Huang, signaling his transformation from a…",
       "image_credit": "Photo: Anders Eidesvik / Openverse (CC BY)",
       "image_source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203197545",
       "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "card_summary": "San Francisco residents gathered on Saturday to compete in a look-alike contest honoring Nvidia CEO Jensen Huang, signaling his transformation from a…"
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "title": "The Electrical Grid That Couldn’t Stay Current",
@@ -56,11 +68,11 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-12T20:50:56+00:00",
+      "card_summary": "Google has reportedly paused its commercial relationship with data labeling startup Mercor, according to a recent report published by TechCrunch AI.",
       "image_credit": "Photo: Heisenberg Media / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/88975472@N03/8409313926",
       "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "card_summary": "Google has reportedly paused its commercial relationship with data labeling startup Mercor, according to a recent report published by TechCrunch AI."
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
       "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
@@ -334,6 +346,21 @@
       "published_at": "2026-12-11T21:24:47+00:00",
       "card_summary": "Mississippi lawmakers have approved a new state legislative redistricting plan aimed at flipping seats to the Republican party, marking the second time…",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@planner1963?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Pieter van de Sande</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "summary": "Over 100 world-renowned cryptography experts, including Turing Award winner Martin Hellman, are demanding that OpenAI and Anthropic lift new restrictions…",
+      "raw_context": "A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.”. Both…",
+      "image": "https://mwnwire.live/assets/images/28e617e9b8.webp?v=d4912604",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-11T21:14:28+00:00",
+      "image_credit": "Photo: torkildr / Openverse (CC BY-SA)",
+      "image_source_url": "https://www.flickr.com/photos/8718930@N07/3462607995",
+      "image_license_name": "CC BY-SA",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "card_summary": "Over 100 world-renowned cryptography experts, including Turing Award winner Martin Hellman, are demanding that OpenAI and Anthropic lift new restrictions…"
     },
     {
       "title": "5 reasons investors are freaking out about AI and fleeing stocks",
@@ -4095,6 +4122,86 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers",
+      "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
+      "summary": "A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or…",
+      "raw_context": "A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or rely on volunteer guards.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T10:01:03+00:00"
+    },
+    {
+      "title": "A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "summary": "A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century…",
+      "raw_context": "A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T10:00:52+00:00"
+    },
+    {
+      "title": "14 Numbers That Tell the Story of the 2026 Midterm Elections",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html",
+      "summary": "A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that…",
+      "raw_context": "A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T10:00:45+00:00"
+    },
+    {
+      "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too",
+      "url": "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html",
+      "summary": "Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite…",
+      "raw_context": "Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben & Jerry’s.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-13T10:00:34+00:00"
+    },
+    {
+      "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
+      "url": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
+      "summary": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
+      "raw_context": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-13T10:00:29+00:00"
+    },
+    {
+      "title": "Epstein Connected Dozens of Men to Women He Abused",
+      "url": "https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html",
+      "summary": "After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter…",
+      "raw_context": "After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter Nicholas Confessore walks through the inner workings of this web.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T10:00:01+00:00"
+    },
+    {
+      "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+      "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you…",
+      "raw_context": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\". (Image credit: Christopher Lee for NPR).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T10:00:00+00:00"
+    },
+    {
+      "title": "Voyager 1 resumes talking to engineers after a computer reset",
+      "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+      "summary": "Have you tried turning it off and on again? Allow two days for a reply",
+      "raw_context": "NASA's Voyager 1 probe has resumed sending engineering data back to Earth after controllers reset the Flight Data System (FDS) computer. The issue cropped up just as Voyager 1 was about to cross the one light-day milestone. The carrier signal was still there, so the team knew the spacecraft was still operational, but no data was forthcoming. Voyager 1 has recovered from data outages before. In 2023, a failed chip caused it to transmit gibberish until engineers worked around the damaged memory. In 1981, incorrectly configured FDS settings interrupted communications. Back then, a command and response took hours; today, the round trip takes roughly two days. This time, engineers again found incorrectly configured FDS settings, known as state vectors, which halted data transmission. In addition to the reset , the team ensured the state vectors were correctly set, although the question of how they became misconfigured in the first place remains. While investigations continue and the team…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-13T08:33:00+00:00"
+    },
+    {
       "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
       "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
       "summary": "The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.",
@@ -4103,6 +4210,16 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-13T06:02:02+00:00"
+    },
+    {
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "raw_context": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-13T06:01:25+00:00"
     },
     {
       "title": "Judge orders D.C. golf course and park to remain open indefinitely",
@@ -4175,14 +4292,14 @@
       "published_at": "2026-12-13T03:02:46+00:00"
     },
     {
-      "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
-      "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
-      "summary": "Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.",
-      "raw_context": "Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.",
+      "title": "How to keep your parcels safe from thieves ahead of Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+      "raw_context": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T01:38:21+00:00"
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-13T01:30:35+00:00"
     },
     {
       "title": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?",
@@ -4215,6 +4332,16 @@
       "published_at": "2026-12-13T00:31:11+00:00"
     },
     {
+      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "raw_context": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-13T00:27:57+00:00"
+    },
+    {
       "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public…",
@@ -4227,8 +4354,8 @@
     {
       "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
       "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-      "summary": "Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of…",
-      "raw_context": "Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+      "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further…",
+      "raw_context": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
       "image": "",
       "source": "BBC World",
       "category": "World",
@@ -4345,16 +4472,6 @@
       "published_at": "2026-12-12T18:21:24+00:00"
     },
     {
-      "title": "ICE Claims Authority to Investigate Its Own Shootings",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
-      "summary": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration…",
-      "raw_context": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T18:21:12+00:00"
-    },
-    {
       "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
       "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
       "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to…",
@@ -4363,16 +4480,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-12T18:00:00+00:00"
-    },
-    {
-      "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
-      "summary": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the…",
-      "raw_context": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T17:59:34+00:00"
     },
     {
       "title": "Ledger tells Taproot users to move funds",
@@ -4393,16 +4500,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-12T16:00:00+00:00"
-    },
-    {
-      "title": "In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html",
-      "summary": "The street patrols do not just involve F.B.I. investigators who work in or near the city. They are also pulling in personnel from other cities and…",
-      "raw_context": "The street patrols do not just involve F.B.I. investigators who work in or near the city. They are also pulling in personnel from other cities and divisions.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T15:50:34+00:00"
     },
     {
       "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
@@ -4510,8 +4607,8 @@
       "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and…",
       "raw_context": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-12T10:00:09+00:00"
     },
     {
@@ -4565,16 +4662,6 @@
       "published_at": "2026-12-11T23:13:05+00:00"
     },
     {
-      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-      "raw_context": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-11T22:01:55+00:00"
-    },
-    {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
       "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
@@ -4583,16 +4670,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-11T21:21:37+00:00"
-    },
-    {
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-      "raw_context": "A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.”. Both…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T21:14:28+00:00"
     },
     {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -4715,26 +4792,6 @@
       "published_at": "2026-12-11T15:59:27+00:00"
     },
     {
-      "title": "VIP passports exposed by Swiss cheese border security",
-      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-      "raw_context": "Security flaws in six countries' immigration systems exposed passport scans and travel records belonging to world leaders, tech bosses, royals, and other travelers, according to researcher Eaton Zveare. Zveare said the passport scans of former UK prime ministers Sir Tony Blair and Boris Johnson – as well as UK royals Harry Mountbatten-Windsor, Meghan Markle, and Edward Mountbatten-Windsor – were among the cache exposed by the security flaws. Asked about the exposed British passport records, a UK government spokesperson told The Register : \"We are urgently investigating a potential breach of British nationals' data from international databases. While that investigation continues, it would be inappropriate to comment further.\". Also affected were tech magnates Sam Altman and Bill Gates, European politicians Emmanuel Macron, Frank-Walter Steinmeier, and António Costa, and Indian prime minister Narendra Modi, all of whom had their visa applications exposed, revealing passport and contact…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T14:01:00+00:00"
-    },
-    {
-      "title": "NHS contract with Palantir to cost three times original estimate",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-      "raw_context": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-11T13:44:53+00:00"
-    },
-    {
       "title": "The Chips at the Center of Everything",
       "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
       "summary": "“What exactly is a microchip?”",
@@ -4763,16 +4820,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-11T11:48:18+00:00"
-    },
-    {
-      "title": "Hundreds of immigrants join in detention center hunger strikes",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
-      "summary": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to…",
-      "raw_context": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists. (Image credit: Michael M. Santiago).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-11T10:00:00+00:00"
     },
     {
       "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
@@ -4895,20 +4942,20 @@
       "published_at": "2026-12-10T11:00:26+00:00"
     },
     {
-      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers,…",
-      "raw_context": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry.",
+      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN…",
+      "raw_context": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-10T06:00:20+00:00"
     },
     {
-      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN…",
-      "raw_context": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored.",
+      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers,…",
+      "raw_context": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say. Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry.",
       "image": "",
       "source": "The Guardian",
       "category": "World",

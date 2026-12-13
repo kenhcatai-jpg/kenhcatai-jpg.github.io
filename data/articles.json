@@ -6619,5 +6619,91 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203197545",
     "image_license_name": "CC BY",
     "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228": {
+    "byline": "MWN Tech & Silicon Valley Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Over 100 world-renowned cryptography experts, including Turing Award winner Martin Hellman, are demanding that OpenAI and Anthropic lift new restrictions on their most advanced AI models, according to a Friday open letter reported by The Register.",
+      "## What Happened",
+      "The friction centers on a recent shift in policy by the two leading U.S. artificial intelligence labs. OpenAI and Anthropic recently claimed they independently discovered weaknesses in the cryptographic systems currently securing the global internet. Following these findings, the companies implemented strict guardrails that limit how researchers can interact with their frontier models. The cryptography community argues these barriers prevent them from verifying the labs' claims or identifying the very flaws the industry needs to repair.",
+      "The list of signatories includes the architects of the Rijndael algorithm—the basis for the Advanced Encryption Standard (AES) used by the U.S. government—and post-quantum expert Vadim Lyubashevsky. These researchers contend that locking away the models creates a dangerous knowledge gap. They specifically ask the labs to reconsider these bans for the cryptography community to ensure that public security protocols remain robust against emerging AI threats.",
+      "This standoff coincides with high-level government pressure. The National Security Agency (NSA) recently issued an urgent call for U.S. organizations to accelerate their migration to post-quantum cryptography. Simultaneously, the UK government advised a steady adherence to existing migration timelines. These state-level warnings highlight a growing anxiety that current encryption standards might fail under the pressure of next-generation computing. For related coverage, read our report on [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](/articles/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rei-63ba25.html).",
+      "## Why It Matters for U.S. Households",
+      "For the average American, this dispute touches the core of digital privacy and financial security. Every bank transaction, private message, and smart home connection relies on the very encryption these labs claim is weakening. Just as [After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement], the cryptography community faces a sudden loss of access to the systems they spent decades building and securing. If OpenAI and Anthropic hold exclusive knowledge of these vulnerabilities without allowing experts to stress-test the findings, U.S. households remain in the dark about the true safety of their personal data.",
+      "This gatekeeping by private corporations shifts the balance of power away from public-interest science toward proprietary Silicon Valley interests. When two companies control the tools capable of breaking or building encryption, the transparency of the entire U.S. tech ecosystem suffers. Families rely on open standards to ensure their smart devices and medical records stay private. Relying on corporate transparency for internet safety is a gamble, much like the preparation detailed in [Winter Blackout Readiness: How U.S. Households Can Survive 72 Hours Off-Grid], where self-reliance becomes the only true safety net.",
+      "## Key Takeaways & Practical Checklist",
+      "- Check if your financial institutions have started the transition to post-quantum secure protocols as recommended by the NSA.",
+      "- Update all personal hardware and software to the latest versions to ensure you receive the newest cryptographic patches provided by vendors.",
+      "- Support open-source security initiatives that prioritize transparent peer review over corporate-controlled AI guardrails.",
+      "- Monitor federal guidelines regarding encryption standards to understand how your personal data protections might change in the coming year.",
+      "The tension between commercial safety protocols and the need for open scientific inquiry puts a spotlight on who ultimately controls the keys to the internet. While OpenAI and Anthropic frame their restrictions as a necessary safety measure to prevent malicious use, the cryptography community sees a wall that prevents them from protecting the public. The next major development depends on whether these labs provide a secure sandbox for researchers or maintain their current siloed approach to global security vulnerabilities. Households preparing for service disruptions can review our [72-hour blackout and power outage kit guide](/guides/best-72-hour-blackout-power-outage-kit.html)."
+    ],
+    "written_at": "2026-12-13T10:05:39.494107+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rei-63ba25.html",
+        "anchor": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+      },
+      {
+        "kind": "guide",
+        "matched": "blackout_72h",
+        "href": "/guides/best-72-hour-blackout-power-outage-kit.html",
+        "anchor": "72-hour blackout and power outage kit guide"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rei-63ba25.html",
+      "anchor": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+    },
+    "card_summary": "Over 100 world-renowned cryptography experts, including Turing Award winner Martin Hellman, are demanding that OpenAI and Anthropic lift new restrictions…",
+    "image": "https://mwnwire.live/assets/images/28e617e9b8.webp?v=d4912604",
+    "image_credit": "Photo: torkildr / Openverse (CC BY-SA)",
+    "image_source_url": "https://www.flickr.com/photos/8718930@N07/3462607995",
+    "image_license_name": "CC BY-SA",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html": {
+    "byline": "MWN Markets & Economy Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "American teenagers are increasingly weaponizing the term That’s A.I. to dismiss anything they find inauthentic or socially awkward, according to NYT Business. This linguistic shift marks a defensive pivot as generative technology begins to saturate digital social interactions and consumer markets.",
+      "## What Happened",
+      "Young people are transforming artificial intelligence from a high-tech tool into a cultural punchline. As reported by NYT Business, the phrase is now used to call out lies, cringe-worthy behavior, or overly polished social media content. This trend reflects a growing skepticism among Gen Z toward the algorithmic world they inherited.",
+      "The shift occurs as major tech firms push generative features into every app, from Snapchat to Instagram. While developers pitch these tools as productivity boosters, the target demographic is instead using the technology's reputation for hallucinations and uncanny valley aesthetics to police social boundaries. For related coverage, read our report on [The Electrical Grid That Couldn’t Stay Current](/articles/the-electrical-grid-that-couldnt-stay-current-7eb9d0.html).",
+      "## Why It Matters for U.S. Households",
+      "For American families, this linguistic evolution signals a massive trust deficit in the digital economy. Parents and educators must recognize that younger generations are developing a natural immunity to synthetic media, which impacts how brands communicate with them. This skepticism acts as an informal firewall against misinformation but also creates friction for [legitimate automated services](https://mwnewsroom.com/business/tech-adoption) that households rely on for efficiency.",
+      "Investors and corporate leaders face a new risk: the uncool factor. If a brand’s AI-driven marketing or customer support is labeled as fake by the most influential consumer block, the multi-billion dollar investment in these systems could backfire. The [economic ripple effect](https://mwnewsroom.com/economy/market-trust) suggests that authenticity will command a premium price in a market flooded with low-cost synthetic content.",
+      "## Key Takeaways & Practical Checklist",
+      "- Monitor how children use tech-slang to identify their level of trust in digital platforms.",
+      "- Audit household social media settings to limit exposure to unsolicited AI-generated advertisements.",
+      "- Discuss the difference between helpful automation and deceptive synthetic media during family dinners.",
+      "- Prioritize human-led services when purchasing high-stakes products to ensure accountability.",
+      "Companies must now decide whether to double down on hyper-realistic automation or pivot back to human-centric messaging to avoid being sidelined by teen consumers. The next major milestone involves the release of new quarterly earnings reports where tech giants will have to justify their massive infrastructure spending against this rising consumer backlash. Readers nationwide can monitor federal advisories via our [live U.S. severe weather alerts and 72-hour preparedness tracker](/alerts.html)."
+    ],
+    "written_at": "2026-12-13T10:06:08.998431+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/the-electrical-grid-that-couldnt-stay-current-7eb9d0.html",
+        "anchor": "The Electrical Grid That Couldn’t Stay Current"
+      },
+      {
+        "kind": "alerts_hub",
+        "matched": "federal",
+        "href": "/alerts.html",
+        "anchor": "live U.S. severe weather alerts and 72-hour preparedness tracker"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/the-electrical-grid-that-couldnt-stay-current-7eb9d0.html",
+      "anchor": "The Electrical Grid That Couldn’t Stay Current"
+    },
+    "card_summary": "American teenagers are increasingly weaponizing the term That’s A.I. to dismiss anything they find inauthentic or socially awkward, according to NYT…",
+    "image": "https://mwnwire.live/assets/images/d2a72abafb.webp?v=951a5f11",
+    "image_credit": "Photo by <a href=\"https://unsplash.com/@creativechristians?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Creative Christians</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
   }
 }
