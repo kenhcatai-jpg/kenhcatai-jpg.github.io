@@ -105,7 +105,7 @@ GUIDE_TARGETS: tuple[tuple[str, str, str, re.Pattern], ...] = (
         "blackout_72h",
         "/guides/best-72-hour-blackout-power-outage-kit.html",
         "72-hour blackout and power outage kit guide",
-        re.compile(r"\b(?:power\s+outage|blackout|rolling\s+blackout|power\s+grid|electric\s+grid|ercot|grid\s+emergency|without\s+power|substation|utility\s+outage)\b", re.I),
+        re.compile(r"\b(?:power\s+outage|blackout|rolling\s+blackout|power\s+grid|electric(?:al)?\s+grid|transmission\s+grid|ercot|pjm|grid\s+(?:emergency|strain|capacity)|without\s+power|substation|utility\s+outage)\b", re.I),
     ),
 )
 
