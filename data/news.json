@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:05:36.787484+00:00",
+  "updated_at": "2026-12-14T08:05:26.495829+00:00",
   "total": 427,
   "articles": [
     {
@@ -11,11 +11,11 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-14T04:45:19+00:00",
+      "card_summary": "Anthropic CEO Dario Amodei recently admitted that developers do not fully understand the internal mechanics of the artificial intelligence models they…",
       "image_credit": "Photo: HaeB / Wikimedia Commons (CC BY-SA 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
       "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "Anthropic CEO Dario Amodei recently admitted that developers do not fully understand the internal mechanics of the artificial intelligence models they…"
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
@@ -2562,11 +2562,11 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-08T19:44:47+00:00",
+      "card_summary": "Microsoft President Brad Smith warned Tuesday that artificial intelligence is slipping beyond human control as agents begin communicating in languages…",
       "image_credit": "Photo: Debora Henley / U.S. DoD / DVIDS",
       "image_source_url": "https://www.dvidshub.net/image/9918842/daf-accelerates-joint-c2-with-ai-space-force-integration-latest-dash-experiment",
       "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright",
-      "card_summary": "Microsoft President Brad Smith warned Tuesday that artificial intelligence is slipping beyond human control as agents begin communicating in languages…"
+      "image_license_url": "https://www.dvidshub.net/about/copyright"
     },
     {
       "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
@@ -4242,6 +4242,33 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "summary": "Anthropic and a team of researchers released a paper detailing a theoretical attack on post-quantum encryption standards, debunking weekend rumors that…",
+      "raw_context": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant \" It’s the End of the World as We Know It .\" Now that the paper has been published, another song comes to mind: \" Is That All There Is ?\" . The unwarranted fear was stoked by hyperbolic headlines and social media posts suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defeating the cryptography systems the world relies on today. Once it was finally released, the paper described nothing of the sort. Instead, it describes a wildly theoretical attack against a form of post-quantum cryptography known as MLWE, short for module learning with errors. MLWE forms the basis of two current PQC standards: ML-KEM and ML-DSA. Important, but not for the reasons we were told. To appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512—the weakest…",
+      "image": "https://mwnwire.live/assets/images/acebe20627.webp?v=6fb39fee",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-01T19:17:08+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@cdr6934?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Chris Ried</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Anthropic and a team of researchers released a paper detailing a theoretical attack on post-quantum encryption standards, debunking weekend rumors that…"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "summary": "Amazon is challenging Microsoft and Google’s dominance in American offices by launching a generative AI-native productivity suite called AWS Quick…",
+      "raw_context": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses. Quick Docs, Quick Sheets, and Quick Slides are part of AWS Quick , an AI assistant for businesses that launched in October 2025 and includes an AI agent, workflow automation, and a generative AI chatbot. Like other productivity suites aimed at businesses today, the new cloud-based apps include AI agents for aiding users. However, Amazon’s apps appear to emphasize users who rely on AI agents for core tasks, proactively making edits. “Agents can keep data up-to-date, leave comments or respond to them, and make tracked edits. Quick has its own cursor, so employees can see where agents are working at any given point in time,” Amazon’s announcement says. Read full article . Comments .",
+      "image": "https://mwnwire.live/assets/images/73ffbd7264.webp?v=d0c58e5c",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-11-30T20:13:36+00:00",
+      "image_credit": "Photo: StartupStockPhotos / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/startup-business-people-students-849804/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Amazon is challenging Microsoft and Google’s dominance in American offices by launching a generative AI-native productivity suite called AWS Quick…"
+    },
+    {
       "title": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic",
       "url": "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic",
       "summary": "The 2026 hurricane season concluded with El Niño conditions driving a record-breaking number of storms across the Pacific Ocean while simultaneously…",
@@ -4272,10 +4299,80 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "raw_context": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T07:54:31+00:00"
+    },
+    {
+      "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+      "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+      "summary": "Ministers consider making firms pay for CO2 to be captured and stored underground to offset climate impact. North Sea drillers may have to pay for the…",
+      "raw_context": "Ministers consider making firms pay for CO2 to be captured and stored underground to offset climate impact. North Sea drillers may have to pay for the emissions from the fossil fuels they produce by helping to fund the government’s multibillion-pound carbon capture ambitions. Under plans being considered by ministers, oil and gas producers could be required to pay for carbon dioxide to be captured and stored underground to offset the climate impact of their operations in the North Sea.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-14T07:00:28+00:00"
+    },
+    {
+      "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+      "url": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+      "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
+      "raw_context": "Welcome to another working week, which The Register likes to open by asking the question \" Who, Me? \" – which is also the name of this very column in which we share your stories of workplace mistakes, japes, and escapes. This week, we meet a reader we'll Regomize as \"Sherman,\" who told us that in the late 1990s he worked for a US-based consultancy that was growing so fast its recruitment processes became a bit hit and miss. \"They hired people who may have had some of the technical skills but lacked management skills.. and all people skills for that matter,\" Sherman told The Register. On one job, Sherman was sent out of state to perform a massive project moving a Novell Netware and Groupwise ship to Windows NT and Exchange. Before he left, Sherman heard through the company grapevine that the project lead was not a pleasant chap. \"Upon arrival, I found him overbearing,\" Sherman wrote. \"He treated everyone else on the team as his kids – in a deprecating way.\". This leader also liked to…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T06:29:00+00:00"
+    },
+    {
+      "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+      "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+      "summary": "Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’",
+      "raw_context": "The Wikimedia Foundation has revealed that its hardware bills have tripled in the last year and that it sees “no sign of easing in the near future.”. The foundation operates 13 open knowledge projects, among them Wikipedia, Wiktionary, the Wikimedia Commons image library and the open source data repository Wikidata. Those projects attract billions of users each year and traffic-watchers rate the foundation’s sites as the 10 th or 11 th most visited in the world. The foundation proudly points out it is the only non-profit to operate such popular sites. Wikimedia hosts its services on a fleet of around 2,500 servers and says doing so is cheaper than using a public cloud and helps to preserve user privacy. But it’s not cheap. “Hardware prices have skyrocketed over the past year because of a global shortage of memory chips, processors, and data storage components driven by the rise of AI data centers,” the org wrote in a post published last Friday. “For the last couple of years, we have…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T06:12:56+00:00"
+    },
+    {
+      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by…",
+      "raw_context": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T06:00:27+00:00"
+    },
+    {
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "raw_context": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T05:33:36+00:00"
+    },
+    {
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "raw_context": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T05:17:58+00:00"
+    },
+    {
       "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
       "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU has been urged to press for…",
-      "raw_context": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, will chair an EU and Gulf Cooperation Council meeting in Brussels on Monday. Both sides are seeking to deepen ties at a time of acute volatility in the Middle East.",
+      "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human…",
+      "raw_context": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Council meeting in Brussels on Sunday. Both sides were seeking to deepen ties at a time of acute volatility in the Middle East.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
@@ -4300,16 +4397,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-14T04:27:28+00:00"
-    },
-    {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "raw_context": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T03:42:45+00:00"
     },
     {
       "title": "Philadelphia to Host 2028 Democratic National Convention",
@@ -4742,16 +4829,6 @@
       "published_at": "2026-12-13T12:04:23+00:00"
     },
     {
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "raw_context": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-13T11:33:40+00:00"
-    },
-    {
       "title": "Smoke rises from site of Serbia blast as cause remains unclear",
       "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
       "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
@@ -4820,16 +4897,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-13T06:01:25+00:00"
-    },
-    {
-      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to…",
-      "raw_context": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-13T04:13:21+00:00"
     },
     {
       "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
@@ -4962,16 +5029,6 @@
       "published_at": "2026-12-12T10:00:10+00:00"
     },
     {
-      "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
-      "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
-      "summary": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’. Women involved in the…",
-      "raw_context": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’. Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want women to be weak, to be scared to speak up” in an online video. Women have told of rape threats, sexual comments, physical assaults and other, lower levels of daily abuse when they campaign on the climate crisis.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-12T09:00:31+00:00"
-    },
-    {
       "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
       "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
       "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version",
@@ -5000,26 +5057,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-11T21:21:37+00:00"
-    },
-    {
-      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-      "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
-      "summary": "Repo slinger softens prompt language but leaves admins without an opt-out",
-      "raw_context": "GitLab is quietly directing users' AI agents to",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T17:56:49+00:00"
-    },
-    {
-      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
-      "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
-      "summary": "A rounding error for Microsoft. A big deal for open source developers",
-      "raw_context": "GitHub says it traced a \"hidden billing bug\" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a \"$1,000 fee on a $1,000 donation,\" detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a \"review\" by the Microsoft-owned code shack had found that fewer than \"20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay).\". She added that: \"The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended,\"…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-11T17:15:00+00:00"
     },
     {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -5162,16 +5199,6 @@
       "published_at": "2026-12-10T12:00:27+00:00"
     },
     {
-      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN…",
-      "raw_context": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN. The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-10T06:00:20+00:00"
-    },
-    {
       "title": "Global Warming Surpassed a Grim Marker in November",
       "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
       "summary": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
@@ -5312,16 +5339,6 @@
       "published_at": "2026-12-02T14:00:00+00:00"
     },
     {
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "raw_context": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant \" It’s the End of the World as We Know It .\" Now that the paper has been published, another song comes to mind: \" Is That All There Is ?\" . The unwarranted fear was stoked by hyperbolic headlines and social media posts suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defeating the cryptography systems the world relies on today. Once it was finally released, the paper described nothing of the sort. Instead, it describes a wildly theoretical attack against a form of post-quantum cryptography known as MLWE, short for module learning with errors. MLWE forms the basis of two current PQC standards: ML-KEM and ML-DSA. Important, but not for the reasons we were told. To appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512—the weakest…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-01T19:17:08+00:00"
-    },
-    {
       "title": "Hawaii imports fuel to supplement its lone oil refinery",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
       "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and…",
@@ -5340,16 +5357,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-11-30T23:29:26+00:00"
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "raw_context": "Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses. Quick Docs, Quick Sheets, and Quick Slides are part of AWS Quick , an AI assistant for businesses that launched in October 2025 and includes an AI agent, workflow automation, and a generative AI chatbot. Like other productivity suites aimed at businesses today, the new cloud-based apps include AI agents for aiding users. However, Amazon’s apps appear to emphasize users who rely on AI agents for core tasks, proactively making edits. “Agents can keep data up-to-date, leave comments or respond to them, and make tracked edits. Quick has its own cursor, so employees can see where agents are working at any given point in time,” Amazon’s announcement says. Read full article . Comments .",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-11-30T20:13:36+00:00"
     },
     {
       "title": "Anthropic has found a theoretical way to crack advanced encryption",
