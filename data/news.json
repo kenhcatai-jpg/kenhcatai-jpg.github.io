@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T14:05:28.747923+00:00",
-  "total": 433,
+  "updated_at": "2026-12-14T16:05:28.251757+00:00",
+  "total": 434,
   "articles": [
     {
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
@@ -33,16 +33,16 @@
       "title": "Xbox lifts bans triggered by profane GTA VI achievement",
       "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
       "summary": "Microsoft is reversing a wave of Xbox account suspensions after its automated moderation systems flagged official Grand Theft Auto VI achievement…",
-      "raw_context": "Xbox moderation didn’t like GTA 6’s tits and ass. | Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. Some players who received the achievement - including The Verge 's own Tom Warren - found their accounts were being reported by other users, with Microsoft's automated moderation systems then indiscriminately suspending accounts after failing to identify that award notifications were being re … Read the full story at The Verge.",
+      "raw_context": "Xbox moderation didn’t like GTA VI’s tits and ass. | Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI . The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. Some players who received the achievement - including The Verge 's own Tom Warren - found their accounts were being reported by other users, with Microsoft's automated moderation systems then indiscriminately suspending accounts after failing to identify that award notifications were being repo … Read the full story at The Verge.",
       "image": "https://mwnwire.live/assets/images/c5e131e5cc.webp?v=eb7322ec",
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-14T10:36:50+00:00",
+      "card_summary": "Microsoft is reversing a wave of Xbox account suspensions after its automated moderation systems flagged official Grand Theft Auto VI achievement…",
       "image_credit": "Photo: InspiredImages / Pixabay",
       "image_source_url": "https://pixabay.com/photos/video-games-xbox-one-pad-play-1136042/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Microsoft is reversing a wave of Xbox account suspensions after its automated moderation systems flagged official Grand Theft Auto VI achievement…"
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
@@ -440,8 +440,8 @@
       "summary": "President Trump signed a new law designed to accelerate the construction of power lines and pipelines by streamlining federal approval processes for…",
       "raw_context": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
       "image": "https://mwnwire.live/assets/images/716cdea7bc.jpg?v=0403ff75",
-      "source": "NYT Tech",
-      "category": "Innovation",
+      "source": "NYT Climate",
+      "category": "Earth",
       "published_at": "2026-12-12T01:42:15+00:00",
       "card_summary": "President Trump signed a new law designed to accelerate the construction of power lines and pipelines by streamlining federal approval processes for…",
       "image_credit": "Photo: White House / Wikimedia Commons (Public Domain)",
@@ -4365,6 +4365,316 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
+      "url": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/",
+      "summary": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
+      "raw_context": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:36:44+00:00"
+    },
+    {
+      "title": "What PJM’s capacity auction is telling us about the electricity market: COO Stu Bresler",
+      "url": "https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787/",
+      "summary": ". PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the…",
+      "raw_context": ". PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the possibility that this happens again, writes Bresler.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-14T13:03:35+00:00"
+    },
+    {
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "raw_context": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T15:03:43+00:00"
+    },
+    {
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
+      "raw_context": "Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have already fallen victim to attacks exploiting the critical flaw. Palo Alto Networks' Unit 42 researchers revealed over the weekend that an attacker had exploited the vulnerability to deploy Sorry ransomware, a strain that emerged earlier this year, on an unpatched Microsoft Exchange server the security firm was running as a honeypot. The attack requires little in the way of hands-on work from the crooks, with file encryption potentially beginning within seconds of successful exploitation. The ransomware runs in memory using legitimate Microsoft processes, making it harder for security tools that rely on file-based detection to spot. Unit 42, which sighted a second deployment of Sorry ransomware over the weekend, warned that the attack could disrupt a number of Exchange services, including Outlook on the web. The researchers have…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T14:31:00+00:00"
+    },
+    {
+      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
+      "raw_context": "Britain's national nuclear fusion research agency is still picking up the pieces following a cyberattack last week that forced it to suspend access to some Microsoft services. The UK Atomic Energy Authority (UKAEA) first disclosed the incident on Thursday , saying it had shut down the services \"as a precautionary measure.\". While UKAEA hasn't specified which services were affected, The Sunday Times reported that staff were still unable to access their email and Microsoft Teams on Saturday. Employees were warned the disruption will likely continue this week and could affect their ability to carry out \"productive or operationally critical work.\". UKAEA has yet to disclose how the attackers got in or whether they made off with any data, which could potentially include sensitive scientific research and intellectual property. News of the breach came just a day after the UK's National Cyber Security Centre (NCSC) urged organizations to take immediate action to address a critical…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T12:34:00+00:00"
+    },
+    {
+      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+      "raw_context": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T14:32:19+00:00"
+    },
+    {
+      "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+      "summary": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire…",
+      "raw_context": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T14:37:10+00:00"
+    },
+    {
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "raw_context": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T07:54:07+00:00"
+    },
+    {
+      "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+      "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+      "summary": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and…",
+      "raw_context": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T10:03:39+00:00"
+    },
+    {
+      "title": "Remember Gumtree? Time to change that password",
+      "url": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations",
+      "raw_context": "Gumtree is urging affected users to change their passwords after intruders stole account details, including password hashes, in a recent cyberattack. The online classifieds site, founded in 2000 and used to flog everything from second-hand model trains to rental homes, began notifying affected customers on December 11. Gumtree advised customers to",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T11:33:00+00:00"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "raw_context": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-11T16:10:27+00:00"
+    },
+    {
+      "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+      "url": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+      "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
+      "raw_context": "Welcome to another working week, which The Register likes to open by asking the question \" Who, Me? \" – which is also the name of this very column in which we share your stories of workplace mistakes, japes, and escapes. This week, we meet a reader we'll Regomize as \"Sherman,\" who told us that in the late 1990s he worked for a US-based consultancy that was growing so fast its recruitment processes became a bit hit and miss. \"They hired people who may have had some of the technical skills but lacked management skills.. and all people skills for that matter,\" Sherman told The Register. On one job, Sherman was sent out of state to perform a massive project moving a Novell Netware and Groupwise ship to Windows NT and Exchange. Before he left, Sherman heard through the company grapevine that the project lead was not a pleasant chap. \"Upon arrival, I found him overbearing,\" Sherman wrote. \"He treated everyone else on the team as his kids – in a deprecating way.\". This leader also liked to…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T06:29:00+00:00"
+    },
+    {
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+      "raw_context": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited. (Image credit: KIRILL KUDRYAVTSEV/AFP).",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-11-30T20:10:35+00:00"
+    },
+    {
+      "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
+      "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
+      "summary": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows…",
+      "raw_context": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-10T16:59:31+00:00"
+    },
+    {
+      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+      "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence…",
+      "raw_context": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-11T16:07:57+00:00"
+    },
+    {
+      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
+      "raw_context": "Amazon said AI agents recently found and exploited a zero-day vulnerability with no human oversight beyond a simple instruction to get root access on an East Asian university server. The agents were running on Cairn, an open source AI penetration-testing framework. The hackers, who provided prompts in simplified Chinese and configured the model to the Chinese Standard Time zone, gave the agents a list of IP addresses and the goal: “obtain shell access.” In short order, the agents discovered a zero-day in an open source medical imaging AI application running on one of the target servers. The agents then exploited the vulnerability and gained full control of the system. “These findings show that agentic offensive operations are already happening, and defenders should prepare for the speed and persistence these tools enable,” Amazon said . Read full article . Comments .",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-11-24T12:30:05+00:00"
+    },
+    {
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
+      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-12T10:01:04+00:00"
+    },
+    {
+      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and…",
+      "raw_context": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-12T10:00:10+00:00"
+    },
+    {
+      "title": "What to Know About the G20 Meeting of World Leaders",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
+      "summary": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
+      "raw_context": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:49:10+00:00"
+    },
+    {
+      "title": "Entire Police Force in Oklahoma Resigns After 70-Year-Old Woman Is Tasered",
+      "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
+      "summary": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral…",
+      "raw_context": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:45:21+00:00"
+    },
+    {
+      "title": "Supreme Court rejects cases over Ten Commandments in schools",
+      "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
+      "summary": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom.",
+      "raw_context": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:35:23+00:00"
+    },
+    {
+      "title": "Ford faces mounting litigation over carbon monoxide risk",
+      "url": "https://www.cbsnews.com/news/ford-class-action-lawsuits-carbon-monoxide-recall/",
+      "summary": "Plaintiffs allege that Ford concealed a defect that poses a potentially lethal risk to owners of some Escape and Bronco Sport vehicles.",
+      "raw_context": "Plaintiffs allege that Ford concealed a defect that poses a potentially lethal risk to owners of some Escape and Bronco Sport vehicles.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:31:48+00:00"
+    },
+    {
+      "title": "After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child",
+      "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
+      "summary": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
+      "raw_context": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:30:07+00:00"
+    },
+    {
+      "title": "Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+      "summary": "The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the…",
+      "raw_context": "The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:19:43+00:00"
+    },
+    {
+      "title": "Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses",
+      "url": "https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html",
+      "summary": "Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to…",
+      "raw_context": "Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:18:17+00:00"
+    },
+    {
+      "title": "Wife of The Killers guitarist jumps out second-floor window with baby to escape home invasion",
+      "url": "https://www.cbsnews.com/video/wife-of-the-killers-guitarist-jumps-out-second-floor-window-with-baby-to-escape-home-invasion/",
+      "summary": "A recent uptick in Los Angeles burglaries has locals on edge, including The Killers guitarist Dave Keuning, whose wife jumped out their second-floor…",
+      "raw_context": "A recent uptick in Los Angeles burglaries has locals on edge, including The Killers guitarist Dave Keuning, whose wife jumped out their second-floor window to escape a break-in. Carter Evans reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:09:15+00:00"
+    },
+    {
+      "title": "Crunch time holiday shopping tips, including deadlines, deals and more",
+      "url": "https://www.cbsnews.com/video/crunch-time-holiday-shopping-tips-including-deadlines-deals-and-more/",
+      "summary": "Tom Hanson shares tips for reducing your stress levels as Christmas quickly approaches, from deadlines to deals you should know about.",
+      "raw_context": "Tom Hanson shares tips for reducing your stress levels as Christmas quickly approaches, from deadlines to deals you should know about.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T15:00:53+00:00"
+    },
+    {
+      "title": "Police force resigns after bodycam footage shows 70-year-old pepper-sprayed, tased at traffic stop",
+      "url": "https://www.cbsnews.com/video/police-force-resigns-after-bodycam-footage-shows-70-year-old-pepper-sprayed-tased-at-traffic-stop/",
+      "summary": "All four officers in the Howe, Oklahoma, police department have resigned after bodycam video was released showing a 70-year-old being pepper-sprayed and…",
+      "raw_context": "All four officers in the Howe, Oklahoma, police department have resigned after bodycam video was released showing a 70-year-old being pepper-sprayed and tased at a traffic stop. Jason Allen reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T14:46:26+00:00"
+    },
+    {
+      "title": "Trump-created panel says no active criminal probe of Lisa Cook",
+      "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/",
+      "summary": "The Trump-created panel is examining mortgage fraud allegations against Lisa Cook in a hearing Monday and is then expected to make a recommendation on…",
+      "raw_context": "The Trump-created panel is examining mortgage fraud allegations against Lisa Cook in a hearing Monday and is then expected to make a recommendation on whether there is cause to oust her from the Fed board.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T14:45:44+00:00"
+    },
+    {
+      "title": "A G20 Snub? Trump Leaves South Africa Off the Invite List",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html",
+      "summary": "President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s…",
+      "raw_context": "President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T14:45:38+00:00"
+    },
+    {
+      "title": "Details emerge on 21-year-old killed in Milwaukee mosque shooting as his community mourns",
+      "url": "https://www.cbsnews.com/video/details-emerge-on-21-year-old-killed-in-milwaukee-mosque-shooting-as-his-community-mourns/",
+      "summary": "More details are emerging on 21-year-old David \"Dawud\" Alston, who died Friday protecting a Milwaukee mosque where a gunman opened fire. Ash-har Quraishi…",
+      "raw_context": "More details are emerging on 21-year-old David \"Dawud\" Alston, who died Friday protecting a Milwaukee mosque where a gunman opened fire. Ash-har Quraishi reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T14:37:28+00:00"
+    },
+    {
       "title": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
       "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
       "summary": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.",
@@ -4373,16 +4683,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-14T14:04:20+00:00"
-    },
-    {
-      "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
-      "url": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/",
-      "summary": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
-      "raw_context": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T14:01:24+00:00"
     },
     {
       "title": "Family of skier killed in avalanche claims guides ignored warnings",
@@ -4395,74 +4695,14 @@
       "published_at": "2026-12-14T13:54:14+00:00"
     },
     {
-      "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
-      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-      "summary": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire…",
-      "raw_context": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
+      "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
+      "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
+      "summary": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional…",
+      "raw_context": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T13:49:40+00:00"
-    },
-    {
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by…",
-      "raw_context": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-14T13:33:39+00:00"
-    },
-    {
-      "title": "As G20 Takes Place in Doral, Residents Fear Increased ICE Presence",
-      "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
-      "summary": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during…",
-      "raw_context": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T13:32:33+00:00"
-    },
-    {
-      "title": "AJ Bell latest firm hit by suspected cyber attack",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
-      "raw_context": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T13:31:30+00:00"
-    },
-    {
-      "title": "What to Expect From Trump and Xi’s Next Meeting",
-      "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
-      "summary": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
-      "raw_context": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T13:29:57+00:00"
-    },
-    {
-      "title": "What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.",
-      "url": "https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html",
-      "summary": "A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the…",
-      "raw_context": "A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T13:03:55+00:00"
-    },
-    {
-      "title": "Judge orders D.C. golf course and park to remain open indefinitely",
-      "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
-      "summary": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President…",
-      "raw_context": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T13:03:03+00:00"
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-14T13:28:42+00:00"
     },
     {
       "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
@@ -4485,146 +4725,6 @@
       "published_at": "2026-12-14T12:59:35+00:00"
     },
     {
-      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-      "raw_context": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T12:38:03+00:00"
-    },
-    {
-      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
-      "raw_context": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T12:36:25+00:00"
-    },
-    {
-      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
-      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
-      "raw_context": "Britain's national nuclear fusion research agency is still picking up the pieces following a cyberattack last week that forced it to suspend access to some Microsoft services. The UK Atomic Energy Authority (UKAEA) first disclosed the incident on Thursday , saying it had shut down the services \"as a precautionary measure.\". While UKAEA hasn't specified which services were affected, The Sunday Times reported that staff were still unable to access their email and Microsoft Teams on Saturday. Employees were warned the disruption will likely continue this week and could affect their ability to carry out \"productive or operationally critical work.\". UKAEA has yet to disclose how the attackers got in or whether they made off with any data, which could potentially include sensitive scientific research and intellectual property. News of the breach came just a day after the UK's National Cyber Security Centre (NCSC) urged organizations to take immediate action to address a critical…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T12:34:00+00:00"
-    },
-    {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "raw_context": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T12:31:22+00:00"
-    },
-    {
-      "title": "The best games of 2026",
-      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
-      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry…",
-      "raw_context": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI -shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA , which was not only the most anticipated game in recent memory, but also the rare experience that lived up to all of that hype. That makes it easy to forget that, prior to Rockstar's long-awaited opus, it was a pretty strong year for new game releases. The industry continued to put out hits amid the twin specters of rising hardware costs and the downward spiral of live-service … . Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T12:00:00+00:00"
-    },
-    {
-      "title": "Hawley moves to ban U.S. AI tech exports and diversions to China",
-      "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
-      "summary": "Republican Sen. Josh Hawley of Missouri is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.",
-      "raw_context": "Republican Sen. Josh Hawley of Missouri is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T11:54:21+00:00"
-    },
-    {
-      "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
-      "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
-      "summary": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach.…",
-      "raw_context": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T11:54:02+00:00"
-    },
-    {
-      "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
-      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
-      "summary": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
-      "raw_context": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T11:45:15+00:00"
-    },
-    {
-      "title": "Remember Gumtree? Time to change that password",
-      "url": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
-      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations",
-      "raw_context": "Gumtree is urging affected users to change their passwords after intruders stole account details, including password hashes, in a recent cyberattack. The online classifieds site, founded in 2000 and used to flog everything from second-hand model trains to rental homes, began notifying affected customers on December 11. Gumtree advised customers to",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T11:33:00+00:00"
-    },
-    {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "raw_context": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T11:03:53+00:00"
-    },
-    {
-      "title": "How a Tiny Chip Became America’s Biggest Weapon",
-      "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
-      "summary": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
-      "raw_context": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T11:00:13+00:00"
-    },
-    {
-      "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
-      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
-      "raw_context": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T10:55:44+00:00"
-    },
-    {
-      "title": "Travelodge checks in with customers after booking system breach",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
-      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu",
-      "raw_context": "Travelodge has had an unwelcome guest in its booking system, potentially exposing customers' personal information and details of their hotel stays. In an email sent to affected customers, seen by The Register, the budget hotel chain confirmed that an unauthorized party gained access to its booking system and may have taken guests' names, phone numbers, postal addresses, email addresses, and booking information, including hotel locations and stay dates. “We recently identified a cyber security incident in which some customer information may have been accessed by an unauthorised party,” a Travelodge spokesperson told The Register . “Based on our investigation to date, there is no indication that any payment card details or financial information were accessed.”. Travelodge declined to say how many customers were affected, when the intrusion took place, or how its systems were compromised. . The news comes just one week after Premier Inn reported spotting unauthorized access to some…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T10:15:00+00:00"
-    },
-    {
-      "title": "What to Know About the G20 Meeting of World Leaders",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
-      "summary": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
-      "raw_context": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T10:03:45+00:00"
-    },
-    {
       "title": "California Supreme Court Weighs Newsom Death Row Commutations",
       "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
       "summary": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.",
@@ -4633,56 +4733,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-14T10:03:44+00:00"
-    },
-    {
-      "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
-      "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
-      "summary": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and…",
-      "raw_context": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T10:03:39+00:00"
-    },
-    {
-      "title": "Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.",
-      "url": "https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html",
-      "summary": "A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach…",
-      "raw_context": "A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T10:03:26+00:00"
-    },
-    {
-      "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca’",
-      "url": "https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html",
-      "summary": "Warner Bros. unwittingly helped a cookbook author, a software consultant and a retired golf pro reclaim the rights to the play that became the classic…",
-      "raw_context": "Warner Bros. unwittingly helped a cookbook author, a software consultant and a retired golf pro reclaim the rights to the play that became the classic film.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T10:02:10+00:00"
-    },
-    {
-      "title": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
-      "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
-      "summary": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.",
-      "raw_context": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T10:02:03+00:00"
-    },
-    {
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-      "raw_context": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T10:00:36+00:00"
     },
     {
       "title": "What utilities must balance in the year ahead",
@@ -4705,26 +4755,6 @@
       "published_at": "2026-12-14T10:00:00+00:00"
     },
     {
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service. Somali Airlines aircraft have taken to…",
-      "raw_context": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service. Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-14T09:57:54+00:00"
-    },
-    {
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "raw_context": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T09:43:56+00:00"
-    },
-    {
       "title": "Father remembers son killed in Milwaukee mosque shooting",
       "url": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
       "summary": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee.",
@@ -4735,34 +4765,54 @@
       "published_at": "2026-12-14T09:16:45+00:00"
     },
     {
-      "title": "Milwaukee's Muslim community recount mosque shooting",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6077494/milwaukees-muslim-community-recount-mosque-shooting",
-      "summary": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
-      "raw_context": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T09:16:03+00:00"
-    },
-    {
-      "title": "Judge blocks Trump's DC golf course redo",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6077455/judge-blocks-trumps-dc-golf-course-redo",
-      "summary": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C.,…",
-      "raw_context": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C., park and golf course.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T09:14:41+00:00"
-    },
-    {
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
-      "raw_context": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "raw_context": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
       "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-14T07:54:07+00:00"
+      "published_at": "2026-12-14T16:03:02+00:00"
+    },
+    {
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "raw_context": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T15:59:13+00:00"
+    },
+    {
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "raw_context": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T15:57:33+00:00"
+    },
+    {
+      "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+      "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+      "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
+      "raw_context": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T15:49:50+00:00"
+    },
+    {
+      "title": "Trade wars, real wars and the economics of the G20",
+      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "raw_context": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T15:44:55+00:00"
     },
     {
       "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
@@ -4775,124 +4825,134 @@
       "published_at": "2026-12-14T07:00:28+00:00"
     },
     {
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-      "raw_context": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T06:57:45+00:00"
-    },
-    {
-      "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
-      "url": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
-      "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
-      "raw_context": "Welcome to another working week, which The Register likes to open by asking the question \" Who, Me? \" – which is also the name of this very column in which we share your stories of workplace mistakes, japes, and escapes. This week, we meet a reader we'll Regomize as \"Sherman,\" who told us that in the late 1990s he worked for a US-based consultancy that was growing so fast its recruitment processes became a bit hit and miss. \"They hired people who may have had some of the technical skills but lacked management skills.. and all people skills for that matter,\" Sherman told The Register. On one job, Sherman was sent out of state to perform a massive project moving a Novell Netware and Groupwise ship to Windows NT and Exchange. Before he left, Sherman heard through the company grapevine that the project lead was not a pleasant chap. \"Upon arrival, I found him overbearing,\" Sherman wrote. \"He treated everyone else on the team as his kids – in a deprecating way.\". This leader also liked to…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T06:29:00+00:00"
-    },
-    {
-      "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
-      "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
-      "summary": "Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’",
-      "raw_context": "The Wikimedia Foundation has revealed that its hardware bills have tripled in the last year and that it sees “no sign of easing in the near future.”. The foundation operates 13 open knowledge projects, among them Wikipedia, Wiktionary, the Wikimedia Commons image library and the open source data repository Wikidata. Those projects attract billions of users each year and traffic-watchers rate the foundation’s sites as the 10 th or 11 th most visited in the world. The foundation proudly points out it is the only non-profit to operate such popular sites. Wikimedia hosts its services on a fleet of around 2,500 servers and says doing so is cheaper than using a public cloud and helps to preserve user privacy. But it’s not cheap. “Hardware prices have skyrocketed over the past year because of a global shortage of memory chips, processors, and data storage components driven by the rise of AI data centers,” the org wrote in a post published last Friday. “For the last couple of years, we have…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T06:12:56+00:00"
-    },
-    {
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-      "raw_context": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T05:17:58+00:00"
-    },
-    {
-      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human…",
-      "raw_context": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Council meeting in Brussels on Sunday. Both sides were seeking to deepen ties at a time of acute volatility in the Middle East.",
+      "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+      "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+      "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government. Gunmen killed at least 13 people in a…",
+      "raw_context": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government. Gunmen killed at least 13 people in a guerrilla-controlled region of south-west Colombia, Abelardo de la Espriella, Colombia’s president, said on Monday, amid a wave of violence challenging his rightwing government. The president, in power since August, is facing retaliation for his hardline stance against armed groups, which are primarily involved in drug trafficking and illegal mining.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
-      "published_at": "2026-12-14T05:00:27+00:00"
+      "published_at": "2026-12-14T14:34:54+00:00"
     },
     {
-      "title": "Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17",
-      "url": "https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299",
-      "summary": "ICANN officer points out that European courts are weakening DNS resilience",
-      "raw_context": "Cisco has followed Cloudflare and decided to stop offering DNS services in Belgium. A brief knowledge base article dated December 10 delivered the news. “Effective December 17, 2026: Due to a court order in Belgium requiring the implementation of blocking measures to prevent access within Belgium to certain domains, the OpenDNS service will not be available to users in Belgium,” the document reads. “Cisco has appealed this decision, and the legal proceedings remain ongoing.”. As The Register reported last week, the proceedings involve DAZN and The 12th Player, which have secured a court order that allows them to request DNS-level blocks on entities that facilitate access to online content that infringes copyright. DAZN is a streaming platform that pays billions for the rights to show football and other sports. The 12 th Player is its Belgian partner. Both want to prevent access to pirate sites that illegally stream sports and last year convinced a Belgian court that DNS resolvers –…",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "raw_context": "Violence has also raised concerns ahead of the January 2027 presidential election.",
       "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T04:50:21+00:00"
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T14:11:36+00:00"
     },
     {
-      "title": "Nationwide calls for action in Jacky Liang's death continue across U.S.",
-      "url": "https://www.cbsnews.com/video/nationwide-calls-action-jacky-liangs-death-continue-across-us/",
-      "summary": "Demonstrators across the U.S. continued to demand justice in the death of a Chinese immigrant over the weekend. Jacky Liang was brutally beaten on a New…",
-      "raw_context": "Demonstrators across the U.S. continued to demand justice in the death of a Chinese immigrant over the weekend. Jacky Liang was brutally beaten on a New York City subway platform. Jarred Hill has more details on the juvenile suspects.",
+      "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+      "summary": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
+      "raw_context": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
       "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T02:23:00+00:00"
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T14:02:51+00:00"
     },
     {
-      "title": "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
-      "url": "https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/",
-      "summary": "Lee Majors, who was among the biggest names in television and American pop culture in the 1970s and '80s, has died.",
-      "raw_context": "Lee Majors, who was among the biggest names in television and American pop culture in the 1970s and '80s, has died.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T02:20:57+00:00"
-    },
-    {
-      "title": "Milwaukee Islamic center comes together after targeted shooting",
-      "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
-      "summary": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
-      "raw_context": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T02:20:29+00:00"
-    },
-    {
-      "title": "Chicago's Christkindlmarket captures Germany's holiday magic: \"It absolutely feels like home\"",
-      "url": "https://www.cbsnews.com/video/chicagos-christkindlmarket-captures-germanys-holiday-magic-feels-like-home/",
-      "summary": "The sights, sounds and smells of the holidays are captured at Chicago's Christkindlmarket. Ian Lee reports on the festive fun that's been around for 30…",
-      "raw_context": "The sights, sounds and smells of the holidays are captured at Chicago's Christkindlmarket. Ian Lee reports on the festive fun that's been around for 30 years.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T02:12:57+00:00"
-    },
-    {
-      "title": "String of LA break-ins target wealthy neighborhoods",
-      "url": "https://www.cbsnews.com/video/string-la-break-ins-target-wealthy-neighborhoods/",
-      "summary": "Los Angeles police are searching for the suspects responsible for a series of burglaries in the city's wealthiest neighborhoods. The latest was at the…",
-      "raw_context": "Los Angeles police are searching for the suspects responsible for a series of burglaries in the city's wealthiest neighborhoods. The latest was at the home of The Killers guitarist Dave Keuning. Akiko Fujito reports on a daring escape.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T02:06:14+00:00"
-    },
-    {
-      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-      "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-      "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06. The former Canadian prime…",
-      "raw_context": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06. The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the Liberal party, served as Canada’s 21st prime minister from 2003 to 2006.",
+      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by…",
+      "raw_context": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
-      "published_at": "2026-12-14T01:24:02+00:00"
+      "published_at": "2026-12-14T13:33:39+00:00"
+    },
+    {
+      "title": "What to Expect From Trump and Xi’s Next Meeting",
+      "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+      "summary": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
+      "raw_context": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T13:29:57+00:00"
+    },
+    {
+      "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
+      "summary": "SPONSORED FEATURE: Agentic AI sprawl is the new threa",
+      "raw_context": "Anyone running a business knows that managing people is difficult. Deciding who should do what and who's doing what they shouldn't is challenging enough. Now imagine that those people work at digital speed everywhere in the business. They're taking it into their own hands to visit parts of the building where they shouldn't go and sharing credentials to gain access. And there are tens or even hundreds of thousands of them. That's the problem facing organizations in an era of agentic AI. We're in a period of unprecedented sprawl as small autonomous digital agents spread across teams and environments with no consistent way to oversee them. It's the next stage of shadow AI, and it has Brian Trzupek, SVP of product at DigiCert, worried. Agentic AI is evolving so quickly that the shape of the problem is changing too quickly for organizations to keep up, he warns. \"Every two weeks there is a whole new class of agents that was born without you even understanding that it happened,\" he says.…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T16:00:00+00:00"
+    },
+    {
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+      "raw_context": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T12:36:25+00:00"
+    },
+    {
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "raw_context": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T12:31:22+00:00"
+    },
+    {
+      "title": "Users report December Windows 11 update falling at the final hurdle",
+      "url": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
+      "summary": "Some PCs reach 99% before failing, with October's preview release under suspicion",
+      "raw_context": "Microsoft is investigating reports that December's Windows security update and later updates are failing to install on some Windows 11 PCs. According to Redmond , its initial investigation points to devices that previously installed October's preview update. The problem affects Windows 11 26H2, 25H2, and 24H2. Installation may fail with error 0x800f081f , sometimes after reaching 99 percent – Windows' equivalent of \"lol, no.\". Complaints about the installation problem have circulated social media and Windows forums. Some users have also reported error 0x800f0989 after a failed install. Microsoft said it is \"investigating the installation failures and potential mitigations.\". The issue comes amid a flurry of emergency updates addressing Internet Information Services (IIS) vulnerabilities and other problems. A patch released on Friday also fixed the Bluetooth hands-free calling issue introduced by this month's security update. That security update arrived on December 8, but Microsoft…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T15:15:00+00:00"
+    },
+    {
+      "title": "How a Tiny Chip Became America’s Biggest Weapon",
+      "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
+      "summary": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
+      "raw_context": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T11:00:13+00:00"
+    },
+    {
+      "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+      "raw_context": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T10:55:44+00:00"
+    },
+    {
+      "title": "UK watchdog pulls the plug on £2B Netomnia takeover",
+      "url": "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
+      "summary": "CMA rejects nexfibre's stronger Openreach challenger pitch, warning of higher prices and weaker competition",
+      "raw_context": "Britain's Competition and Markets Authority (CMA) has blocked nexfibre's proposed £2 billion takeover of Substantial, concluding that it would weaken wholesale broadband competition and risk higher prices and worse service. Substantial owns Netomnia, one of the UK's largest fiber network operators, said to reach roughly 3 million premises, as well as Brsk and retail provider YouFibre. The deal would have seen Substantial swallowed by nexfibre, which claims to reach over 2.6 million premises. Nexfibre is a joint venture between private equity firm InfraVia Capital Partners, Liberty Global, and Telefónica. Liberty Global and Telefónica also jointly own Virgin Media O2. The proposed acquisition, announced back in February, was pitched as creating a stronger challenger to Openreach, the infrastructure arm of former state-owned telco monopoly BT. The CMA declared in July it was carrying out an in-depth investigation under its fast-track procedure at the merging parties' request. In its…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T13:34:00+00:00"
+    },
+    {
+      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service. Somali Airlines aircraft have taken to…",
+      "raw_context": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service. Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T09:57:54+00:00"
     },
     {
       "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
@@ -4905,44 +4965,34 @@
       "published_at": "2026-12-14T01:09:17+00:00"
     },
     {
-      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
-      "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
-      "summary": "",
-      "raw_context": "Australian retail giant Woolworths says cyberattacks have left it reliant on “a combination of system-driven and manual procedures to ensure stock continues to flow into stores.”. In a Monday stock market filing [PDF], the company makes it clear that it’s suffered two cyberattacks, one on December 4 and another on December 8 . The first saw the retailer take down its loyalty program, the second saw it temporarily shutter e-commerce operations. The December 8 incident also caused what Woolworths described as “disruption to distribution centre and store operations” and a subsequent “impact on availability across stores “in Australia and New Zealand.”. That’s compliance speak for “we can’t get all products into supermarkets right now.”. Which is no small matter given Woolworths has at least 35 percent of the Australian grocery market. “All distribution centres remain open, stock is flowing into stores and we are leveraging our network to adjust source of supply and progressively address…",
+      "title": "The best games of 2026",
+      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry…",
+      "raw_context": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI -shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA , which was not only the most anticipated game in recent memory, but also the rare experience that lived up to all of that hype. That makes it easy to forget that, prior to Rockstar's long-awaited opus, it was a pretty strong year for new game releases. The industry continued to put out hits amid the twin specters of rising hardware costs and the downward spiral of live-service … . Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T12:00:00+00:00"
+    },
+    {
+      "title": "Travelodge checks in with customers after booking system breach",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu",
+      "raw_context": "Travelodge has had an unwelcome guest in its booking system, potentially exposing customers' personal information and details of their hotel stays. In an email sent to affected customers, seen by The Register, the budget hotel chain confirmed that an unauthorized party gained access to its booking system and may have taken guests' names, phone numbers, postal addresses, email addresses, and booking information, including hotel locations and stay dates. “We recently identified a cyber security incident in which some customer information may have been accessed by an unauthorised party,” a Travelodge spokesperson told The Register . “Based on our investigation to date, there is no indication that any payment card details or financial information were accessed.”. Travelodge declined to say how many customers were affected, when the intrusion took place, or how its systems were compromised. . The news comes just one week after Premier Inn reported spotting unauthorized access to some…",
       "image": "",
       "source": "The Register",
       "category": "Innovation",
-      "published_at": "2026-12-14T01:08:39+00:00"
+      "published_at": "2026-12-14T10:15:00+00:00"
     },
     {
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "raw_context": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "raw_context": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
       "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T00:01:45+00:00"
-    },
-    {
-      "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
-      "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
-      "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
-      "raw_context": "The report is intended to guide the development of A.I. safety regulations for children.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-14T00:00:05+00:00"
-    },
-    {
-      "title": "Should India's bank customers be worried about their money?",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "raw_context": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-13T23:34:11+00:00"
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T06:57:45+00:00"
     },
     {
       "title": "Asian communities grapple with fears of hate following killing of Jacky Liang",
@@ -4975,6 +5025,96 @@
       "published_at": "2026-12-13T22:01:43+00:00"
     },
     {
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "raw_context": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T05:17:58+00:00"
+    },
+    {
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human…",
+      "raw_context": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Council meeting in Brussels on Sunday. Both sides were seeking to deepen ties at a time of acute volatility in the Middle East.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T05:00:27+00:00"
+    },
+    {
+      "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+      "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+      "summary": "Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’",
+      "raw_context": "The Wikimedia Foundation has revealed that its hardware bills have tripled in the last year and that it sees “no sign of easing in the near future.”. The foundation operates 13 open knowledge projects, among them Wikipedia, Wiktionary, the Wikimedia Commons image library and the open source data repository Wikidata. Those projects attract billions of users each year and traffic-watchers rate the foundation’s sites as the 10 th or 11 th most visited in the world. The foundation proudly points out it is the only non-profit to operate such popular sites. Wikimedia hosts its services on a fleet of around 2,500 servers and says doing so is cheaper than using a public cloud and helps to preserve user privacy. But it’s not cheap. “Hardware prices have skyrocketed over the past year because of a global shortage of memory chips, processors, and data storage components driven by the rise of AI data centers,” the org wrote in a post published last Friday. “For the last couple of years, we have…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T06:12:56+00:00"
+    },
+    {
+      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+      "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+      "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06. The former Canadian prime…",
+      "raw_context": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06. The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the Liberal party, served as Canada’s 21st prime minister from 2003 to 2006.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T01:24:02+00:00"
+    },
+    {
+      "title": "Should I ask my family to pay towards Christmas dinner?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "raw_context": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T00:01:45+00:00"
+    },
+    {
+      "title": "Should India's bank customers be worried about their money?",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "raw_context": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-13T23:34:11+00:00"
+    },
+    {
+      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+      "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
+      "raw_context": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade. (Image credit: LongeviQuest).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T12:45:12+00:00"
+    },
+    {
+      "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
+      "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
+      "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
+      "raw_context": "The report is intended to guide the development of A.I. safety regulations for children.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-14T00:00:05+00:00"
+    },
+    {
+      "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+      "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you…",
+      "raw_context": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\". (Image credit: Christopher Lee for NPR).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T10:00:00+00:00"
+    },
+    {
       "title": "Justice made more music for GTA VI than the rest of their albums combined",
       "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
       "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de…",
@@ -4983,6 +5123,166 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-13T19:43:13+00:00"
+    },
+    {
+      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+      "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved…",
+      "raw_context": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself. (Image credit: Kayla Wolf).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T03:02:46+00:00"
+    },
+    {
+      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+      "summary": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror. Death Valley national park, famed for…",
+      "raw_context": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror. Death Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt flats that stretch across roughly 200 sq miles and sweep into towering peaks on all sides have been left gleaming under a large ancient lake that reappeared with help from the storms. Lake Manly once blanketed what’s now considered the lowest, driest spot in North America. The Glacial lake was nearly 100 miles long and 600ft deep before it slowly succumbed to changing conditions when the Pleistocene ice age gave way to the Holocene more than 10,000 years ago.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-12T15:00:37+00:00"
+    },
+    {
+      "title": "The AP1000 is ready. No one wants to go first after Vogtle.",
+      "url": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
+      "summary": ". The financial risk is lopsided: A regulated utility earns nothing extra for building a reactor on budget, but it can lose billions in disallowed costs…",
+      "raw_context": ". The financial risk is lopsided: A regulated utility earns nothing extra for building a reactor on budget, but it can lose billions in disallowed costs if it runs over, writes Joy Jiang, an analyst at the Breakthrough Institute.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-10T15:47:45+00:00"
+    },
+    {
+      "title": "Global Warming Surpassed a Grim Marker in November",
+      "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
+      "summary": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
+      "raw_context": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-10T03:00:29+00:00"
+    },
+    {
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "summary": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly…",
+      "raw_context": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Distillate fuel demand, which includes diesel fuel demand, in Alaska is boosted by oil production and resource extraction, as well as marine transport, which plays a critical role in moving both people and goods throughout the state.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-12-09T14:00:00+00:00"
+    },
+    {
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state…",
+      "raw_context": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-12-08T14:00:00+00:00"
+    },
+    {
+      "title": "Inside one company's plans to mass-produce nuclear power",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
+      "raw_context": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years. (Image credit: Callaghan O'Hare for NPR).",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-08T10:00:00+00:00"
+    },
+    {
+      "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
+      "url": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
+      "summary": "Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence…",
+      "raw_context": "Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-05T19:43:38+00:00"
+    },
+    {
+      "title": "Natural gas generation set summer record as renewables gained market share",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space…",
+      "raw_context": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "title": "Nevada relies on neighboring states for its transport fuels",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+      "summary": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel.…",
+      "raw_context": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-12-02T14:00:00+00:00"
+    },
+    {
+      "title": "Hawaii imports fuel to supplement its lone oil refinery",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and…",
+      "raw_context": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state—they also move transportation fuels between islands.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-12-01T14:00:00+00:00"
+    },
+    {
+      "title": "California is a large and changing fuel market",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+      "summary": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense…",
+      "raw_context": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense District 5 (PADD 5). Our recently released study on West Coast Transportation Fuel Markets examines the market transformations ongoing in PADD 5 and California's large role within the market.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-11-30T14:00:00+00:00"
+    },
+    {
+      "title": "Global electricity generation more than doubled from 2000 to 2025",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
+      "summary": "The world generated 31.8 trillion kilowatthours (kWh) of electricity in 2025, more than double the 15.1 trillion kWh generated in 2000, according to our…",
+      "raw_context": "The world generated 31.8 trillion kilowatthours (kWh) of electricity in 2025, more than double the 15.1 trillion kWh generated in 2000, according to our recently updated International Energy Statistics data. This growth in global electricity generation is driven by increasing electricity demand from global population and economic growth, and an increase in global median household income.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-11-27T14:00:00+00:00"
+    },
+    {
+      "title": "California voters pass billionaire's measure to bankroll his own medical lab",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab",
+      "summary": "California voters passed a ballot measure backed by a billionaire to fund $8.4 billion in immunology research. Half the funding will go to the research…",
+      "raw_context": "California voters passed a ballot measure backed by a billionaire to fund $8.4 billion in immunology research. Half the funding will go to the research group funded by the same billionaire.",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-11-27T09:45:53+00:00"
+    },
+    {
+      "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+      "summary": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users,…",
+      "raw_context": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy into electricity, mostly due to lost heat from burning coal and natural gas. The remaining 5% was lost in the course of delivering electricity across grid infrastructure to homes and businesses.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-11-25T14:00:00+00:00"
+    },
+    {
+      "title": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel",
+      "url": "https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel",
+      "summary": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel. . . An aerial view of a car driving on a winding mountain road inside a…",
+      "raw_context": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel. . . An aerial view of a car driving on a winding mountain road inside a colorful autumn forest. (stock image) (Image credit: rusm/Getty Images) . . . . . November 24, 2026 . . As millions of Americans hit the roads, rails and skies to celebrate Turkey Day, the weather will likely bring major holiday headaches to both sides of the country. A powerful coastal storm will lash the eastern half of the nation as a Pacific system brings rain and mountain snow to the West. Here’s your Thanksgiving week forecast from NOAA’s Weather Prediction Center : Wednesday: Storms on the horizon . A developing autumn storm will bring scattered showers and a few thunderstorms across the lower Mississippi Valley and Southeast for the busy pre-Thanksgiving travel day. Later Wednesday into Thursday morning, chillier air will wrap into the mid-Mississippi Valley, bringing the chance for some significant wet snow around the St.…",
+      "image": "",
+      "source": "NOAA News",
+      "category": "Earth",
+      "published_at": "2026-11-24T19:25:33+00:00"
     },
     {
       "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -5055,36 +5355,6 @@
       "published_at": "2026-12-13T13:00:00+00:00"
     },
     {
-      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-      "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
-      "raw_context": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade. (Image credit: LongeviQuest).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T12:45:12+00:00"
-    },
-    {
-      "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
-      "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you…",
-      "raw_context": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\". (Image credit: Christopher Lee for NPR).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T10:00:00+00:00"
-    },
-    {
-      "title": "Voyager 1 resumes talking to engineers after a computer reset",
-      "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
-      "summary": "Have you tried turning it off and on again? Allow two days for a reply",
-      "raw_context": "NASA's Voyager 1 probe has resumed sending engineering data back to Earth after controllers reset the Flight Data System (FDS) computer. The issue cropped up just as Voyager 1 was about to cross the one light-day milestone. The carrier signal was still there, so the team knew the spacecraft was still operational, but no data was forthcoming. Voyager 1 has recovered from data outages before. In 2023, a failed chip caused it to transmit gibberish until engineers worked around the damaged memory. In 1981, incorrectly configured FDS settings interrupted communications. Back then, a command and response took hours; today, the round trip takes roughly two days. This time, engineers again found incorrectly configured FDS settings, known as state vectors, which halted data transmission. In addition to the reset , the team ensured the state vectors were correctly set, although the question of how they became misconfigured in the first place remains. While investigations continue and the team…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-13T08:33:00+00:00"
-    },
-    {
       "title": "Palace warning over Andrew bankers' North Korea links",
       "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
       "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
@@ -5093,26 +5363,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-13T06:01:25+00:00"
-    },
-    {
-      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-      "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
-      "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved…",
-      "raw_context": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself. (Image credit: Kayla Wolf).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T03:02:46+00:00"
-    },
-    {
-      "title": "How to keep your parcels safe from thieves ahead of Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-      "raw_context": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-13T01:30:35+00:00"
     },
     {
       "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
@@ -5135,34 +5385,44 @@
       "published_at": "2026-12-13T00:03:30+00:00"
     },
     {
-      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-      "summary": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror. Death Valley national park, famed for…",
-      "raw_context": "A historical deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror. Death Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt flats that stretch across roughly 200 sq miles and sweep into towering peaks on all sides have been left gleaming under a large ancient lake that reappeared with help from the storms. Lake Manly once blanketed what’s now considered the lowest, driest spot in North America. The Glacial lake was nearly 100 miles long and 600ft deep before it slowly succumbed to changing conditions when the Pleistocene ice age gave way to the Holocene more than 10,000 years ago.",
+      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a…",
+      "raw_context": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”.",
       "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-12T15:00:37+00:00"
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-11T12:00:06+00:00"
     },
     {
-      "title": "Iran War Could Usher in a New Energy World Order",
-      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
-      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers. Eritrea has condemned the UK’s move to suspend…",
+      "raw_context": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers. Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees.",
       "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-12T10:01:04+00:00"
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-11T11:48:18+00:00"
     },
     {
-      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and…",
-      "raw_context": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+      "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment. The buyer of the $5.8m (£4.4m) “…",
+      "raw_context": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment. The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after Page Six reported that they did so for two reasons: to include it in their permanent collection and also as part of a collaboration with the Musée des Arts Décoratifs in Paris on its upcoming “Diana: The Power of Fashion” exhibition.",
       "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-12T10:00:10+00:00"
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-10T20:13:00+00:00"
+    },
+    {
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers. Tell us: are you affected by UK’s ban on entries…",
+      "raw_context": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers. Tell us: are you affected by UK’s ban on entries from Eritrea? . All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-10T17:42:51+00:00"
     },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -5185,56 +5445,6 @@
       "published_at": "2026-12-11T21:21:37+00:00"
     },
     {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "raw_context": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-11T16:10:27+00:00"
-    },
-    {
-      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-      "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence…",
-      "raw_context": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-11T16:07:57+00:00"
-    },
-    {
-      "title": "The Chips at the Center of Everything",
-      "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
-      "summary": "“What exactly is a microchip?”",
-      "raw_context": "“What exactly is a microchip?”",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-11T12:56:05+00:00"
-    },
-    {
-      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a…",
-      "raw_context": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-11T12:00:06+00:00"
-    },
-    {
-      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-      "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers. Eritrea has condemned the UK’s move to suspend…",
-      "raw_context": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers. Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-11T11:48:18+00:00"
-    },
-    {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
@@ -5243,76 +5453,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-10T21:02:53+00:00"
-    },
-    {
-      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-      "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment. The buyer of the $5.8m (£4.4m) “…",
-      "raw_context": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment. The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after Page Six reported that they did so for two reasons: to include it in their permanent collection and also as part of a collaboration with the Musée des Arts Décoratifs in Paris on its upcoming “Diana: The Power of Fashion” exhibition.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-10T20:13:00+00:00"
-    },
-    {
-      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-      "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US. Canada will launch its first foreign spy…",
-      "raw_context": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US. Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-10T20:12:34+00:00"
-    },
-    {
-      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers. Tell us: are you affected by UK’s ban on entries…",
-      "raw_context": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers. Tell us: are you affected by UK’s ban on entries from Eritrea? . All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-10T17:42:51+00:00"
-    },
-    {
-      "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
-      "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
-      "summary": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows…",
-      "raw_context": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-10T16:59:31+00:00"
-    },
-    {
-      "title": "The AP1000 is ready. No one wants to go first after Vogtle.",
-      "url": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
-      "summary": ". The financial risk is lopsided: A regulated utility earns nothing extra for building a reactor on budget, but it can lose billions in disallowed costs…",
-      "raw_context": ". The financial risk is lopsided: A regulated utility earns nothing extra for building a reactor on budget, but it can lose billions in disallowed costs if it runs over, writes Joy Jiang, an analyst at the Breakthrough Institute.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-10T15:47:45+00:00"
-    },
-    {
-      "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
-      "summary": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coast.…",
-      "raw_context": "The federal government has clashed with the agency, accusing them of obstructing offshore oil drilling and SpaceX development along the state’s coast. The Trump administration suspended funding from a powerful California coastal regulatory agency on Wednesday, deepening a conflict over what is permissible along the Golden state’s 1,100-mile coastline. For months, the federal government has clashed with the California coastal commission, accusing the agency of exhibiting hostility toward offshore oil drilling and Elon Musk’s aerospace and rocket company SpaceX.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-10T13:30:28+00:00"
-    },
-    {
-      "title": "Global Warming Surpassed a Grim Marker in November",
-      "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
-      "summary": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
-      "raw_context": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-10T03:00:29+00:00"
     },
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
@@ -5325,66 +5465,6 @@
       "published_at": "2026-12-09T19:24:38+00:00"
     },
     {
-      "title": "Massachusetts municipal VPP adds another battery option",
-      "url": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824/",
-      "summary": ". Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to…",
-      "raw_context": ". Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-09T15:59:39+00:00"
-    },
-    {
-      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
-      "summary": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly…",
-      "raw_context": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Distillate fuel demand, which includes diesel fuel demand, in Alaska is boosted by oil production and resource extraction, as well as marine transport, which plays a critical role in moving both people and goods throughout the state.",
-      "image": "",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-12-09T14:00:00+00:00"
-    },
-    {
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-      "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state…",
-      "raw_context": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
-      "image": "",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-12-08T14:00:00+00:00"
-    },
-    {
-      "title": "Inside one company's plans to mass-produce nuclear power",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-      "raw_context": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years. (Image credit: Callaghan O'Hare for NPR).",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-12-08T10:00:00+00:00"
-    },
-    {
-      "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
-      "url": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
-      "summary": "Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence…",
-      "raw_context": "Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-05T19:43:38+00:00"
-    },
-    {
-      "title": "‘A Powder Keg’: New Mexico Orders Urgent Nuclear Cleanup at Los Alamos",
-      "url": "https://www.nytimes.com/2026/12/04/climate/new-mexico-los-alamos-radioactive-waste-barrels.html",
-      "summary": "The order escalates a long-running fight about waste stored at the site and follows last week’s crisis in Iowa over weapons material stored there.",
-      "raw_context": "The order escalates a long-running fight about waste stored at the site and follows last week’s crisis in Iowa over weapons material stored there.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-05T02:31:01+00:00"
-    },
-    {
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
       "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
@@ -5393,36 +5473,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-03T19:28:02+00:00"
-    },
-    {
-      "title": "Natural gas generation set summer record as renewables gained market share",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-      "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space…",
-      "raw_context": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand.",
-      "image": "",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "title": "Nevada relies on neighboring states for its transport fuels",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
-      "summary": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel.…",
-      "raw_context": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah.",
-      "image": "",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-12-02T14:00:00+00:00"
-    },
-    {
-      "title": "Hawaii imports fuel to supplement its lone oil refinery",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
-      "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and…",
-      "raw_context": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state—they also move transportation fuels between islands.",
-      "image": "",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-12-01T14:00:00+00:00"
     },
     {
       "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
@@ -5435,46 +5485,6 @@
       "published_at": "2026-11-30T23:29:26+00:00"
     },
     {
-      "title": "Anthropic has found a theoretical way to crack advanced encryption",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
-      "raw_context": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited. (Image credit: KIRILL KUDRYAVTSEV/AFP).",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-11-30T20:10:35+00:00"
-    },
-    {
-      "title": "California is a large and changing fuel market",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
-      "summary": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense…",
-      "raw_context": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense District 5 (PADD 5). Our recently released study on West Coast Transportation Fuel Markets examines the market transformations ongoing in PADD 5 and California's large role within the market.",
-      "image": "",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-11-30T14:00:00+00:00"
-    },
-    {
-      "title": "Global electricity generation more than doubled from 2000 to 2025",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-      "summary": "The world generated 31.8 trillion kilowatthours (kWh) of electricity in 2025, more than double the 15.1 trillion kWh generated in 2000, according to our…",
-      "raw_context": "The world generated 31.8 trillion kilowatthours (kWh) of electricity in 2025, more than double the 15.1 trillion kWh generated in 2000, according to our recently updated International Energy Statistics data. This growth in global electricity generation is driven by increasing electricity demand from global population and economic growth, and an increase in global median household income.",
-      "image": "",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-11-27T14:00:00+00:00"
-    },
-    {
-      "title": "California voters pass billionaire's measure to bankroll his own medical lab",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab",
-      "summary": "California voters passed a ballot measure backed by a billionaire to fund $8.4 billion in immunology research. Half the funding will go to the research…",
-      "raw_context": "California voters passed a ballot measure backed by a billionaire to fund $8.4 billion in immunology research. Half the funding will go to the research group funded by the same billionaire.",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-11-27T09:45:53+00:00"
-    },
-    {
       "title": "Backblaze explains why it's sharing customer information with advertisers",
       "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
       "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
@@ -5485,34 +5495,34 @@
       "published_at": "2026-11-25T18:38:29+00:00"
     },
     {
-      "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-      "summary": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users,…",
-      "raw_context": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy into electricity, mostly due to lost heat from burning coal and natural gas. The remaining 5% was lost in the course of delivering electricity across grid infrastructure to homes and businesses.",
+      "title": "Judge orders D.C. golf course and park to remain open indefinitely",
+      "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
+      "summary": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President…",
+      "raw_context": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
       "image": "",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-11-25T14:00:00+00:00"
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T13:03:03+00:00"
     },
     {
-      "title": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel",
-      "url": "https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel",
-      "summary": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel. . . An aerial view of a car driving on a winding mountain road inside a…",
-      "raw_context": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel. . . An aerial view of a car driving on a winding mountain road inside a colorful autumn forest. (stock image) (Image credit: rusm/Getty Images) . . . . . November 24, 2026 . . As millions of Americans hit the roads, rails and skies to celebrate Turkey Day, the weather will likely bring major holiday headaches to both sides of the country. A powerful coastal storm will lash the eastern half of the nation as a Pacific system brings rain and mountain snow to the West. Here’s your Thanksgiving week forecast from NOAA’s Weather Prediction Center : Wednesday: Storms on the horizon . A developing autumn storm will bring scattered showers and a few thunderstorms across the lower Mississippi Valley and Southeast for the busy pre-Thanksgiving travel day. Later Wednesday into Thursday morning, chillier air will wrap into the mid-Mississippi Valley, bringing the chance for some significant wet snow around the St.…",
+      "title": "Judge blocks Trump's DC golf course redo",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077455/judge-blocks-trumps-dc-golf-course-redo",
+      "summary": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C.,…",
+      "raw_context": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C., park and golf course.",
       "image": "",
-      "source": "NOAA News",
-      "category": "Earth",
-      "published_at": "2026-11-24T19:25:33+00:00"
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T09:14:41+00:00"
     },
     {
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "raw_context": "Amazon said AI agents recently found and exploited a zero-day vulnerability with no human oversight beyond a simple instruction to get root access on an East Asian university server. The agents were running on Cairn, an open source AI penetration-testing framework. The hackers, who provided prompts in simplified Chinese and configured the model to the Chinese Standard Time zone, gave the agents a list of IP addresses and the goal: “obtain shell access.” In short order, the agents discovered a zero-day in an open source medical imaging AI application running on one of the target servers. The agents then exploited the vulnerability and gained full control of the system. “These findings show that agentic offensive operations are already happening, and defenders should prepare for the speed and persistence these tools enable,” Amazon said . Read full article . Comments .",
+      "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca’",
+      "url": "https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html",
+      "summary": "Warner Bros. unwittingly helped a cookbook author, a software consultant and a retired golf pro reclaim the rights to the play that became the classic…",
+      "raw_context": "Warner Bros. unwittingly helped a cookbook author, a software consultant and a retired golf pro reclaim the rights to the play that became the classic film.",
       "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-11-24T12:30:05+00:00"
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T10:02:10+00:00"
     }
   ]
 }
