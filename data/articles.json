@@ -7003,5 +7003,93 @@
     "image_license_name": "Unsplash License",
     "image_license_url": "https://unsplash.com/license",
     "card_summary": "NOAA says El Nino drove record Pacific storms while calming the Atlantic. Review this hurricane evacuation go-bag checklist for coastal readiness."
+  },
+  "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222": {
+    "byline": "MWN Tech & Silicon Valley Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Microsoft has pushed an emergency security update for another critical zero-day vulnerability in its Internet Information Services web server software, following active exploitation by cybercriminals using a sophisticated campaign tracked as NemesIIS, as reported by The Register.",
+      "## What Happened",
+      "Redmond disclosed the fresh vulnerability, designated as CVE-2026-105519, on Thursday and rushed out an out-of-band security patch to defend against active attacks. Cybersecurity agencies in the United States and Australia quickly followed up with formal patch warnings, with Australian authorities demanding immediate mitigation steps across enterprise networks. Microsoft confirmed the threat level is critical and warned that attackers are actively targeting vulnerable enterprise endpoints.",
+      "Technical analysis shows that successful exploitation requires specific environmental conditions on the target machine. The affected application must utilize ASP.NET Forms authentication alongside configuration-based access restrictions on a protected endpoint. While these exact configurations do not exist in every standard deployment, systems that do meet these criteria remain exposed to unauthenticated network requests designed to bypass perimeter defenses. For related coverage, read our report on [Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream…](/articles/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-dfdd7f.html).",
+      "## Why It Matters for U.S. Households",
+      "Enterprise software vulnerabilities frequently trickle down to impact everyday digital services, online banking portals, and regional utility providers relied upon by American consumers. When core web infrastructure components like Microsoft IIS face active exploitation campaigns, the operational risk shifts directly to the IT teams maintaining essential public-facing infrastructure. Small businesses and municipal networks often lag behind enterprise patch cycles, creating soft targets for automated extortion campaigns that can disrupt daily commerce and expose sensitive personal records.",
+      "Corporate infrastructure security directly dictates the safety of consumer data stored across commercial cloud architectures and enterprise networks. System administrators must prioritize public-facing servers without delay to prevent widespread operational outages or data exfiltration events that ultimately compromise user privacy and digital trust across the broader American technology ecosystem.",
+      "## Key Takeaways & Practical Checklist",
+      "- Apply the emergency out-of-band security update released by Microsoft immediately, prioritizing public-facing IIS servers and sensitive business applications.",
+      "- Audit internal web configurations to determine whether applications use ASP.NET Forms authentication paired with configuration-based access restrictions.",
+      "- Review network perimeter logs for unusual unauthenticated requests targeting protected endpoints associated with the NemesIIS exploitation pattern.",
+      "- Establish rapid patching protocols for all critical internet-connected infrastructure to minimize exposure windows during active zero-day exploit cycles.",
+      "Enterprise security teams must maintain constant vigilance over legacy web server components as malicious actors continually target foundational enterprise software architectures. Readers nationwide can monitor federal advisories via our [live U.S. severe weather alerts and 72-hour preparedness tracker](/alerts.html)."
+    ],
+    "written_at": "2026-12-14T04:05:34.017439+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-dfdd7f.html",
+        "anchor": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream…"
+      },
+      {
+        "kind": "alerts_hub",
+        "matched": "federal",
+        "href": "/alerts.html",
+        "anchor": "live U.S. severe weather alerts and 72-hour preparedness tracker"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-dfdd7f.html",
+      "anchor": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream…"
+    },
+    "card_summary": "Microsoft has pushed an emergency security update for another critical zero-day vulnerability in its Internet Information Services web server software…",
+    "image": "https://mwnwire.live/assets/images/da9e0f3c6e.webp?v=5be5bab8",
+    "image_credit": "Photo: Yng_saad / Pixabay",
+    "image_source_url": "https://pixabay.com/photos/hacker-cyber-illegal-technology-6586113/",
+    "image_license_name": "Pixabay Content License",
+    "image_license_url": "https://pixabay.com/service/license-summary/"
+  },
+  "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html": {
+    "byline": "MWN Markets & Economy Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Severe shortages of critical minerals are intensifying commercial pressures ahead of high-level diplomatic talks, according to NYT Business. Prices for essential metals inside China have climbed to extreme multiples compared to global benchmarks, directly threatening domestic technology manufacturing and advanced semiconductor supply chains.",
+      "## What Happened",
+      "Metals essential for modern electronics have experienced intense price spikes and severe supply disruptions. According to NYT Business, these acute material shortages now threaten the production schedules of advanced processors made by major American technology firms including Nvidia. Industry executives and supply chain managers warn that tightening export controls and domestic consumption policies within key producing nations are choking off traditional trade routes.",
+      "Beijing retains a dominant grip on the processing and refining of these specialized elements. Trade restrictions and stricter licensing requirements have exacerbated the shortfall for foreign buyers. U.S. industrial leaders have repeatedly cautioned federal officials that alternative mining projects outside Asia require years of capital investment and environmental permitting before reaching commercial scale. For related coverage, read our report on [Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’](/articles/lawyers-for-lisa-cook-fed-governor-targeted-by-trump-raise-fears-06834c.html).",
+      "## Why It Matters for U.S. Households",
+      "Everyday American consumers face rising equipment costs as manufacturers absorb extreme raw material expenses. Higher production costs for high-performance computing components inevitably flow downstream into consumer electronics, data center services, and automotive pricing. Families purchasing new vehicles, computers, or home appliances could see steeper price tags if component bottlenecks persist through the fiscal year.",
+      "Domestic energy grids and technology infrastructure also rely heavily on a steady stream of specialized metallic inputs. Any extended disruption in chip fabrication plants limits the expansion capacity of commercial cloud networks and artificial intelligence systems. Policymakers face difficult trade-offs between enforcing stringent trade restrictions and securing the uninterrupted flow of industrial commodities required for domestic economic growth.",
+      "## Key Takeaways & Practical Checklist",
+      "- Monitor consumer electronics and computer hardware pricing for potential inflation tied to component scarcity.",
+      "- Track federal updates on critical mineral stockpiles and bilateral trade negotiations involving key foreign suppliers.",
+      "- Review corporate earnings reports from major U.S. semiconductor designers for potential delivery delays or supply chain warnings.",
+      "- Evaluate household technology upgrade cycles to account for potential hardware price increases.",
+      "Diplomatic negotiators must weigh immediate industrial relief against long-term strategic independence as global supply chains face mounting structural strain. Readers nationwide can monitor federal advisories via our [live U.S. severe weather alerts and 72-hour preparedness tracker](/alerts.html)."
+    ],
+    "written_at": "2026-12-14T04:05:52.467602+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/lawyers-for-lisa-cook-fed-governor-targeted-by-trump-raise-fears-06834c.html",
+        "anchor": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’"
+      },
+      {
+        "kind": "alerts_hub",
+        "matched": "federal",
+        "href": "/alerts.html",
+        "anchor": "live U.S. severe weather alerts and 72-hour preparedness tracker"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/lawyers-for-lisa-cook-fed-governor-targeted-by-trump-raise-fears-06834c.html",
+      "anchor": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’"
+    },
+    "card_summary": "Severe shortages of critical minerals are intensifying commercial pressures ahead of high-level diplomatic talks, according to NYT Business.",
+    "image": "https://mwnwire.live/assets/images/759a63a8b5.webp?v=c7811977",
+    "image_credit": "Photo: The White House / Openverse (PDM)",
+    "image_source_url": "https://www.flickr.com/photos/148748355@N05/34252546901",
+    "image_license_name": "Public Domain",
+    "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
   }
 }
