@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-13T22:05:24.575235+00:00",
-  "total": 419,
+  "updated_at": "2026-12-14T00:05:23.811280+00:00",
+  "total": 422,
   "articles": [
     {
-      "title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "summary": "Microsoft suffered another major cloud infrastructure failure as an Azure storage outage disrupted at least a dozen downstream enterprise services…",
+      "raw_context": "Microsoft’s Azure storage service is in trouble and causing widespread failures for some users. Redmond’s status page reveals that “Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources.”. That’s a bit of an understatement, because at the time of writing, 22:00 UTC, Microsoft’s status page reports at least a dozen services that are currently inaccessible: Azure Backup, Azure Container Registry, Azure Cosmos DB, Azure Data Explorer, Azure SQL Database, EventHubs, KeyVault, Logic Apps, Service Bus, Virtual Machines, Virtual Machine Scale Sets, and Web Apps. Outages have hit all Azure locations other than China. Microsoft says the cause is likely failures in a Host Agent, called “RDAgent,” which manages the servers that support Azure Storage. “This component … is…",
+      "image": "https://mwnwire.live/assets/images/dfdd7fcf61.webp?v=fad98b1b",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-13T22:22:10+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@kevinache?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Kevin Ache</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Microsoft suffered another major cloud infrastructure failure as an Azure storage outage disrupted at least a dozen downstream enterprise services…"
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "summary": "Apple is preparing to flood the market next year with an expanded lineup of iPhones and its first pair of smart glasses to mark the 20th anniversary of…",
       "raw_context": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
@@ -11,8 +23,20 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-13T21:51:05+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@onurbinay?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Onur Binay</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Apple is preparing to flood the market next year with an expanded lineup of iPhones and its first pair of smart glasses to mark the 20th anniversary of…"
+      "card_summary": "Apple is preparing to flood the market next year with an expanded lineup of iPhones and its first pair of smart glasses to mark the 20th anniversary of…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@onurbinay?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Onur Binay</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic discovered that safety ranks as the single biggest demand from nearly half a million surveyed users, cutting through corporate tech hype with…",
+      "raw_context": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "image": "https://mwnwire.live/assets/images/aed9de7eb9.webp?v=fffe9798",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-13T19:33:17+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@fslfsl?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Domaintechnik</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Anthropic discovered that safety ranks as the single biggest demand from nearly half a million surveyed users, cutting through corporate tech hype with…"
     },
     {
       "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
@@ -77,8 +101,8 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-13T10:00:29+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@rupixen?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">rupixen</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals used artificial intelligence to supercharge their tactics, according to a report…"
+      "card_summary": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals used artificial intelligence to supercharge their tactics, according to a report…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@rupixen?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">rupixen</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "PJM Grid Strain Deepens: How to Prepare for a Power Outage as Winter Demand Rises",
@@ -4161,6 +4185,76 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "raw_context": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T00:01:45+00:00"
+    },
+    {
+      "title": "Shooting at Indiana Mall Prompts Evacuation and Large Police Response",
+      "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html",
+      "summary": "The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening, a city spokeswoman said. The shooting prompted a large police response…",
+      "raw_context": "The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening, a city spokeswoman said. The shooting prompted a large police response and the evacuation of the mall.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T23:59:39+00:00"
+    },
+    {
+      "title": "A New Mayor and New Promises for L.A., With the Same Thorny Challenges",
+      "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
+      "summary": "Nithya Raman was sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.",
+      "raw_context": "Nithya Raman was sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T23:59:11+00:00"
+    },
+    {
+      "title": "Philadelphia to Host 2028 Democratic National Convention",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+      "summary": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
+      "raw_context": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T23:21:12+00:00"
+    },
+    {
+      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced…",
+      "raw_context": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-13T22:44:26+00:00"
+    },
+    {
+      "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
+      "summary": "Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.",
+      "raw_context": "Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T22:14:02+00:00"
+    },
+    {
+      "title": "Trump expected to meet with new Israeli prime minister, sources say",
+      "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+      "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+      "raw_context": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-13T22:07:45+00:00"
+    },
+    {
       "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
       "url": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
       "summary": "Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.",
@@ -4199,36 +4293,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-13T22:01:43+00:00"
-    },
-    {
-      "title": "Philadelphia to Host 2028 Democratic National Convention",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
-      "summary": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
-      "raw_context": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T21:59:12+00:00"
-    },
-    {
-      "title": "A New Mayor and New Promises for L.A., With the Same Thorny Challenges",
-      "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
-      "summary": "Nithya Raman will be sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.",
-      "raw_context": "Nithya Raman will be sworn in as the next mayor of Los Angeles on Sunday, ushering in a new generation of leadership for the country’s second-largest city.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T21:58:59+00:00"
-    },
-    {
-      "title": "Trump expected to meet with new Israeli prime minister, sources say",
-      "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
-      "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
-      "raw_context": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T21:51:09+00:00"
     },
     {
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
@@ -4301,20 +4365,10 @@
       "published_at": "2026-12-13T19:41:45+00:00"
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "raw_context": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-13T19:33:17+00:00"
-    },
-    {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public…",
-      "raw_context": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as…",
+      "raw_context": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
       "image": "",
       "source": "BBC World",
       "category": "World",
@@ -4471,16 +4525,6 @@
       "published_at": "2026-12-13T15:00:00+00:00"
     },
     {
-      "title": "Epstein Connected Dozens of Men to Women He Abused",
-      "url": "https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html",
-      "summary": "After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter…",
-      "raw_context": "After leaving jail, Jeffrey Epstein built a new system of predation and influence — connecting dozens of powerful men with his victims. Our reporter Nicholas Confessore walks through the inner workings of this web.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T14:03:41+00:00"
-    },
-    {
       "title": "Why I’m returning the hottest cameras of the year",
       "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
       "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've…",
@@ -4559,16 +4603,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-13T10:00:53+00:00"
-    },
-    {
-      "title": "14 Numbers That Tell the Story of the 2026 Midterm Elections",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html",
-      "summary": "A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that…",
-      "raw_context": "A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T10:00:45+00:00"
     },
     {
       "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too",

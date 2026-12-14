@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-dfdd7f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:22:10+00:00</news:publication_date>
+      <news:title>Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/dfdd7fcf61.webp?v=fad98b1b</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/next-year-apple-could-launch-smart-glasses-and-so-many-iphones-4c30be.html</loc>
     <news:news>
       <news:publication>
@@ -8,10 +22,24 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-13T21:51:05+00:00</news:publication_date>
-      <news:title>Next year, Apple could launch smart glasses and so many iPhones</news:title>
+      <news:title>In 2027, Apple could launch smart glasses and so many iPhones</news:title>
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/4c30be39fa.webp?v=c93d6e00</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/claude-users-biggest-request-is-ai-safety-aed9de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:33:17+00:00</news:publication_date>
+      <news:title>Claude users’ biggest request is AI safety</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/aed9de7eb9.webp?v=fffe9798</image:loc>
     </image:image>
   </url>
   <url>
@@ -320,34 +348,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/89e4e2a4bf.webp?v=09859575</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/appeals-court-sides-with-mark-kelly-in-legal-battle-with-pentago-c364ee.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T23:22:50+00:00</news:publication_date>
-      <news:title>Appeals court sides with Mark Kelly in legal battle with Pentagon</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/c364ee9779.jpg?v=4f10b968</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/inside-the-tumult-at-new-york-public-radio-620a90.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:35:58+00:00</news:publication_date>
-      <news:title>Inside the Tumult at New York Public Radio</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/620a90ef18.jpg?v=22460449</image:loc>
     </image:image>
   </url>
 </urlset>
