@@ -286,7 +286,7 @@ STRICT EDITORIAL RULES:
 {attr_rule}
 3. Mix short punchy sentences (8-12 words) with fuller analytical ones, using active voice and concrete verbs. No inline markdown (**bold**, __italic__, `code`) inside paragraphs.
 4. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "crucial", "game-changer", "moreover", "furthermore", "paramount", "realm", "empower", "in conclusion", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
-5. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "3 min read" or "4 min read"), and "paragraphs" (array of strings matching the structure above, totaling {word_range[0]}-{word_range[1]} words).
+5. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "3 min read" or "4 min read"), "paragraphs" (array of strings matching the structure above, totaling {word_range[0]}-{word_range[1]} words), and optional "faqs" (an array of exactly 2 objects {{"q": "...", "a": "..."}} containing realistic questions U.S. readers search about this story and concise 1-2 sentence answers strictly grounded in the input with no invented statistics or numbers).
 """
 
 
@@ -368,10 +368,23 @@ def generate_article(
                 status_out["attempts"] = attempt + 1
                 status_out["word_count"] = word_count
             byline_default = PERSONAS.get(item.get("category", "World"), PERSONAS["World"])[0]
+            clean_faqs: list[dict[str, str]] = []
+            raw_faqs = parsed.get("faqs")
+            if isinstance(raw_faqs, list):
+                for fq in raw_faqs:
+                    if not isinstance(fq, dict):
+                        continue
+                    q_txt = eg.strip_markdown(str(fq.get("q") or fq.get("question") or "")).strip()
+                    a_txt = eg.strip_markdown(str(fq.get("a") or fq.get("answer") or "")).strip()
+                    if q_txt and a_txt:
+                        clean_faqs.append({"q": q_txt, "a": a_txt})
+                    if len(clean_faqs) >= 2:
+                        break
             return {
                 "byline": str(parsed.get("byline") or byline_default),
                 "read_time": f"{max(3, round(word_count / 200))} min read",
                 "paragraphs": paras,
+                "faqs": clean_faqs,
                 "written_at": datetime.now(timezone.utc).isoformat(),
             }
         if status_out is not None and any("quote" in f or "unverified number" in f for f in failures):

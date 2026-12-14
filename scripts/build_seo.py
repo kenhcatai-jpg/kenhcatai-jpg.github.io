@@ -443,6 +443,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
 
     chunks = []
     in_ul = False
+    next_ul_key_takeaways = False
     table_rows: list[str] = []
     p_idx = 0
     for raw_p in paragraphs:
@@ -454,6 +455,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             if in_ul:
                 chunks.append("</ul>")
                 in_ul = False
+            next_ul_key_takeaways = False
             table_rows.extend(lines)
             continue
         if table_rows:
@@ -465,16 +467,21 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             if in_ul:
                 chunks.append("</ul>")
                 in_ul = False
-            chunks.append(f'<h2 style="font-size:1.35rem;font-weight:800;margin:28px 0 12px;line-height:1.3;color:#111;">{esc(p[3:].strip())}</h2>')
+            h2_text = p[3:].strip()
+            next_ul_key_takeaways = h2_text.lower().startswith("key takeaways")
+            chunks.append(f'<h2 style="font-size:1.35rem;font-weight:800;margin:28px 0 12px;line-height:1.3;color:#111;">{esc(h2_text)}</h2>')
         elif p.startswith("### "):
             if in_ul:
                 chunks.append("</ul>")
                 in_ul = False
+            next_ul_key_takeaways = False
             chunks.append(f'<h3 style="font-size:1.12rem;font-weight:700;margin:20px 0 8px;line-height:1.35;color:#1e293b;">{esc(p[4:].strip())}</h3>')
         elif p.startswith("- ") or p.startswith("* "):
             if not in_ul:
-                chunks.append('<ul style="margin:12px 0 20px 22px;line-height:1.65;">')
+                ul_cls = ' class="key-takeaways"' if next_ul_key_takeaways else ""
+                chunks.append(f'<ul{ul_cls} style="margin:12px 0 20px 22px;line-height:1.65;">')
                 in_ul = True
+                next_ul_key_takeaways = False
             li_html = render_paragraph_html(p[2:].strip())
             for st_name, st_slug in auto_link_targets:
                 if st_slug not in linked_done:
@@ -486,6 +493,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             if in_ul:
                 chunks.append("</ul>")
                 in_ul = False
+            next_ul_key_takeaways = False
             if p_idx == 0:
                 lead_txt, rest_txt = _split_lead_paragraph(p)
                 chunks.append(f'<p class="lead-p">{render_paragraph_html(lead_txt)}</p>')
@@ -557,7 +565,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         date_modified = raw_modified
     raw_schema_type = str((rep or {}).get("schema_type") or "NewsArticle").strip()
     schema_type = raw_schema_type if raw_schema_type in ("NewsArticle", "Article") else "NewsArticle"
-    ld_json = json.dumps({
+    ld_data = {
         "@context": "https://schema.org",
         "@type": schema_type,
         "headline": a["title"][:110],
@@ -572,6 +580,11 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         "dateModified": date_modified,
         "articleSection": a["category"],
         "inLanguage": "en-US",
+        "isAccessibleForFree": True,
+        "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": ["h1", ".lead-p", ".key-takeaways"],
+        },
         "author": {"@type": "Organization", "name": byline, "url": f"{BASE_URL}/about.html#{DESK_ANCHORS.get(a['category'], 'global-desk')}"},
         "publisher": {
             "@type": "NewsMediaOrganization",
@@ -580,7 +593,11 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/brand/mwn-avatar.jpg", "width": 800, "height": 800},
         },
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-    }, ensure_ascii=False)
+    }
+    src_url = str(a.get("url") or "").strip()
+    if src_url.startswith("https://") and "mwnwire.live" not in src_url.lower():
+        ld_data["isBasedOn"] = src_url
+    ld_json = json.dumps(ld_data, ensure_ascii=False)
     breadcrumb_json = json.dumps({
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -705,7 +722,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <title>{esc(a["title"])} — MWN</title>
   <meta name="description" content="{esc(meta_desc)}" />
   <link rel="canonical" href="{esc(url)}" />
@@ -832,6 +849,53 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
 </body>
 </html>
 """
+
+
+def build_llms_txt(selected: list[tuple[dict, str]]) -> str:
+    """Generate llms.txt Markdown index for AI search and LLM crawlers."""
+    lines = [
+        "# Meridian World News (MWN)",
+        "",
+        "> Independent U.S. and global newsroom briefings covering breaking news, economy, technology, severe weather, power grid reliability, and household emergency readiness.",
+        "",
+        "## Core Pages",
+        f"- [About MWN]({BASE_URL}/about.html): Newsroom mission, editorial desks, and contact information.",
+        f"- [Editorial Policy]({BASE_URL}/editorial-policy.html): Sourcing standards, corrections policy, and journalistic guidelines.",
+        f"- [Live U.S. Alerts & 72-Hour Tool]({BASE_URL}/alerts.html): Real-time state severe weather alerts and offline emergency preparedness calculator.",
+        "",
+        "## Preparedness Guides",
+    ]
+    guides_dir = Path("guides")
+    if guides_dir.exists():
+        for guide_file in sorted(guides_dir.glob("*.html")):
+            title = guide_file.stem.replace("-", " ").title()
+            try:
+                g_txt = guide_file.read_text(encoding="utf-8", errors="ignore")
+                m = re.search(r"<title>(.*?)</title>", g_txt, re.I | re.S)
+                if m:
+                    parsed_t = html.unescape(re.sub(r"\s+", " ", m.group(1)).strip())
+                    parsed_t = re.sub(r"\s*[\u2014\-]\s*MWN\s*$", "", parsed_t).strip()
+                    if parsed_t:
+                        title = parsed_t
+            except Exception:
+                pass
+            lines.append(f"- [{title}]({BASE_URL}/guides/{guide_file.name})")
+    lines.extend([
+        "",
+        "## Sitemaps & Feeds",
+        f"- [Sitemap]({BASE_URL}/sitemap.xml)",
+        f"- [Google News Sitemap]({BASE_URL}/news-sitemap.xml)",
+        f"- [RSS Feed]({BASE_URL}/feed.xml)",
+        "",
+        "## Latest 20 Reports",
+    ])
+    for a, slug in selected[:20]:
+        raw_title = re.sub(r"\s+", " ", str(a.get("title") or "")).strip().replace("[", "(").replace("]", ")")
+        raw_sum = re.sub(r"\s+", " ", str(a.get("card_summary") or a.get("summary") or raw_title)).strip()
+        if len(raw_sum) > 180:
+            raw_sum = raw_sum[:177].rsplit(" ", 1)[0].rstrip(",;:-") + "…"
+        lines.append(f"- [{raw_title}]({BASE_URL}/articles/{slug}.html): {raw_sum}")
+    return "\n".join(lines) + "\n"
 
 
 def main():
@@ -1028,8 +1092,9 @@ def main():
         + "\n".join(rss_items) + "\n  </channel>\n</rss>\n"
     )
     Path("feed.xml").write_text(feed_xml, encoding="utf-8")
+    Path("llms.txt").write_text(build_llms_txt(selected), encoding="utf-8")
     ssr_count = inject_index_ssr(selected, reports)
-    print(f"Built {len(selected)} static SEO HTML pages, data/home_feed.json ({len(home_feed['articles'])} items), sitemap.xml, news-sitemap.xml ({len(news_urls_xml)} URLs), robots.txt, feed.xml, and {ssr_count} SSR links in index.html.")
+    print(f"Built {len(selected)} static SEO HTML pages, data/home_feed.json ({len(home_feed['articles'])} items), sitemap.xml, news-sitemap.xml ({len(news_urls_xml)} URLs), robots.txt, feed.xml, llms.txt, and {ssr_count} SSR links in index.html.")
 
 
 def inject_index_ssr(selected: list[tuple[dict, str]], reports: dict) -> int:
