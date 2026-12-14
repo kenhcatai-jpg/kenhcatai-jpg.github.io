@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-14T12:05:28.180072+00:00",
-  "total": 431,
+  "updated_at": "2026-12-14T14:05:28.747923+00:00",
+  "total": 433,
   "articles": [
+    {
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta platforms, including Instagram, Facebook, and WhatsApp, have returned to service following a widespread outage that disrupted communication for…",
+      "raw_context": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "image": "https://mwnwire.live/assets/images/3b8a3da1a5.webp?v=44f2d4bb",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T12:53:07+00:00",
+      "card_summary": "Meta platforms, including Instagram, Facebook, and WhatsApp, have returned to service following a widespread outage that disrupted communication for…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@dlxmedia?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">dlxmedia.hu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
     {
       "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
       "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
@@ -11,14 +23,29 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-14T11:40:20+00:00",
+      "card_summary": "Microsoft Azure services faced significant disruptions early Monday, marking the second major cloud failure in a month and stalling operations for…",
       "image_credit": "Photo: Carl Lender from Sunrise, USA / Wikimedia Commons (CC BY 2.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
       "image_license_name": "CC BY 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
-      "card_summary": "Microsoft Azure services faced significant disruptions early Monday, marking the second major cloud failure in a month and stalling operations for…"
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-      "title": "The Vast Shadow Stock Market That Most People Can’t Partake In",
+      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "summary": "Microsoft is reversing a wave of Xbox account suspensions after its automated moderation systems flagged official Grand Theft Auto VI achievement…",
+      "raw_context": "Xbox moderation didn’t like GTA 6’s tits and ass. | Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. Some players who received the achievement - including The Verge 's own Tom Warren - found their accounts were being reported by other users, with Microsoft's automated moderation systems then indiscriminately suspending accounts after failing to identify that award notifications were being re … Read the full story at The Verge.",
+      "image": "https://mwnwire.live/assets/images/c5e131e5cc.webp?v=eb7322ec",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T10:36:50+00:00",
+      "image_credit": "Photo: InspiredImages / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/video-games-xbox-one-pad-play-1136042/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Microsoft is reversing a wave of Xbox account suspensions after its automated moderation systems flagged official Grand Theft Auto VI achievement…"
+    },
+    {
+      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
       "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
       "summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…",
       "raw_context": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
@@ -31,18 +58,6 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Fenox_Venture_Capital_Startup_World_Cup_2019_IMG_0116.jpg",
       "image_license_name": "CC BY-SA 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Meta platforms, including Instagram, Facebook, and WhatsApp, have returned to service following a widespread outage that disrupted communication for…",
-      "raw_context": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "image": "https://mwnwire.live/assets/images/3b8a3da1a5.webp?v=44f2d4bb",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T09:52:15+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@dlxmedia?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">dlxmedia.hu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Meta platforms, including Instagram, Facebook, and WhatsApp, have returned to service following a widespread outage that disrupted communication for…"
     },
     {
       "title": "Custom AI chips could teach Broadcom's customers to cut it out",
@@ -4353,6 +4368,166 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
+      "summary": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.",
+      "raw_context": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T14:04:20+00:00"
+    },
+    {
+      "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
+      "url": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/",
+      "summary": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
+      "raw_context": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T14:01:24+00:00"
+    },
+    {
+      "title": "Family of skier killed in avalanche claims guides ignored warnings",
+      "url": "https://www.cbsnews.com/news/skier-killed-california-avalanche-family-lawsuit/",
+      "summary": "The avalanche near Donner Summit was the nation's deadliest in nearly half a century.",
+      "raw_context": "The avalanche near Donner Summit was the nation's deadliest in nearly half a century.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T13:54:14+00:00"
+    },
+    {
+      "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+      "summary": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire…",
+      "raw_context": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T13:49:40+00:00"
+    },
+    {
+      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by…",
+      "raw_context": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T13:33:39+00:00"
+    },
+    {
+      "title": "As G20 Takes Place in Doral, Residents Fear Increased ICE Presence",
+      "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
+      "summary": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during…",
+      "raw_context": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T13:32:33+00:00"
+    },
+    {
+      "title": "AJ Bell latest firm hit by suspected cyber attack",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "raw_context": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T13:31:30+00:00"
+    },
+    {
+      "title": "What to Expect From Trump and Xi’s Next Meeting",
+      "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+      "summary": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
+      "raw_context": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T13:29:57+00:00"
+    },
+    {
+      "title": "What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.",
+      "url": "https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html",
+      "summary": "A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the…",
+      "raw_context": "A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T13:03:55+00:00"
+    },
+    {
+      "title": "Judge orders D.C. golf course and park to remain open indefinitely",
+      "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
+      "summary": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President…",
+      "raw_context": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T13:03:03+00:00"
+    },
+    {
+      "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+      "summary": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams. New testing has found microplastics in every…",
+      "raw_context": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams. New testing has found microplastics in every water sample pulled from the Chesapeake Bay over the last two years. The Chesapeake Bay watershed is home to 18 million people who draw their water from it, and its rivers and streams. The region holds a diverse ecosystem that stretches about 200 miles (320km) from northern Maryland to southern Virginia , and is among the world’s most productive estuaries. Its brackish saltwater is renowned for shellfish like oysters and blue crabs, the latter of which largely drives its $600m seafood industry, which sends its catch across the globe.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-14T13:00:52+00:00"
+    },
+    {
+      "title": "Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html",
+      "summary": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.",
+      "raw_context": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T12:59:35+00:00"
+    },
+    {
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+      "raw_context": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T12:38:03+00:00"
+    },
+    {
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+      "raw_context": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T12:36:25+00:00"
+    },
+    {
+      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
+      "raw_context": "Britain's national nuclear fusion research agency is still picking up the pieces following a cyberattack last week that forced it to suspend access to some Microsoft services. The UK Atomic Energy Authority (UKAEA) first disclosed the incident on Thursday , saying it had shut down the services \"as a precautionary measure.\". While UKAEA hasn't specified which services were affected, The Sunday Times reported that staff were still unable to access their email and Microsoft Teams on Saturday. Employees were warned the disruption will likely continue this week and could affect their ability to carry out \"productive or operationally critical work.\". UKAEA has yet to disclose how the attackers got in or whether they made off with any data, which could potentially include sensitive scientific research and intellectual property. News of the breach came just a day after the UK's National Cyber Security Centre (NCSC) urged organizations to take immediate action to address a critical…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T12:34:00+00:00"
+    },
+    {
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "raw_context": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T12:31:22+00:00"
+    },
+    {
       "title": "The best games of 2026",
       "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
       "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry…",
@@ -4393,14 +4568,14 @@
       "published_at": "2026-12-14T11:45:15+00:00"
     },
     {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "raw_context": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "title": "Remember Gumtree? Time to change that password",
+      "url": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations",
+      "raw_context": "Gumtree is urging affected users to change their passwords after intruders stole account details, including password hashes, in a recent cyberattack. The online classifieds site, founded in 2000 and used to flog everything from second-hand model trains to rental homes, began notifying affected customers on December 11. Gumtree advised customers to",
       "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T11:13:21+00:00"
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T11:33:00+00:00"
     },
     {
       "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
@@ -4433,16 +4608,6 @@
       "published_at": "2026-12-14T10:55:44+00:00"
     },
     {
-      "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
-      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in…",
-      "raw_context": "Xbox moderation didn’t like GTA 6’s tits and ass. | Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. Some players who received the achievement - including The Verge 's own Tom Warren - found their accounts were being reported by other users, with Microsoft's automated moderation systems then indiscriminately suspending accounts after failing to identify that award notifications were being repo … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T10:36:50+00:00"
-    },
-    {
       "title": "Travelodge checks in with customers after booking system breach",
       "url": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
       "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu",
@@ -4451,16 +4616,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-14T10:15:00+00:00"
-    },
-    {
-      "title": "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
-      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-      "summary": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire…",
-      "raw_context": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T10:03:49+00:00"
     },
     {
       "title": "What to Know About the G20 Meeting of World Leaders",
@@ -4503,16 +4658,6 @@
       "published_at": "2026-12-14T10:03:26+00:00"
     },
     {
-      "title": "As G-20 Takes Place in Doral, Residents Fear Increased ICE Presence",
-      "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
-      "summary": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during…",
-      "raw_context": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T10:02:17+00:00"
-    },
-    {
       "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca’",
       "url": "https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html",
       "summary": "Warner Bros. unwittingly helped a cookbook author, a software consultant and a retired golf pro reclaim the rights to the play that became the classic…",
@@ -4531,16 +4676,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-14T10:02:03+00:00"
-    },
-    {
-      "title": "What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.",
-      "url": "https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html",
-      "summary": "A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the…",
-      "raw_context": "A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T10:01:27+00:00"
     },
     {
       "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
@@ -4613,16 +4748,6 @@
       "published_at": "2026-12-14T09:16:03+00:00"
     },
     {
-      "title": "Burnham says he will call out Putin if he joins G20 via video",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "raw_context": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T09:15:49+00:00"
-    },
-    {
       "title": "Judge blocks Trump's DC golf course redo",
       "url": "https://www.npr.org/2026/12/14/nx-s1-6077455/judge-blocks-trumps-dc-golf-course-redo",
       "summary": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C.,…",
@@ -4681,16 +4806,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-14T06:12:56+00:00"
-    },
-    {
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by…",
-      "raw_context": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds. Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-14T06:00:27+00:00"
     },
     {
       "title": "Trump to host new Israeli PM in Florida next week",
@@ -4773,26 +4888,6 @@
       "published_at": "2026-12-14T02:06:14+00:00"
     },
     {
-      "title": "New video shows volunteer security guard confronting gunman in Milwaukee attack",
-      "url": "https://www.cbsnews.com/video/new-video-shows-volunteer-security-guard-confronting-gunman-milwaukee-attack/",
-      "summary": "New video from what police called a \"targeted attack\" on an Islamic center in Milwaukee, Wisconsin, showed a volunteer security guard moments before he…",
-      "raw_context": "New video from what police called a \"targeted attack\" on an Islamic center in Milwaukee, Wisconsin, showed a volunteer security guard moments before he confronted the gunman. Ash-har Quraishi reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T02:04:00+00:00"
-    },
-    {
-      "title": "Trump preparing to host G20 summit at his Florida golf resort",
-      "url": "https://www.cbsnews.com/video/trump-preparing-host-g20-summit-florida-golf-resort/",
-      "summary": "President Trump will host leaders of several of the world's largest economies at his private club in Doral, Florida, for the G20 summit. Olivia Gazis has…",
-      "raw_context": "President Trump will host leaders of several of the world's largest economies at his private club in Doral, Florida, for the G20 summit. Olivia Gazis has more details from West Palm Beach.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T01:59:00+00:00"
-    },
-    {
       "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
       "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
       "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06. The former Canadian prime…",
@@ -4823,26 +4918,6 @@
       "published_at": "2026-12-14T01:08:39+00:00"
     },
     {
-      "title": "‘Hate Don’t Win’: Milwaukee Muslims Call for Shift in Political Rhetoric",
-      "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html",
-      "summary": "Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.",
-      "raw_context": "Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T00:49:20+00:00"
-    },
-    {
-      "title": "One Dead in Shooting at Indiana Mall, Police Say",
-      "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html",
-      "summary": "The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening. The gunman fled the scene and was being sought, the police said.",
-      "raw_context": "The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening. The gunman fled the scene and was being sought, the police said.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T00:42:58+00:00"
-    },
-    {
       "title": "Should I ask my family to pay towards Christmas dinner?",
       "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
       "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
@@ -4861,16 +4936,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-14T00:00:05+00:00"
-    },
-    {
-      "title": "12/13/2026: Dario Amodei; Cocaine Wars; The Louvre Lift",
-      "url": "https://www.cbsnews.com/video/60minutes-2026-12-13/",
-      "summary": "First, Dario Amodei: The 60 Minutes Interview. Then, combating cocaine from Ecuador to the U.S. And, a shake-up at Louvre after crown jewel heist.",
-      "raw_context": "First, Dario Amodei: The 60 Minutes Interview. Then, combating cocaine from Ecuador to the U.S. And, a shake-up at Louvre after crown jewel heist.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T00:00:00+00:00"
     },
     {
       "title": "Should India's bank customers be worried about their money?",
@@ -4911,26 +4976,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-13T22:01:43+00:00"
-    },
-    {
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "raw_context": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-13T20:59:41+00:00"
-    },
-    {
-      "title": "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns",
-      "url": "https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html",
-      "summary": "Capital Brands is recalling Nutribullet 600 and 900 series blenders after more than 300 reports of consumers being injured, officials said on Thursday.",
-      "raw_context": "Capital Brands is recalling Nutribullet 600 and 900 series blenders after more than 300 reports of consumers being injured, officials said on Thursday.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-13T20:14:30+00:00"
     },
     {
       "title": "Justice made more music for GTA VI than the rest of their albums combined",
@@ -5123,16 +5168,6 @@
       "published_at": "2026-12-12T10:00:10+00:00"
     },
     {
-      "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
-      "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
-      "summary": "Rust in peace – Linux completely replaces its C Binder driver with a safer Rust version",
-      "raw_context": "With Linux 7.4, Android's Binder driver exists only in Rust. It is the clearest sign yet that Rust has moved from the kernel's fringe into code that billions of devices depend on. A year ago, Rust stopped being an experimental language in Linux . Now with the forthcoming Xmas release of Linux 7.4 , the Rust version of Android Binder is replacing the C version. Not sitting to one side, not an optional version. It's replacing it lock, stock, and two smoking barrels. That's a huge honking deal. Why? Because Binder is Android's inter-process communication (IPC) driver. Binder handles every Android screen touch, permission check and cross-app message. In the pull request, Linux kernel stable maintainer Greg Kroah-Hartman wrote that the Rust version \"is stable and will be used going forward in a few billion devices. Great job.\" . Why did Binder become the first major Linux system written in C to be replaced by its Rust twin? Carlos Llamas, a prominent Google Android Kernel Software…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-12T08:33:00+00:00"
-    },
-    {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
@@ -5291,16 +5326,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-09T19:24:38+00:00"
-    },
-    {
-      "title": "Dow will pay for Louisiana tap water tests for likely cancer-causing toxin after investigation",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
-      "summary": "Move comes after Floodlight/Guardian investigation revealed facility near New Orleans released 40 tons of chemical in 2024. Dow will pay for new water…",
-      "raw_context": "Move comes after Floodlight/Guardian investigation revealed facility near New Orleans released 40 tons of chemical in 2024. Dow will pay for new water tests after a Floodlight/Guardian investigation revealed this week that one of the company’s facilities outside New Orleans released massive amounts of a likely carcinogenic toxin into the air and Mississippi River. The new tests were announced on Tuesday by a local representative who said the company was cooperating with St Charles parish.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-09T16:30:03+00:00"
     },
     {
       "title": "Massachusetts municipal VPP adds another battery option",
