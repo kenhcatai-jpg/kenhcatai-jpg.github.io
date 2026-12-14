@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-14T08:05:26.495829+00:00",
-  "total": 427,
+  "updated_at": "2026-12-14T10:05:25.907875+00:00",
+  "total": 430,
   "articles": [
+    {
+      "title": "The Vast Shadow Stock Market That Most People Can’t Partake In",
+      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…",
+      "raw_context": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+      "image": "https://mwnwire.live/assets/images/4fb99efc4f.webp?v=53b05cfa",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-14T10:01:39+00:00",
+      "image_credit": "Photo: Dron1985 / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Fenox_Venture_Capital_Startup_World_Cup_2019_IMG_0116.jpg",
+      "image_license_name": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "card_summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…"
+    },
+    {
+      "title": "Custom AI chips could teach Broadcom's customers to cut it out",
+      "url": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+      "summary": "Broadcom CEO Hock Tan is challenging Nvidia’s hardware dominance by claiming general-purpose chips waste massive amounts of energy and money through…",
+      "raw_context": "Determined to remind the world that other chip company CEOs still exist, Broadcom's Hock Tan stirred the pot on his company's Q4 earnings last week. Column-inch jealousy might not have been the motive: his accusations of architectural inefficiency in general-purpose GPUs conveniently flatter Broadcom's own AI boom. The valuation gap between it and Nvidia has narrowed from around $3 trillion to $1.7 trillion since mid-2026. Other factors have dominated here, of course. Correlation is not causation, but Nvidia's share-price decline does track closely with Huang's indiscretions. Tan's argument is that general-purpose GPUs waste time and energy multiplying by zero when training mixture-of-experts (MoE) models. Different experts receive different numbers of tokens, and some implementations pad their workloads with zeros to make them fit fixed-size computations. Custom silicon, he says, can skip that wasted work. Result: profit. It's a neat pitch, but like Huang's answers to Congress, it…",
+      "image": "https://mwnwire.live/assets/images/a94cc72c0e.webp?v=2261b3b9",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T09:31:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@omilaev?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Igor Omilaev</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Broadcom CEO Hock Tan is challenging Nvidia’s hardware dominance by claiming general-purpose chips waste massive amounts of energy and money through…"
+    },
     {
       "title": "Anthropic boss says 'we don't know how' AI models work",
       "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
@@ -215,8 +242,8 @@
       "summary": "Stargazers across the United States can witness one of the most intense celestial displays of the year this Sunday as the Geminid meteor shower reaches…",
       "raw_context": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA. (Image credit: Tayfun Coskun/Anadolu).",
       "image": "https://mwnwire.live/assets/images/3cec52b6fb.webp?v=a86e1251",
-      "source": "NPR National",
-      "category": "US & Canada",
+      "source": "NPR Science",
+      "category": "Earth",
       "published_at": "2026-12-12T20:20:28+00:00",
       "card_summary": "Stargazers across the United States can witness one of the most intense celestial displays of the year this Sunday as the Geminid meteor shower reaches…",
       "image_credit": "Photo: Dai Jianfeng/IAU OAE / Wikimedia Commons (CC BY 4.0)",
@@ -4250,8 +4277,8 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-01T19:17:08+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@cdr6934?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Chris Ried</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Anthropic and a team of researchers released a paper detailing a theoretical attack on post-quantum encryption standards, debunking weekend rumors that…"
+      "card_summary": "Anthropic and a team of researchers released a paper detailing a theoretical attack on post-quantum encryption standards, debunking weekend rumors that…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@cdr6934?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Chris Ried</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
@@ -4262,11 +4289,11 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-11-30T20:13:36+00:00",
+      "card_summary": "Amazon is challenging Microsoft and Google’s dominance in American offices by launching a generative AI-native productivity suite called AWS Quick…",
       "image_credit": "Photo: StartupStockPhotos / Pixabay",
       "image_source_url": "https://pixabay.com/photos/startup-business-people-students-849804/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Amazon is challenging Microsoft and Google’s dominance in American offices by launching a generative AI-native productivity suite called AWS Quick…"
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic",
@@ -4306,7 +4333,127 @@
       "image": "",
       "source": "BBC Business",
       "category": "Business",
-      "published_at": "2026-12-14T07:54:31+00:00"
+      "published_at": "2026-12-14T10:01:31+00:00"
+    },
+    {
+      "title": "Hawley moves to ban U.S. AI tech exports and diversions to China",
+      "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+      "summary": "Senator Josh Hawley is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.",
+      "raw_context": "Senator Josh Hawley is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T10:01:14+00:00"
+    },
+    {
+      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "raw_context": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T10:00:36+00:00"
+    },
+    {
+      "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+      "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
+      "summary": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach.…",
+      "raw_context": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T10:00:11+00:00"
+    },
+    {
+      "title": "What utilities must balance in the year ahead",
+      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
+      "summary": "The trends shaping Energy & Utilities in 2027.",
+      "raw_context": "The trends shaping Energy & Utilities in 2027.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-14T10:00:00+00:00"
+    },
+    {
+      "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
+      "url": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
+      "summary": "For power generators, recovery time is a measure of risk.",
+      "raw_context": "For power generators, recovery time is a measure of risk.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-14T10:00:00+00:00"
+    },
+    {
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "raw_context": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T09:52:37+00:00"
+    },
+    {
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "raw_context": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T09:43:56+00:00"
+    },
+    {
+      "title": "Father remembers son killed in Milwaukee mosque shooting",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
+      "summary": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee.",
+      "raw_context": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T09:16:45+00:00"
+    },
+    {
+      "title": "Milwaukee's Muslim community recount mosque shooting",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077494/milwaukees-muslim-community-recount-mosque-shooting",
+      "summary": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
+      "raw_context": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T09:16:03+00:00"
+    },
+    {
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "raw_context": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T09:15:49+00:00"
+    },
+    {
+      "title": "Judge blocks Trump's DC golf course redo",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077455/judge-blocks-trumps-dc-golf-course-redo",
+      "summary": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C.,…",
+      "raw_context": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C., park and golf course.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T09:14:41+00:00"
+    },
+    {
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "raw_context": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T07:54:07+00:00"
     },
     {
       "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
@@ -4317,6 +4464,16 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-14T07:00:28+00:00"
+    },
+    {
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "raw_context": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T06:57:45+00:00"
     },
     {
       "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
@@ -4349,14 +4506,14 @@
       "published_at": "2026-12-14T06:00:27+00:00"
     },
     {
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "raw_context": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+      "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+      "raw_context": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
       "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-14T05:33:36+00:00"
+      "published_at": "2026-12-14T05:18:43+00:00"
     },
     {
       "title": "Trump to host new Israeli PM in Florida next week",
@@ -4489,16 +4646,6 @@
       "published_at": "2026-12-14T01:24:02+00:00"
     },
     {
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "raw_context": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T01:18:38+00:00"
-    },
-    {
       "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
       "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
       "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
@@ -4559,7 +4706,7 @@
       "published_at": "2026-12-14T00:42:58+00:00"
     },
     {
-      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+      "title": "Should I ask my family to pay towards Christmas dinner?",
       "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
       "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
       "raw_context": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
@@ -4597,16 +4744,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-13T23:34:11+00:00"
-    },
-    {
-      "title": "12/13: CBS Weekend News",
-      "url": "https://www.cbsnews.com/video/121326-cbs-weekend-news/",
-      "summary": "President Trump hosts G20 leaders in Florida; deadly blasts at an explosives factory in Serbia.",
-      "raw_context": "President Trump hosts G20 leaders in Florida; deadly blasts at an explosives factory in Serbia.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T23:30:00+00:00"
     },
     {
       "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
@@ -4689,16 +4826,6 @@
       "published_at": "2026-12-13T20:14:30+00:00"
     },
     {
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-      "raw_context": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-13T20:10:42+00:00"
-    },
-    {
       "title": "Justice made more music for GTA VI than the rest of their albums combined",
       "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
       "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de…",
@@ -4707,16 +4834,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-13T19:43:13+00:00"
-    },
-    {
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "raw_context": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-13T19:02:42+00:00"
     },
     {
       "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
@@ -4819,26 +4936,6 @@
       "published_at": "2026-12-13T12:45:12+00:00"
     },
     {
-      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-      "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf…",
-      "raw_context": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions. (Image credit: Julia Demaree Nikhinson).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T12:04:23+00:00"
-    },
-    {
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "raw_context": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-13T10:38:08+00:00"
-    },
-    {
       "title": "After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers",
       "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
       "summary": "A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or…",
@@ -4847,16 +4944,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-13T10:01:03+00:00"
-    },
-    {
-      "title": "A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.",
-      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-      "summary": "A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century…",
-      "raw_context": "A man who helped found the Thomas Guides, an essential tool for generations of California drivers, disappeared in the Sierra Nevada. Nearly a century later, detectives identified his remains.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T10:00:53+00:00"
     },
     {
       "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too",
@@ -4949,26 +5036,6 @@
       "published_at": "2026-12-13T00:03:30+00:00"
     },
     {
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "raw_context": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-12T22:59:55+00:00"
-    },
-    {
-      "title": "Milwaukee's Muslim community reeling after mosque shooting",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6074594/milwaukees-muslim-community-reeling-after-mosque-shooting",
-      "summary": "The deadly attack outside a mosque in Milwaukee on Friday highlights the worsening climate of threats and harassment directed at Muslims in the U.S.",
-      "raw_context": "The deadly attack outside a mosque in Milwaukee on Friday highlights the worsening climate of threats and harassment directed at Muslims in the U.S.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T22:28:11+00:00"
-    },
-    {
       "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
       "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
       "summary": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies,…",
@@ -4977,16 +5044,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-12T20:09:35+00:00"
-    },
-    {
-      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-      "summary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a…",
-      "raw_context": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death. (Image credit: Madison Swart).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-12T18:21:24+00:00"
     },
     {
       "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
@@ -5239,16 +5296,6 @@
       "published_at": "2026-12-09T15:59:39+00:00"
     },
     {
-      "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
-      "url": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/",
-      "summary": ". The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the…",
-      "raw_context": ". The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-09T14:57:14+00:00"
-    },
-    {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "summary": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly…",
@@ -5257,16 +5304,6 @@
       "source": "EIA Today in Energy",
       "category": "Earth",
       "published_at": "2026-12-09T14:00:00+00:00"
-    },
-    {
-      "title": "Competition could save Texas ratepayers up to $22B on transmission",
-      "url": "https://www.utilitydive.com/news/heres-a-plan-to-save-texas-ratepayers-up-to-22-billion-in-transmission-co/876650/",
-      "summary": ". Texans deserve an answer to a simple question: Are we getting the best price for new infrastructure? Under current law, we never ask, says former PUCT…",
-      "raw_context": ". Texans deserve an answer to a simple question: Are we getting the best price for new infrastructure? Under current law, we never ask, says former PUCT chair Barry Smitherman.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-09T13:26:24+00:00"
     },
     {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
