@@ -90,6 +90,7 @@ def strip_markdown(text: str) -> str:
     s = re.sub(r"\*\*(.+?)\*\*", r"\1", s)
     s = re.sub(r"__(.+?)__", r"\1", s)
     s = re.sub(r"`([^`]+)`", r"\1", s)
+    s = re.sub(r"\[([^\[\]]+)\]\(https?://[^)]+\)", r"\1", s)
     return prefix + s.strip()
 
 

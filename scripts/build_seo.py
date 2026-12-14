@@ -280,7 +280,7 @@ _INTERNAL_LINK_RE = re.compile(
 
 def render_paragraph_html(text: str) -> str:
     """Escape text and safely render allowlisted internal /alerts/, /guides/, and /articles/ links."""
-    s = text or ""
+    s = re.sub(r"\[([^\[\]]+)\]\(https?://[^)]+\)", r"\1", text or "")
     out: list[str] = []
     pos = 0
     for m in _INTERNAL_LINK_RE.finditer(s):
