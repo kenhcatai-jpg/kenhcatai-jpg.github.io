@@ -6,6 +6,7 @@
   let deferredPrompt = null;
   let lastClickMeta = null;
   const INSTALLED_KEY = "mwn_pwa_installed";
+  const SESSION_TRACKED_KEY = "mwn_pwa_session_tracked";
 
   function getPageMeta(el) {
     const pagePath = window.location.pathname || "/";
@@ -113,8 +114,35 @@
     } catch (_) {}
   }
 
+  function trackStandaloneLaunch() {
+    if (!isStandalone()) return;
+    const platform = isIos() ? "ios_standalone" : "android_standalone";
+    const meta = getPageMeta(null);
+
+    if (!hasInstalledFlag()) {
+      trackPwaEvent("pwa_app_installed", platform, meta);
+      setInstalledFlag(true);
+      syncInstalledClass();
+    }
+
+    let sessionTracked = false;
+    try {
+      sessionTracked =
+        Boolean(window.sessionStorage) &&
+        window.sessionStorage.getItem(SESSION_TRACKED_KEY) === "1";
+    } catch (_) {}
+
+    if (!sessionTracked) {
+      trackPwaEvent("pwa_standalone_open", platform, meta);
+      try {
+        if (window.sessionStorage) {
+          window.sessionStorage.setItem(SESSION_TRACKED_KEY, "1");
+        }
+      } catch (_) {}
+    }
+  }
+
   function syncInstalledClass() {
-    if (isStandalone()) setInstalledFlag(true);
     document.documentElement.classList.toggle(
       "mwn-pwa-installed",
       isStandalone() || hasInstalledFlag()
@@ -151,6 +179,34 @@
         });
       }
     } catch (_) {}
+  }
+
+  function trackStandaloneLaunch() {
+    if (!isStandalone()) return;
+    const platform = isIos() ? "ios_standalone" : "android_standalone";
+    const meta = getPageMeta(null);
+
+    if (!hasInstalledFlag()) {
+      trackPwaEvent("pwa_app_installed", platform, meta);
+      setInstalledFlag(true);
+      syncInstalledClass();
+    }
+
+    let sessionTracked = false;
+    try {
+      sessionTracked =
+        Boolean(window.sessionStorage) &&
+        window.sessionStorage.getItem(SESSION_TRACKED_KEY) === "1";
+    } catch (_) {}
+
+    if (!sessionTracked) {
+      trackPwaEvent("pwa_standalone_open", platform, meta);
+      try {
+        if (window.sessionStorage) {
+          window.sessionStorage.setItem(SESSION_TRACKED_KEY, "1");
+        }
+      } catch (_) {}
+    }
   }
 
   function updateButtons() {
@@ -460,9 +516,14 @@
     );
   });
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", updateButtons);
-  } else {
+  function initPwaUi() {
+    trackStandaloneLaunch();
     updateButtons();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initPwaUi);
+  } else {
+    initPwaUi();
   }
 })();

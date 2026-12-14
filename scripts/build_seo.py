@@ -733,7 +733,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png?v=2" />
   <script src="../analytics.js" defer></script>
   <script src="../promo.js?v=3" defer></script>
-  <script src="/pwa.js?v=4" defer></script>
+  <script src="/pwa.js?v=5" defer></script>
   {GROW_SCRIPT}
 </head>
 <body>

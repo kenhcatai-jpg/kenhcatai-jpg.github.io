@@ -300,7 +300,7 @@ def build_guide_html(g: dict, now_iso: str) -> str:
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
   <script src="/analytics.js" defer></script>
-  <script src="/pwa.js?v=4" defer></script>
+  <script src="/pwa.js?v=5" defer></script>
   {GROW_SCRIPT}
   <script type="application/ld+json">{json.dumps(ld_article, ensure_ascii=False)}</script>
   <script type="application/ld+json">{json.dumps(ld_faq, ensure_ascii=False)}</script>

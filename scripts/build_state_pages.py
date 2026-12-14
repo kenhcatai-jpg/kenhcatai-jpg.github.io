@@ -277,7 +277,7 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
   <link rel="stylesheet" href="/styles.css" />
   {STATE_HERO_STYLE}
   <script src="/analytics.js" defer></script>
-  <script src="/pwa.js?v=4" defer></script>
+  <script src="/pwa.js?v=5" defer></script>
   {GROW_SCRIPT}
   <script type="application/ld+json">{json.dumps(ld_webpage, ensure_ascii=False)}</script>
   <script type="application/ld+json">{json.dumps(ld_faq, ensure_ascii=False)}</script>

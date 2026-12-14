@@ -1,4 +1,4 @@
-const CACHE_VERSION = "mwn-pwa-v16";
+const CACHE_VERSION = "mwn-pwa-v17";
 const API_CACHE = "mwn-nws-api-v1";
 const IMG_CACHE = "mwn-img-v1";
 
@@ -8,7 +8,7 @@ const PRECACHE_URLS = [
   "/styles.css",
   "/analytics.js",
   "/newsletter.js",
-  "/pwa.js?v=4",
+  "/pwa.js?v=5",
   "/manifest.webmanifest",
   "/brand/icon-192.png",
   "/brand/icon-512.png",
