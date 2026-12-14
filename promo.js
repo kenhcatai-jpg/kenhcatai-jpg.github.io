@@ -124,7 +124,7 @@
       return false;
     }
     if (sec === "earth" || sec === "readiness") return true;
-    return /\b(storm|tornado|hurricane|flood|blackout|outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|readiness|72-hour|backup power|generator|substation|ercot|nerc|ferc|fema|noaa|evacuation|boil water)\b/i.test(getArticleText());
+    return /\b(storm|tornado|hurricane|flood|blackout|power outage|grid outage|electrical outage|water outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|readiness|72-hour|backup power|generator|substation|ercot|nerc|ferc|fema|noaa|evacuation|boil water)\b/i.test(getArticleText());
   }
 
   function isRelevantPage() {
@@ -299,10 +299,9 @@
   function mountDesktopRail() {
     const sidebar = document.querySelector(".article-sidebar");
     if (!sidebar || document.getElementById("es-rail-wrap")) return;
-    const emergency = isEmergencyArticle();
     const wrap = document.createElement("div");
     wrap.id = "es-rail-wrap";
-    wrap.className = "es-rail-wrap es-desktop-only" + (emergency ? " es-rail-top" : "");
+    wrap.className = "es-rail-wrap es-desktop-only";
     wrap.innerHTML = `
       <div class="es-rail-card">
         <div class="es-rail-head">
@@ -325,11 +324,7 @@
           <div class="es-dots" id="es-d-dots"></div>
         </div>
       </div>`;
-    if (emergency && sidebar.firstChild) {
-      sidebar.insertBefore(wrap, sidebar.firstChild);
-    } else {
-      sidebar.appendChild(wrap);
-    }
+    sidebar.appendChild(wrap);
     observeImpression(wrap, "sticky_sidebar");
   }
 
