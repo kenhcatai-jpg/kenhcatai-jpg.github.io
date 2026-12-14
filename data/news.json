@@ -1,21 +1,48 @@
 {
-  "updated_at": "2026-12-14T10:05:25.907875+00:00",
-  "total": 430,
+  "updated_at": "2026-12-14T12:05:28.180072+00:00",
+  "total": 431,
   "articles": [
+    {
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "summary": "Microsoft Azure services faced significant disruptions early Monday, marking the second major cloud failure in a month and stalling operations for…",
+      "raw_context": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "image": "https://mwnwire.live/assets/images/920da270d0.webp?v=485d18d1",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T11:40:20+00:00",
+      "image_credit": "Photo: Carl Lender from Sunrise, USA / Wikimedia Commons (CC BY 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+      "image_license_name": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "card_summary": "Microsoft Azure services faced significant disruptions early Monday, marking the second major cloud failure in a month and stalling operations for…"
+    },
     {
       "title": "The Vast Shadow Stock Market That Most People Can’t Partake In",
       "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
       "summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…",
       "raw_context": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
       "image": "https://mwnwire.live/assets/images/4fb99efc4f.webp?v=53b05cfa",
-      "source": "NYT Tech",
-      "category": "Innovation",
+      "source": "NYT Business",
+      "category": "Business",
       "published_at": "2026-12-14T10:01:39+00:00",
+      "card_summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…",
       "image_credit": "Photo: Dron1985 / Wikimedia Commons (CC BY-SA 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Fenox_Venture_Capital_Startup_World_Cup_2019_IMG_0116.jpg",
       "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…"
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta platforms, including Instagram, Facebook, and WhatsApp, have returned to service following a widespread outage that disrupted communication for…",
+      "raw_context": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "image": "https://mwnwire.live/assets/images/3b8a3da1a5.webp?v=44f2d4bb",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T09:52:15+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@dlxmedia?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">dlxmedia.hu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Meta platforms, including Instagram, Facebook, and WhatsApp, have returned to service following a widespread outage that disrupted communication for…"
     },
     {
       "title": "Custom AI chips could teach Broadcom's customers to cut it out",
@@ -26,8 +53,8 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-14T09:31:00+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@omilaev?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Igor Omilaev</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Broadcom CEO Hock Tan is challenging Nvidia’s hardware dominance by claiming general-purpose chips waste massive amounts of energy and money through…"
+      "card_summary": "Broadcom CEO Hock Tan is challenging Nvidia’s hardware dominance by claiming general-purpose chips waste massive amounts of energy and money through…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@omilaev?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Igor Omilaev</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Anthropic boss says 'we don't know how' AI models work",
@@ -4326,34 +4353,24 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "raw_context": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "title": "The best games of 2026",
+      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry…",
+      "raw_context": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI -shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA , which was not only the most anticipated game in recent memory, but also the rare experience that lived up to all of that hype. That makes it easy to forget that, prior to Rockstar's long-awaited opus, it was a pretty strong year for new game releases. The industry continued to put out hits amid the twin specters of rising hardware costs and the downward spiral of live-service … . Read the full story at The Verge.",
       "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T10:01:31+00:00"
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T12:00:00+00:00"
     },
     {
       "title": "Hawley moves to ban U.S. AI tech exports and diversions to China",
       "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
-      "summary": "Senator Josh Hawley is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.",
-      "raw_context": "Senator Josh Hawley is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.",
+      "summary": "Republican Sen. Josh Hawley of Missouri is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.",
+      "raw_context": "Republican Sen. Josh Hawley of Missouri is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.",
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-14T10:01:14+00:00"
-    },
-    {
-      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-      "raw_context": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T10:00:36+00:00"
+      "published_at": "2026-12-14T11:54:21+00:00"
     },
     {
       "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
@@ -4363,7 +4380,177 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-14T10:00:11+00:00"
+      "published_at": "2026-12-14T11:54:02+00:00"
+    },
+    {
+      "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+      "summary": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
+      "raw_context": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T11:45:15+00:00"
+    },
+    {
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "raw_context": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T11:13:21+00:00"
+    },
+    {
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "raw_context": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T11:03:53+00:00"
+    },
+    {
+      "title": "How a Tiny Chip Became America’s Biggest Weapon",
+      "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
+      "summary": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
+      "raw_context": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T11:00:13+00:00"
+    },
+    {
+      "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+      "raw_context": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T10:55:44+00:00"
+    },
+    {
+      "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in…",
+      "raw_context": "Xbox moderation didn’t like GTA 6’s tits and ass. | Image: Cath Virginia / The Verge, Rockstar Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. Some players who received the achievement - including The Verge 's own Tom Warren - found their accounts were being reported by other users, with Microsoft's automated moderation systems then indiscriminately suspending accounts after failing to identify that award notifications were being repo … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T10:36:50+00:00"
+    },
+    {
+      "title": "Travelodge checks in with customers after booking system breach",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu",
+      "raw_context": "Travelodge has had an unwelcome guest in its booking system, potentially exposing customers' personal information and details of their hotel stays. In an email sent to affected customers, seen by The Register, the budget hotel chain confirmed that an unauthorized party gained access to its booking system and may have taken guests' names, phone numbers, postal addresses, email addresses, and booking information, including hotel locations and stay dates. “We recently identified a cyber security incident in which some customer information may have been accessed by an unauthorised party,” a Travelodge spokesperson told The Register . “Based on our investigation to date, there is no indication that any payment card details or financial information were accessed.”. Travelodge declined to say how many customers were affected, when the intrusion took place, or how its systems were compromised. . The news comes just one week after Premier Inn reported spotting unauthorized access to some…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T10:15:00+00:00"
+    },
+    {
+      "title": "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
+      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+      "summary": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire…",
+      "raw_context": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T10:03:49+00:00"
+    },
+    {
+      "title": "What to Know About the G20 Meeting of World Leaders",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
+      "summary": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
+      "raw_context": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T10:03:45+00:00"
+    },
+    {
+      "title": "California Supreme Court Weighs Newsom Death Row Commutations",
+      "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+      "summary": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.",
+      "raw_context": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T10:03:44+00:00"
+    },
+    {
+      "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+      "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+      "summary": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and…",
+      "raw_context": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T10:03:39+00:00"
+    },
+    {
+      "title": "Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.",
+      "url": "https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html",
+      "summary": "A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach…",
+      "raw_context": "A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T10:03:26+00:00"
+    },
+    {
+      "title": "As G-20 Takes Place in Doral, Residents Fear Increased ICE Presence",
+      "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
+      "summary": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during…",
+      "raw_context": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T10:02:17+00:00"
+    },
+    {
+      "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca’",
+      "url": "https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html",
+      "summary": "Warner Bros. unwittingly helped a cookbook author, a software consultant and a retired golf pro reclaim the rights to the play that became the classic…",
+      "raw_context": "Warner Bros. unwittingly helped a cookbook author, a software consultant and a retired golf pro reclaim the rights to the play that became the classic film.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T10:02:10+00:00"
+    },
+    {
+      "title": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
+      "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
+      "summary": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.",
+      "raw_context": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T10:02:03+00:00"
+    },
+    {
+      "title": "What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.",
+      "url": "https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html",
+      "summary": "A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the…",
+      "raw_context": "A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T10:01:27+00:00"
+    },
+    {
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "raw_context": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T10:00:36+00:00"
     },
     {
       "title": "What utilities must balance in the year ahead",
@@ -4386,14 +4573,14 @@
       "published_at": "2026-12-14T10:00:00+00:00"
     },
     {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "raw_context": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service. Somali Airlines aircraft have taken to…",
+      "raw_context": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service. Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya.",
       "image": "",
-      "source": "BBC World",
+      "source": "The Guardian",
       "category": "World",
-      "published_at": "2026-12-14T09:52:37+00:00"
+      "published_at": "2026-12-14T09:57:54+00:00"
     },
     {
       "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
@@ -4426,7 +4613,7 @@
       "published_at": "2026-12-14T09:16:03+00:00"
     },
     {
-      "title": "Burnham will call out Putin if he joins G20 via video",
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
       "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
       "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
       "raw_context": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
@@ -4468,8 +4655,8 @@
     {
       "title": "Race to find survivors as dozens feared trapped in India coal mine",
       "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-      "raw_context": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "raw_context": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
       "image": "",
       "source": "BBC World",
       "category": "World",
@@ -4506,16 +4693,6 @@
       "published_at": "2026-12-14T06:00:27+00:00"
     },
     {
-      "title": "Somalia's national airline takes off again after 35 years on the ground",
-      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-      "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-      "raw_context": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T05:18:43+00:00"
-    },
-    {
       "title": "Trump to host new Israeli PM in Florida next week",
       "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
       "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
@@ -4544,26 +4721,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-14T04:50:21+00:00"
-    },
-    {
-      "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
-      "summary": "Queensland government argues K’gari is ‘confusing’ and proposes renaming island just three years after it was given traditional name.",
-      "raw_context": "Queensland government argues K’gari is ‘confusing’ and proposes renaming island just three years after it was given traditional name.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-14T04:27:28+00:00"
-    },
-    {
-      "title": "Philadelphia to Host 2028 Democratic National Convention",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
-      "summary": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
-      "raw_context": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T02:28:08+00:00"
     },
     {
       "title": "Nationwide calls for action in Jacky Liang's death continue across U.S.",
@@ -4676,26 +4833,6 @@
       "published_at": "2026-12-14T00:49:20+00:00"
     },
     {
-      "title": "A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges",
-      "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
-      "summary": "Nithya Raman’s inauguration on Sunday ushered in a new generation of leadership for the country’s second-largest city.",
-      "raw_context": "Nithya Raman’s inauguration on Sunday ushered in a new generation of leadership for the country’s second-largest city.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T00:48:39+00:00"
-    },
-    {
-      "title": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
-      "summary": "As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is…",
-      "raw_context": "As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T00:44:36+00:00"
-    },
-    {
       "title": "One Dead in Shooting at Indiana Mall, Police Say",
       "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html",
       "summary": "The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening. The gunman fled the scene and was being sought, the police said.",
@@ -4746,26 +4883,6 @@
       "published_at": "2026-12-13T23:34:11+00:00"
     },
     {
-      "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
-      "summary": "Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.",
-      "raw_context": "Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T22:14:02+00:00"
-    },
-    {
-      "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
-      "summary": "Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.",
-      "raw_context": "Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T22:02:29+00:00"
-    },
-    {
       "title": "Asian communities grapple with fears of hate following killing of Jacky Liang",
       "url": "https://www.npr.org/2026/12/13/nx-s1-6072203/asian-communities-grapple-with-fears-of-hate-following-killing-of-jacky-liang",
       "summary": "The fatal attack of Chinese immigrant Liang \"Jacky\" Jiecai on a New York subway train has spurred diverse reactions from Asian American communities.",
@@ -4806,16 +4923,6 @@
       "published_at": "2026-12-13T20:59:41+00:00"
     },
     {
-      "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
-      "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
-      "summary": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
-      "raw_context": "TIAA asked a retired professor to name a trusted contact, in case it had concerns about her well-being. Then it added two people she’d never met.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-13T20:51:40+00:00"
-    },
-    {
       "title": "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns",
       "url": "https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html",
       "summary": "Capital Brands is recalling Nutribullet 600 and 900 series blenders after more than 300 reports of consumers being injured, officials said on Thursday.",
@@ -4834,26 +4941,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-13T19:43:13+00:00"
-    },
-    {
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "raw_context": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-13T18:45:13+00:00"
-    },
-    {
-      "title": "N.Y. Archbishop Will Become a Top Adviser to Pope Leo as a Cardinal",
-      "url": "https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html",
-      "summary": "Pope Leo XIV appointed Archbishop Ronald A. Hicks as a cardinal on Sunday, a promotion shared by eight of New York’s last 10 leaders.",
-      "raw_context": "Pope Leo XIV appointed Archbishop Ronald A. Hicks as a cardinal on Sunday, a promotion shared by eight of New York’s last 10 leaders.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T18:05:53+00:00"
     },
     {
       "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -4936,26 +5023,6 @@
       "published_at": "2026-12-13T12:45:12+00:00"
     },
     {
-      "title": "After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers",
-      "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
-      "summary": "A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or…",
-      "raw_context": "A surge in threats and attacks on Islamic institutions across the country has left Muslim leaders scrambling to either take costly security measures or rely on volunteer guards.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T10:01:03+00:00"
-    },
-    {
-      "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too",
-      "url": "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html",
-      "summary": "Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite…",
-      "raw_context": "Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben & Jerry’s.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-13T10:00:34+00:00"
-    },
-    {
       "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
       "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
       "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you…",
@@ -5006,16 +5073,6 @@
       "published_at": "2026-12-13T01:30:35+00:00"
     },
     {
-      "title": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?",
-      "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
-      "summary": "Larger and more expensive parties fit into a wider spending trend.",
-      "raw_context": "Larger and more expensive parties fit into a wider spending trend.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-13T01:22:05+00:00"
-    },
-    {
       "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
       "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
       "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
@@ -5034,26 +5091,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-13T00:03:30+00:00"
-    },
-    {
-      "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-      "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-      "summary": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies,…",
-      "raw_context": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-12T20:09:35+00:00"
-    },
-    {
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to…",
-      "raw_context": "This is what a Switch 2 looks like with a glossy glass protector attached to its screen. | Image: Cameron Faulkner / The Verge A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors on my console at an alarming rate, more than any sane person should, and here are the most important takeaways: Do not buy a flimsy plastic screen protector. They are a waste of money and won’t protect your console. It’s impossible to tell different brands’ protectors apart once they’re on your screen; product packaging and the installation process are the biggest differences (and key factors that increase cost). Some protectors are glossy and some anti-reflective, each with its own trade-offs. For my money, glossy is the way to go. The matte…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-12T18:00:00+00:00"
     },
     {
       "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
@@ -5166,16 +5203,6 @@
       "published_at": "2026-12-11T11:48:18+00:00"
     },
     {
-      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-      "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-      "summary": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss…",
-      "raw_context": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-10T23:03:46+00:00"
-    },
-    {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
@@ -5244,16 +5271,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-10T13:30:28+00:00"
-    },
-    {
-      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-      "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’. The use of starvation as a…",
-      "raw_context": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’. The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-10T12:00:27+00:00"
     },
     {
       "title": "Global Warming Surpassed a Grim Marker in November",

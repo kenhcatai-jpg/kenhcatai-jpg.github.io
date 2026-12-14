@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/microsoft-outage-affects-cloud-services-a-month-after-major-disr-920da2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:40:20+00:00</news:publication_date>
+      <news:title>Microsoft Outage Affects Cloud Services, a Month After Major Disruption</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/920da270d0.webp?v=485d18d1</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/the-vast-shadow-stock-market-that-most-people-cant-partake-in-4fb99e.html</loc>
     <news:news>
       <news:publication>
@@ -12,6 +26,20 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/4fb99efc4f.webp?v=53b05cfa</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/meta-resolves-outage-after-instagram-facebook-and-whatsapp-go-do-3b8a3d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:52:15+00:00</news:publication_date>
+      <news:title>Meta resolves outage after Instagram, Facebook and WhatsApp go down</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/3b8a3da1a5.webp?v=44f2d4bb</image:loc>
     </image:image>
   </url>
   <url>
@@ -334,20 +362,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/8a0b861029.webp?v=4600bf36</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/ryanair-reports-data-breach-affecting-half-a-million-passengers-1bbc58.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:14:55+00:00</news:publication_date>
-      <news:title>Ryanair and Jet2 hit by data breach on 575,000 passengers</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/1bbc58f49c.jpg?v=f9484d11</image:loc>
     </image:image>
   </url>
 </urlset>
