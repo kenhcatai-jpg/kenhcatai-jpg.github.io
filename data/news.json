@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-15T12:05:30.304773+00:00",
-  "total": 454,
+  "updated_at": "2026-12-15T14:05:29.562851+00:00",
+  "total": 459,
   "articles": [
+    {
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "summary": "Microsoft Azure services faced significant disruptions early Monday, marking the second major cloud failure in a month and stalling operations for…",
+      "raw_context": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "image": "https://mwnwire.live/assets/images/920da270d0.webp?v=485d18d1",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-15T13:59:20+00:00",
+      "card_summary": "Microsoft Azure services faced significant disruptions early Monday, marking the second major cloud failure in a month and stalling operations for…",
+      "image_credit": "Photo: Carl Lender from Sunrise, USA / Wikimedia Commons (CC BY 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+      "image_license_name": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "summary": "Sainsbury’s confirmed a targeted cyberattack on its Food to Order website, resulting in the theft of customer names, phone numbers, and physical…",
+      "raw_context": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+      "image": "https://mwnwire.live/assets/images/75762e8162.webp?v=e402c644",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T13:07:23+00:00",
+      "image_credit": "Photo: Stacey Harris / Wikimedia Commons (CC BY-SA 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_supermarket,_Greenwich.jpg",
+      "image_license_name": "CC BY-SA 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "card_summary": "Sainsbury’s confirmed a targeted cyberattack on its Food to Order website, resulting in the theft of customer names, phone numbers, and physical…"
+    },
     {
       "title": "Banned Nvidia chips now powering some Chinese defense projects",
       "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
@@ -11,11 +41,11 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-15T11:14:05+00:00",
+      "card_summary": "High-end Nvidia artificial intelligence chips, restricted by U.S. export controls, are currently fueling Chinese national defense projects.",
       "image_credit": "Photo: Diego3336 / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/31018257@N00/25519026177",
       "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "card_summary": "High-end Nvidia artificial intelligence chips, restricted by U.S. export controls, are currently fueling Chinese national defense projects."
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
       "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
@@ -68,8 +98,20 @@
       "source": "NPR Science",
       "category": "Earth",
       "published_at": "2026-12-15T10:00:00+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@imgix?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">imgix</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Trump Media, the parent company of Truth Social, is merging with the California-based nuclear fusion firm TAE Technologies in a move that has caught both…"
+      "card_summary": "Trump Media, the parent company of Truth Social, is merging with the California-based nuclear fusion firm TAE Technologies in a move that has caught both…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@imgix?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">imgix</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+      "summary": "Indiana lawmakers just passed a bipartisan measure targeting high hospital costs by threatening the tax-exempt status of major health systems that exceed…",
+      "raw_context": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state. (Image credit: Hannah Norman).",
+      "image": "https://mwnwire.live/assets/images/68c0497a85.webp?v=e8d5f9b8",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T10:00:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@ledc?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">LEDC</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Indiana lawmakers just passed a bipartisan measure targeting high hospital costs by threatening the tax-exempt status of major health systems that exceed…"
     },
     {
       "title": "Pay growth fails to outstrip price rises for first time in more than three years",
@@ -219,7 +261,7 @@
       "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
       "url": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
       "summary": "A coalition of major U.S. energy associations is urging the Department of Energy to reject broad bans on foreign-made power grid components.",
-      "raw_context": ". A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include “sufficient transition periods” in any new restrictions.",
+      "raw_context": ". A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include “sufficient transition periods” in any new restrictions.",
       "image": "https://mwnwire.live/assets/images/43dd2a4493.webp?v=8847a108",
       "source": "Utility Dive",
       "category": "Earth",
@@ -241,21 +283,6 @@
       "published_at": "2026-12-14T12:53:07+00:00",
       "card_summary": "Meta platforms, including Instagram, Facebook, and WhatsApp, have returned to service following a widespread outage that disrupted communication for…",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@dlxmedia?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">dlxmedia.hu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
-    },
-    {
-      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-      "summary": "Microsoft Azure services faced significant disruptions early Monday, marking the second major cloud failure in a month and stalling operations for…",
-      "raw_context": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
-      "image": "https://mwnwire.live/assets/images/920da270d0.webp?v=485d18d1",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-14T11:40:20+00:00",
-      "card_summary": "Microsoft Azure services faced significant disruptions early Monday, marking the second major cloud failure in a month and stalling operations for…",
-      "image_credit": "Photo: Carl Lender from Sunrise, USA / Wikimedia Commons (CC BY 2.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
-      "image_license_name": "CC BY 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "title": "Xbox lifts bans triggered by profane GTA VI achievement",
@@ -4581,6 +4608,196 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
+      "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
+      "summary": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
+      "raw_context": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T14:01:23+00:00"
+    },
+    {
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "raw_context": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T13:58:14+00:00"
+    },
+    {
+      "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+      "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+      "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy…",
+      "raw_context": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T13:57:09+00:00"
+    },
+    {
+      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases. Venezuela’s interim president has announced a…",
+      "raw_context": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases. Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-15T13:52:00+00:00"
+    },
+    {
+      "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "summary": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation. Trump faces criticism for hosting G20 at his own…",
+      "raw_context": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation. Trump faces criticism for hosting G20 at his own resorts .",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-15T13:49:02+00:00"
+    },
+    {
+      "title": "Warren Buffett leaves Berkshire HQ workers at least $100K each",
+      "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
+      "summary": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and…",
+      "raw_context": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and longtime employees.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T13:47:40+00:00"
+    },
+    {
+      "title": "UK electric vehicle sales target to be cut by government",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "raw_context": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T13:31:51+00:00"
+    },
+    {
+      "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+      "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+      "summary": "Zuckercorp faces hefty fines if it keeps competitors locked out",
+      "raw_context": "Britain's competition watchdog has ordered Meta to stop blocking rival AI agents from WhatsApp immediately and amend its terms within five working days amid concerns it is favoring its own AI offerings. The Competition and Markets Authority (CMA) imposed interim measures on Monday, less than a week after launching an investigation into whether Meta is abusing its dominant market position in breach of UK competition law. At the heart of the probe is Muse, Meta's AI agent, which the company launched in the UK last month. While Meta was busy putting its new agent in front of millions of British WhatsApp users, it was also taking steps to turf competing services off the messaging platform, according to the CMA. \"We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp,\" said CMA chief executive Sarah Cardell. The regulator is particularly concerned about the timing of Meta's restrictions, given that many AI agents are only just coming to market and their…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T13:29:00+00:00"
+    },
+    {
+      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "raw_context": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T13:18:32+00:00"
+    },
+    {
+      "title": "Pilot Who Dropped Political Leaflets Over Cuba Is Arrested in Florida",
+      "url": "https://www.nytimes.com/2026/12/15/us/steven-mylrea-canadian-pilot-cuba-arrested-florida.html",
+      "summary": "Steven Mylrea, 37, was detained Saturday. The authorities said he had failed to identify himself to sheriff’s deputies and walked onto a highway after a…",
+      "raw_context": "Steven Mylrea, 37, was detained Saturday. The authorities said he had failed to identify himself to sheriff’s deputies and walked onto a highway after a run-in at a Waffle House.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T13:11:37+00:00"
+    },
+    {
+      "title": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
+      "url": "https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html",
+      "summary": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
+      "raw_context": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T13:09:15+00:00"
+    },
+    {
+      "title": "Is Oracle’s Good News Enough to Bolster the A.I. Rally?",
+      "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+      "summary": "The technology company reported solid results and a strong sales outlook, easing fears of a wider slowdown.",
+      "raw_context": "The technology company reported solid results and a strong sales outlook, easing fears of a wider slowdown.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T13:05:17+00:00"
+    },
+    {
+      "title": "Jumbo squid may invade California waters warmed by El Niño",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
+      "summary": "Scientists near Monterey Bay have spotted at least one large group of the voracious eaters, which can weigh as much as a small person. The last time a…",
+      "raw_context": "Scientists near Monterey Bay have spotted at least one large group of the voracious eaters, which can weigh as much as a small person. The last time a major El Niño warmed the waters off the coast of California, thousands of jumbo squid appeared in Monterey Bay. So when scientists with Monterey Bay Aquarium Research Institute (MBARI) saw a squad of jumbo squid during a remotely operated vehicle expedition offshore in October , they quickly alerted local fishers as well as state and federal agencies that the voracious southern cephalopods could be on their way back. Jumbo squid, also called Humboldt squid, can grow to 2m (6ft), weigh up to 45kg (100lb), and have a parrot-like beak that they use to tear apart prey. When they have appeared in large numbers in California in the past, they have eaten their fill of Pacific hake and market squids (a smaller, sought after species), leaving less for local fishers to take home, said Bruce Robison , a senior scientist with MBARI.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-15T13:00:09+00:00"
+    },
+    {
+      "title": "‘Buena Vista Social Club’ Hits Rare Broadway Milestone: Profitability",
+      "url": "https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html",
+      "summary": "The musical, which opened in 2025, has just one more month left in its Broadway run, but it will live on in touring productions.",
+      "raw_context": "The musical, which opened in 2025, has just one more month left in its Broadway run, but it will live on in touring productions.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T13:00:06+00:00"
+    },
+    {
+      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+      "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+      "summary": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions",
+      "raw_context": "British Prime Minister Andy Burnham has said he wants to embed AI in every public service, a day after warning that the world could be just weeks away from a dangerous incident involving the technology. Downing Street said on Tuesday that Burnham's 10-year Plan for Britain, due to be published in full on Thursday, will put AI at the heart of the country's economy and public services. Among the government's ambitions are using AI to screen for cancers, tailor tuition to individual schoolchildren, speed up planning decisions, and identify children in need of additional support. No 10 reckons the technology will leave doctors, teachers, and police officers with more time to do their actual jobs. However, Burnham's own assessment of the risks posed by AI might not do much to reassure Brits about the technology having a hand in decisions about their health, education, and access to public services. Speaking to reporters at the G20 summit in Miami on Monday, following a meeting with tech…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T12:45:00+00:00"
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "raw_context": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T12:41:58+00:00"
+    },
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit…",
+      "raw_context": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T12:24:20+00:00"
+    },
+    {
+      "title": "Raccoon kills baby at Florida daycare; 2 charged, including deputy",
+      "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+      "summary": "Cynthia and Robert Roe are both charged with aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
+      "raw_context": "Cynthia and Robert Roe are both charged with aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T12:24:04+00:00"
+    },
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "raw_context": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T12:06:41+00:00"
+    },
+    {
       "title": "Microsoft hotpatches a hotpatch again",
       "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
       "summary": "December update left some internal enterprise devices unable to boot – fix rolls out without a restart",
@@ -4589,6 +4806,16 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-15T12:02:00+00:00"
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "raw_context": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T12:00:00+00:00"
     },
     {
       "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
@@ -4601,54 +4828,14 @@
       "published_at": "2026-12-15T12:00:00+00:00"
     },
     {
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-      "raw_context": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T11:52:01+00:00"
-    },
-    {
-      "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-      "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-      "raw_context": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T11:43:25+00:00"
-    },
-    {
-      "title": "At Least 3 Injured in Plane Collision at J.F.K.",
+      "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
       "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
       "summary": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
       "raw_context": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-15T11:43:22+00:00"
-    },
-    {
-      "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
-      "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-      "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy…",
-      "raw_context": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T11:43:19+00:00"
-    },
-    {
-      "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "summary": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation. Trump faces criticism for hosting G20 at his own…",
-      "raw_context": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation. Trump faces criticism for hosting G20 at his own resorts .",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-15T11:36:42+00:00"
+      "published_at": "2026-12-15T11:43:23+00:00"
     },
     {
       "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
@@ -4671,24 +4858,24 @@
       "published_at": "2026-12-15T11:30:59+00:00"
     },
     {
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-      "raw_context": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
+      "raw_context": "Global standards on aircraft accident investigations require countries to make reports public.",
       "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-15T11:21:45+00:00"
+      "published_at": "2026-12-15T11:29:12+00:00"
     },
     {
-      "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
-      "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
-      "summary": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
-      "raw_context": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+      "raw_context": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T11:16:17+00:00"
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T11:19:06+00:00"
     },
     {
       "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
@@ -4699,16 +4886,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-15T11:15:00+00:00"
-    },
-    {
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "raw_context": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T11:08:09+00:00"
     },
     {
       "title": "Oklahoma town reels after police force quits following violent traffic stop",
@@ -4728,7 +4905,7 @@
       "image": "",
       "source": "NYT Climate",
       "category": "Earth",
-      "published_at": "2026-12-15T11:00:09+00:00"
+      "published_at": "2026-12-15T11:00:10+00:00"
     },
     {
       "title": "Satellite sovereignty gains ground as European buyers weigh local control",
@@ -4801,26 +4978,6 @@
       "published_at": "2026-12-15T10:00:27+00:00"
     },
     {
-      "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-      "summary": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that…",
-      "raw_context": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state. (Image credit: Hannah Norman).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T10:00:00+00:00"
-    },
-    {
-      "title": "UK electric vehicle sales target to be cut by government",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
-      "raw_context": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T09:31:02+00:00"
-    },
-    {
       "title": "AJ Bell admits intruder accessed customer account information",
       "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
       "summary": "Another British investment platform falls victim to a security breach in less than a week",
@@ -4891,16 +5048,6 @@
       "published_at": "2026-12-15T07:53:41+00:00"
     },
     {
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "raw_context": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T07:53:08+00:00"
-    },
-    {
       "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
       "url": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
       "summary": "Seventy-five MPs tell PM that expert-led briefing is best way to explain threat and encourage public to act. The government must “level with people”…",
@@ -4936,8 +5083,8 @@
       "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
       "raw_context": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
       "image": "",
-      "source": "BBC Science",
-      "category": "Earth",
+      "source": "BBC World",
+      "category": "World",
       "published_at": "2026-12-15T04:14:31+00:00"
     },
     {
@@ -5031,7 +5178,7 @@
       "published_at": "2026-12-15T01:00:12+00:00"
     },
     {
-      "title": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+      "title": "I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving",
       "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
       "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
       "raw_context": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
@@ -5101,26 +5248,6 @@
       "published_at": "2026-12-15T00:36:25+00:00"
     },
     {
-      "title": "New NYC subway video shows moments before Jacky Liang's beating death",
-      "url": "https://www.cbsnews.com/video/new-nyc-subway-video-shows-moments-before-jacky-liangs-beating-death/",
-      "summary": "Warning: Disturbing video. A 17-year-old, one of the three suspects charged in the murder of Jacky Liang, will be tried as an adult. Shanelle Kaul has…",
-      "raw_context": "Warning: Disturbing video. A 17-year-old, one of the three suspects charged in the murder of Jacky Liang, will be tried as an adult. Shanelle Kaul has more details on Monday's court proceedings.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T00:34:31+00:00"
-    },
-    {
-      "title": "Massive storm causes Florida flooding, Midwestern snow and hundreds of canceled flights",
-      "url": "https://www.cbsnews.com/video/massive-storm-causes-florida-flooding-midwestern-snow-hundreds-canceled-flights/",
-      "summary": "A large storm system affected tens of millions of people across the eastern half of the U.S. on Monday. It caused floods in Florida, while bringing snow…",
-      "raw_context": "A large storm system affected tens of millions of people across the eastern half of the U.S. on Monday. It caused floods in Florida, while bringing snow to the Plains and Midwest. Skyler Henry reports on the damage and Rob Marciano has the forecast.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T00:30:47+00:00"
-    },
-    {
       "title": "AFRINIC exits receivership as court finds election results stand",
       "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
       "summary": "Regional internet registry still faces 40 unresolved court cases",
@@ -5131,16 +5258,6 @@
       "published_at": "2026-12-14T23:39:25+00:00"
     },
     {
-      "title": "The Internet Is Losing Its Mind Over This Bucket",
-      "url": "https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html",
-      "summary": "It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.",
-      "raw_context": "It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T23:35:46+00:00"
-    },
-    {
       "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
       "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
       "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports…",
@@ -5149,36 +5266,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-14T23:29:12+00:00"
-    },
-    {
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "raw_context": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T23:27:58+00:00"
-    },
-    {
-      "title": "Remains of 28 People Are Found in Stolen Moving Truck in California",
-      "url": "https://www.nytimes.com/2026/12/14/us/human-remains-stolen-truck-torrance-california.html",
-      "summary": "The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police…",
-      "raw_context": "The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police said.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T23:10:37+00:00"
-    },
-    {
-      "title": "Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html",
-      "summary": "She’s leaving the Senate just as Democrats claim a big majority.",
-      "raw_context": "She’s leaving the Senate just as Democrats claim a big majority.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T23:02:00+00:00"
     },
     {
       "title": "Morocco appoints first ambassador to Israel to deepen ties",
@@ -5219,16 +5306,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-14T21:38:06+00:00"
-    },
-    {
-      "title": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
-      "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
-      "summary": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.",
-      "raw_context": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T21:25:55+00:00"
     },
     {
       "title": "The EPA is about to pull the plug on 30 years of environmental records",
@@ -5391,10 +5468,10 @@
       "published_at": "2026-12-14T13:33:39+00:00"
     },
     {
-      "title": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges",
+      "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
       "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
-      "summary": ". The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a…",
-      "raw_context": ". The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
+      "summary": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional…",
+      "raw_context": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -5419,16 +5496,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-14T13:00:52+00:00"
-    },
-    {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "raw_context": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T12:31:22+00:00"
     },
     {
       "title": "What utilities must balance in the year ahead",
@@ -5539,16 +5606,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-13T22:01:51+00:00"
-    },
-    {
-      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "raw_context": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-13T16:00:00+00:00"
     },
     {
       "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
