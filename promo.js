@@ -224,9 +224,16 @@
     ]
   };
 
+  const GENERAL_FALLBACK_STORES = ["lojesi", "sleepershoulder", "lumivorah"];
+
   let products = [];
   let idx = 0;
   const impressionsSent = {};
+
+  function isHomePage() {
+    const p = (window.location.pathname || "/").toLowerCase();
+    return p === "" || p === "/" || p === "/index.html" || p.endsWith("/index.html");
+  }
 
   function isAlertsPage() {
     const p = (window.location.pathname || "").toLowerCase();
@@ -259,7 +266,7 @@
     return /\b(storm|tornado|hurricane|flood|blackout|power outage|grid outage|electrical outage|water outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|readiness|72-hour|backup power|generator|substation|ercot|nerc|ferc|fema|noaa|evacuation|boil water)\b/i.test(getArticleText());
   }
 
-  function detectStore() {
+  function detectDirectStore() {
     if (isAlertsPage() || isGuidesPage() || isEmergencyArticle()) {
       return "elesurvivor";
     }
@@ -358,20 +365,43 @@
     return list.slice(offset).concat(list.slice(0, offset));
   }
 
-  function pickProducts() {
+  function pickProducts(allowGeneralFallback) {
     const hash = hashPathname(window.location.pathname);
-    const store = detectStore();
+    const store = detectDirectStore();
     if (store === "elesurvivor") {
       const topic = detectEleSurvivorTopic();
       if (topic) {
         const rotatedPrimary = rotateByHash(toProducts(topic.primary), hash);
-        return rotatedPrimary.concat(toProducts(topic.secondary));
+        return {
+          products: rotatedPrimary.concat(toProducts(topic.secondary)),
+          isFallback: false
+        };
       }
-      return rotateByHash(toProducts(STORE_HANDLES.elesurvivor), hash);
+      return {
+        products: rotateByHash(toProducts(STORE_HANDLES.elesurvivor), hash),
+        isFallback: false
+      };
     }
-    const handles = store ? STORE_HANDLES[store] : null;
-    if (!handles || !handles.length) return [];
-    return rotateByHash(toProducts(handles), hash);
+    if (store) {
+      const handles = STORE_HANDLES[store];
+      if (!handles || !handles.length) return { products: [], isFallback: false };
+      return {
+        products: rotateByHash(toProducts(handles), hash),
+        isFallback: false
+      };
+    }
+    if (!allowGeneralFallback) {
+      return { products: [], isFallback: false };
+    }
+    const fallbackStore = GENERAL_FALLBACK_STORES[hash % GENERAL_FALLBACK_STORES.length];
+    const fallbackHandles = STORE_HANDLES[fallbackStore] || [];
+    if (!fallbackHandles.length) return { products: [], isFallback: false };
+    const skuHash = Math.floor(hash / GENERAL_FALLBACK_STORES.length);
+    const rotated = rotateByHash(toProducts(fallbackHandles), skuHash);
+    return {
+      products: rotated.slice(0, 1),
+      isFallback: true
+    };
   }
 
   function buildEventPayload(placement, product) {
@@ -596,15 +626,20 @@
   }
 
   function init() {
+    if (isHomePage()) return;
     const artBody = document.querySelector(".art-body");
     const hasArticle = Boolean(artBody && (window.location.pathname.indexOf("/articles/") === 0 || (artBody.textContent || "").trim().length > 0));
     if (!isAlertsPage() && !isGuidesPage() && !hasArticle) return;
-    products = pickProducts();
+    const hasSidebar = Boolean(document.querySelector(".article-sidebar"));
+    const selection = pickProducts(hasArticle && hasSidebar);
+    products = selection.products;
     if (!products || !products.length) return;
     idx = 0;
     mountDesktopRail();
-    mountMobileInArticle();
-    mountMobileStickyBar();
+    if (!selection.isFallback) {
+      mountMobileInArticle();
+      mountMobileStickyBar();
+    }
     render();
   }
 
