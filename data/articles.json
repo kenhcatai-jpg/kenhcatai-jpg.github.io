@@ -7963,5 +7963,113 @@
     "image_source_url": "https://pixabay.com/photos/coding-programming-working-macbook-924920/",
     "image_license_name": "Pixabay Content License",
     "image_license_url": "https://pixabay.com/service/license-summary/"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523": {
+    "byline": "MWN Tech & Silicon Valley Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Meta is physically dismantling and scanning thousands of books to feed its artificial intelligence models after legal pressure recently forced a pivot away from pirated digital datasets, according to court documents reported by The Register.",
+      "## What Happened",
+      "The details emerged from a July 2023 lawsuit filed by comedian Sarah Silverman and a group of authors who accuse Meta of using their copyrighted work without permission. New court documents filed in November reveal that Meta opted for a massive physical scanning operation after a judge criticized the company for training its Llama models on pirated ebook repositories. Internal records show that when Meta engineers tried to remove the disputed digital data in experiments, the performance of their AI models dropped significantly.",
+      "To bypass the copyright hurdles that plague digital scraping, Meta appears to be following a strategy used in the Anthropic playbook. A judge in a separate case involving Anthropic suggested that ingesting physical books for machine learning might qualify as fair use under U.S. law, provided the physical copies are destroyed immediately after scanning. By literally ripping the spines off books and digitizing the pages, Meta hopes to build a proprietary library that satisfies legal requirements while providing the high-quality linguistic data needed to compete with OpenAI. More details on the technical shift can be found at [https://mwnews.com/tech/meta-llama-data-pivot]. For related coverage, read our report on [Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops](/articles/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-age-1abf97.html).",
+      "## Why It Matters for U.S. Households",
+      "For American families and independent creators, this development signals a shift in how personal and intellectual property is valued in the age of automation. If the courts uphold the idea that destroying a physical object grants a corporation the right to use its contents for profit, it sets a precedent that could affect everything from digital libraries to personal records. Authors who rely on royalties to sustain their households face a future where their life’s work is consumed by a machine that then competes against them in the marketplace. You can read more about the economic impact on creators here [https://mwnews.com/economy/ai-impact-on-creative-jobs].",
+      "This strategy also highlights the extreme lengths tech giants go to secure data as the supply of human-written text on the open web begins to dry up. U.S. consumers may notice that the AI tools they use daily are increasingly built on a foundation of data acquired through legal loopholes rather than transparent partnerships. As these companies race to dominate the home and office, the trade-off between technological progress and the protection of creative labor becomes a central tension for the American economy.",
+      "## Key Takeaways & Practical Checklist",
+      "- Meta is transitioning from controversial digital datasets to large-scale physical book scanning to train its Llama AI models.",
+      "- The company is utilizing a legal loophole where physical books are destroyed after scanning to potentially qualify for fair use protections.",
+      "- Authors including Sarah Silverman continue to challenge these practices in court, seeking compensation for the use of their intellectual property.",
+      "- Internal Meta experiments revealed that removing copyrighted books caused a measurable decline in AI performance and reasoning capabilities.",
+      "The legal battle now hinges on whether the physical destruction of a book truly nullifies the copyright protections of the ideas and words contained within its pages. Federal judges must decide if this mechanical loophole creates an unfair advantage for trillion-dollar tech firms at the expense of the American creative class. This decision will determine the future of intellectual property rights as the tech industry moves toward a reality where every written word is viewed as raw fuel for a server farm. Readers nationwide can monitor federal advisories via our [live U.S. severe weather alerts and 72-hour preparedness tracker](/alerts.html)."
+    ],
+    "faqs": [
+      {
+        "q": "Why is Meta destroying physical books for AI training?",
+        "a": "Meta is scanning and destroying physical books to potentially qualify for fair use legal protections after a judge criticized the company for using pirated digital ebook datasets."
+      },
+      {
+        "q": "How does removing book data affect Meta's AI performance?",
+        "a": "According to court documents, Meta observed a performance hit in experiments where pirated ebook data was removed from the training process."
+      }
+    ],
+    "written_at": "2026-12-15T08:05:47.379777+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-age-1abf97.html",
+        "anchor": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops"
+      },
+      {
+        "kind": "alerts_hub",
+        "matched": "federal",
+        "href": "/alerts.html",
+        "anchor": "live U.S. severe weather alerts and 72-hour preparedness tracker"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-age-1abf97.html",
+      "anchor": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops"
+    },
+    "card_summary": "Meta is physically dismantling and scanning thousands of books to feed its artificial intelligence models after legal pressure recently forced a pivot…",
+    "image": "https://mwnwire.live/assets/images/a2a4f7079f.webp?v=639bf25c",
+    "image_credit": "Photo: Schäferle / Pixabay",
+    "image_source_url": "https://pixabay.com/photos/server-space-the-server-room-dark-2160321/",
+    "image_license_name": "Pixabay Content License",
+    "image_license_url": "https://pixabay.com/service/license-summary/"
+  },
+  "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss": {
+    "byline": "MWN Markets & Economy Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "For the first time in over three years, wage growth has stalled against the cost of living, with BBC Business reporting that regular earnings growth slowed to 3.4% in the three months ending in October. This flatlining of real wages marks a significant shift for workers who previously relied on pay bumps to outpace inflation.",
+      "## What Happened",
+      "The latest data highlights a cooling labor market where the rapid pay increases seen during the post-pandemic recovery have finally met the ceiling of persistent price pressures. According to BBC Business, while nominal pay continues to rise, the gains are effectively neutralized once inflation is factored into the calculation. This leaves the average worker with no additional purchasing power despite receiving a larger paycheck than they did a year ago.",
+      "This stagnation ends a multi-year streak where employees held enough leverage to demand raises that exceeded the rate of inflation. The 3.4% growth rate represents a cooling from previous quarters, indicating that employers are likely tightening budgets as economic uncertainty persists. The figures suggest that the buffer many households used to manage rising costs for essentials like energy and groceries has evaporated. Market analysts note that this equilibrium between pay and prices is the first instance of its kind since the early stages of the recovery period. For related coverage, read our report on [Will the Nvidia scandal help rival chip makers](/articles/will-the-nvidia-scandal-help-rival-chip-makers-c11990.html).",
+      "## Why It Matters for U.S. Households",
+      "For American families, this trend mirrors a broader global cooling of labor markets that often precedes shifts in domestic hiring and spending. When pay fails to outstrip price rises, the psychological impact on consumers is immediate, often leading to a pullback in discretionary spending. This shift can ripple through the economy, affecting everything from retail sales to the demand for new housing and vehicles. U.S. investors should see this as a signal that the era of aggressive wage-push inflation may be ending, which has direct implications for corporate profit margins and interest rate expectations.",
+      "Investors and retirement savers should note how these labor dynamics influence central bank decisions. If wage growth continues to stall, it reduces the pressure on prices but also signals a potential slowdown in economic output. For those managing 401(k) plans or personal portfolios, a period of stagnant real wages often correlates with tighter household budgets and increased reliance on credit. This can heighten financial risk across the broader market if consumer debt begins to outpace the ability to pay as real income growth vanishes.",
+      "## Key Takeaways & Practical Checklist",
+      "- Review monthly household budgets to identify where rising costs for staples might be outpacing current stagnant income levels.",
+      "- Evaluate personal debt levels and consider prioritizing high-interest obligations as real income growth plateaus across the workforce.",
+      "- Monitor local labor market conditions to assess if individual industry sectors are still offering competitive pay adjustments that exceed the 3.4% benchmark.",
+      "- Reassess long-term savings goals to ensure they remain realistic in an environment where purchasing power is no longer expanding month-over-month.",
+      "The current balance between earnings and inflation puts the burden on corporate leaders to decide whether to absorb higher costs or pass them on to a consumer base with diminishing real income. This tension will define the next cycle of contract negotiations and retail pricing strategies across major industries. The outcome depends on whether productivity gains can eventually restart the engine of real wage growth without reigniting inflationary pressures. Readers nationwide can monitor federal advisories via our [live U.S. severe weather alerts and 72-hour preparedness tracker](/alerts.html)."
+    ],
+    "faqs": [
+      {
+        "q": "Why did wage growth stop beating inflation according to the latest report?",
+        "a": "Regular earnings growth slowed to 3.4% in the three months to October, which exactly matched the impact of inflation and resulted in zero real-term pay growth."
+      },
+      {
+        "q": "How long has it been since inflation matched or exceeded wage growth?",
+        "a": "This marks the first time in more than three years that pay growth has failed to outpace the rising cost of goods and services."
+      }
+    ],
+    "written_at": "2026-12-15T08:07:16.594594+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/will-the-nvidia-scandal-help-rival-chip-makers-c11990.html",
+        "anchor": "Will the Nvidia scandal help rival chip makers"
+      },
+      {
+        "kind": "alerts_hub",
+        "matched": "federal",
+        "href": "/alerts.html",
+        "anchor": "live U.S. severe weather alerts and 72-hour preparedness tracker"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/will-the-nvidia-scandal-help-rival-chip-makers-c11990.html",
+      "anchor": "Will the Nvidia scandal help rival chip makers"
+    },
+    "card_summary": "For the first time in over three years, wage growth has stalled against the cost of living, with BBC Business reporting that regular earnings growth…",
+    "image": "https://mwnwire.live/assets/images/eb49ff5043.webp?v=52ffa789",
+    "image_credit": "Photo: alisdare1 / Openverse (CC BY-SA)",
+    "image_source_url": "https://www.flickr.com/photos/59952459@N08/51981171207",
+    "image_license_name": "CC BY-SA",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   }
 }
