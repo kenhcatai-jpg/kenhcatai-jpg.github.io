@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-14T22:05:31.059783+00:00",
-  "total": 439,
+  "updated_at": "2026-12-15T00:05:26.614339+00:00",
+  "total": 444,
   "articles": [
+    {
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia faces a leadership crisis as a scandal involving its CEO threatens to disrupt the dominant position of the world’s most valuable semiconductor…",
+      "raw_context": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "image": "https://mwnwire.live/assets/images/c1199073b7.webp?v=0e8a6c39",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T00:03:13+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@maxence_pira?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Maxence Pira</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Nvidia faces a leadership crisis as a scandal involving its CEO threatens to disrupt the dominant position of the world’s most valuable semiconductor…"
+    },
+    {
+      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+      "summary": "Chinese-speaking cyberattackers used an agentic AI framework to breach NASA and the Department of Energy by exploiting a critical Microsoft .NET flaw…",
+      "raw_context": "Security firms say Chinese-speaking attackers attempted to hit NASA, the US Department of Energy, national laboratories, and national security facilities by using an agentic AI framework to exploit NemesIIS (CVE-2026-142748), a critical Microsoft .NET Framework flaw. The attackers abused the security hole to plant webshells on US government servers just hours after working proof-of-concept attacks became available and a day after Microsoft patched the flaw , according to security firms that found exposed servers containing attack workflows and tooling used in the intrusions. As of Saturday, threat intelligence firm SOCRadar said its logs have recorded 150 webshells on 92 servers across 78 organizations, with SYSTEM-level execution achieved on 38 hosts. “Code also ran on 25 more hosts where no shell could be written, which brings the total to 96 organizations with confirmed code execution,” SOCRadar said . British cybersecurity company Infrawatch, which has also been tracking the…",
+      "image": "https://mwnwire.live/assets/images/462bf11c43.webp?v=80a752df",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T21:15:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@lightsabercollection?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Lightsaber Collection</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Chinese-speaking cyberattackers used an agentic AI framework to breach NASA and the Department of Energy by exploiting a critical Microsoft .NET flaw…"
+    },
     {
       "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
       "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
@@ -11,11 +35,11 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-14T19:04:49+00:00",
+      "card_summary": "Chief Raoni Metuktire, the Kayapó leader who transformed the defense of the Amazon into a global movement for Indigenous rights, has died at 94…",
       "image_credit": "Photo: Valter Campanato/ABr / Wikimedia Commons (CC BY 3.0 br)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Cacique_Raoni_(2013).jpg",
       "image_license_name": "CC BY 3.0 br",
-      "image_license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
-      "card_summary": "Chief Raoni Metuktire, the Kayapó leader who transformed the defense of the Amazon into a global movement for Indigenous rights, has died at 94…"
+      "image_license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en"
     },
     {
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
@@ -4380,14 +4404,204 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
+      "summary": "Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his…",
+      "raw_context": "Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:57:30+00:00"
+    },
+    {
+      "title": "Border Agent Shooting in ‘Road Rage Incident’ Sparks Demand for Answers",
+      "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
+      "summary": "Few details have emerged in the days since Olivia Kim Quinn was fatally shot by an off-duty federal agent in San Francisco, and no arrests have been made.",
+      "raw_context": "Few details have emerged in the days since Olivia Kim Quinn was fatally shot by an off-duty federal agent in San Francisco, and no arrests have been made.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:53:49+00:00"
+    },
+    {
+      "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
+      "summary": "The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.",
+      "raw_context": "The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:50:01+00:00"
+    },
+    {
+      "title": "The Internet Is Losing Its Mind Over This Bucket",
+      "url": "https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html",
+      "summary": "It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.",
+      "raw_context": "It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T23:35:46+00:00"
+    },
+    {
+      "title": "What really makes people happy? After analysing 1m data points, these researchers think they know",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
+      "summary": "By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say. Lea Tamberg was 19 when she read The Limits…",
+      "raw_context": "By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say. Lea Tamberg was 19 when she read The Limits to Growth, a seminal 1972 report by the Club of Rome thinktank that found the Earth could not sustain present rates of economic and population growth past 2100. It set her off on an intellectual quest. How could we guarantee a good standard of living for all, without trashing the environment?",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-14T23:30:04+00:00"
+    },
+    {
+      "title": "States sue to block rule that would allow sports betting on prediction markets",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports…",
+      "raw_context": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters . In a lawsuit filed on Monday , attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) lacks the authority to impose the rule, which would override state gambling laws. Finalized earlier this month , the CFTC's rule creates a framework for the agency to determine whether a particular event contract goes against the public interest - a change that would open the door to sports bettin … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T23:29:12+00:00"
+    },
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "raw_context": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T23:27:58+00:00"
+    },
+    {
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s…",
+      "raw_context": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-14T23:24:35+00:00"
+    },
+    {
+      "title": "Congress juggles major legislation on key issues in final days",
+      "url": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
+      "summary": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought…",
+      "raw_context": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought bills.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:20:51+00:00"
+    },
+    {
+      "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
+      "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+      "summary": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most…",
+      "raw_context": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:12:38+00:00"
+    },
+    {
+      "title": "Remains of 28 People Are Found in Stolen Moving Truck in California",
+      "url": "https://www.nytimes.com/2026/12/14/us/human-remains-stolen-truck-torrance-california.html",
+      "summary": "The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police…",
+      "raw_context": "The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police said.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:10:37+00:00"
+    },
+    {
+      "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+      "summary": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
+      "raw_context": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:06:58+00:00"
+    },
+    {
+      "title": "Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html",
+      "summary": "She’s leaving the Senate just as Democrats claim a big majority.",
+      "raw_context": "She’s leaving the Senate just as Democrats claim a big majority.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:02:00+00:00"
+    },
+    {
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government. Morocco’s King Mohammed…",
+      "raw_context": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government. Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said Israeli prime minister ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T22:54:23+00:00"
+    },
+    {
+      "title": "The NYC Subway Is Getting More Dangerous. Why?",
+      "url": "https://www.cbsnews.com/video/nyc-subway-getting-more-dangerous-why/",
+      "summary": "Jie Cai \"Jacky\" Liang, a 42-year-old chef and Chinese immigrant, was riding the subway home in Brooklyn when he was punched, kicked and stomped to death…",
+      "raw_context": "Jie Cai \"Jacky\" Liang, a 42-year-old chef and Chinese immigrant, was riding the subway home in Brooklyn when he was punched, kicked and stomped to death on the platform. Three teenagers, now ages 13, 15 and 17, have been charged in connection with the attack. His death has prompted vigils across the country and a loud argument about what's broken in New York's subway system. Today, Rafael Mangual of the Manhattan Institute explains why crime in New York City is falling above ground but rising underground, and takes on the question: How much safety are we entitled to?",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T22:52:00+00:00"
+    },
+    {
+      "title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
+      "summary": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are…",
+      "raw_context": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T22:41:00+00:00"
+    },
+    {
+      "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+      "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+      "summary": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.",
+      "raw_context": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T22:29:21+00:00"
+    },
+    {
       "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
       "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-      "summary": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
-      "raw_context": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
+      "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for…",
+      "raw_context": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
       "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-14T22:03:12+00:00"
+      "published_at": "2026-12-14T22:25:15+00:00"
+    },
+    {
+      "title": "Congress Votes to Legalize Supersonic Flight Over U.S.",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
+      "summary": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be…",
+      "raw_context": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T22:03:06+00:00"
+    },
+    {
+      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+      "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch up",
+      "raw_context": "Meta is literally tearing apart physical books before sucking their contents into its AI-training machines as it races to catch competitors who have more training data, according to new court documents filed in November. The documents pertain to a case filed in July 2023 by comedian Sarah Silverman and other authors accusing Meta of copying books without permission and training its models on their content without paying authors. The authors have filed a similar, separate case against OpenAI. After a prior ruling scolding Meta for training on pirated ebooks , Zuckercorp took a page out of Anthropic’s playbook and pivoted to mass-scale physical book training, according to the latest court docments. A judge in the Anthropic case decided last year that ingesting physical books to train AI counted as fair use as long as the books were destroyed after scanning. In the Meta case, one new exhibit [PDF] detailed the performance hit Meta observed in experiments that removed pirated ebook…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T22:02:00+00:00"
     },
     {
       "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
@@ -4420,26 +4634,6 @@
       "published_at": "2026-12-14T21:57:00+00:00"
     },
     {
-      "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
-      "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
-      "summary": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most…",
-      "raw_context": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T21:49:22+00:00"
-    },
-    {
-      "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
-      "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
-      "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
-      "raw_context": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T21:49:15+00:00"
-    },
-    {
       "title": "Golden Trump Statue Greets G20 Dignitaries",
       "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
       "summary": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.",
@@ -4453,21 +4647,11 @@
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
       "summary": "The NemesIIS fallout is still very much in play.",
-      "raw_context": "New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend as hackers—likely using powerful AI-assisted frameworks—breached dozens of government sites and hundreds of third-party systems in the US, researchers are reporting. The vulnerability, tracked under the name NemesISS and the designation CVE-2026-142748, allows attackers to execute malicious code on IIS, the webserver included in Windows. Its severity is rated at 9.8 out of a possible 10. As reported last week , NemesISS attacks began within hours of Microsoft patching it on Tuesday as part of its monthly update release. As of Thursday, researchers at Huntress said more than 3,000 servers in 2,724 customer organizations had been “impacted.” Defenders said that any server that hadn’t installed the patch within the first several hours of its release should consider themselves compromised. The threat is dire. Over the weekend, researchers tracked fresh waves of attacks that underscored the prudence…",
+      "raw_context": "New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend as hackers—likely using powerful AI-assisted frameworks—breached dozens of government sites and hundreds of third-party systems in the US, researchers are reporting. The vulnerability, tracked under the name NemesIIS and the designation CVE-2026-142748, allows attackers to execute malicious code on IIS, the webserver included in Windows. Its severity is rated at 9.8 out of a possible 10. As reported last week , NemesIIS attacks began within hours of Microsoft patching it on Tuesday as part of its monthly update release. As of Thursday, researchers at Huntress said more than 3,000 servers in 2,724 customer organizations had been “impacted.” Defenders said that any server that hadn’t installed the patch within the first several hours of its release should consider themselves compromised. The threat is dire. Over the weekend, researchers tracked fresh waves of attacks that underscored the prudence…",
       "image": "",
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-14T21:38:06+00:00"
-    },
-    {
-      "title": "Congress juggles major legislation on key issues in final days",
-      "url": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
-      "summary": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought…",
-      "raw_context": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought bills.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T21:33:31+00:00"
     },
     {
       "title": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
@@ -4480,16 +4664,6 @@
       "published_at": "2026-12-14T21:25:55+00:00"
     },
     {
-      "title": "Trump Uses Misleading Arguments to Push His D.C. Construction Projects",
-      "url": "https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html",
-      "summary": "President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about…",
-      "raw_context": "President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T21:22:02+00:00"
-    },
-    {
       "title": "Trump Administration Halts Disaster Aid to Minnesota",
       "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
       "summary": "The decision follows months of accusations by the president and his top officials that the Democratic-led state has tolerated rampant abuse of federal…",
@@ -4500,16 +4674,6 @@
       "published_at": "2026-12-14T21:17:59+00:00"
     },
     {
-      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
-      "summary": "From break-in to webshell and SYSTEM-level execution in under 13 hours",
-      "raw_context": "Security firms say Chinese-speaking attackers attempted to hit NASA, the US Department of Energy, national laboratories, and national security facilities by using an agentic AI framework to exploit NemesIIS (CVE-2026-142748), a critical Microsoft .NET Framework flaw. The attackers abused the security hole to plant webshells on US government servers just hours after working proof-of-concept attacks became available and a day after Microsoft patched the flaw , according to security firms that found exposed servers containing attack workflows and tooling used in the intrusions. As of Saturday, threat intelligence firm SOCRadar said its logs have recorded 150 webshells on 92 servers across 78 organizations, with SYSTEM-level execution achieved on 38 hosts. “Code also ran on 25 more hosts where no shell could be written, which brings the total to 96 organizations with confirmed code execution,” SOCRadar said . British cybersecurity company Infrawatch, which has also been tracking the…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T21:15:00+00:00"
-    },
-    {
       "title": "Warren Buffett leaves Berkshire HQ workers at least $100K each",
       "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
       "summary": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and…",
@@ -4518,26 +4682,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-14T21:08:00+00:00"
-    },
-    {
-      "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
-      "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
-      "summary": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.",
-      "raw_context": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T21:06:24+00:00"
-    },
-    {
-      "title": "Congress Votes to Legalize Supersonic Flight Over U.S.",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
-      "summary": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be…",
-      "raw_context": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T20:53:35+00:00"
     },
     {
       "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
@@ -4600,16 +4744,6 @@
       "published_at": "2026-12-14T20:12:46+00:00"
     },
     {
-      "title": "Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars",
-      "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
-      "summary": "Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.",
-      "raw_context": "Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T20:11:20+00:00"
-    },
-    {
       "title": "Maps and charts show record number of measles cases in U.S. this year",
       "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
       "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't…",
@@ -4618,16 +4752,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-14T19:57:00+00:00"
-    },
-    {
-      "title": "Questions Swirl After Off-Duty Federal Border Agent Fatally Shoots Woman",
-      "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
-      "summary": "The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.",
-      "raw_context": "The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T19:42:53+00:00"
     },
     {
       "title": "One label is about to change how you shop online",
@@ -4648,6 +4772,16 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-14T19:38:11+00:00"
+    },
+    {
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "raw_context": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T19:35:45+00:00"
     },
     {
       "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
@@ -4688,16 +4822,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-14T19:15:00+00:00"
-    },
-    {
-      "title": "After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child",
-      "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
-      "summary": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
-      "raw_context": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T19:14:02+00:00"
     },
     {
       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
@@ -4785,19 +4909,9 @@
       "summary": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is…",
       "raw_context": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
+      "source": "NYT Business",
+      "category": "Business",
       "published_at": "2026-12-14T18:07:08+00:00"
-    },
-    {
-      "title": "Repaying student loans? You have until year-end for a rate cut.",
-      "url": "https://www.cbsnews.com/news/student-loan-autopay-rate-reduction-deadline/",
-      "summary": "Savings will vary depending on the size of a borrower's loan, the repayment timeline and the original interest rate.",
-      "raw_context": "Savings will vary depending on the size of a borrower's loan, the repayment timeline and the original interest rate.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T18:06:37+00:00"
     },
     {
       "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
@@ -4840,16 +4954,6 @@
       "published_at": "2026-12-14T17:40:00+00:00"
     },
     {
-      "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
-      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-      "summary": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire…",
-      "raw_context": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T17:38:50+00:00"
-    },
-    {
       "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
       "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
       "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its…",
@@ -4890,16 +4994,6 @@
       "published_at": "2026-12-14T17:10:38+00:00"
     },
     {
-      "title": "What Is the G20?",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html",
-      "summary": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of…",
-      "raw_context": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world’s economic output.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T17:00:22+00:00"
-    },
-    {
       "title": "Gemini AI is getting a Muse-like agentic makeover",
       "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
       "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up…",
@@ -4914,6 +5008,16 @@
       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
       "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
       "raw_context": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "raw_context": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
       "image": "",
       "source": "TechCrunch AI",
       "category": "Innovation",
@@ -4960,26 +5064,6 @@
       "published_at": "2026-12-14T16:03:02+00:00"
     },
     {
-      "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
-      "summary": "SPONSORED FEATURE: Agentic AI sprawl is the new threa",
-      "raw_context": "Anyone running a business knows that managing people is difficult. Deciding who should do what and who's doing what they shouldn't is challenging enough. Now imagine that those people work at digital speed everywhere in the business. They're taking it into their own hands to visit parts of the building where they shouldn't go and sharing credentials to gain access. And there are tens or even hundreds of thousands of them. That's the problem facing organizations in an era of agentic AI. We're in a period of unprecedented sprawl as small autonomous digital agents spread across teams and environments with no consistent way to oversee them. It's the next stage of shadow AI, and it has Brian Trzupek, SVP of product at DigiCert, worried. Agentic AI is evolving so quickly that the shape of the problem is changing too quickly for organizations to keep up, he warns. \"Every two weeks there is a whole new class of agents that was born without you even understanding that it happened,\" he says.…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T16:00:00+00:00"
-    },
-    {
-      "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
-      "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-      "summary": "Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays.…",
-      "raw_context": "Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases , or the continued hype surrounding Grand Theft Auto VI , a game that delivered beyond players’ wildest expectations. Well, today there’s good news as a PS5 restock just went live. You can buy the digital edition of the PS5 for $599.99 at Amazon , and the PS5 Pro for $899.99, also at Amazon . Sony PlayStation 5. Sony’s slim PlayStation 5 comes in two models: one with a removable disc drive, and one that ships without it. Both have dual front-facing USB-C ports, a slightly smaller and lighter design. Where to Buy: $599.99 at Amazon (digital version) . Sony PlayStation 5 Pro. The mid-generation successor to the PlayStation 5, the PS5 Pro delivers smoother, better-looking graphics…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T15:59:39+00:00"
-    },
-    {
       "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
       "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
       "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
@@ -5022,8 +5106,8 @@
     {
       "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
       "url": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
-      "summary": ". A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include “sufficient transition…",
-      "raw_context": ". A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include “sufficient transition periods” in any new restrictions.",
+      "summary": ". A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include “sufficient transition…",
+      "raw_context": ". A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include “sufficient transition periods” in any new restrictions.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -5060,10 +5144,10 @@
       "published_at": "2026-12-14T13:29:57+00:00"
     },
     {
-      "title": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges",
+      "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
       "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
-      "summary": ". The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a…",
-      "raw_context": ". The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
+      "summary": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional…",
+      "raw_context": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -5220,16 +5304,6 @@
       "published_at": "2026-12-14T00:00:05+00:00"
     },
     {
-      "title": "Should India's bank customers be worried about their money?",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "raw_context": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-13T23:34:11+00:00"
-    },
-    {
       "title": "Asian communities grapple with fears of hate following killing of Jacky Liang",
       "url": "https://www.npr.org/2026/12/13/nx-s1-6072203/asian-communities-grapple-with-fears-of-hate-following-killing-of-jacky-liang",
       "summary": "The fatal attack of Chinese immigrant Liang \"Jacky\" Jiecai on a New York subway train has spurred diverse reactions from Asian American communities.",
@@ -5260,7 +5334,7 @@
       "published_at": "2026-12-13T22:01:43+00:00"
     },
     {
-      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
       "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
       "raw_context": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
@@ -5278,16 +5352,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-13T12:45:12+00:00"
-    },
-    {
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-      "raw_context": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-13T06:01:25+00:00"
     },
     {
       "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
@@ -5388,16 +5452,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-10T21:02:53+00:00"
-    },
-    {
-      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers. Tell us: are you affected by UK’s ban on entries…",
-      "raw_context": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers. Tell us: are you affected by UK’s ban on entries from Eritrea? . All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-10T17:42:51+00:00"
     },
     {
       "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
