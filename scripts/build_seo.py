@@ -1323,6 +1323,17 @@ def build_readiness_hub_html(
 """
 
 
+def _write_if_changed(path: Path, content: str) -> bool:
+    if path.exists():
+        try:
+            if path.read_text(encoding="utf-8") == content:
+                return False
+        except Exception:
+            pass
+    path.write_text(content, encoding="utf-8")
+    return True
+
+
 def _resolve_static_lastmod(
     rel_paths: list[str],
     now_iso: str,
@@ -1487,6 +1498,7 @@ def main():
             cid = infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), reports.get(a["url"]))
             readiness_by_cluster.setdefault(cid, []).append((a, slug))
 
+    written_html = 0
     for a, slug in selected:
         related = [(ra, rslug) for ra, rslug in selected if rslug != slug and ra["category"] == a["category"]][:4]
         if len(related) < 4:
@@ -1495,10 +1507,11 @@ def main():
         if (a.get("category") or "").strip().lower() == "readiness":
             cid = infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), reports.get(a["url"]))
             cluster_sibs = [(ra, rs) for ra, rs in readiness_by_cluster.get(cid, []) if rs != slug]
-        (out_dir / f"{slug}.html").write_text(
+        if _write_if_changed(
+            out_dir / f"{slug}.html",
             build_article_html(a, slug, reports.get(a["url"]), related, cluster_siblings=cluster_sibs),
-            encoding="utf-8",
-        )
+        ):
+            written_html += 1
 
     for u, rep in reports.items():
         if isinstance(rep, dict) and rep.get("noindex"):
@@ -1517,11 +1530,11 @@ def main():
                     if new_txt != txt:
                         html_path.write_text(new_txt, encoding="utf-8")
 
-    Path("data/slugs.json").write_text(json.dumps(slug_map, indent=2), encoding="utf-8")
+    _write_if_changed(Path("data/slugs.json"), json.dumps(slug_map, indent=2))
 
     now_dt = datetime.now(timezone.utc)
     now_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%S+00:00")
-    Path("readiness.html").write_text(build_readiness_hub_html(selected, reports, now_dt), encoding="utf-8")
+    _write_if_changed(Path("readiness.html"), build_readiness_hub_html(selected, reports, now_dt))
     home_feed = build_home_feed(selected, news.get("updated_at") or now_iso)
     Path("data/home_feed.json").write_text(
         json.dumps(home_feed, ensure_ascii=False, separators=(",", ":")),
@@ -1601,7 +1614,7 @@ def main():
                 f"  </url>"
             )
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls_xml) + "\n</urlset>\n"
-    Path("sitemap.xml").write_text(sitemap, encoding="utf-8")
+    _write_if_changed(Path("sitemap.xml"), sitemap)
     news_sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -1609,13 +1622,13 @@ def main():
         'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
         + "\n".join(news_urls_xml) + "\n</urlset>\n"
     )
-    Path("news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
-    Path("CNAME").write_text("mwnwire.live\n", encoding="utf-8")
-    Path("robots.txt").write_text(
+    _write_if_changed(Path("news-sitemap.xml"), news_sitemap)
+    _write_if_changed(Path("CNAME"), "mwnwire.live\n")
+    _write_if_changed(
+        Path("robots.txt"),
         f"User-agent: *\nAllow: /\n\n"
         f"Sitemap: {BASE_URL}/sitemap.xml\n"
         f"Sitemap: {BASE_URL}/news-sitemap.xml\n",
-        encoding="utf-8",
     )
 
     rss_items = []
@@ -1651,10 +1664,10 @@ def main():
         f'    <lastBuildDate>{format_datetime(now_dt, usegmt=True)}</lastBuildDate>\n'
         + "\n".join(rss_items) + "\n  </channel>\n</rss>\n"
     )
-    Path("feed.xml").write_text(feed_xml, encoding="utf-8")
-    Path("llms.txt").write_text(build_llms_txt(selected), encoding="utf-8")
+    _write_if_changed(Path("feed.xml"), feed_xml)
+    _write_if_changed(Path("llms.txt"), build_llms_txt(selected))
     ssr_count = inject_index_ssr(selected, reports)
-    print(f"Built {len(selected)} static SEO HTML pages, data/home_feed.json ({len(home_feed['articles'])} items), sitemap.xml, news-sitemap.xml ({len(news_urls_xml)} URLs), robots.txt, feed.xml, llms.txt, and {ssr_count} SSR links in index.html.")
+    print(f"Built {len(selected)} static SEO HTML pages ({written_html} changed), data/home_feed.json ({len(home_feed['articles'])} items), sitemap.xml, news-sitemap.xml ({len(news_urls_xml)} URLs), robots.txt, feed.xml, llms.txt, and {ssr_count} SSR links in index.html.")
 
 
 def inject_index_ssr(selected: list[tuple[dict, str]], reports: dict) -> int:
@@ -1754,7 +1767,7 @@ def inject_index_ssr(selected: list[tuple[dict, str]], reports: dict) -> int:
         html_txt,
         flags=re.DOTALL,
     )
-    idx_path.write_text(html_txt, encoding="utf-8")
+    _write_if_changed(idx_path, html_txt)
     return min(10, len(selected))
 
 
