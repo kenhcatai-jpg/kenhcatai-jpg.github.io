@@ -43,6 +43,55 @@ DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "I
 NAV_CATEGORIES = ["US & Canada", "World", "Business", "Innovation", "Earth", "Readiness"]
 HOME_STRIP_CATEGORIES = ("US & Canada", "World", "Business", "Innovation", "Earth", "Readiness")
 
+READINESS_CLUSTERS = [
+    {
+        "id": "blackout_72h",
+        "title": "72-Hour Blackout & Grid Outage Readiness",
+        "desc": "Grid strain, rolling blackouts, refrigerator food safety, backup power checklists, and carbon monoxide safety.",
+        "guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+        "guide_title": "Best 72-Hour Blackout & Power Outage Kit",
+        "guide_anchor": "72-hour blackout and power outage kit guide",
+        "default_states": [("Texas", "texas"), ("California", "california")],
+    },
+    {
+        "id": "winter_freeze",
+        "title": "Winter Freeze & Ice-Storm Home Survival",
+        "desc": "Frozen pipe prevention, safe off-grid home heating, winter blizzard car kits, and cold-weather outages.",
+        "guide": "/guides/winter-freeze-ice-storm-home-survival-kit.html",
+        "guide_title": "Winter Freeze & Ice-Storm Home Survival Kit",
+        "guide_anchor": "winter freeze and ice-storm home survival kit",
+        "default_states": [("Texas", "texas"), ("Minnesota", "minnesota")],
+    },
+    {
+        "id": "hurricane_gobag",
+        "title": "Hurricane, Flood & Evacuation Go-Bag",
+        "desc": "15-minute evacuation go-bags, flash flood driving thresholds, wildfire evacuations, and severe storm prep.",
+        "guide": "/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html",
+        "guide_title": "Hurricane & Severe-Storm Evacuation Go-Bag Checklist",
+        "guide_anchor": "hurricane and severe-storm evacuation go-bag checklist",
+        "default_states": [("Florida", "florida"), ("Louisiana", "louisiana")],
+    },
+    {
+        "id": "water_filtration",
+        "title": "Emergency Water Filtration & Boiling",
+        "desc": "FEMA 1-gallon daily water math, CDC 1-minute boil-water advisory steps, infant formula, and purification.",
+        "guide": "/guides/emergency-water-filtration-storage-guide.html",
+        "guide_title": "Emergency Water Filtration & Storage Guide",
+        "guide_anchor": "emergency water filtration and storage guide",
+        "default_states": [("Louisiana", "louisiana"), ("Arizona", "arizona")],
+    },
+    {
+        "id": "solar_power_bank",
+        "title": "Solar & Off-Grid Emergency Charging",
+        "desc": "Portable solar panel sizing, CPAP battery math, virtual power plants, and multi-day phone battery settings.",
+        "guide": "/guides/solar-power-bank-emergency-charging-guide.html",
+        "guide_title": "Solar Power Bank & Off-Grid Emergency Charging Guide",
+        "guide_anchor": "solar power bank and off-grid emergency charging guide",
+        "default_states": [("California", "california"), ("Texas", "texas")],
+    },
+]
+READINESS_CLUSTER_BY_ID = {c["id"]: c for c in READINESS_CLUSTERS}
+
 US_STATE_LINKS = [
     ("District of Columbia", "district-of-columbia"),
     ("North Carolina", "north-carolina"),
@@ -150,6 +199,119 @@ def _inject_state_link_in_para_html(para_html: str, state_name: str, state_slug:
             parts[idx] = part[:m.start()] + link + part[m.end():]
             return "".join(parts), True
     return para_html, False
+
+
+def infer_readiness_cluster(title: str, summary: str = "", rep: dict | None = None) -> str:
+    if isinstance(rep, dict):
+        for blk_key in ("evergreen_seo", "niche_seo"):
+            blk = rep.get(blk_key)
+            if isinstance(blk, dict):
+                c = str(blk.get("cluster") or "").strip()
+                if c in READINESS_CLUSTER_BY_ID:
+                    return c
+                pil = str(blk.get("pillar") or "").strip().lower()
+                pil_map = {
+                    "winter_pipes": "winter_freeze",
+                    "winter_grid": "winter_freeze",
+                    "winter_freeze": "winter_freeze",
+                    "water_safety": "water_filtration",
+                    "water_filtration": "water_filtration",
+                    "solar_sizing": "solar_power_bank",
+                    "comms_power": "solar_power_bank",
+                    "medical_power": "solar_power_bank",
+                    "solar_power_bank": "solar_power_bank",
+                    "flood_driving": "hurricane_gobag",
+                    "hurricane_prep": "hurricane_gobag",
+                    "hurricane_gobag": "hurricane_gobag",
+                    "food_safety": "blackout_72h",
+                    "grid_safety": "blackout_72h",
+                    "urban_prep": "blackout_72h",
+                    "blackout_72h": "blackout_72h",
+                }
+                if pil in pil_map:
+                    return pil_map[pil]
+    low = f"{title} {summary}".lower()
+    if any(k in low for k in ("pipe", "freeze", "frozen", "winter", "blizzard", "snow", "heat a house", "heat home", "ice storm")):
+        return "winter_freeze"
+    if any(k in low for k in ("hurricane", "evacuat", "wildfire", "flood", "go bag", "go-bag", "tornado")):
+        return "hurricane_gobag"
+    if any(k in low for k in ("water", "boil", "formula", "purify", "filtration", "drought")):
+        return "water_filtration"
+    if any(k in low for k in ("solar", "watt", "cpap", "phone battery", "charging", "virtual power plant", "battery")):
+        return "solar_power_bank"
+    return "blackout_72h"
+
+
+def fit_seo_title(raw_title: str, max_len: int = 60) -> str:
+    txt = re.sub(r"\s+", " ", (raw_title or "").strip())
+    if not txt or len(txt) <= max_len:
+        return txt
+    cut = txt[: max_len - 1].rsplit(" ", 1)[0].rstrip(",;:-|—–")
+    return cut if len(cut) >= 18 else txt[:max_len].rstrip()
+
+
+def inject_readiness_cluster_links(
+    paragraphs: list[str],
+    title: str,
+    cluster_id: str,
+    sibling_articles: list[tuple[str, str]],
+    state_pair: tuple[str, str] | None = None,
+) -> tuple[list[str], bool]:
+    """Ensure Readiness article paragraphs include /alerts/<state>.html, /guides/<cluster>.html, and 1-2 cluster siblings."""
+    if not paragraphs:
+        return paragraphs, False
+    updated = list(paragraphs)
+    joined = " ".join(str(p or "") for p in updated)
+    c_meta = READINESS_CLUSTER_BY_ID.get(cluster_id, READINESS_CLUSTERS[0])
+    changed = False
+
+    prose_idxs = [
+        i for i, p in enumerate(updated)
+        if i > 0 and str(p).strip() and not str(p).strip().startswith(("## ", "### ", "- ", "* ", "|"))
+    ]
+    if not prose_idxs:
+        prose_idxs = [i for i, p in enumerate(updated) if str(p).strip() and not str(p).strip().startswith(("## ", "### "))]
+    if not prose_idxs:
+        return updated, False
+
+    if "/alerts/" not in joined:
+        if state_pair is None:
+            detected = detect_mentioned_states(title, updated, max_states=1)
+            state_pair = detected[0] if detected else c_meta["default_states"][0]
+        st_name, st_slug = state_pair
+        slot = prose_idxs[min(1, len(prose_idxs) - 1)]
+        updated[slot] = updated[slot].rstrip() + (
+            f" Affected residents can monitor [live {st_name} weather alerts and 72-hour blackout checklist](/alerts/{st_slug}.html)."
+        )
+        joined += f" /alerts/{st_slug}.html"
+        changed = True
+
+    if "/guides/" not in joined:
+        guide_href = c_meta["guide"]
+        guide_anchor = c_meta["guide_anchor"]
+        slot = prose_idxs[-1]
+        updated[slot] = updated[slot].rstrip() + (
+            f" For step-by-step kit sizing, review our [{guide_anchor}]({guide_href})."
+        )
+        joined += f" {guide_href}"
+        changed = True
+
+    added_sibs = 0
+    for sib_title, sib_href in sibling_articles:
+        if added_sibs >= 2:
+            break
+        if not sib_href or sib_href in joined:
+            continue
+        clean_t = re.sub(r"[\[\]]", "", sib_title).strip().rstrip(".!?")
+        if len(clean_t) > 85:
+            clean_t = clean_t[:82].rsplit(" ", 1)[0].rstrip(",;:-") + "…"
+        slot = prose_idxs[len(prose_idxs) // 2] if added_sibs == 0 else prose_idxs[max(0, len(prose_idxs) - 2)]
+        updated[slot] = updated[slot].rstrip() + f" See also our related readiness guide: [{clean_t}]({sib_href})."
+        joined += f" {sib_href}"
+        added_sibs += 1
+        changed = True
+
+    return updated, changed
 
 
 def build_home_feed(
@@ -421,7 +583,13 @@ def _render_table_html(rows: list[str]) -> str:
     )
 
 
-def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple[dict, str]]) -> str:
+def build_article_html(
+    a: dict,
+    slug: str,
+    rep: dict | None,
+    related: list[tuple[dict, str]],
+    cluster_siblings: list[tuple[dict, str]] | None = None,
+) -> str:
     url = f"{BASE_URL}/articles/{slug}.html"
     byline = rep.get("byline", "MWN News Desk") if rep else "MWN News Desk"
     read_time = rep.get("read_time", "3 min read") if rep else "1 min briefing"
@@ -598,12 +766,15 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     if src_url.startswith("https://") and "mwnwire.live" not in src_url.lower():
         ld_data["isBasedOn"] = src_url
     ld_json = json.dumps(ld_data, ensure_ascii=False)
+    is_readiness = cat_name.lower() == "readiness"
+    level2_name = "Readiness" if is_readiness else a["category"]
+    level2_url = f"{BASE_URL}/readiness.html" if is_readiness else f"{BASE_URL}/"
     breadcrumb_json = json.dumps({
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{BASE_URL}/"},
-            {"@type": "ListItem", "position": 2, "name": a["category"], "item": f"{BASE_URL}/"},
+            {"@type": "ListItem", "position": 2, "name": level2_name, "item": level2_url},
             {"@type": "ListItem", "position": 3, "name": a["title"][:110], "item": url},
         ],
     }, ensure_ascii=False)
@@ -650,13 +821,50 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
             f'\n        </section>'
         )
     crumb_title = a["title"] if len(a["title"]) <= 68 else a["title"][:65].rstrip() + "…"
+    level2_href = "../readiness.html" if is_readiness else f"../?cat={quote(a['category'])}"
     breadcrumb_html = (
         f'<nav class="breadcrumb" aria-label="Breadcrumb">'
         f'<a href="../">Home</a><span aria-hidden="true">›</span>'
-        f'<a href="../?cat={quote(a["category"])}">{esc(a["category"])}</a><span aria-hidden="true">›</span>'
+        f'<a href="{level2_href}">{esc(a["category"])}</a><span aria-hidden="true">›</span>'
         f'<span aria-current="page">{esc(crumb_title)}</span>'
         f'</nav>'
     )
+
+    readiness_funnel_html = ""
+    if is_readiness:
+        cid = infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), rep)
+        c_meta = READINESS_CLUSTER_BY_ID.get(cid, READINESS_CLUSTERS[0])
+        st_name, st_slug = mentioned_states[0] if mentioned_states else c_meta["default_states"][0]
+        guide_rel = ".." + c_meta["guide"]
+        sibs = [
+            (ra, rs) for ra, rs in (cluster_siblings or [])
+            if rs != slug
+        ][:2]
+        sib_links_html = ""
+        if sibs:
+            sib_items = "".join(
+                f'<li><a href="{esc(rs)}.html" style="color:#0f172a;font-weight:600;text-decoration:underline;">{esc(ra["title"])}</a></li>'
+                for ra, rs in sibs
+            )
+            sib_links_html = (
+                f'<div style="margin-top:10px;padding-top:10px;border-top:1px solid #e2e8f0;">'
+                f'<div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:#475569;margin-bottom:4px;">More in {esc(c_meta["title"])}</div>'
+                f'<ul style="margin:0;padding-left:18px;font-size:13.5px;line-height:1.6;">{sib_items}</ul>'
+                f'</div>'
+            )
+        readiness_funnel_html = (
+            f'\n        <aside class="readiness-funnel-cta" aria-label="Household Readiness Action Checklist" '
+            f'style="background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #b80000;border-radius:8px;padding:16px 18px;margin:24px 0;">'
+            f'\n          <div style="font-size:11px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#b80000;margin-bottom:6px;">2-STEP U.S. READINESS CHECKLIST</div>'
+            f'\n          <h3 style="margin:0 0 8px;font-size:1.05rem;font-weight:800;color:#0f172a;">Turn This Guide Into a Household Action Plan</h3>'
+            f'\n          <p style="margin:0 0 12px;font-size:14px;line-height:1.55;color:#334155;">Check live county alerts first, then verify your 72-hour gear baseline in our cluster guide or browse all topics in the <a href="../readiness.html" style="color:#b80000;font-weight:700;text-decoration:underline;">MWN Readiness Hub</a>.</p>'
+            f'\n          <div style="display:flex;flex-wrap:wrap;gap:8px;">'
+            f'\n            <a class="mwn-pwa-link" href="../alerts/{esc(st_slug)}.html" style="background:#fff;border:1px solid #cbd5e1;padding:7px 12px;border-radius:6px;font-weight:700;font-size:13px;color:#0f172a;">1. Live {esc(st_name)} Alerts →</a>'
+            f'\n            <a class="mwn-pwa-link" href="{esc(guide_rel)}" style="background:#b80000;color:#fff;padding:7px 12px;border-radius:6px;font-weight:700;font-size:13px;">2. {esc(c_meta["guide_title"])} →</a>'
+            f'\n          </div>'
+            f'\n          {sib_links_html}'
+            f'\n        </aside>'
+        )
 
     if is_readiness_or_earth:
         if mentioned_states:
@@ -713,9 +921,25 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
     ) if nl_form_id else ""
 
     nav_cat_html = "\n        ".join(
-        f'<a class="{"nav-link active" if cat_name.lower() == c.lower() else "nav-link"}" href="../?cat={quote(c)}">{esc(c)}</a>'
+        f'<a class="{"nav-link active" if cat_name.lower() == c.lower() else "nav-link"}" '
+        f'href="{"../readiness.html" if c == "Readiness" else "../?cat=" + quote(c)}">{esc(c)}</a>'
         for c in NAV_CATEGORIES
     )
+
+    raw_seo_title = str(
+        a.get("seo_title")
+        or (rep or {}).get("seo_title")
+        or ((rep or {}).get("evergreen_seo") or {}).get("seo_title")
+        or ((rep or {}).get("niche_seo") or {}).get("seo_title")
+        or ""
+    ).strip()
+    seo_title = fit_seo_title(raw_seo_title, max_len=60) if raw_seo_title else ""
+    if seo_title:
+        doc_title = f"{seo_title} — MWN" if len(seo_title) <= 54 else seo_title
+        social_title = seo_title
+    else:
+        doc_title = f"{a['title']} — MWN"
+        social_title = a["title"]
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -723,17 +947,17 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <title>{esc(a["title"])} — MWN</title>
+  <title>{esc(doc_title)}</title>
   <meta name="description" content="{esc(meta_desc)}" />
   <link rel="canonical" href="{esc(url)}" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Meridian World News (MWN)" />
-  <meta property="og:title" content="{esc(a["title"])}" />
+  <meta property="og:title" content="{esc(social_title)}" />
   <meta property="og:description" content="{esc(meta_desc)}" />
   <meta property="og:url" content="{esc(url)}" />
   {og_img}
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="{esc(a["title"])}" />
+  <meta name="twitter:title" content="{esc(social_title)}" />
   <meta name="twitter:description" content="{esc(meta_desc)}" />
   {tw_img}
   <script type="application/ld+json">{ld_json}</script>
@@ -778,7 +1002,7 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
         <h1>{esc(a["title"])}</h1>
         <div class="art-meta"><strong>{esc(byline)}</strong> · <span>{esc(a["published_at"][:10])}</span> · <span>{esc(read_time)}</span></div>
         {fig_html}
-        <div class="art-body">{body_html}</div>{faq_section_html}
+        <div class="art-body">{body_html}</div>{faq_section_html}{readiness_funnel_html}
 
         <div class="source-attribution-box">
           <a href="{esc((rep or {}).get("niche_source_url") or a["url"])}" target="_blank" rel="nofollow noopener">Source: {esc(a["source"].split("· via ")[-1].strip())} ↗</a>
@@ -851,6 +1075,227 @@ def build_article_html(a: dict, slug: str, rep: dict | None, related: list[tuple
 """
 
 
+def build_readiness_hub_html(
+    selected: list[tuple[dict, str]],
+    reports: dict,
+    now_dt: datetime,
+) -> str:
+    """Generate static /readiness.html grouping all Readiness articles and all 5 Gear Guides by cluster."""
+    by_cluster: dict[str, list[tuple[dict, str, dict]]] = {c["id"]: [] for c in READINESS_CLUSTERS}
+    for a, slug in selected:
+        if (a.get("category") or "").strip().lower() != "readiness":
+            continue
+        rep = reports.get(a.get("url", "")) or {}
+        cid = infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), rep)
+        by_cluster.setdefault(cid, []).append((a, slug, rep))
+
+    total_readiness = sum(len(v) for v in by_cluster.values())
+    canonical = f"{BASE_URL}/readiness.html"
+    page_title = "U.S. Household Readiness & Blackout Preparedness Hub — MWN"
+    page_desc = (
+        "Complete U.S. household emergency readiness hub: power outage checklists, winter freeze survival, "
+        "emergency water filtration, solar charging math, and evacuation go-bag guides."
+    )
+
+    ld_collection = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "MWN U.S. Household Readiness Hub",
+        "description": page_desc,
+        "url": canonical,
+        "dateModified": now_dt.strftime("%Y-%m-%dT%H:%M:%S+00:00"),
+        "inLanguage": "en-US",
+        "isPartOf": {"@type": "WebSite", "name": "Meridian World News (MWN)", "url": f"{BASE_URL}/"},
+    }
+    ld_breadcrumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{BASE_URL}/"},
+            {"@type": "ListItem", "position": 2, "name": "Readiness Hub", "item": canonical},
+        ],
+    }
+
+    jump_pills = "".join(
+        f'<a href="#cluster-{esc(c["id"])}" style="display:inline-block;padding:6px 12px;border:1px solid #cbd5e1;border-radius:999px;background:#fff;font-size:13px;font-weight:600;color:#0f172a;">'
+        f'{esc(c["title"])} ({len(by_cluster.get(c["id"], []))})</a>'
+        for c in READINESS_CLUSTERS
+    )
+
+    guides_overview_cards = "".join(
+        f'<article class="card" style="border:1px solid #e2e8f0;border-radius:8px;padding:14px;background:#fff;">'
+        f'<span class="orig-tag">GEAR GUIDE</span>'
+        f'<h3 style="margin:6px 0 8px;font-size:1rem;"><a href="{esc(c["guide"])}">{esc(c["guide_title"])}</a></h3>'
+        f'<p style="font-size:13px;color:#475569;margin:0 0 10px;">{esc(c["desc"])}</p>'
+        f'<div class="meta-row"><a href="{esc(c["guide"])}" style="color:#b80000;font-weight:700;">Read Gear Guide →</a></div>'
+        f'</article>'
+        for c in READINESS_CLUSTERS
+    )
+
+    cluster_sections = []
+    for c in READINESS_CLUSTERS:
+        items = by_cluster.get(c["id"], [])
+        state_chips = "".join(
+            f'<a href="/alerts/{esc(st_slug)}.html" style="padding:4px 10px;border:1px solid #cbd5e1;border-radius:6px;font-size:12px;font-weight:600;color:#1e293b;background:#f8fafc;">{esc(st_name)} Alerts →</a>'
+            for st_name, st_slug in c["default_states"]
+        )
+        if items:
+            cards_html = "".join(
+                f'<article class="card" style="border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;background:#fff;">'
+                + (
+                    f'<div class="card-img-wrap"><a href="/articles/{esc(sl)}.html">'
+                    f'<img src="{esc(art["image"])}" alt="{esc(make_image_alt(art, rp))}" width="1200" height="675" loading="lazy" /></a></div>'
+                    if art.get("image") else ""
+                )
+                + f'<div style="padding:12px 14px;display:flex;flex-direction:column;flex:1;">'
+                f'<span class="orig-tag">{"EVERGREEN HOW-TO" if str((rp or {}).get("schema_type") or "") == "Article" else "GRID & STORM BRIEF"}</span>'
+                f'<h3 style="margin:6px 0;"><a href="/articles/{esc(sl)}.html">{esc(art["title"])}</a></h3>'
+                f'<p style="font-size:13px;color:#475569;margin:0 0 10px;">{esc(art.get("card_summary") or art.get("summary") or "")}</p>'
+                f'<div class="meta-row"><span>{esc((art.get("published_at") or "")[:10])}</span><span class="meta-sep">|</span><span class="meta-cat">{esc((rp or {}).get("read_time") or "Readiness")}</span></div>'
+                f'</div></article>'
+                for art, sl, rp in items
+            )
+            grid_block = f'<div class="grid-4" style="margin-top:14px;">{cards_html}</div>'
+        else:
+            grid_block = (
+                f'<div style="margin-top:12px;padding:14px 16px;border:1px dashed #cbd5e1;border-radius:8px;background:#f8fafc;font-size:13.5px;color:#475569;">'
+                f'New how-to guides in this cluster are queued. Start with our pillar <a href="{esc(c["guide"])}" style="color:#b80000;font-weight:700;">{esc(c["guide_title"])}</a> or check live <a href="/alerts.html" style="color:#0f172a;font-weight:700;">U.S. state alerts</a>.'
+                f'</div>'
+            )
+
+        cluster_sections.append(
+            f'<section class="container strip-section" id="cluster-{esc(c["id"])}">'
+            f'  <div class="strip-head" style="flex-wrap:wrap;gap:10px;">'
+            f'    <h2>{esc(c["title"])}</h2>'
+            f'    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">'
+            f'      {state_chips}'
+            f'      <a href="{esc(c["guide"])}" style="padding:5px 11px;border-radius:6px;background:#b80000;color:#fff;font-size:12.5px;font-weight:700;">Gear Guide →</a>'
+            f'    </div>'
+            f'  </div>'
+            f'  <p style="margin:0 0 12px;color:#475569;font-size:14.5px;">{esc(c["desc"])}</p>'
+            f'  {grid_block}'
+            f'</section>'
+        )
+
+    nl_form_id = str(_NL_CFG.get("beehiiv_form_id") or DEFAULT_BEEHIIV_FORM_ID).strip()
+    nl_loader = str(_NL_CFG.get("beehiiv_loader_src") or DEFAULT_BEEHIIV_LOADER).strip()
+    nl_block = (
+        f'<section class="container strip-section" aria-label="Morning Grid Briefing Signup">'
+        f'  <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:20px;">'
+        f'    <h2 style="margin:0 0 6px;font-size:1.15rem;">Get Free 7:00 AM U.S. Weather &amp; Grid Alert Briefings</h2>'
+        f'    <p style="margin:0 0 12px;font-size:14px;color:#475569;">Daily severe weather watches, power grid alerts, and practical readiness checklists.</p>'
+        f'    <script async src="{esc(nl_loader)}" data-beehiiv-form="{esc(nl_form_id)}"></script>'
+        f'  </div>'
+        f'</section>'
+    ) if nl_form_id else ""
+
+    nav_links = "\n        ".join(
+        f'<a class="{"nav-link active" if c == "Readiness" else "nav-link"}" '
+        f'href="{"/readiness.html" if c == "Readiness" else "/?cat=" + quote(c)}">{esc(c)}</a>'
+        for c in NAV_CATEGORIES
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <title>{esc(page_title)}</title>
+  <meta name="description" content="{esc(page_desc)}" />
+  <link rel="canonical" href="{esc(canonical)}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Meridian World News (MWN)" />
+  <meta property="og:title" content="{esc(page_title)}" />
+  <meta property="og:description" content="{esc(page_desc)}" />
+  <meta property="og:url" content="{esc(canonical)}" />
+  <meta property="og:image" content="{BASE_URL}/assets/og-mwn-clean.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="{BASE_URL}/assets/og-mwn-clean.png" />
+  <script type="application/ld+json">{json.dumps(ld_collection, ensure_ascii=False)}</script>
+  <script type="application/ld+json">{json.dumps(ld_breadcrumb, ensure_ascii=False)}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#000000" />
+  <script src="/analytics.js" defer></script>
+  <script src="/pwa.js?v=5" defer></script>
+  {GROW_SCRIPT}
+</head>
+<body>
+  <header class="bbc-header">
+    <div class="container header-top">
+      <div class="header-left"></div>
+      <a href="/" class="monogram" aria-label="MWN Home"><span>M</span><span>W</span><span>N</span></a>
+      <div class="header-right"><span class="sync-pill">READINESS HUB</span></div>
+    </div>
+    <nav class="bbc-nav" aria-label="Primary sections">
+      <div class="container nav-scroll">
+        <a class="nav-link nav-link-home" href="/">Home</a>
+        {nav_links}
+        <a class="nav-link nav-link-alerts" href="/alerts.html" style="color:#b80000;font-weight:800;">Alerts &amp; Tool</a>
+        <a class="nav-link" href="/guides/best-72-hour-blackout-power-outage-kit.html">Gear Guides</a>
+        <a class="nav-link" href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=readiness_hub_nav" target="_blank" rel="sponsored noopener noreferrer" style="color:#b80000;">Survival Gear ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main style="padding-bottom:48px;">
+    <section class="container" style="padding-top:24px;padding-bottom:20px;border-bottom:1px solid var(--line);">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Readiness Hub</span></nav>
+      <div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:4px solid #b80000;border-radius:8px;padding:22px 24px;">
+        <div style="font-size:11.5px;font-weight:800;letter-spacing:0.07em;color:#b80000;text-transform:uppercase;margin-bottom:6px;">MWN U.S. HOUSEHOLD READINESS · {total_readiness} GUIDES &amp; BRIEFINGS · 5 GEAR CLUSTERS</div>
+        <h1 style="font-family:var(--serif);font-size:clamp(1.75rem,3vw,2.45rem);line-height:1.15;margin:0 0 10px;color:#0f172a;">U.S. Household Readiness &amp; Emergency Preparedness Hub</h1>
+        <p style="margin:0 0 16px;font-size:15px;line-height:1.6;color:#334155;max-width:820px;">FEMA, CDC, USDA, and NWS-grounded survival checklists, power-outage sizing math, and live state weather alert trackers organized by hazard cluster.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+          <a href="/alerts.html" style="background:#b80000;color:#fff;padding:9px 16px;border-radius:6px;font-weight:700;font-size:13.5px;">Open Live 50-State Alerts &amp; 72h Calculator →</a>
+          <a href="/guides/best-72-hour-blackout-power-outage-kit.html" style="background:#fff;border:1px solid #cbd5e1;color:#0f172a;padding:9px 16px;border-radius:6px;font-weight:700;font-size:13.5px;">Browse 72h Blackout Gear Guide →</a>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">{jump_pills}</div>
+      </div>
+    </section>
+
+    <section class="container strip-section">
+      <div class="strip-head">
+        <h2>5 Core Emergency Gear Guides</h2>
+        <a class="strip-more" href="/alerts.html">50-State Alert Tracker →</a>
+      </div>
+      <div class="grid-4" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+        {guides_overview_cards}
+      </div>
+    </section>
+
+    {"".join(cluster_sections)}
+    {nl_block}
+  </main>
+
+  <footer class="bbc-footer">
+    <div class="container">
+      <div class="footer-brand-row">
+        <a href="/" class="monogram monogram-sm"><span>M</span><span>W</span><span>N</span></a>
+        <div class="footer-nav">
+          <a href="/">Home</a>
+          <a href="/readiness.html">Readiness Hub</a>
+          <a href="/alerts.html">Alerts &amp; Tool</a>
+          <a href="/guides/best-72-hour-blackout-power-outage-kit.html">Gear Guides</a>
+          <a href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Telegram (@mwnwire)</a>
+          <a href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=readiness_hub_footer" target="_blank" rel="sponsored noopener noreferrer">Survival Gear (EleSurvivor)</a>
+          <a href="/about.html">About MWN</a>
+          <a href="/editorial-policy.html">Editorial Policy</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+      <p class="footer-legal"><strong>Meridian World News (MWN)</strong> — U.S. emergency readiness guides, live state weather trackers, and household survival checklists.</p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+
+
 def build_llms_txt(selected: list[tuple[dict, str]]) -> str:
     """Generate llms.txt Markdown index for AI search and LLM crawlers."""
     lines = [
@@ -861,6 +1306,7 @@ def build_llms_txt(selected: list[tuple[dict, str]]) -> str:
         "## Core Pages",
         f"- [About MWN]({BASE_URL}/about.html): Newsroom mission, editorial desks, and contact information.",
         f"- [Editorial Policy]({BASE_URL}/editorial-policy.html): Sourcing standards, corrections policy, and journalistic guidelines.",
+        f"- [U.S. Readiness Hub]({BASE_URL}/readiness.html): All household emergency readiness guides, checklists, and gear clusters.",
         f"- [Live U.S. Alerts & 72-Hour Tool]({BASE_URL}/alerts.html): Real-time state severe weather alerts and offline emergency preparedness calculator.",
         "",
         "## Preparedness Guides",
@@ -959,11 +1405,24 @@ def main():
                 slug_map[a["url"]] = f"articles/{slug}.html"
             selected.append((a, slug))
 
+    readiness_by_cluster: dict[str, list[tuple[dict, str]]] = {c["id"]: [] for c in READINESS_CLUSTERS}
+    for a, slug in selected:
+        if (a.get("category") or "").strip().lower() == "readiness":
+            cid = infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), reports.get(a["url"]))
+            readiness_by_cluster.setdefault(cid, []).append((a, slug))
+
     for a, slug in selected:
         related = [(ra, rslug) for ra, rslug in selected if rslug != slug and ra["category"] == a["category"]][:4]
         if len(related) < 4:
             related += [(ra, rslug) for ra, rslug in selected if rslug != slug and (ra, rslug) not in related][: 4 - len(related)]
-        (out_dir / f"{slug}.html").write_text(build_article_html(a, slug, reports.get(a["url"]), related), encoding="utf-8")
+        cluster_sibs: list[tuple[dict, str]] = []
+        if (a.get("category") or "").strip().lower() == "readiness":
+            cid = infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), reports.get(a["url"]))
+            cluster_sibs = [(ra, rs) for ra, rs in readiness_by_cluster.get(cid, []) if rs != slug]
+        (out_dir / f"{slug}.html").write_text(
+            build_article_html(a, slug, reports.get(a["url"]), related, cluster_siblings=cluster_sibs),
+            encoding="utf-8",
+        )
 
     for u, rep in reports.items():
         if isinstance(rep, dict) and rep.get("noindex"):
@@ -986,6 +1445,7 @@ def main():
 
     now_dt = datetime.now(timezone.utc)
     now_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%S+00:00")
+    Path("readiness.html").write_text(build_readiness_hub_html(selected, reports, now_dt), encoding="utf-8")
     home_feed = build_home_feed(selected, news.get("updated_at") or now_iso)
     Path("data/home_feed.json").write_text(
         json.dumps(home_feed, ensure_ascii=False, separators=(",", ":")),
@@ -993,6 +1453,7 @@ def main():
     )
     urls_xml = [
         f"  <url><loc>{BASE_URL}/</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>",
+        f"  <url><loc>{BASE_URL}/readiness.html</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>",
         f"  <url><loc>{BASE_URL}/alerts.html</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>",
         f"  <url><loc>{BASE_URL}/about.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
         f"  <url><loc>{BASE_URL}/editorial-policy.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
@@ -1010,6 +1471,8 @@ def main():
     news_urls_xml = []
     for a, slug in selected:
         lastmod = a.get("published_at") or now_iso
+        rep_obj = reports.get(a["url"]) or {}
+        schema_type = str(rep_obj.get("schema_type") or "NewsArticle").strip()
         prio = "0.9" if a["url"] in reports else "0.7"
         urls_xml.append(f"  <url><loc>{BASE_URL}/articles/{slug}.html</loc><lastmod>{esc(lastmod)}</lastmod><changefreq>daily</changefreq><priority>{prio}</priority></url>")
         try:
@@ -1017,7 +1480,7 @@ def main():
             age_hours = (now_dt - pub_dt).total_seconds() / 3600.0
         except Exception:
             age_hours = 9999.0
-        if age_hours <= 48.0 and len(news_urls_xml) < 1000:
+        if schema_type != "Article" and age_hours <= 48.0 and len(news_urls_xml) < 1000:
             img_loc = a.get("image") or ""
             img_xml = (
                 f"    <image:image>\n"
@@ -1153,6 +1616,23 @@ def inject_index_ssr(selected: list[tuple[dict, str]], reports: dict) -> int:
         f'<a class="mr-title" href="articles/{esc(s)}.html">{esc(a["title"])}</a></li>'
         for n, (a, s) in enumerate(selected[:10])
     )
+    readiness_posts = [(a, s) for a, s in selected if (a.get("category") or "").strip().lower() == "readiness"][:4]
+    readiness_ssr = (
+        f'<div class="strip-head"><h2>Readiness</h2><a class="strip-more" href="readiness.html">All Readiness &amp; Guides →</a></div>'
+        f'<div class="grid-4">{"".join(ssr_card(a, s) for a, s in readiness_posts)}</div>'
+    )
+    guides_ssr = (
+        f'<div class="strip-head"><h2>Emergency Gear Guides</h2><a class="strip-more" href="readiness.html">Readiness Hub →</a></div>'
+        f'<div class="grid-4" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">'
+        + "".join(
+            f'<article class="card"><span class="orig-tag">GEAR GUIDE</span>'
+            f'<h3><a href="{esc(c["guide"].lstrip("/"))}">{esc(c["guide_title"])}</a></h3>'
+            f'<p>{esc(c["desc"])}</p>'
+            f'<div class="meta-row"><a href="{esc(c["guide"].lstrip("/"))}">Read Guide →</a></div></article>'
+            for c in READINESS_CLUSTERS
+        )
+        + '</div>'
+    )
     html_txt = re.sub(
         r"<!-- MWN_SSR_START -->.*?<!-- MWN_SSR_END -->",
         lambda _: f"<!-- MWN_SSR_START -->{hero_ssr}<!-- MWN_SSR_END -->",
@@ -1162,6 +1642,18 @@ def inject_index_ssr(selected: list[tuple[dict, str]], reports: dict) -> int:
     html_txt = re.sub(
         r"<!-- MWN_MOST_READ_START -->.*?<!-- MWN_MOST_READ_END -->",
         lambda _: f"<!-- MWN_MOST_READ_START -->{most_read_ssr}<!-- MWN_MOST_READ_END -->",
+        html_txt,
+        flags=re.DOTALL,
+    )
+    html_txt = re.sub(
+        r"<!-- MWN_READINESS_SSR_START -->.*?<!-- MWN_READINESS_SSR_END -->",
+        lambda _: f"<!-- MWN_READINESS_SSR_START -->{readiness_ssr}<!-- MWN_READINESS_SSR_END -->",
+        html_txt,
+        flags=re.DOTALL,
+    )
+    html_txt = re.sub(
+        r"<!-- MWN_GUIDES_SSR_START -->.*?<!-- MWN_GUIDES_SSR_END -->",
+        lambda _: f"<!-- MWN_GUIDES_SSR_START -->{guides_ssr}<!-- MWN_GUIDES_SSR_END -->",
         html_txt,
         flags=re.DOTALL,
     )

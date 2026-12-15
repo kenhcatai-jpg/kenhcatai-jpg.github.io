@@ -232,10 +232,11 @@ function renderHome() {
     const items = withIdx.filter((x) => x.a.category === cat && x.a.image).slice(0, 4);
     const el = document.getElementById(elId);
     if (!items.length) { el.style.display = "none"; return; }
+    const extraHub = cat === "Readiness" ? '<a class="strip-more" href="readiness.html" style="margin-right:14px;">Readiness Hub →</a>' : "";
     el.innerHTML = `
       <div class="strip-head">
         <h2>${esc(cat)}</h2>
-        <button class="strip-more" onclick="selectCategory('${esc(cat)}')">See all ${esc(cat)} →</button>
+        <div>${extraHub}<button class="strip-more" onclick="selectCategory('${esc(cat)}')">See all ${esc(cat)} →</button></div>
       </div>
       <div class="grid-4">${items.map((x) => cardHtml(x.a, x.i, false)).join("")}</div>
     `;
@@ -318,6 +319,7 @@ function selectCategory(cat, shouldScroll = true) {
 function resolveCategoryParam(raw) {
   const target = String(raw || "").trim().toLowerCase();
   if (!target) return null;
+  if (target === "readiness") return "Readiness";
   const btns = document.querySelectorAll("#category-tabs .nav-link[data-cat]");
   for (const b of btns) {
     if (b.dataset.cat.toLowerCase() === target) return b.dataset.cat;

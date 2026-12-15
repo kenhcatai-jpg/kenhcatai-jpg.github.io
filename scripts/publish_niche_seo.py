@@ -1,16 +1,13 @@
 #!/usr/bin/env python3
 """
-Antigravity-driven U.S. Readiness Niche SEO Publisher (1 article per UTC day).
+Antigravity-driven U.S. Event/News-Jacking Readiness Publisher (1 article per UTC day, NewsArticle).
 
-Modes:
-  --status
-      Check if today's UTC Readiness SEO article is already published.
-      If not, print top 8 eligible non-sponsored breaking events from data/news.json.
-
-  --publish --input <article.json> --image <photo_file> --credit <credit_str>
-            [--source-url <url>] [--license-name <name>] [--license-url <url>] [--force]
-      Validate article quality via editorial_guard, process & grade real photo (1200x675),
-      record 7-day dHash, and insert into data/news.json, data/articles.json, data/niche_seo_log.json.
+Role separation:
+  - publish_niche_seo.py ONLY publishes event/news-jacking Readiness tied to specific breaking
+    U.S. incidents, states, or power grids (schema_type="NewsArticle").
+  - Do NOT pull generic evergreen head-terms from data/keyword_plan.json (owned exclusively by
+    write_evergreen_seo.py).
+  - Enforces a cross-branch same-day UTC cluster lock against data/evergreen_seo_state.json.
 """
 import argparse
 import hashlib
@@ -95,6 +92,47 @@ def _used_seo_slugs(log: list[dict]) -> set[str]:
     return slugs
 
 
+def _find_cluster_siblings(cluster_id: str, limit: int = 2) -> list[tuple[str, str]]:
+    news_path = Path("data/news.json")
+    arts_path = Path("data/articles.json")
+    slugs_path = Path("data/slugs.json")
+    if not news_path.exists() or not slugs_path.exists():
+        return []
+    try:
+        news = json.loads(news_path.read_text(encoding="utf-8"))
+        arts = json.loads(arts_path.read_text(encoding="utf-8")) if arts_path.exists() else {}
+        slugs_map = json.loads(slugs_path.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out: list[tuple[str, str]] = []
+    for a in news.get("articles") or []:
+        if (a.get("category") or "").strip().lower() != "readiness":
+            continue
+        u = str(a.get("url") or "")
+        rel = str(slugs_map.get(u) or "").strip()
+        if not (rel.startswith("articles/") and rel.endswith(".html")):
+            continue
+        rep = arts.get(u) if isinstance(arts, dict) else None
+        if build_seo.infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), rep) == cluster_id:
+            out.append((str(a.get("title") or ""), "/" + rel.lstrip("/")))
+            if len(out) >= limit:
+                break
+    return out
+
+
+def _is_reserved_evergreen_keyword(primary_kw: str, target_slug: str) -> bool:
+    plan = build_keyword_plan.load_keyword_plan()
+    kw_low = (primary_kw or "").strip().lower()
+    for item in plan.get("keywords") or []:
+        if not isinstance(item, dict):
+            continue
+        p_kw = str(item.get("primary_keyword") or "").strip().lower()
+        p_slug = str(item.get("target_slug") or "").strip()
+        if (target_slug and p_slug and target_slug == p_slug) or (kw_low and p_kw and kw_low == p_kw):
+            return True
+    return False
+
+
 def cmd_status() -> int:
     today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     log = _load_log(Path("data/niche_seo_log.json"))
@@ -111,6 +149,9 @@ def cmd_status() -> int:
     news = json.loads(news_path.read_text(encoding="utf-8"))
     used_sources = {x.get("source_url") for x in log if x.get("source_url")}
     recent_topics = _recent_readiness_topics(log)
+
+    same_day = build_keyword_plan.get_same_day_branch_activity(today_utc)
+    locked_clusters = {x["cluster"] for x in same_day.get("evergreen", []) if x.get("cluster")}
 
     candidates = []
     for a in news.get("articles", []):
@@ -131,20 +172,20 @@ def cmd_status() -> int:
         is_dup, _ = eg.is_duplicate_topic(title, eg.parse_iso_ts(a.get("published_at", "")), recent_topics, window_hours=72.0)
         if is_dup:
             continue
-        candidates.append((score_story(a), a))
+        cand_cluster = build_keyword_plan.infer_cluster(f"{title} {a.get('summary', '')}")
+        if cand_cluster in locked_clusters:
+            continue
+        candidates.append((score_story(a), cand_cluster, a))
 
     candidates.sort(key=lambda x: x[0], reverse=True)
-    plan = build_keyword_plan.load_keyword_plan()
-    queued_kws = [k for k in (plan.get("keywords") or []) if k.get("status") == "queued"]
     print(f"NEEDS_ARTICLE {today_utc}")
-    for idx, (sc, a) in enumerate(candidates[:8], start=1):
-        print(f"{idx}. [score={sc}] ({a.get('category', '')}) [{a.get('source', '')}] {a.get('title', '')}")
+    if locked_clusters:
+        print(f"TODAY_EVERGREEN_LOCKED_CLUSTERS: {sorted(locked_clusters)}")
+    print("ROLE: Breaking U.S. incident/state/grid Readiness NewsArticle only (do NOT pull evergreen head-terms from keyword_plan.json).")
+    for idx, (sc, cand_cluster, a) in enumerate(candidates[:8], start=1):
+        print(f"{idx}. [score={sc} cluster={cand_cluster}] ({a.get('category', '')}) [{a.get('source', '')}] {a.get('title', '')}")
         print(f"   url: {a.get('url', '')}")
         print(f"   summary: {a.get('summary', '')}")
-    if queued_kws:
-        print("\nTOP_KEYWORD_PLAN_TARGETS:")
-        for idx, k in enumerate(queued_kws[:5], start=1):
-            print(f"  {idx}. {k.get('primary_keyword')} | slug={k.get('target_slug')} | pillar={k.get('pillar_guide')}")
     return 0
 
 
@@ -191,13 +232,32 @@ def cmd_publish(args: argparse.Namespace) -> int:
 
     primary_kw = str(payload.get("primary_keyword") or payload.get("keyword") or "").strip()
     secondary_kws = [str(x).strip() for x in (payload.get("secondary_keywords") or []) if str(x).strip()][:5]
-    cluster_id = str(payload.get("cluster") or "").strip()
-    pillar_guide = str(payload.get("pillar_guide") or "").strip()
+    cluster_id = build_keyword_plan.infer_cluster(
+        f"{headline} {event_title} {primary_kw}",
+        explicit_cluster=str(payload.get("cluster") or ""),
+    )
+    pillar_guide = str(payload.get("pillar_guide") or build_keyword_plan.CLUSTERS[cluster_id]["pillar_guide"]).strip()
     target_slug = str(payload.get("target_slug") or (build_keyword_plan.keyword_slug(primary_kw) if primary_kw else "")).strip()
+    seo_title_raw = str(payload.get("seo_title") or "").strip()
+    seo_title = build_seo.fit_seo_title(seo_title_raw, max_len=60) if seo_title_raw else ""
 
     if primary_kw and build_keyword_plan.is_commercial_keyword(primary_kw):
         print("[NICHE SEO REJECT] Commercial/product-review keyword blocked (reserved for elesurvivor.com).", file=sys.stderr)
         return 1
+    if not args.force and _is_reserved_evergreen_keyword(primary_kw, target_slug):
+        print(
+            f"[NICHE SEO REJECT] Keyword/slug '{primary_kw or target_slug}' is reserved in keyword_plan.json for write_evergreen_seo.py.",
+            file=sys.stderr,
+        )
+        return 1
+    same_day = build_keyword_plan.get_same_day_branch_activity(today_utc)
+    for eg_item in same_day.get("evergreen", []):
+        if not args.force and eg_item.get("cluster") == cluster_id:
+            print(
+                f"[NICHE SEO REJECT] Same-day UTC cluster lock: write_evergreen_seo.py already published cluster '{cluster_id}' today ({eg_item.get('headline', '')}).",
+                file=sys.stderr,
+            )
+            return 1
     if not args.force and target_slug and target_slug in _used_seo_slugs(log):
         print(f"[NICHE SEO REJECT] Duplicate SEO slug across pipelines: {target_slug}", file=sys.stderr)
         return 1
@@ -207,6 +267,9 @@ def cmd_publish(args: argparse.Namespace) -> int:
     if failures:
         print(f"[NICHE SEO REJECT] Quality gate failed: {'; '.join(failures)}", file=sys.stderr)
         return 1
+
+    sibs = _find_cluster_siblings(cluster_id, limit=2)
+    paras, _ = build_seo.inject_readiness_cluster_links(paras, headline, cluster_id, sibs)
 
     uid = hashlib.md5(f"{today_utc}:{source_url}".encode("utf-8")).hexdigest()[:8]
     article_slug = build_seo.slugify(str(target_slug or headline), f"niche:{today_utc}:{uid}")
@@ -252,10 +315,13 @@ def cmd_publish(args: argparse.Namespace) -> int:
     }
     if target_slug:
         new_entry["seo_slug"] = target_slug
+    if seo_title:
+        new_entry["seo_title"] = seo_title
     report_obj = {
         "byline": byline,
         "read_time": f"{max(2, round(word_cnt / 200))} min read",
         "paragraphs": paras[:24],
+        "schema_type": "NewsArticle",
         "written_at": now_iso,
         "image": pub_img,
         "image_credit": credit,
@@ -266,8 +332,11 @@ def cmd_publish(args: argparse.Namespace) -> int:
             "cluster": cluster_id,
             "pillar_guide": pillar_guide,
             "target_slug": target_slug,
+            "seo_title": seo_title,
         },
     }
+    if seo_title:
+        report_obj["seo_title"] = seo_title
     tasl = {
         "image_source_url": (args.source_url or "").strip(),
         "image_license_name": (args.license_name or "").strip(),
@@ -299,13 +368,12 @@ def cmd_publish(args: argparse.Namespace) -> int:
         "event_title": event_title,
         "primary_keyword": primary_kw,
         "target_slug": target_slug,
+        "cluster": cluster_id,
     }
     log.append(log_entry)
     log_path.write_text(json.dumps(log[-365:], indent=2, ensure_ascii=False), encoding="utf-8")
-    if primary_kw:
-        build_keyword_plan.mark_keyword_published(primary_kw, synthetic_url)
 
-    print(f"[NICHE SEO OK] Published {synthetic_url} | words={word_cnt} | img={pub_img}")
+    print(f"[NICHE SEO OK] Published {synthetic_url} | cluster={cluster_id} | words={word_cnt} | img={pub_img}")
     return 0
 
 

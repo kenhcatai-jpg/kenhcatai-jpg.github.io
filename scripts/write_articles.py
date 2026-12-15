@@ -555,21 +555,21 @@ def _select_related_article_link(
     }
 
 
-def _select_alert_or_guide_link(item: dict, paragraphs: list[str]) -> dict:
-    """Pick 1 U.S. state alert page, preparedness guide, or federal /alerts.html hub link."""
+def _select_alert_or_guide_link(item: dict, paragraphs: list[str]) -> dict | None:
+    """Pick Readiness guide/hub/state alert ONLY for weather/grid/readiness stories; never force /alerts.html on unrelated news."""
+    cat = str(item.get("category") or "").strip()
     full_text = " ".join([
         str(item.get("title") or ""),
         str(item.get("summary") or ""),
         " ".join(str(p or "") for p in (paragraphs or [])),
     ])
-    for state_name, href, pat in ga4_learning.US_STATE_ALERTS:
-        if pat.search(full_text):
-            return {
-                "kind": "state_alert",
-                "matched": state_name,
-                "href": href,
-                "anchor": f"live {state_name} weather alerts and 72-hour blackout checklist",
-            }
+    has_emergency_ctx = bool(ga4_learning._LOCAL_EMERGENCY_CONTEXT_RE.search(full_text))
+
+    # For unrelated AI / Business / World stories without weather/grid/emergency context, skip readiness/alerts links
+    if cat not in ("Earth", "Readiness") and not has_emergency_ctx:
+        return None
+
+    # For Earth / US & Canada weather & grid stories, prioritize relevant /guides/*.html or Readiness Hub before generic alerts
     for guide_key, href, anchor, pat in ga4_learning.GUIDE_TARGETS:
         if pat.search(full_text):
             return {
@@ -578,12 +578,22 @@ def _select_alert_or_guide_link(item: dict, paragraphs: list[str]) -> dict:
                 "href": href,
                 "anchor": anchor,
             }
-    return {
-        "kind": "alerts_hub",
-        "matched": "federal",
-        "href": "/alerts.html",
-        "anchor": "live U.S. severe weather alerts and 72-hour preparedness tracker",
-    }
+    if cat in ("Earth", "Readiness", "US & Canada") and has_emergency_ctx:
+        for state_name, href, pat in ga4_learning.US_STATE_ALERTS:
+            if pat.search(full_text):
+                return {
+                    "kind": "state_alert",
+                    "matched": state_name,
+                    "href": href,
+                    "anchor": f"live {state_name} weather alerts and 72-hour blackout checklist",
+                }
+        return {
+            "kind": "readiness_hub",
+            "matched": "readiness_hub",
+            "href": "/readiness.html",
+            "anchor": "U.S. household emergency readiness and blackout hub",
+        }
+    return None
 
 
 def inject_contextual_internal_links(
@@ -634,6 +644,8 @@ def inject_contextual_internal_links(
             sentence = f"Affected residents can track local updates via our [{anchor}]({href})."
         elif kind == "guide":
             sentence = f"Households preparing for service disruptions can review our [{anchor}]({href})."
+        elif kind == "readiness_hub":
+            sentence = f"Readers preparing for grid or severe-weather disruptions can browse our [{anchor}]({href})."
         else:
             sentence = f"Readers nationwide can monitor federal advisories via our [{anchor}]({href})."
         updated[slot_i] = str(updated[slot_i]).rstrip() + " " + sentence

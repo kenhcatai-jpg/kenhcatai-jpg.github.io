@@ -347,11 +347,44 @@ def _topic_weight_boost(text: str, topic_weights: dict | None) -> float:
     return max(0.8, min(1.5, readiness_w))
 
 
+def _niche_locked_clusters(today_utc: str | None = None) -> set[str]:
+    day = today_utc or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    activity = build_keyword_plan.get_same_day_branch_activity(day, niche_log_path=NICHE_LOG_PATH, state_path=STATE_PATH)
+    return {str(x.get("cluster") or "") for x in activity.get("niche", []) if x.get("cluster")}
+
+
+def _find_cluster_siblings(cluster_id: str, exclude_url: str = "", limit: int = 2) -> list[tuple[str, str]]:
+    news = _load_json(NEWS_PATH, {})
+    slugs_map = _load_json(SLUGS_PATH if hasattr(build_keyword_plan, "SLUGS_PATH") else Path("data/slugs.json"), {})
+    if not isinstance(slugs_map, dict):
+        slugs_map = {}
+    arts = _load_json(ARTICLES_PATH, {})
+    if not isinstance(arts, dict):
+        arts = {}
+    out: list[tuple[str, str]] = []
+    for a in (news.get("articles") or []) if isinstance(news, dict) else []:
+        if not isinstance(a, dict) or (a.get("category") or "").strip().lower() != "readiness":
+            continue
+        u = str(a.get("url") or "")
+        if not u or u == exclude_url:
+            continue
+        rel = str(slugs_map.get(u) or "").strip()
+        if not (rel.startswith("articles/") and rel.endswith(".html")):
+            continue
+        rep = arts.get(u)
+        if build_seo.infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), rep) == cluster_id:
+            out.append((str(a.get("title") or ""), "/" + rel.lstrip("/")))
+            if len(out) >= limit:
+                break
+    return out
+
+
 def select_gsc_opportunity(
     gsc_data: dict | None,
     topic_weights: dict | None,
     existing_titles: list[tuple[str, float | None]],
     state: dict,
+    locked_clusters: set[str] | None = None,
 ) -> dict | None:
     """Pick highest-potential GSC query with good impressions at position 8-25."""
     if not isinstance(gsc_data, dict) or not gsc_data.get("has_data"):
@@ -389,8 +422,10 @@ def select_gsc_opportunity(
             continue
         if row["impressions"] < GSC_MIN_IMPRESSIONS:
             continue
-        is_dup, _ = eg.is_duplicate_topic(row["query"], now_ts, existing_titles, window_hours=24.0 * 30.0)
-        if is_dup:
+        if any(build_keyword_plan._is_same_readiness_topic(row["query"], t) for t, _ in existing_titles):
+            continue
+        cid = build_keyword_plan.infer_cluster(row["query"])
+        if locked_clusters and cid in locked_clusters:
             continue
         boost = _topic_weight_boost(row["query"], topic_weights)
         score = row["impressions"] * (1.0 + (26.0 - row["position"]) / 25.0) * boost
@@ -423,6 +458,7 @@ def select_backlog_topic(
     state: dict,
     topic_weights: dict | None,
     existing_titles: list[tuple[str, float | None]],
+    locked_clusters: set[str] | None = None,
 ) -> dict | None:
     """Pick next unused, non-duplicate U.S. household preparedness question from backlog."""
     used_ids = set(state.get("used_backlog_ids") or [])
@@ -436,8 +472,10 @@ def select_backlog_topic(
     for item in EVERGREEN_BACKLOG:
         if item["id"] in used_ids or item["keyword"].lower() in published_kws:
             continue
-        is_dup, _ = eg.is_duplicate_topic(item["question_title"], now_ts, existing_titles, window_hours=24.0 * 30.0)
-        if is_dup:
+        cid = build_keyword_plan.infer_cluster(item["keyword"], pillar=item.get("pillar", ""))
+        if locked_clusters and cid in locked_clusters:
+            continue
+        if any(build_keyword_plan._is_same_readiness_topic(item["question_title"], t) for t, _ in existing_titles):
             continue
         score = _topic_weight_boost(item["question_title"], topic_weights)
         if last_pillar and item["pillar"] != last_pillar:
@@ -473,45 +511,66 @@ def select_topic(
             "official_refs": "FEMA, NWS, USDA, or CDC U.S. household preparedness baselines",
         }
     existing_titles = _collect_existing_titles(state)
+    locked_clusters = _niche_locked_clusters()
+    last_cluster = ""
+    if state.get("published"):
+        last_pub = state["published"][-1]
+        last_cluster = build_keyword_plan.infer_cluster(
+            str(last_pub.get("keyword") or ""),
+            explicit_cluster=str(last_pub.get("cluster") or ""),
+            pillar=str(last_pub.get("pillar") or ""),
+        )
     plan = build_keyword_plan.load_keyword_plan()
     if not plan.get("keywords"):
         plan = build_keyword_plan.refresh_keyword_plan(max_age_hours=24.0)
     used_kws = {str(p.get("keyword") or "").strip().lower() for p in (state.get("published") or [])}
     used_slugs = {build_keyword_plan.keyword_slug(k) for k in used_kws if k}
     now_ts = time.time()
+    eligible_items: list[dict] = []
     for item in plan.get("keywords") or []:
         if item.get("status") != "queued":
             continue
         kw = str(item.get("primary_keyword") or "").strip()
         slug = str(item.get("target_slug") or build_keyword_plan.keyword_slug(kw))
+        cid = build_keyword_plan.infer_cluster(kw, explicit_cluster=str(item.get("cluster") or ""))
+        if cid in locked_clusters:
+            continue
         if not kw or kw.lower() in used_kws or slug in used_slugs:
             continue
         if build_keyword_plan.is_commercial_keyword(kw):
             continue
-        is_dup, _ = eg.is_duplicate_topic(kw, now_ts, existing_titles, window_hours=24.0 * 30.0)
-        if is_dup:
+        if any(build_keyword_plan._is_same_readiness_topic(kw, t, query_slug=slug) for t, _ in existing_titles):
             continue
+        eligible_items.append(item)
+
+    if eligible_items:
+        rotated = [it for it in eligible_items if it.get("cluster") != last_cluster]
+        chosen_item = rotated[0] if rotated else eligible_items[0]
+        kw = str(chosen_item.get("primary_keyword") or "").strip()
+        slug = str(chosen_item.get("target_slug") or build_keyword_plan.keyword_slug(kw))
+        cid = build_keyword_plan.infer_cluster(kw, explicit_cluster=str(chosen_item.get("cluster") or ""))
         return {
-            "mode": f"keyword_plan_{item.get('source', 'google')}",
+            "mode": f"keyword_plan_{chosen_item.get('source', 'google')}",
             "backlog_id": "",
-            "pillar": item.get("cluster", "blackout_72h"),
-            "cluster": item.get("cluster", "blackout_72h"),
+            "pillar": cid,
+            "cluster": cid,
             "keyword": kw,
             "target_slug": slug,
-            "secondary_keywords": list(item.get("secondary_keywords") or [])[:5],
-            "question_title": item.get("suggested_title") or kw.title(),
-            "default_guide": item.get("pillar_guide") or "/guides/best-72-hour-blackout-power-outage-kit.html",
-            "example_states": [s.replace("-", " ").title() for s in (item.get("target_alert_states") or ["texas", "florida"])],
-            "photo_query": item.get("photo_query") or f"{kw} emergency preparedness",
-            "official_refs": item.get("official_refs") or "FEMA, NWS, USDA, or CDC U.S. household preparedness baselines",
-            "position": item.get("gsc_position"),
-            "impressions": item.get("gsc_impressions"),
+            "seo_title": str(chosen_item.get("seo_title") or build_keyword_plan.make_seo_title(kw, max_len=60)),
+            "secondary_keywords": list(chosen_item.get("secondary_keywords") or [])[:5],
+            "question_title": chosen_item.get("suggested_title") or kw.title(),
+            "default_guide": chosen_item.get("pillar_guide") or "/guides/best-72-hour-blackout-power-outage-kit.html",
+            "example_states": [s.replace("-", " ").title() for s in (chosen_item.get("target_alert_states") or ["texas", "florida"])],
+            "photo_query": chosen_item.get("photo_query") or f"{kw} emergency preparedness",
+            "official_refs": chosen_item.get("official_refs") or "FEMA, NWS, USDA, or CDC U.S. household preparedness baselines",
+            "position": chosen_item.get("gsc_position"),
+            "impressions": chosen_item.get("gsc_impressions"),
         }
 
-    gsc_pick = select_gsc_opportunity(gsc_data, topic_weights, existing_titles, state)
+    gsc_pick = select_gsc_opportunity(gsc_data, topic_weights, existing_titles, state, locked_clusters=locked_clusters)
     if gsc_pick:
         return gsc_pick
-    return select_backlog_topic(state, topic_weights, existing_titles)
+    return select_backlog_topic(state, topic_weights, existing_titles, locked_clusters=locked_clusters)
 
 
 def _build_evergreen_prompt(topic: dict) -> str:
@@ -528,16 +587,17 @@ ANTI-CANNIBALIZATION RULE: Keep strictly Informational / Problem-Aware / State-R
 
 STRICT STRUCTURE & SEO RULES:
 1. "headline": Natural U.S. question-style or search-intent H1 (<= 105 characters) that includes "{topic['keyword']}" naturally.
-2. "meta_description": Strictly 140 to 155 characters, including "{topic['keyword']}" naturally, complete sentence(s), zero truncation.
-3. "paragraphs": Array of 11 to 16 strings formatted for our static HTML renderer:
+2. "seo_title": Tight search-result <title> strictly <= 60 characters with "{topic['keyword']}" upfront.
+3. "meta_description": Strictly 140 to 155 characters, including "{topic['keyword']}" naturally, complete sentence(s), zero truncation.
+4. "paragraphs": Array of 11 to 16 strings formatted for our static HTML renderer:
    - Paragraph 0 (Featured Snippet Lead): Answer "{topic['keyword']}" directly in 2-3 crisp sentences (45-65 words total). Zero throat-clearing.
    - Include 4 to 5 clear H2 sections using "## Section Title" and at least 2 H3 subsections using "### Subsection Title".
    - Include 1 concise Markdown pipe table (3-5 rows using "| Column | Column |" + "| --- | --- |" separator) summarizing thresholds, timelines, or action steps.
    - Include practical checklist bullet points using "- Bullet item".
    - Naturally mention 1-2 applicable U.S. states (such as {states_hint}) so readers can check state-level alerts.
    - Zero raw markdown bold (**), zero HTML tags, zero banned AI clichés ("delve", "tapestry", "landscape", "crucial", "moreover", "furthermore", "paramount", "in conclusion", "it is worth noting").
-4. "faqs": Array of 3 to 4 objects {{"q": "...", "a": "..."}} answering closely related follow-up questions Americans ask (40-75 words per answer).
-5. Return ONLY valid JSON with keys: "headline", "meta_description", "byline" (use "MWN U.S. Readiness Desk"), "paragraphs", "faqs".
+5. "faqs": Array of 3 to 4 objects {{"q": "...", "a": "..."}} answering closely related follow-up questions Americans ask (40-75 words per answer).
+6. Return ONLY valid JSON with keys: "headline", "seo_title", "meta_description", "byline" (use "MWN U.S. Readiness Desk"), "paragraphs", "faqs".
 """
 
 
@@ -552,6 +612,13 @@ def _validate_evergreen_payload(parsed: dict) -> tuple[list[str], list[str], lis
         failures.append(f"need at least 3 '## ' H2 headings (got {h2_count})")
     if h3_count < 1:
         failures.append(f"need at least 1 '### ' H3 heading (got {h3_count})")
+    has_table = any(
+        ln.strip().startswith("|") and ln.strip().endswith("|")
+        for p in paras
+        for ln in p.splitlines()
+    )
+    if not has_table:
+        failures.append("need at least 1 Markdown pipe table ('| ... |')")
 
     clean_faqs: list[dict] = []
     for f in parsed.get("faqs") or []:
@@ -613,6 +680,8 @@ def generate_evergreen_article(topic: dict, key_idx: list[int]) -> dict | None:
         failures, paras, clean_faqs = _validate_evergreen_payload(parsed)
         if not failures:
             headline = str(parsed.get("headline") or topic["question_title"]).strip()[:110]
+            raw_seo_title = str(parsed.get("seo_title") or topic.get("seo_title") or topic["keyword"]).strip()
+            seo_title = build_seo.fit_seo_title(raw_seo_title, max_len=60) or build_keyword_plan.make_seo_title(topic["keyword"], max_len=60)
             meta_desc = eg.fit_meta_description(
                 str(parsed.get("meta_description") or ""),
                 paras,
@@ -622,6 +691,7 @@ def generate_evergreen_article(topic: dict, key_idx: list[int]) -> dict | None:
             )
             return {
                 "headline": headline,
+                "seo_title": seo_title,
                 "meta_description": meta_desc,
                 "byline": str(parsed.get("byline") or "MWN U.S. Readiness Desk").strip() or "MWN U.S. Readiness Desk",
                 "paragraphs": paras[:24],
@@ -711,8 +781,20 @@ def cmd_publish_local(
         return 1
     mode = str(parsed.get("mode") or "antigravity_evergreen").strip()
     pillar = str(parsed.get("pillar") or "").strip()
+    cluster_id = build_keyword_plan.infer_cluster(
+        f"{keyword} {headline}",
+        explicit_cluster=str(parsed.get("cluster") or ""),
+        pillar=pillar,
+    )
+    if not args.force and cluster_id in _niche_locked_clusters(now_dt.strftime("%Y-%m-%d")):
+        print(
+            f"[EVERGREEN REJECT] Same-day UTC cluster lock: publish_niche_seo.py already published cluster '{cluster_id}' today.",
+            file=sys.stderr,
+        )
+        return 1
     backlog_id = str(parsed.get("backlog_id") or "").strip()
-    default_guide = str(parsed.get("default_guide") or "").strip()
+    default_guide = str(parsed.get("default_guide") or build_keyword_plan.CLUSTERS[cluster_id]["pillar_guide"]).strip()
+    seo_title = build_seo.fit_seo_title(str(parsed.get("seo_title") or keyword), max_len=60) or build_keyword_plan.make_seo_title(keyword, max_len=60)
 
     full_text = f"{headline} " + " ".join(paras)
     if "/alerts/" not in full_text:
@@ -729,6 +811,8 @@ def cmd_publish_local(
                 },
             )
     paras, _ = _inject_guide_link(paras, default_guide, full_text)
+    sibs = _find_cluster_siblings(cluster_id, limit=2)
+    paras, _ = build_seo.inject_readiness_cluster_links(paras, headline, cluster_id, sibs)
 
     today_utc = now_dt.strftime("%Y-%m-%d")
     uid = hashlib.md5(f"evergreen:{today_utc}:{keyword}".encode("utf-8")).hexdigest()[:8]
@@ -764,6 +848,7 @@ def cmd_publish_local(
 
     item = {
         "title": headline,
+        "seo_title": seo_title,
         "summary": meta_desc,
         "card_summary": meta_desc,
         "url": synthetic_url,
@@ -780,6 +865,7 @@ def cmd_publish_local(
         "paragraphs": paras[:24],
         "faqs": clean_faqs,
         "schema_type": "Article",
+        "seo_title": seo_title,
         "card_summary": meta_desc,
         "written_at": now_dt.isoformat(),
         "image": pub_img,
@@ -789,6 +875,8 @@ def cmd_publish_local(
             "keyword": keyword,
             "secondary_keywords": secondary_kws,
             "target_slug": target_slug,
+            "seo_title": seo_title,
+            "cluster": cluster_id,
             "pillar": pillar,
             "pillar_guide": default_guide,
             "gsc_position": parsed.get("gsc_position"),
@@ -824,8 +912,10 @@ def cmd_publish_local(
         "headline": headline,
         "keyword": keyword,
         "target_slug": target_slug,
+        "seo_title": seo_title,
         "secondary_keywords": secondary_kws,
         "mode": mode,
+        "cluster": cluster_id,
         "pillar": pillar,
         "word_count": word_cnt,
         "meta_len": len(meta_desc),
@@ -910,9 +1000,15 @@ def main() -> int:
 
     paras = art["paragraphs"]
     headline = art["headline"]
+    seo_title = art.get("seo_title") or build_keyword_plan.make_seo_title(topic["keyword"], max_len=60)
+    cluster_id = build_keyword_plan.infer_cluster(
+        f"{topic['keyword']} {headline}",
+        explicit_cluster=str(topic.get("cluster") or ""),
+        pillar=str(topic.get("pillar") or ""),
+    )
     full_text = f"{headline} " + " ".join(paras)
 
-    # Smart internal linking: state alerts + matching /guides/*.html
+    # Smart internal linking: state alerts + matching /guides/*.html + sibling Readiness articles
     mentioned_states = build_seo.detect_mentioned_states(headline, paras, max_states=1)
     if mentioned_states:
         st_name, st_slug = mentioned_states[0]
@@ -926,6 +1022,8 @@ def main() -> int:
             },
         )
     paras, _ = _inject_guide_link(paras, topic.get("default_guide", ""), full_text)
+    sibs = _find_cluster_siblings(cluster_id, limit=2)
+    paras, _ = build_seo.inject_readiness_cluster_links(paras, headline, cluster_id, sibs)
 
     today_utc = now_dt.strftime("%Y-%m-%d")
     uid = hashlib.md5(f"evergreen:{today_utc}:{topic['keyword']}".encode("utf-8")).hexdigest()[:8]
@@ -934,6 +1032,7 @@ def main() -> int:
     synthetic_url = f"https://mwnwire.live/articles/{article_slug}.html"
     item = {
         "title": headline,
+        "seo_title": seo_title,
         "summary": art["meta_description"],
         "card_summary": art["meta_description"],
         "url": synthetic_url,
@@ -952,6 +1051,7 @@ def main() -> int:
         "paragraphs": paras,
         "faqs": art["faqs"],
         "schema_type": "Article",
+        "seo_title": seo_title,
         "card_summary": art["meta_description"],
         "written_at": now_dt.isoformat(),
         "evergreen_seo": {
@@ -959,6 +1059,8 @@ def main() -> int:
             "keyword": topic["keyword"],
             "secondary_keywords": topic.get("secondary_keywords") or [],
             "target_slug": target_slug,
+            "seo_title": seo_title,
+            "cluster": cluster_id,
             "pillar": topic.get("pillar", ""),
             "pillar_guide": topic.get("default_guide", ""),
             "gsc_position": topic.get("position"),
@@ -1012,8 +1114,10 @@ def main() -> int:
         "headline": headline,
         "keyword": topic["keyword"],
         "target_slug": target_slug,
+        "seo_title": seo_title,
         "secondary_keywords": topic.get("secondary_keywords") or [],
         "mode": topic["mode"],
+        "cluster": cluster_id,
         "pillar": topic.get("pillar", ""),
         "word_count": word_cnt,
         "meta_len": len(art["meta_description"]),
