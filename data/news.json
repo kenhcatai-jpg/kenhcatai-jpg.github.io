@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-15T08:05:31.204115+00:00",
-  "total": 448,
+  "updated_at": "2026-12-15T10:05:26.078042+00:00",
+  "total": 453,
   "articles": [
+    {
+      "title": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+      "summary": "Nvidia CEO Jensen Huang will skip the high-profile G20 dinner hosted by President-elect Donald Trump, marking a notable absence as other global leaders…",
+      "raw_context": "The chip maker’s chief executive, Jensen Huang, did not join the festivities. Heads of state and other tech executives attended, including Elon Musk and Sam Altman.",
+      "image": "https://mwnwire.live/assets/images/42dbf6caa4.webp?v=6a927471",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T10:04:04+00:00",
+      "card_summary": "Nvidia CEO Jensen Huang will skip the high-profile G20 dinner hosted by President-elect Donald Trump, marking a notable absence as other global leaders…",
+      "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-09_033.jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "title": "Data Center Wars Coming to the Early States of 2028 Democratic Primary",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html",
+      "summary": "Industrial data centers are emerging as a primary battleground for the 2028 Democratic primary circuit as industry advocates launch a new offensive to…",
+      "raw_context": "Opposition to data centers animated the midterm elections, but those who view the industry as an economic development boon are planning to get that message across, starting in just a few days.",
+      "image": "https://mwnwire.live/assets/images/d903bb7d56.webp?v=09ba448d",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T10:02:13+00:00",
+      "image_credit": "Photo: Akela999 / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/data-center-engine-room-2476790/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Industrial data centers are emerging as a primary battleground for the 2028 Democratic primary circuit as industry advocates launch a new offensive to…"
+    },
     {
       "title": "Pay growth fails to outstrip price rises for first time in more than three years",
       "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
@@ -10,12 +40,27 @@
       "image": "https://mwnwire.live/assets/images/eb49ff5043.webp?v=52ffa789",
       "source": "BBC Business",
       "category": "Business",
-      "published_at": "2026-12-15T08:03:51+00:00",
+      "published_at": "2026-12-15T08:44:20+00:00",
+      "card_summary": "For the first time in over three years, wage growth has stalled against the cost of living, with BBC Business reporting that regular earnings growth…",
       "image_credit": "Photo: alisdare1 / Openverse (CC BY-SA)",
       "image_source_url": "https://www.flickr.com/photos/59952459@N08/51981171207",
       "image_license_name": "CC BY-SA",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "card_summary": "For the first time in over three years, wage growth has stalled against the cost of living, with BBC Business reporting that regular earnings growth…"
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+      "url": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
+      "summary": "Red Hat is launching a new migration toolkit specifically designed to pull enterprise users away from Microsoft Hyper-V and onto its own virtualization…",
+      "raw_context": "Red Hat has turned its attention to luring users of Microsoft’s Hyper-V to its virtualization platform. That’s a notable shift because in the last three years seemingly every vendor on the planet capable of spelling the word “hypervisor” has tried to lure VMware users to a rival platform. Broadcom’s changes to VMware licensing and intense focus on selling its Cloud Foundation (VCF) bundle sparked interest in hypervisor migrations. VCF is powerful but many VMware users feel it is uncomfortably expensive because it includes all the tools needed to build and operate a public cloud. Organizations that run more modest virtualized infrastructure often do not need all VCF components, meaning that when they pay to get the tools they do need they also pay plenty for what is effectively shelfware. VMware pitches VCF as a platform to host containerised and virtualized workloads. Red Hat’s OpenShift Virtualization allows it to make the same claim, but the IBM business unit didn’t push it hard…",
+      "image": "https://mwnwire.live/assets/images/8b0f38ed84.webp?v=c25ae165",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T05:52:19+00:00",
+      "image_credit": "Photo: cookieone / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/technology-network-storage-industry-8118380/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Red Hat is launching a new migration toolkit specifically designed to pull enterprise users away from Microsoft Hyper-V and onto its own virtualization…"
     },
     {
       "title": "How to Heat Home During Winter Power Outage Safely Without CO Risk",
@@ -46,21 +91,6 @@
       "image_license_name": "Unsplash License",
       "image_license_url": "https://unsplash.com/license",
       "card_summary": "Utility groups warn DOE bans on foreign grid parts could delay repairs. Use this home backup power checklist to prep for longer U.S. blackouts."
-    },
-    {
-      "title": "Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
-      "summary": "Nvidia CEO Jensen Huang will skip the high-profile G20 dinner hosted by President-elect Donald Trump, marking a notable absence as other global leaders…",
-      "raw_context": "The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.",
-      "image": "https://mwnwire.live/assets/images/42dbf6caa4.webp?v=6a927471",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T01:18:39+00:00",
-      "card_summary": "Nvidia CEO Jensen Huang will skip the high-profile G20 dinner hosted by President-elect Donald Trump, marking a notable absence as other global leaders…",
-      "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-09_033.jpg",
-      "image_license_name": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "title": "Will the Nvidia scandal help rival chip makers?",
@@ -113,11 +143,11 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-14T22:02:00+00:00",
+      "card_summary": "Meta is physically dismantling and scanning thousands of books to feed its artificial intelligence models after legal pressure recently forced a pivot…",
       "image_credit": "Photo: Schäferle / Pixabay",
       "image_source_url": "https://pixabay.com/photos/server-space-the-server-room-dark-2160321/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Meta is physically dismantling and scanning thousands of books to feed its artificial intelligence models after legal pressure recently forced a pivot…"
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
@@ -4524,6 +4554,186 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Why Homeless People in This Twin City Are Going Into Hiding",
+      "url": "https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html",
+      "summary": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
+      "raw_context": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T10:02:04+00:00"
+    },
+    {
+      "title": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
+      "url": "https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html",
+      "summary": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of…",
+      "raw_context": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T10:01:44+00:00"
+    },
+    {
+      "title": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations",
+      "url": "https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html",
+      "summary": "Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to…",
+      "raw_context": "Planned labor strikes by airport security workers, ground employees and air traffic controllers in France, Belgium and Spain could present challenges to travelers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T10:01:31+00:00"
+    },
+    {
+      "title": "Small Factories Struggle to Meet Defense Department Cyber Standards",
+      "url": "https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html",
+      "summary": "Manufacturers are prime targets for hackers. The Pentagon has paused a cybersecurity certification mandate because it was too costly for suppliers.",
+      "raw_context": "Manufacturers are prime targets for hackers. The Pentagon has paused a cybersecurity certification mandate because it was too costly for suppliers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T10:01:20+00:00"
+    },
+    {
+      "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
+      "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
+      "summary": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
+      "raw_context": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T10:00:57+00:00"
+    },
+    {
+      "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
+      "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+      "summary": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability…",
+      "raw_context": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T10:00:52+00:00"
+    },
+    {
+      "title": "How Pop Culture Turned El Niño into America’s Favorite Punchline",
+      "url": "https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html",
+      "summary": "The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over.",
+      "raw_context": "The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-15T10:00:27+00:00"
+    },
+    {
+      "title": "Car finance compensation delay fears after key scheme is abandoned",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Drivers will now have to go to individual lenders to get compensation instead of a central scheme.",
+      "raw_context": "Drivers will now have to go to individual lenders to get compensation instead of a central scheme.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T09:37:23+00:00"
+    },
+    {
+      "title": "UK electric vehicle sales target to be cut by government",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "raw_context": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T09:31:02+00:00"
+    },
+    {
+      "title": "AJ Bell admits intruder accessed customer account information",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+      "summary": "Another British investment platform falls victim to a security breach in less than a week",
+      "raw_context": "The UK's cybersecurity advent calendar has served up another investment platform breach, with AJ Bell admitting an intruder gained access to customer account information. In an email sent to customers, seen by The Register , the investment biz said the security incident affected a \"very small proportion\" of its customers, but did not disclose figures or the type of information the attacker was able to access. \"Our IT Security team recently identified that an unauthorised third party was able to access information relating to a limited number of customers’ accounts through our platform,\" AJ Bell said. \"Our security experts acted quickly to restrict more widespread access to data.\". AJ Bell's disclosure comes just days after rival investment platform Hargreaves Lansdown revealed it had suffered a breach that saw crooks make off with customers' personal and financial information, including National Insurance numbers and details of how much they had invested. Neither company has…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T09:28:00+00:00"
+    },
+    {
+      "title": "Christa Pike is back in prison. What happens next?",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6065233/christa-pike-is-back-in-prison-what-happens-next",
+      "summary": "The woman who survived an execution by lethal injections is still on death row as lawmakers in Tennessee debate other execution methods.",
+      "raw_context": "The woman who survived an execution by lethal injections is still on death row as lawmakers in Tennessee debate other execution methods.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T09:14:40+00:00"
+    },
+    {
+      "title": "Why women left pastor Doug Wilson's denomination?",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination",
+      "summary": "Leila Fadel speaks with ProPublica reporter Lizzie Presser, who wrote about women who left the Christian nationalist denomination of Doug Wilson, a…",
+      "raw_context": "Leila Fadel speaks with ProPublica reporter Lizzie Presser, who wrote about women who left the Christian nationalist denomination of Doug Wilson, a spiritual mentor to the Defense Secretary.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T09:13:02+00:00"
+    },
+    {
+      "title": "New York City subway attack arraignment",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078287/new-york-city-subway-attack-arraignment",
+      "summary": "The 17 year-old accused in the death of a Chinese immigrant in New York City is being tried as an adult. The fatal beating just before Thanksgiving has…",
+      "raw_context": "The 17 year-old accused in the death of a Chinese immigrant in New York City is being tried as an adult. The fatal beating just before Thanksgiving has prompted an outcry in the city, including protests and rallies.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T09:11:02+00:00"
+    },
+    {
+      "title": "At Least 3 Injured in Plane Collision at J.F.K.",
+      "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+      "summary": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
+      "raw_context": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T08:59:37+00:00"
+    },
+    {
+      "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+      "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+      "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy…",
+      "raw_context": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T08:47:51+00:00"
+    },
+    {
+      "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
+      "summary": "The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.",
+      "raw_context": "The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T08:45:53+00:00"
+    },
+    {
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "raw_context": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T08:08:27+00:00"
+    },
+    {
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "raw_context": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T07:53:41+00:00"
+    },
+    {
       "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
       "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
       "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
@@ -4532,16 +4742,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-15T07:53:08+00:00"
-    },
-    {
-      "title": "At Least 2 Injured in Plane Collision at J.F.K.",
-      "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html",
-      "summary": "The people sustained minor injuries after one plane appeared to have backed into another at Kennedy International Airport, officials said.",
-      "raw_context": "The people sustained minor injuries after one plane appeared to have backed into another at Kennedy International Airport, officials said.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T07:07:07+00:00"
     },
     {
       "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
@@ -4554,16 +4754,6 @@
       "published_at": "2026-12-15T06:00:14+00:00"
     },
     {
-      "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
-      "url": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610",
-      "summary": "And VMware, too, natch",
-      "raw_context": "Red Hat has turned its attention to luring users of Microsoft’s Hyper-V to its virtualization platform. That’s a notable shift because in the last three years seemingly every vendor on the planet capable of spelling the word “hypervisor” has tried to lure VMware users to a rival platform. Broadcom’s changes to VMware licensing and intense focus on selling its Cloud Foundation (VCF) bundle sparked interest in hypervisor migrations. VCF is powerful but many VMware users feel it is uncomfortably expensive because it includes all the tools needed to build and operate a public cloud. Organizations that run more modest virtualized infrastructure often do not need all VCF components, meaning that when they pay to get the tools they do need they also pay plenty for what is effectively shelfware. VMware pitches VCF as a platform to host containerised and virtualized workloads. Red Hat’s OpenShift Virtualization allows it to make the same claim, but the IBM business unit didn’t push it hard…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T05:52:19+00:00"
-    },
-    {
       "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
       "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
       "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights. The soldiers, rifles slung over…",
@@ -4574,16 +4764,6 @@
       "published_at": "2026-12-15T05:00:12+00:00"
     },
     {
-      "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
-      "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
-      "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
-      "raw_context": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T04:27:50+00:00"
-    },
-    {
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
       "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
       "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
@@ -4592,16 +4772,6 @@
       "source": "BBC Science",
       "category": "Earth",
       "published_at": "2026-12-15T04:14:31+00:00"
-    },
-    {
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "raw_context": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T04:05:57+00:00"
     },
     {
       "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
@@ -4624,16 +4794,6 @@
       "published_at": "2026-12-15T03:32:34+00:00"
     },
     {
-      "title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
-      "summary": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are…",
-      "raw_context": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T03:10:54+00:00"
-    },
-    {
       "title": "Trump Administration Halts Disaster Aid to Minnesota",
       "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
       "summary": "The decision follows months of accusations by the president and his top officials that the Democratic-led state has tolerated rampant abuse of federal…",
@@ -4641,7 +4801,7 @@
       "image": "",
       "source": "NYT Climate",
       "category": "Earth",
-      "published_at": "2026-12-15T02:55:09+00:00"
+      "published_at": "2026-12-15T02:55:10+00:00"
     },
     {
       "title": "New Species of Shrew Discovered in Colorado",
@@ -4824,16 +4984,6 @@
       "published_at": "2026-12-15T00:30:47+00:00"
     },
     {
-      "title": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
-      "summary": "Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his…",
-      "raw_context": "Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T23:57:30+00:00"
-    },
-    {
       "title": "AFRINIC exits receivership as court finds election results stand",
       "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
       "summary": "Regional internet registry still faces 40 unresolved court cases",
@@ -4884,16 +5034,6 @@
       "published_at": "2026-12-14T23:27:58+00:00"
     },
     {
-      "title": "Congress juggles major legislation on key issues in final days",
-      "url": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
-      "summary": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought…",
-      "raw_context": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought bills.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T23:20:51+00:00"
-    },
-    {
       "title": "Remains of 28 People Are Found in Stolen Moving Truck in California",
       "url": "https://www.nytimes.com/2026/12/14/us/human-remains-stolen-truck-torrance-california.html",
       "summary": "The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police…",
@@ -4902,6 +5042,16 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-14T23:10:37+00:00"
+    },
+    {
+      "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+      "summary": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
+      "raw_context": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:06:59+00:00"
     },
     {
       "title": "Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans",
@@ -4924,26 +5074,6 @@
       "published_at": "2026-12-14T22:54:23+00:00"
     },
     {
-      "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
-      "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
-      "summary": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.",
-      "raw_context": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T22:29:21+00:00"
-    },
-    {
-      "title": "UK electric vehicle sales target to be cut by government",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
-      "raw_context": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T22:02:39+00:00"
-    },
-    {
       "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
       "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
       "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the…",
@@ -4962,16 +5092,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-14T22:00:00+00:00"
-    },
-    {
-      "title": "Golden Trump Statue Greets G20 Dignitaries",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
-      "summary": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.",
-      "raw_context": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T21:39:40+00:00"
     },
     {
       "title": "Diplomacy and Trump branding collide at G20 summit",
@@ -5124,36 +5244,6 @@
       "published_at": "2026-12-14T18:17:55+00:00"
     },
     {
-      "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
-      "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
-      "summary": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems",
-      "raw_context": "Microsoft would like to remind you that, in just about a month, support is ending for Windows Server 2016 and Windows 10 Enterprise long-term servicing channel (LTSC) 2021. It might be time to upgrade, but there's a way to continue receiving security updates for eligible editions of both. Redmond updated the Windows Message Center on Friday with reminders about upcoming support changes for both platforms , as well as Windows 10 IoT Enterprise LTSC 2021. The support status of all three will change on January 13, 2027, though not in the same way. In the case of Server 2016 and Win 10 LTSC 2021 , the January 2027 security update will be the last provided under their standard support lifecycles. Customers who want to keep using eligible editions of either OS after that date can pay for Microsoft’s Extended Security Updates (ESU) program, which the company announced for Server 2016 in February 2026 and subsequently extended to Win 10 Enterprise LTSC 2021. In both cases, Microsoft would…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T18:10:00+00:00"
-    },
-    {
-      "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
-      "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
-      "summary": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is…",
-      "raw_context": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T18:07:08+00:00"
-    },
-    {
-      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-      "raw_context": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T17:55:28+00:00"
-    },
-    {
       "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
       "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
       "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
@@ -5209,8 +5299,8 @@
       "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
       "raw_context": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-14T16:04:10+00:00"
     },
     {
@@ -5229,8 +5319,8 @@
       "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
       "raw_context": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-14T15:49:50+00:00"
     },
     {
@@ -5394,16 +5484,6 @@
       "published_at": "2026-12-14T01:09:17+00:00"
     },
     {
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "raw_context": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T00:01:45+00:00"
-    },
-    {
       "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
       "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
       "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
@@ -5434,16 +5514,6 @@
       "published_at": "2026-12-13T22:01:49+00:00"
     },
     {
-      "title": "Student journalists push universities for accountability on Title IX issues",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-5993811/student-journalists-push-universities-for-accountability-on-title-ix-issues",
-      "summary": "Student journalists across the country have been covering how colleges and universities are responding to issues of sexual assault. Many say their…",
-      "raw_context": "Student journalists across the country have been covering how colleges and universities are responding to issues of sexual assault. Many say their schools are falling short.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T22:01:43+00:00"
-    },
-    {
       "title": "There’s more to the AI Viking slop that’s circulating on the internet",
       "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
@@ -5452,16 +5522,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-13T16:00:00+00:00"
-    },
-    {
-      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-      "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
-      "raw_context": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade. (Image credit: LongeviQuest).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T12:45:12+00:00"
     },
     {
       "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
