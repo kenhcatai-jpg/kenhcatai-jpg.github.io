@@ -200,7 +200,7 @@ html.mwn-pwa-installed .nav-scroll .nav-link-alerts { order: 0; }
   70% { box-shadow: 0 0 0 9px rgba(239, 68, 68, 0); }
   100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
 }
-.es-img-box { position: relative; background: #1e293b; height: 220px; overflow: hidden; }
+.es-img-box { position: relative; background: #0f172a; aspect-ratio: 4 / 3; overflow: hidden; }
 .es-img-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .es-price-pill {
   position: absolute; bottom: 10px; right: 10px; background: rgba(11,17,32,0.88);

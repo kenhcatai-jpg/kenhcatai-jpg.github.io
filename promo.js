@@ -487,7 +487,7 @@
     if (!sidebar || document.getElementById("es-rail-wrap")) return;
     const wrap = document.createElement("div");
     wrap.id = "es-rail-wrap";
-    wrap.className = "es-rail-wrap es-desktop-only";
+    wrap.className = "es-rail-wrap es-rail-top es-desktop-only";
     wrap.innerHTML = `
       <div class="es-rail-card">
         <div class="es-rail-head">
@@ -507,7 +507,13 @@
           <div class="es-dots" id="es-d-dots"></div>
         </div>
       </div>`;
-    sidebar.appendChild(wrap);
+    if (typeof sidebar.prepend === "function") {
+      sidebar.prepend(wrap);
+    } else if (sidebar.firstChild) {
+      sidebar.insertBefore(wrap, sidebar.firstChild);
+    } else {
+      sidebar.appendChild(wrap);
+    }
     observeImpression(wrap, "sticky_sidebar");
   }
 
@@ -638,8 +644,8 @@
     mountDesktopRail();
     if (!selection.isFallback) {
       mountMobileInArticle();
-      mountMobileStickyBar();
     }
+    mountMobileStickyBar();
     render();
   }
 
