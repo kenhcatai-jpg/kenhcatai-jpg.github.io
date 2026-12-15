@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/banned-nvidia-chips-now-powering-some-chinese-defense-projects-67091e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:07:24+00:00</news:publication_date>
+      <news:title>Banned Nvidia chips now powering some Chinese defense projects</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/67091e4887.webp?v=98060b67</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/data-center-wars-coming-to-the-early-states-of-2028-democratic-p-d903bb.html</loc>
     <news:news>
       <news:publication>
@@ -26,20 +40,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/63a4b71288.webp?v=9b64e1ed</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/banned-nvidia-chips-now-powering-some-chinese-defense-projects-67091e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:43:32+00:00</news:publication_date>
-      <news:title>Banned Nvidia chips now powering some Chinese defense projects</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/67091e4887.webp?v=98060b67</image:loc>
     </image:image>
   </url>
   <url>
@@ -376,20 +376,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/4c30be39fa.webp?v=c93d6e00</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/claude-users-biggest-request-is-ai-safety-aed9de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T19:33:17+00:00</news:publication_date>
-      <news:title>Claude users’ biggest request is AI safety</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/aed9de7eb9.webp?v=fffe9798</image:loc>
     </image:image>
   </url>
 </urlset>
