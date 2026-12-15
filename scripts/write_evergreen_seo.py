@@ -355,7 +355,7 @@ def _niche_locked_clusters(today_utc: str | None = None) -> set[str]:
 
 def _find_cluster_siblings(cluster_id: str, exclude_url: str = "", limit: int = 2) -> list[tuple[str, str]]:
     news = _load_json(NEWS_PATH, {})
-    slugs_map = _load_json(SLUGS_PATH if hasattr(build_keyword_plan, "SLUGS_PATH") else Path("data/slugs.json"), {})
+    slugs_map = _load_json(getattr(build_keyword_plan, "SLUGS_PATH", Path("data/slugs.json")), {})
     if not isinstance(slugs_map, dict):
         slugs_map = {}
     arts = _load_json(ARTICLES_PATH, {})

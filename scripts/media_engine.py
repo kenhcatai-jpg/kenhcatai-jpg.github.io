@@ -62,12 +62,11 @@ _load_local_env()
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 GEMINI_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
-GEMINI_MODELS = [
-    os.environ.get("GEMINI_VISION_MODEL", "gemini-3.5-flash-lite"),
-    "gemini-2.5-flash-lite",
-    "gemini-3.6-flash",
+GEMINI_MODELS = list(dict.fromkeys([
+    os.environ.get("GEMINI_VISION_MODEL", "gemini-2.5-flash-lite"),
+    "gemini-2.5-flash",
     "gemini-3-flash-preview",
-]
+]))
 KEY_IDX = [0]
 _MODEL_COOLDOWN: dict[str, float] = {}
 

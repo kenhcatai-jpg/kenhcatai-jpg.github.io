@@ -436,7 +436,7 @@ def clean_inline_md(s: str) -> str:
 
 
 _INTERNAL_LINK_RE = re.compile(
-    r"\[([^\[\]]+)\]\((/(?:alerts(?:/[a-z0-9-]+)?|guides/[a-z0-9-]+|articles/[a-z0-9-]+)\.html)\)"
+    r"\[([^\[\]]+)\]\((/(?:readiness|alerts(?:/[a-z0-9-]+)?|guides/[a-z0-9-]+|articles/[a-z0-9-]+)\.html)\)"
 )
 
 
@@ -1515,7 +1515,7 @@ def main():
     Path("news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
     Path("CNAME").write_text("mwnwire.live\n", encoding="utf-8")
     Path("robots.txt").write_text(
-        f"User-agent: *\nAllow: /\nDisallow: /dashboard.html\n\n"
+        f"User-agent: *\nAllow: /\n\n"
         f"Sitemap: {BASE_URL}/sitemap.xml\n"
         f"Sitemap: {BASE_URL}/news-sitemap.xml\n",
         encoding="utf-8",

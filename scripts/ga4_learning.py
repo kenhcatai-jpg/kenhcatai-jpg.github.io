@@ -180,7 +180,7 @@ def _extract_page_samples(
         sessions = int(row.get("sessions") or 0)
         engaged = int(row.get("engaged_sessions") or 0)
         avg_dur = float(row.get("average_session_duration") or 0.0)
-        if sessions < 1:
+        if sessions < 15:
             continue
 
         meta = article_lookup.get(page_path) or {}

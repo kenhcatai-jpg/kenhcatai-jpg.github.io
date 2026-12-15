@@ -270,7 +270,10 @@
     if (/\b(home repair|housing|renovation|construction|diy|tools|tool|drill|infrastructure|homeowner|homeowners|solar|home battery)\b/i.test(txt)) {
       return "lojesi";
     }
-    return "sleepershoulder";
+    if (/\b(sleep|sleeping|sleeper|insomnia|pillow|mattress|neck pain|shoulder pain|rotator cuff|back pain|posture|ergonomic|orthopedic|chiropractor|physical therapy)\b/i.test(txt)) {
+      return "sleepershoulder";
+    }
+    return null;
   }
 
   function detectEleSurvivorTopic() {
@@ -366,7 +369,8 @@
       }
       return rotateByHash(toProducts(STORE_HANDLES.elesurvivor), hash);
     }
-    const handles = STORE_HANDLES[store] || STORE_HANDLES.sleepershoulder;
+    const handles = store ? STORE_HANDLES[store] : null;
+    if (!handles || !handles.length) return [];
     return rotateByHash(toProducts(handles), hash);
   }
 
@@ -434,9 +438,6 @@
         if (typeof window.gtag === "function") {
           const payload = buildEventPayload(placement, p);
           window.gtag("event", "partner_click", payload);
-          if (store === "elesurvivor") {
-            window.gtag("event", "elesurvivor_click", payload);
-          }
         }
       } catch (_) {}
       try {
@@ -595,9 +596,11 @@
   }
 
   function init() {
-    const hasArticle = Boolean(document.querySelector(".art-body"));
+    const artBody = document.querySelector(".art-body");
+    const hasArticle = Boolean(artBody && (window.location.pathname.indexOf("/articles/") === 0 || (artBody.textContent || "").trim().length > 0));
     if (!isAlertsPage() && !isGuidesPage() && !hasArticle) return;
     products = pickProducts();
+    if (!products || !products.length) return;
     idx = 0;
     mountDesktopRail();
     mountMobileInArticle();
