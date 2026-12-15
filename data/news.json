@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T20:05:38.372206+00:00",
-  "total": 418,
+  "updated_at": "2026-12-15T22:05:30.833647+00:00",
+  "total": 420,
   "articles": [
     {
       "title": "Banned Nvidia chips now powering some Chinese defense projects",
@@ -3877,10 +3877,20 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Government faces rash of cyberattacks fueled by \"dirt cheap\" AI",
+      "url": "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems/",
+      "summary": "Cybersecurity experts say government agencies are rich in consumer data, making them prime targets for attack.",
+      "raw_context": "Cybersecurity experts say government agencies are rich in consumer data, making them prime targets for attack.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T21:55:07+00:00"
+    },
+    {
       "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
       "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
-      "summary": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%. But it’s…",
-      "raw_context": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%. But it’s unclear whether the pattern will hold for much longer.",
+      "summary": "Average prices for utility-scale energy storage systems fell 9% year over year in the quarter. It’s unclear whether the pattern will hold for much…",
+      "raw_context": "Average prices for utility-scale energy storage systems fell 9% year over year in the quarter. It’s unclear whether the pattern will hold for much longer, however.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -3905,6 +3915,16 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-12-15T13:12:56+00:00"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "raw_context": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T20:49:47+00:00"
     },
     {
       "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
@@ -3964,7 +3984,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-15T19:23:02+00:00"
+      "published_at": "2026-12-15T20:13:01+00:00"
     },
     {
       "title": "Muse AI now has a Windows app",
@@ -3977,6 +3997,36 @@
       "published_at": "2026-12-15T18:46:25+00:00"
     },
     {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first…",
+      "raw_context": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T21:34:10+00:00"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can…",
+      "raw_context": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday . Under the multiyear agreement, Google can train its AI models on the NYT 's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap . This marks the second AI licensing agreement for the NYT , which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft , Perplexity , and SpaceX , claiming the companies' AI models produce \"verbatim\" copies of the NYT 's work. In October, Google announced that its News AI pilot pr … . Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T21:09:49+00:00"
+    },
+    {
+      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+      "summary": "Crims put victim discovery on autopilot",
+      "raw_context": "Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's .NET Framework, are using a worm named NemesIIS Autohunt to automate victim discovery and infection, according to ESET researchers. “The worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,” the endpoint security shop warned in a series of posts on X. The worm delivers a downloader designed to fetch and execute additional malware, according to ESET principal malware researcher Anton Cherepanov. “Attackers may deliver different payloads to different victims,” Cherepanov told The Register . “In some cases, we observed the attackers behind this worm deploying a Monero cryptocurrency miner,” he said. “However, this does not mean it is the only payload they can deliver to compromised systems.”. ESET has observed “a few dozen” instances of the worm, in addition to 91 web shells deployed across 48 vulnerable servers. The worm campaign “is likely more…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T19:44:59+00:00"
+    },
+    {
       "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
       "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and…",
@@ -3985,16 +4035,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-15T18:12:17+00:00"
-    },
-    {
-      "title": "I tried Apple’s new indoor security camera",
-      "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
-      "summary": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been.…",
-      "raw_context": "The LG Indoor Cam. | Photo by Jennifer Pattison Tuohy / The Verge I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on the new cameras, door lock, and thermostat to start pairing directly to Apple Home; I just tapped my iPhone to each gadget and the setup screen appeared. So far I've only installed the sleek new plug-in indoor cam, but I had it up and running in under a minute - a big improvement over the pairing process for a lot of Apple Home devices I've tested. The camera also brings two new features to Apple Home: you can tilt the lens fr … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-15T17:00:20+00:00"
     },
     {
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
@@ -4025,6 +4065,16 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-14T13:03:35+00:00"
+    },
+    {
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.…",
+      "raw_context": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\". The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts for users over 18 in the US, India, Japan, and Kor … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T21:45:14+00:00"
     },
     {
       "title": "AI agents are running into a busywork problem",
@@ -4077,36 +4127,6 @@
       "published_at": "2026-12-15T12:00:00+00:00"
     },
     {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "raw_context": "Perplexity's pivot to enterprise AI is working.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-14T20:41:52+00:00"
-    },
-    {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "raw_context": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-14T19:38:11+00:00"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "raw_context": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-14T19:32:28+00:00"
-    },
-    {
       "title": "The Deepening Challenges Facing A.I. Data Center Companies",
       "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
       "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
@@ -4127,44 +4147,34 @@
       "published_at": "2026-12-12T10:01:04+00:00"
     },
     {
-      "title": "Border Patrol agent charged in shooting death of Alex Pretti",
-      "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
-      "summary": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, the second fatal shooting of U.S. citizen by federal authorities in…",
-      "raw_context": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, the second fatal shooting of U.S. citizen by federal authorities in Minneapolis in less than three weeks.",
+      "title": "Trump holds press conference following G20",
+      "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+      "summary": "President Trump is holding a press conference at the conclusion of the G20 summit of world leaders in Miami.",
+      "raw_context": "President Trump is holding a press conference at the conclusion of the G20 summit of world leaders in Miami.",
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-15T20:04:19+00:00"
+      "published_at": "2026-12-15T22:00:10+00:00"
     },
     {
-      "title": "Alex Pretti was a nurse and legal gun owner who had protested ICE.",
-      "url": "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/alex-pretti-was-a-nurse-and-legal-gun-owner-who-had-protested-ice",
-      "summary": "",
-      "raw_context": "",
+      "title": "Border Patrol agent charged in shooting death of Alex Pretti",
+      "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
+      "summary": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities…",
+      "raw_context": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities in Minneapolis in less than three weeks.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T21:54:23+00:00"
+    },
+    {
+      "title": "Alex Pretti Was a Nurse and Legal Gun Owner Who Had Protested ICE",
+      "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-nurse-ice-protest.html",
+      "summary": "Mr. Pretti, a U.S. citizen raised in Wisconsin, was fatally shot by federal agents in January in Minneapolis. “He was a happy guy,” a colleague said…",
+      "raw_context": "Mr. Pretti, a U.S. citizen raised in Wisconsin, was fatally shot by federal agents in January in Minneapolis. “He was a happy guy,” a colleague said shortly after the killing.",
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-15T20:01:11+00:00"
-    },
-    {
-      "title": "Ken Paff Has Died. A Lifelong Labor Organizer, He Sought to Reform the Teamsters.",
-      "url": "https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html",
-      "summary": "College educated with a degree in physics, Mr. Paff joined the blue-collar work force and organized others to oust old-guard union leaders. He died at 80.",
-      "raw_context": "College educated with a degree in physics, Mr. Paff joined the blue-collar work force and organized others to oust old-guard union leaders. He died at 80.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T19:58:43+00:00"
-    },
-    {
-      "title": "The Times Pages You Couldn’t Throw Away",
-      "url": "https://www.nytimes.com/2026/12/15/us/times-papers-archive-175.html",
-      "summary": "To mark 175 years of the paper, editors asked readers to dig through their own archives. Here’s what they saw.",
-      "raw_context": "To mark 175 years of the paper, editors asked readers to dig through their own archives. Here’s what they saw.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T19:58:38+00:00"
+      "published_at": "2026-12-15T21:48:04+00:00"
     },
     {
       "title": "When Disaster Aid Suddenly Stops",
@@ -4174,7 +4184,87 @@
       "image": "",
       "source": "NYT Climate",
       "category": "Earth",
-      "published_at": "2026-12-15T19:56:24+00:00"
+      "published_at": "2026-12-15T21:45:47+00:00"
+    },
+    {
+      "title": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
+      "url": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
+      "summary": "In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.",
+      "raw_context": "In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T21:04:38+00:00"
+    },
+    {
+      "title": "For Alex Pretti’s Parents, a Moment That Took Months to Arrive",
+      "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-family-minnesota.html",
+      "summary": "Michael and Susan Pretti, who live in Colorado, had long sought from the authorities details of their son’s death.",
+      "raw_context": "Michael and Susan Pretti, who live in Colorado, had long sought from the authorities details of their son’s death.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T20:53:47+00:00"
+    },
+    {
+      "title": "Have High Costs Damped Your Holiday Plans?",
+      "url": "https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html",
+      "summary": "A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are…",
+      "raw_context": "A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are embracing.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T20:40:38+00:00"
+    },
+    {
+      "title": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
+      "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+      "summary": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
+      "raw_context": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T20:35:53+00:00"
+    },
+    {
+      "title": "The Times Pages You Couldn’t Throw Away",
+      "url": "https://www.nytimes.com/2026/12/15/us/times-papers-archive-175.html",
+      "summary": "To mark 175 years of the paper, editors asked readers to dig through their own archives. Here’s what they saw.",
+      "raw_context": "To mark 175 years of the paper, editors asked readers to dig through their own archives. Here’s what they saw.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T20:35:09+00:00"
+    },
+    {
+      "title": "Mazda recalls 142,000 vehicles over airbag issue",
+      "url": "https://www.cbsnews.com/news/mazda-recall-takata-airbag-rupture-nhtsa/",
+      "summary": "Safety regulators said the airbag inflators in the vehicles may rupture, resulting in \"sharp metal fragments striking the driver or other occupants.\"",
+      "raw_context": "Safety regulators said the airbag inflators in the vehicles may rupture, resulting in \"sharp metal fragments striking the driver or other occupants.\"",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T20:28:36+00:00"
+    },
+    {
+      "title": "Prosecutors Say Jesus Ochoa, Agent Who Shot Alex Pretti, Fired First and Multiple Times",
+      "url": "https://www.nytimes.com/2026/12/15/us/jesus-ochoa-agent-minnesota.html",
+      "summary": "Minnesota prosecutors said the immigration agent they charged with second-degree murder fired eight shots at Alex Pretti, striking him at least twice in…",
+      "raw_context": "Minnesota prosecutors said the immigration agent they charged with second-degree murder fired eight shots at Alex Pretti, striking him at least twice in the back.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T20:05:57+00:00"
+    },
+    {
+      "title": "How Pop Culture Turned El Niño into America’s Favorite Punchline",
+      "url": "https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html",
+      "summary": "The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over.",
+      "raw_context": "The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-15T19:58:18+00:00"
     },
     {
       "title": "Two Agents Shot Alex Pretti. Why Has Only One Been Charged?",
@@ -4197,16 +4287,6 @@
       "published_at": "2026-12-15T19:48:46+00:00"
     },
     {
-      "title": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
-      "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
-      "summary": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
-      "raw_context": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T19:44:38+00:00"
-    },
-    {
       "title": "Minneapolis Prosecutor Has Pushed for Answers in Immigration Crackdown Cases",
       "url": "https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html",
       "summary": "Mary Moriarty has brought cases against federal agents that could test the bounds of legal immunity for immigration officials.",
@@ -4225,36 +4305,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-15T19:26:01+00:00"
-    },
-    {
-      "title": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
-      "url": "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html",
-      "summary": "The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.",
-      "raw_context": "The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T18:45:10+00:00"
-    },
-    {
-      "title": "Karen Read, Acquitted in Boyfriend’s Death, Settles Suits Against Police",
-      "url": "https://www.nytimes.com/2026/12/15/us/karen-read-police-lawsuit-settlement.html",
-      "summary": "Ms. Read argued at her criminal trial that investigators had conspired to frame her for murder in the death of John O’Keefe.",
-      "raw_context": "Ms. Read argued at her criminal trial that investigators had conspired to frame her for murder in the death of John O’Keefe.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T18:23:37+00:00"
-    },
-    {
-      "title": "Pennsylvania Will Join the National Voucher Program Dividing Democrats",
-      "url": "https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html",
-      "summary": "Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the…",
-      "raw_context": "Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T18:17:57+00:00"
     },
     {
       "title": "Entire police force resigns after bodycam shows woman's arrest",
@@ -4317,36 +4367,6 @@
       "published_at": "2026-12-15T16:45:55+00:00"
     },
     {
-      "title": "Senators press airlines over refunds for canceled flights",
-      "url": "https://www.cbsnews.com/news/airlines-automatic-flight-refunds-warren/",
-      "summary": "Lawmakers push airlines for information amid rising flight disruptions and traveler complaints about not receiving prompt refunds.",
-      "raw_context": "Lawmakers push airlines for information amid rising flight disruptions and traveler complaints about not receiving prompt refunds.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T16:38:44+00:00"
-    },
-    {
-      "title": "2 hurt after hammer attack in Rockefeller Center subway station, police say",
-      "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
-      "summary": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
-      "raw_context": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T16:35:57+00:00"
-    },
-    {
-      "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
-      "url": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
-      "summary": "Sherrod Brown, who represented Ohio in the Senate for almost two decades until he lost reelection in 2024, was sworn in early to return to the Senate.",
-      "raw_context": "Sherrod Brown, who represented Ohio in the Senate for almost two decades until he lost reelection in 2024, was sworn in early to return to the Senate.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T16:20:27+00:00"
-    },
-    {
       "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
       "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
       "summary": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of records. The US Environmental…",
@@ -4377,6 +4397,16 @@
       "published_at": "2026-12-15T13:00:09+00:00"
     },
     {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "raw_context": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T21:32:38+00:00"
+    },
+    {
       "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
       "url": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
       "summary": "Ratings are down from last season, and a survey by Skydance, CBS’s owner, showed some viewers disapproved of the news division’s direction under Bari…",
@@ -4384,7 +4414,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-15T19:51:32+00:00"
+      "published_at": "2026-12-15T20:28:00+00:00"
     },
     {
       "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
@@ -4437,6 +4467,16 @@
       "published_at": "2026-12-15T18:03:58+00:00"
     },
     {
+      "title": "Uncrustables are in high demand. Should parents worry about a shortage?",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-high-demand-smucker-peanut-butter-jelly",
+      "summary": "America is in a bit of a jam over Uncrustables. Journalist Emily Peck tells Morning Edition what's driving demand for the ready-made sandwiches and what…",
+      "raw_context": "America is in a bit of a jam over Uncrustables. Journalist Emily Peck tells Morning Edition what's driving demand for the ready-made sandwiches and what snack lovers should know. (Image credit: Scott Olson).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T09:15:26+00:00"
+    },
+    {
       "title": "Christa Pike is back in prison. What happens next?",
       "url": "https://www.npr.org/2026/12/15/nx-s1-6065233/christa-pike-is-back-in-prison-what-happens-next",
       "summary": "The woman who survived an execution by lethal injections is still on death row as lawmakers in Tennessee debate other execution methods.",
@@ -4467,14 +4507,24 @@
       "published_at": "2026-12-15T09:11:02+00:00"
     },
     {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "raw_context": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could…",
+      "raw_context": "You can mount the 15-inch Skylight Calendar on a wall or prop it up on a kitchen counter, like so. | Image: Skylight Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon , Walmart , and Best Buy . You can also buy it directly from Skylight for the same price or for $249.99 if you",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T17:38:11+00:00"
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T20:30:00+00:00"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "raw_context": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T20:28:45+00:00"
     },
     {
       "title": "The U.S. Has the Chips but China Controls the Robots",
@@ -4579,8 +4629,8 @@
     {
       "title": "AI is getting smarter — and better at hiding what it’s up to",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI…",
-      "raw_context": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an A … Read the full story at The Verge.",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI…",
+      "raw_context": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an A … Read the full story at The Verge.",
       "image": "",
       "source": "The Verge",
       "category": "Innovation",
@@ -4637,16 +4687,6 @@
       "published_at": "2026-12-15T15:06:25+00:00"
     },
     {
-      "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
-      "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
-      "summary": "Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro…",
-      "raw_context": "The Switch 2 Pro Controller has the player indicator lights on top. | Photo: Amelia Holowaty Krales / The Verge Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale , you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro Controller . That brings the price down to $82.99 with a 90-day warranty, which is $7 off its usual tag and one of the lowest prices we’ve seen for a non-refurbished edition of Nintendo’s rarely-discounted gamepad. The sale runs through 12:59AM ET on January 5th, though the controller may sell out, as it did just last week. Nintendo Switch 2 Pro Controller. Where to Buy: $89.99 $82.99 at Woot . Although the Switch 2 Pro Controller is very similar to the version that launched with the original Switch, it includes some nice upgrades, especially for owners of Nintendo’s latest game console. The wireless gamepad adds two buttons under each grip and an all-new “C” button that, by default, launches GameChat , Nintendo’s built-in chat and…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-15T17:36:09+00:00"
-    },
-    {
       "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
       "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
       "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
@@ -4677,20 +4717,10 @@
       "published_at": "2026-12-15T14:06:38+00:00"
     },
     {
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components…",
-      "raw_context": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making the situation even worse: \"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-15T16:46:04+00:00"
-    },
-    {
-      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
       "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
       "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases. Venezuela’s interim president has announced a…",
-      "raw_context": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases. Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin.",
+      "raw_context": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases. Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rodríguez had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
@@ -4777,6 +4807,16 @@
       "published_at": "2026-12-15T02:55:10+00:00"
     },
     {
+      "title": "New Species of Shrew Discovered in Colorado",
+      "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+      "summary": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "raw_context": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-15T02:46:27+00:00"
+    },
+    {
       "title": "Backblaze says AI hard disk shortage limits its choice of drives",
       "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
       "summary": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities",
@@ -4814,17 +4854,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-15T10:01:31+00:00"
-    },
-    {
-      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-      "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-      "summary": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions",
-      "raw_context": "British Prime Minister Andy Burnham has said he wants to embed AI in every public service, a day after warning that the world could be just weeks away from a dangerous incident involving the technology. Downing Street said on Tuesday that Burnham's 10-year Plan for Britain, due to be published in full on Thursday, will put AI at the heart of the country's economy and public services. Among the government's ambitions are using AI to screen for cancers, tailor tuition to individual schoolchildren, speed up planning decisions, and identify children in need of additional support. No 10 reckons the technology will leave doctors, teachers, and police officers with more time to do their actual jobs. However, Burnham's own assessment of the risks posed by AI might not do much to reassure Brits about the technology having a hand in decisions about their health, education, and access to public services. Speaking to reporters at the G20 summit in Miami on Monday, following a meeting with tech…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T12:45:00+00:00"
+      "published_at": "2026-12-15T10:01:32+00:00"
     },
     {
       "title": "Claude now lets you create widgets on iOS and Android",
@@ -4907,40 +4937,20 @@
       "published_at": "2026-12-14T13:00:52+00:00"
     },
     {
-      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-      "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands. Brazil’s most revered Indigenous leader,…",
-      "raw_context": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands. Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-14T20:12:46+00:00"
-    },
-    {
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "summary": "The NemesIIS fallout is still very much in play.",
-      "raw_context": "New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend as hackers—likely using powerful AI-assisted frameworks—breached dozens of government sites and hundreds of third-party systems in the US, researchers are reporting. The vulnerability, tracked under the name NemesIIS and the designation CVE-2026-142748, allows attackers to execute malicious code on IIS, the webserver included in Windows. Its severity is rated at 9.8 out of a possible 10. As reported last week , NemesIIS attacks began within hours of Microsoft patching it on Tuesday as part of its monthly update release. As of Thursday, researchers at Huntress said more than 3,000 servers in 2,724 customer organizations had been “impacted.” Defenders said that any server that hadn’t installed the patch within the first several hours of its release should consider themselves compromised. The threat is dire. Over the weekend, researchers tracked fresh waves of attacks that underscored the prudence…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-14T21:38:06+00:00"
-    },
-    {
-      "title": "What utilities must balance in the year ahead",
-      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
-      "summary": "The trends shaping Energy & Utilities in 2027.",
-      "raw_context": "The trends shaping Energy & Utilities in 2027.",
+      "title": "3 ways grid software scales faster than infrastructure",
+      "url": "https://www.utilitydive.com/spons/3-ways-grid-software-scales-faster-than-infrastructure/877327/",
+      "summary": "Discover how grid intelligence unlocks capacity, accelerates connections and reduces infrastructure costs.",
+      "raw_context": "Discover how grid intelligence unlocks capacity, accelerates connections and reduces infrastructure costs.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-14T10:00:00+00:00"
     },
     {
-      "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
-      "url": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
-      "summary": "For power generators, recovery time is a measure of risk.",
-      "raw_context": "For power generators, recovery time is a measure of risk.",
+      "title": "What utilities must balance in the year ahead",
+      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
+      "summary": "The trends shaping Energy & Utilities in 2027.",
+      "raw_context": "The trends shaping Energy & Utilities in 2027.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -4955,16 +4965,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-14T09:16:45+00:00"
-    },
-    {
-      "title": "Milwaukee's Muslim community recount mosque shooting",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6077494/milwaukees-muslim-community-recount-mosque-shooting",
-      "summary": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
-      "raw_context": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T09:16:03+00:00"
     },
     {
       "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
@@ -5095,6 +5095,26 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-11-24T19:25:33+00:00"
+    },
+    {
+      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+      "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands. Brazil’s most revered Indigenous leader,…",
+      "raw_context": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands. Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T20:12:46+00:00"
+    },
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "raw_context": "New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend as hackers—likely using powerful AI-assisted frameworks—breached dozens of government sites and hundreds of third-party systems in the US, researchers are reporting. The vulnerability, tracked under the name NemesIIS and the designation CVE-2026-142748, allows attackers to execute malicious code on IIS, the webserver included in Windows. Its severity is rated at 9.8 out of a possible 10. As reported last week , NemesIIS attacks began within hours of Microsoft patching it on Tuesday as part of its monthly update release. As of Thursday, researchers at Huntress said more than 3,000 servers in 2,724 customer organizations had been “impacted.” Defenders said that any server that hadn’t installed the patch within the first several hours of its release should consider themselves compromised. The threat is dire. Over the weekend, researchers tracked fresh waves of attacks that underscored the prudence…",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-14T21:38:06+00:00"
     },
     {
       "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
