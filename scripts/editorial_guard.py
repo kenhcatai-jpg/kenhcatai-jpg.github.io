@@ -461,6 +461,25 @@ def sanitize_card_summary(text: str) -> str:
     return s
 
 
+def _trim_at_clause(text: str, max_len: int, min_prefix: int = 85) -> str:
+    """Trim over-length text at a clean clause boundary ending with a period."""
+    if len(text) <= max_len:
+        return text
+    window = text[:max_len]
+    dangling_re = re.compile(r"\b(?:a|an|the|and|or|but|for|nor|of|in|on|at|to|from|by|with|as|into|onto|upon|per|via|than|that|which|who|whom|whose|where|when|while|after|before|during|under|over|between|among|through|about|around|against|without|within)\s*$", re.I)
+    best = ""
+    for sep in ("; ", " — ", " – ", ": ", ", "):
+        idx = window.rfind(sep)
+        if idx >= min_prefix:
+            cand = window[:idx].rstrip(" ,;:-–—")
+            if len(cand) >= min_prefix and not dangling_re.search(cand) and not _BROKEN_ABBREV_END_RE.search(cand + "."):
+                if len(cand) > len(best):
+                    best = cand
+    if best:
+        return best if best[-1] in ".!?" else best + "."
+    return ""
+
+
 def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = "", max_len: int = 155) -> str:
     lead = ""
     for p in paragraphs or []:
@@ -486,27 +505,39 @@ def make_card_summary(paragraphs: list[str], fallback: str = "", title: str = ""
         else:
             break
     if not out:
+        for p in paragraphs or []:
+            t = sanitize_card_summary(str(p or ""))
+            if not t or t.startswith(("## ", "### ")):
+                continue
+            for sent in _split_sentences(t):
+                s = sent.strip()
+                if 80 <= len(s) <= max_len:
+                    out = s
+                    break
+            if out:
+                break
+    if not out:
         if len(lead) <= max_len:
             out = lead
         else:
-            out = lead[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+            out = _trim_at_clause(lead, max_len) or (lead[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…")
     if out and out[-1] not in ".!?…":
         if len(out) < max_len:
             out += "."
         else:
-            out = out[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+            out = _trim_at_clause(out, max_len) or (out[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…")
     return out
 
 
 def make_meta_description(preferred: str = "", paragraphs: list[str] | None = None, title: str = "", max_len: int = 155) -> str:
     """Return a clean, complete meta description strictly <= max_len characters."""
     pref = sanitize_card_summary(preferred)
-    if pref and 50 <= len(pref) <= max_len and not (paragraphs and _BROKEN_ABBREV_END_RE.search(pref)):
+    if pref and not pref.endswith(("…", "...")) and 50 <= len(pref) <= max_len and not (paragraphs and _BROKEN_ABBREV_END_RE.search(pref)):
         if pref[-1] not in ".!?…":
             if len(pref) < max_len:
                 pref += "."
             else:
-                pref = pref[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+                pref = _trim_at_clause(pref, max_len) or (pref[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…")
         return pref
     return make_card_summary(paragraphs or [], pref, title, max_len=max_len)
 
@@ -518,7 +549,7 @@ def fit_meta_description(
     min_len: int = 140,
     max_len: int = 155,
 ) -> str:
-    """Fit a clean meta description into [min_len, max_len] (140-155 chars) when source text permits."""
+    """Fit a clean meta description into [min_len, max_len] (140-155 chars) without unnecessary ellipsis."""
     text = sanitize_card_summary(preferred)
     body_pool: list[str] = []
     for p in paragraphs or []:
@@ -530,10 +561,20 @@ def fit_meta_description(
             if len(s) >= 20:
                 body_pool.append(s)
 
-    if not text or len(text) < 40:
-        impact_pats = re.compile(r"(\$[\d,.]+|\d+(?:\.\d+)?%|\b\d{2,}\b|\bU\.S\.|\bAmerican|\bhousehold|\bgrid|\bpower|\bbill|\bfamil)", re.I)
-        impact_sents = [s for s in body_pool if impact_pats.search(s)]
-        text = impact_sents[0] if impact_sents else (body_pool[0] if body_pool else sanitize_card_summary(title))
+    impact_pats = re.compile(r"(\$[\d,.]+|\d+(?:\.\d+)?%|\b\d{2,}\b|\bU\.S\.|\bAmerican|\bhousehold|\bgrid|\bpower|\bbill|\bfamil)", re.I)
+
+    if (not text or len(text) < 40 or text.endswith(("…", "..."))) and body_pool:
+        fitting_impact = [s for s in body_pool if 80 <= len(s) <= max_len and impact_pats.search(s)]
+        fitting_any = [s for s in body_pool if 80 <= len(s) <= max_len]
+        if fitting_impact:
+            text = fitting_impact[0]
+        elif fitting_any:
+            text = fitting_any[0]
+        else:
+            impact_sents = [s for s in body_pool if impact_pats.search(s)]
+            text = impact_sents[0] if impact_sents else body_pool[0]
+    elif not text:
+        text = sanitize_card_summary(title)
 
     if len(text) < min_len:
         for sent in body_pool:
@@ -544,18 +585,26 @@ def fit_meta_description(
                 text = cand
                 if len(text) >= min_len:
                     break
-            elif len(text) < min_len:
-                text = cand
-                break
 
-    if len(text) < min_len:
+    if len(text) < 95:
         suffix = " Practical U.S. household steps, power and safety baselines."
         if len(text) + len(suffix) <= max_len:
             text = text.rstrip(".") + "." + suffix if text and text[-1] not in ".!?" else text + suffix
 
     if len(text) > max_len:
-        trimmed = text[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-")
-        text = (trimmed + "…") if trimmed else text[: max_len - 1] + "…"
+        fitting_impact = [s for s in body_pool if 80 <= len(s) <= max_len and impact_pats.search(s)]
+        fitting_any = [s for s in body_pool if 80 <= len(s) <= max_len]
+        if fitting_impact:
+            text = fitting_impact[0]
+        elif fitting_any:
+            text = fitting_any[0]
+        else:
+            clause_cut = _trim_at_clause(text, max_len)
+            if clause_cut:
+                text = clause_cut
+            else:
+                trimmed = text[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-")
+                text = (trimmed + "…") if trimmed else text[: max_len - 1] + "…"
     elif text and text[-1] not in ".!?…" and len(text) < max_len:
         text += "."
     return text[:max_len]

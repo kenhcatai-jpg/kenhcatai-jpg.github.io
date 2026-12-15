@@ -483,6 +483,7 @@
   }
 
   async function init() {
+    injectStyles();
     const existingBox = document.getElementById("mwn-newsletter-box");
     if (existingBox) {
       const cat = existingBox.getAttribute("data-nl-category") || getArticleCategory();
@@ -504,7 +505,6 @@
     } catch (_) {}
     if (!cfg.enabled || (!cfg.endpoint && !cfg.beehiiv_embed_url && !cfg.beehiiv_form_id)) return;
 
-    injectStyles();
     const widget = buildWidget(cfg);
 
     const isSpaHome = !!document.getElementById("home-view");

@@ -34,8 +34,11 @@ jobs:
 
       - name: Watchdog freshness check (skip if already updated < 90m ago)
         id: guard
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_FORCE_RUN: ${{ inputs.force_run }}
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.force_run }}" != "true" ]; then
+          if [ "$EVENT_NAME" = "schedule" ] || [ "$INPUT_FORCE_RUN" != "true" ]; then
             python3 - << 'EOF'
           import json, os, time
           from datetime import datetime

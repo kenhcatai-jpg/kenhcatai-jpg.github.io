@@ -18,6 +18,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Alabama (AL) Live Severe Weather Alerts &amp; 72-Hour Blackout Checklist — MWN" />
   <meta name="twitter:description" content="Check live National Weather Service (NWS) alerts for Alabama (AL), SERC / Alabama Power power outage readiness tips, and a free offline 72-hour blackout calculator." />
+  <meta name="twitter:image" content="https://mwnwire.live/assets/og-mwn-clean.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -48,7 +49,7 @@
   <script src="/analytics.js" defer></script>
   <script src="/pwa.js?v=5" defer></script>
   <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Alabama (AL) Live Severe Weather Alerts & 72-Hour Blackout Checklist — MWN", "description": "Check live National Weather Service (NWS) alerts for Alabama (AL), SERC / Alabama Power power outage readiness tips, and a free offline 72-hour blackout calculator.", "url": "https://mwnwire.live/alerts/alabama.html", "dateModified": "2026-12-11T23:53:42+00:00", "isPartOf": {"@type": "WebSite", "name": "Meridian World News (MWN)", "url": "https://mwnwire.live"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Alabama (AL) Live Severe Weather Alerts & 72-Hour Blackout Checklist — MWN", "description": "Check live National Weather Service (NWS) alerts for Alabama (AL), SERC / Alabama Power power outage readiness tips, and a free offline 72-hour blackout calculator.", "url": "https://mwnwire.live/alerts/alabama.html", "dateModified": "2026-12-15T17:48:50+00:00", "isPartOf": {"@type": "WebSite", "name": "Meridian World News (MWN)", "url": "https://mwnwire.live"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I check active National Weather Service alerts in Alabama?", "acceptedAnswer": {"@type": "Answer", "text": "This page queries the official NWS API (api.weather.gov) live for Alabama (AL). You can also open the MWN Alerts & 72-Hour Blackout Tool to look up your exact 5-digit ZIP code and save up to 3 locations offline."}}, {"@type": "Question", "name": "What are the biggest weather and power outage risks in Alabama?", "acceptedAnswer": {"@type": "Answer", "text": "Key hazards in Alabama (SERC / Alabama Power) include: Tornadoes, Gulf hurricanes, and severe summer thunderstorms. Stage a storm-shelter go-bag and backup phone power before spring Dixie Alley tornado outbreaks."}}, {"@type": "Question", "name": "How much water and backup power should a Alabama household store for 72 hours?", "acceptedAnswer": {"@type": "Answer", "text": "FEMA recommends at least 1 gallon of water per person per day (3 gallons per person for 72 hours, more in extreme heat), plus portable battery reserves for phones, NOAA weather radios, and essential lighting."}}]}</script>
 </head>
 <body>
@@ -142,10 +143,11 @@
       </div>
     </section>
 
-    <section class="tool-section" aria-label="Daily U.S. Storm &amp; Grid Briefing Signup">
+    <section class="tool-section" id="mwn-newsletter-box" data-nl-placement="state_alert" data-nl-category="Readiness" aria-label="Daily U.S. Storm &amp; Grid Briefing Signup">
       <h2>Get Free Daily U.S. Storm &amp; Blackout Briefings</h2>
       <p class="alert-meta" style="margin-bottom:12px;">7:00 AM U.S. Eastern briefing covering severe weather watches, power grid stress, and readiness checklists — 100% free.</p>
       <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="55e73051-3a73-4e9a-9d8b-5d00992606bf"></script>
+      <script async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
     </section>
 
     <section class="tool-section">
@@ -238,5 +240,6 @@
       fetchStateAlerts();
     })();
   </script>
+  <script src="/newsletter.js?v=7" defer></script>
 </body>
 </html>

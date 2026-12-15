@@ -13,6 +13,7 @@ import html
 import json
 import re
 import shutil
+import subprocess
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
@@ -695,12 +696,31 @@ def build_article_html(
         src_u = (a.get("image_source_url") or (rep or {}).get("image_source_url") or "").strip()
         lic_u = (a.get("image_license_url") or (rep or {}).get("image_license_url") or "").strip()
         lic_n = (a.get("image_license_name") or (rep or {}).get("image_license_name") or "").strip()
-        cap_parts = [sanitize_credit_html(cred_text)]
-        if "<a " not in cred_text.lower():
-            if src_u.startswith("https://"):
-                cap_parts.append(f'<a href="{esc(src_u)}" target="_blank" rel="nofollow noopener">Source</a>')
-            if lic_u.startswith("https://") and not _credit_has_license(cred_text, lic_n):
+        safe_cred = sanitize_credit_html(cred_text)
+        if lic_u.startswith("https://") and lic_u.lower() not in safe_cred.lower():
+            lic_pat = re.compile(
+                r"\(((?:CC\s*BY(?:-[A-Z]+)*(?:\s+\d+(?:\.\d+)?)?|CC0(?:\s+\d+(?:\.\d+)?)?|Public\s+Domain))\)",
+                re.IGNORECASE,
+            )
+            linked_cred, n_subs = lic_pat.subn(
+                lambda m: f'(<a href="{esc(lic_u)}" target="_blank" rel="nofollow noopener">{m.group(1)}</a>)',
+                safe_cred,
+                count=1,
+            )
+            if n_subs > 0 and "<a " not in safe_cred.lower():
+                safe_cred = linked_cred
+                cap_parts = [safe_cred]
+                if src_u.startswith("https://"):
+                    cap_parts.append(f'<a href="{esc(src_u)}" target="_blank" rel="nofollow noopener">Source</a>')
+            else:
+                cap_parts = [safe_cred]
+                if "<a " not in safe_cred.lower() and src_u.startswith("https://"):
+                    cap_parts.append(f'<a href="{esc(src_u)}" target="_blank" rel="nofollow noopener">Source</a>')
                 cap_parts.append(f'<a href="{esc(lic_u)}" target="_blank" rel="nofollow noopener">{esc(lic_n or "License")}</a>')
+        else:
+            cap_parts = [safe_cred]
+            if "<a " not in safe_cred.lower() and src_u.startswith("https://"):
+                cap_parts.append(f'<a href="{esc(src_u)}" target="_blank" rel="nofollow noopener">Source</a>')
         img_alt = make_image_alt(a, rep)
         fig_html = (
             f'<figure class="art-figure"><img src="{esc(a["image"])}" alt="{esc(img_alt)}" width="1200" height="675" fetchpriority="high" decoding="async" />'
@@ -1097,13 +1117,17 @@ def build_readiness_hub_html(
         "emergency water filtration, solar charging math, and evacuation go-bag guides."
     )
 
+    latest_readiness_iso = max(
+        (str(art.get("published_at") or "") for cl in by_cluster.values() for art, _, _ in cl),
+        default="",
+    ) or now_dt.strftime("%Y-%m-%dT%H:%M:%S+00:00")
     ld_collection = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "MWN U.S. Household Readiness Hub",
         "description": page_desc,
         "url": canonical,
-        "dateModified": now_dt.strftime("%Y-%m-%dT%H:%M:%S+00:00"),
+        "dateModified": latest_readiness_iso,
         "inLanguage": "en-US",
         "isPartOf": {"@type": "WebSite", "name": "Meridian World News (MWN)", "url": f"{BASE_URL}/"},
     }
@@ -1179,12 +1203,14 @@ def build_readiness_hub_html(
 
     nl_form_id = str(_NL_CFG.get("beehiiv_form_id") or DEFAULT_BEEHIIV_FORM_ID).strip()
     nl_loader = str(_NL_CFG.get("beehiiv_loader_src") or DEFAULT_BEEHIIV_LOADER).strip()
+    nl_attr = str(_NL_CFG.get("beehiiv_attribution_src") or DEFAULT_BEEHIIV_ATTR).strip()
     nl_block = (
-        f'<section class="container strip-section" aria-label="Morning Grid Briefing Signup">'
+        f'<section class="container strip-section" id="mwn-newsletter-box" data-nl-placement="readiness_hub" data-nl-category="Readiness" aria-label="Morning Grid Briefing Signup">'
         f'  <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:20px;">'
         f'    <h2 style="margin:0 0 6px;font-size:1.15rem;">Get Free 7:00 AM U.S. Weather &amp; Grid Alert Briefings</h2>'
         f'    <p style="margin:0 0 12px;font-size:14px;color:#475569;">Daily severe weather watches, power grid alerts, and practical readiness checklists.</p>'
         f'    <script async src="{esc(nl_loader)}" data-beehiiv-form="{esc(nl_form_id)}"></script>'
+        f'    <script async src="{esc(nl_attr)}"></script>'
         f'  </div>'
         f'</section>'
     ) if nl_form_id else ""
@@ -1291,9 +1317,59 @@ def build_readiness_hub_html(
       <p class="footer-legal"><strong>Meridian World News (MWN)</strong> — U.S. emergency readiness guides, live state weather trackers, and household survival checklists.</p>
     </div>
   </footer>
+  <script src="/newsletter.js?v=7" defer></script>
 </body>
 </html>
 """
+
+
+def _resolve_static_lastmod(
+    rel_paths: list[str],
+    now_iso: str,
+    cache_path: Path = Path("data/sitemap_lastmod.json"),
+) -> dict[str, str]:
+    """Return content-hashed <lastmod> timestamps so unchanged static pages keep stable dates."""
+    cache: dict[str, dict] = {}
+    if cache_path.exists():
+        try:
+            loaded = json.loads(cache_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                cache = loaded
+        except Exception:
+            cache = {}
+
+    result: dict[str, str] = {}
+    updated_cache: dict[str, dict] = dict(cache)
+    for rel in rel_paths:
+        p = Path(rel)
+        if not p.exists():
+            continue
+        digest = hashlib.sha256(p.read_bytes()).hexdigest()
+        prev = cache.get(rel)
+        if isinstance(prev, dict) and prev.get("sha256") == digest and prev.get("lastmod"):
+            lastmod = str(prev["lastmod"])
+        elif rel not in cache:
+            lastmod = ""
+            try:
+                out = subprocess.check_output(
+                    ["git", "log", "-1", "--format=%cI", "--", rel],
+                    stderr=subprocess.DEVNULL,
+                    text=True,
+                ).strip()
+                if out and _parse_iso_utc(out) is not None:
+                    lastmod = out
+            except Exception:
+                lastmod = ""
+            if not lastmod:
+                lastmod = now_iso
+        else:
+            lastmod = now_iso
+        result[rel] = lastmod
+        updated_cache[rel] = {"sha256": digest, "lastmod": lastmod}
+
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    cache_path.write_text(json.dumps(updated_cache, indent=2, sort_keys=True), encoding="utf-8")
+    return result
 
 
 def build_llms_txt(selected: list[tuple[dict, str]]) -> str:
@@ -1451,22 +1527,43 @@ def main():
         json.dumps(home_feed, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
-    urls_xml = [
-        f"  <url><loc>{BASE_URL}/</loc><lastmod>{now_iso}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>",
-        f"  <url><loc>{BASE_URL}/readiness.html</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>",
-        f"  <url><loc>{BASE_URL}/alerts.html</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>",
-        f"  <url><loc>{BASE_URL}/about.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
-        f"  <url><loc>{BASE_URL}/editorial-policy.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
-        f"  <url><loc>{BASE_URL}/dmca.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
-        f"  <url><loc>{BASE_URL}/privacy.html</loc><lastmod>{now_iso}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
+    guide_files = sorted(Path("guides").glob("*.html")) if Path("guides").exists() else []
+    state_files = sorted(Path("alerts").glob("*.html")) if Path("alerts").exists() else []
+    static_rels = [
+        "readiness.html",
+        "alerts.html",
+        "about.html",
+        "editorial-policy.html",
+        "dmca.html",
+        "privacy.html",
+        *[f"guides/{f.name}" for f in guide_files],
+        *[f"alerts/{f.name}" for f in state_files],
     ]
-    for guide_file in sorted(Path("guides").glob("*.html")) if Path("guides").exists() else []:
+    static_lastmod = _resolve_static_lastmod(static_rels, now_iso)
+    home_lastmod = max((str(a.get("published_at") or "") for a, _ in selected), default="") or (news.get("updated_at") or now_iso)
+    readiness_lastmod = max(
+        (str(a.get("published_at") or "") for a, _ in selected if (a.get("category") or "").strip().lower() == "readiness"),
+        default="",
+    ) or static_lastmod.get("readiness.html", now_iso)
+
+    urls_xml = [
+        f"  <url><loc>{BASE_URL}/</loc><lastmod>{esc(home_lastmod)}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>",
+        f"  <url><loc>{BASE_URL}/readiness.html</loc><lastmod>{esc(readiness_lastmod)}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>",
+        f"  <url><loc>{BASE_URL}/alerts.html</loc><lastmod>{esc(static_lastmod.get('alerts.html', now_iso))}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>",
+        f"  <url><loc>{BASE_URL}/about.html</loc><lastmod>{esc(static_lastmod.get('about.html', now_iso))}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
+        f"  <url><loc>{BASE_URL}/editorial-policy.html</loc><lastmod>{esc(static_lastmod.get('editorial-policy.html', now_iso))}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
+        f"  <url><loc>{BASE_URL}/dmca.html</loc><lastmod>{esc(static_lastmod.get('dmca.html', now_iso))}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
+        f"  <url><loc>{BASE_URL}/privacy.html</loc><lastmod>{esc(static_lastmod.get('privacy.html', now_iso))}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>",
+    ]
+    for guide_file in guide_files:
+        lm = static_lastmod.get(f"guides/{guide_file.name}", now_iso)
         urls_xml.append(
-            f"  <url><loc>{BASE_URL}/guides/{esc(guide_file.name)}</loc><lastmod>{now_iso}</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>"
+            f"  <url><loc>{BASE_URL}/guides/{esc(guide_file.name)}</loc><lastmod>{esc(lm)}</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>"
         )
-    for state_file in sorted(Path("alerts").glob("*.html")) if Path("alerts").exists() else []:
+    for state_file in state_files:
+        lm = static_lastmod.get(f"alerts/{state_file.name}", now_iso)
         urls_xml.append(
-            f"  <url><loc>{BASE_URL}/alerts/{esc(state_file.name)}</loc><lastmod>{now_iso}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>"
+            f"  <url><loc>{BASE_URL}/alerts/{esc(state_file.name)}</loc><lastmod>{esc(lm)}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>"
         )
     news_urls_xml = []
     for a, slug in selected:

@@ -20,6 +20,7 @@ from pathlib import Path
 
 BASE_URL = "https://mwnwire.live"
 BEEHIIV_FORM_ID = "55e73051-3a73-4e9a-9d8b-5d00992606bf"
+BEEHIIV_ATTR_SRC = "https://subscribe-forms.beehiiv.com/attribution.js"
 GROW_SCRIPT = '<script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>'
 
 # (code, name, slug, grid_operator, primary_scenario, hazards, prep_tip, neighbors)
@@ -271,6 +272,7 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{esc(title)}" />
   <meta name="twitter:description" content="{esc(desc)}" />
+  <meta name="twitter:image" content="{BASE_URL}/assets/og-mwn-clean.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -373,10 +375,11 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
       </div>
     </section>
 
-    <section class="tool-section" aria-label="Daily U.S. Storm &amp; Grid Briefing Signup">
+    <section class="tool-section" id="mwn-newsletter-box" data-nl-placement="state_alert" data-nl-category="Readiness" aria-label="Daily U.S. Storm &amp; Grid Briefing Signup">
       <h2>Get Free Daily U.S. Storm &amp; Blackout Briefings</h2>
       <p class="alert-meta" style="margin-bottom:12px;">7:00 AM U.S. Eastern briefing covering severe weather watches, power grid stress, and readiness checklists — 100% free.</p>
       <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="{BEEHIIV_FORM_ID}"></script>
+      <script async src="{BEEHIIV_ATTR_SRC}"></script>
     </section>
 
     <section class="tool-section">
@@ -469,6 +472,7 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
       fetchStateAlerts();
     }})();
   </script>
+  <script src="/newsletter.js?v=7" defer></script>
 </body>
 </html>
 """

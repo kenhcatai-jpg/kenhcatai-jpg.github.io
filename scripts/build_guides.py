@@ -18,6 +18,7 @@ from pathlib import Path
 
 BASE_URL = "https://mwnwire.live"
 BEEHIIV_FORM_ID = "55e73051-3a73-4e9a-9d8b-5d00992606bf"
+BEEHIIV_ATTR_SRC = "https://subscribe-forms.beehiiv.com/attribution.js"
 GROW_SCRIPT = '<script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>'
 
 # Verified 100% EleSurvivor product catalog (matches data/gear.json)
@@ -256,12 +257,15 @@ def build_guide_html(g: dict, now_iso: str) -> str:
         for st_name, st_slug in g["states"]
     )
 
+    raw_hero_img = prods[0]["img"] if prods else "/assets/og-mwn-clean.png"
+    hero_img_abs = raw_hero_img if raw_hero_img.startswith("https://") else f"{BASE_URL}{raw_hero_img}"
+
     ld_article = {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": g["title"],
         "description": g["desc"],
-        "image": prods[0]["img"] if prods else f"{BASE_URL}/assets/og-mwn-clean.png",
+        "image": hero_img_abs,
         "datePublished": "2026-12-09T00:00:00+00:00",
         "dateModified": now_iso,
         "author": {"@type": "Organization", "name": "MWN Readiness Desk", "url": f"{BASE_URL}/about.html"},
@@ -293,8 +297,11 @@ def build_guide_html(g: dict, now_iso: str) -> str:
   <meta property="og:title" content="{esc(g["title"])}" />
   <meta property="og:description" content="{esc(g["desc"])}" />
   <meta property="og:url" content="{esc(canonical)}" />
-  <meta property="og:image" content="{esc(prods[0]['img'] if prods else BASE_URL + '/assets/og-mwn-clean.png')}" />
+  <meta property="og:image" content="{esc(hero_img_abs)}" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{esc(g["title"])}" />
+  <meta name="twitter:description" content="{esc(g["desc"])}" />
+  <meta name="twitter:image" content="{esc(hero_img_abs)}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -391,10 +398,11 @@ def build_guide_html(g: dict, now_iso: str) -> str:
       </div>
     </section>
 
-    <section class="tool-section" aria-label="Daily U.S. Storm &amp; Grid Briefing Signup">
+    <section class="tool-section" id="mwn-newsletter-box" data-nl-placement="gear_guide" data-nl-category="Readiness" aria-label="Daily U.S. Storm &amp; Grid Briefing Signup">
       <h2>Get Free Daily U.S. Storm &amp; Grid Readiness Briefings</h2>
       <p class="alert-meta" style="margin-bottom:12px;">Receive our 7:00 AM Eastern severe weather &amp; blackout readiness briefing straight to your inbox.</p>
       <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="{BEEHIIV_FORM_ID}"></script>
+      <script async src="{BEEHIIV_ATTR_SRC}"></script>
     </section>
 
     <section class="tool-section">
@@ -426,6 +434,7 @@ def build_guide_html(g: dict, now_iso: str) -> str:
       <p class="footer-legal"><strong>Meridian World News (MWN)</strong> — Independent U.S. news, live NWS alerts, and household emergency readiness guides.</p>
     </div>
   </footer>
+  <script src="/newsletter.js?v=7" defer></script>
 </body>
 </html>
 """
