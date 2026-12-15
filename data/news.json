@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-15T10:05:26.078042+00:00",
-  "total": 453,
+  "updated_at": "2026-12-15T12:05:30.304773+00:00",
+  "total": 454,
   "articles": [
+    {
+      "title": "Banned Nvidia chips now powering some Chinese defense projects",
+      "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+      "summary": "High-end Nvidia artificial intelligence chips, restricted by U.S. export controls, are currently fueling Chinese national defense projects.",
+      "raw_context": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
+      "image": "https://mwnwire.live/assets/images/67091e4887.webp?v=98060b67",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T11:14:05+00:00",
+      "image_credit": "Photo: Diego3336 / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/31018257@N00/25519026177",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "card_summary": "High-end Nvidia artificial intelligence chips, restricted by U.S. export controls, are currently fueling Chinese national defense projects."
+    },
+    {
+      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…",
+      "raw_context": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+      "image": "https://mwnwire.live/assets/images/4fb99efc4f.webp?v=6b219847",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-15T11:03:14+00:00",
+      "card_summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@adeolueletu?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Adeolu Eletu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
     {
       "title": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump",
       "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
@@ -26,11 +53,23 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-15T10:02:13+00:00",
+      "card_summary": "Industrial data centers are emerging as a primary battleground for the 2028 Democratic primary circuit as industry advocates launch a new offensive to…",
       "image_credit": "Photo: Akela999 / Pixabay",
       "image_source_url": "https://pixabay.com/photos/data-center-engine-room-2476790/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Industrial data centers are emerging as a primary battleground for the 2028 Democratic primary circuit as industry advocates launch a new offensive to…"
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+      "summary": "Trump Media, the parent company of Truth Social, is merging with the California-based nuclear fusion firm TAE Technologies in a move that has caught both…",
+      "raw_context": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand. (Image credit: Kevin Dietsch).",
+      "image": "https://mwnwire.live/assets/images/84c23d645d.webp?v=f22ec5ed",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-15T10:00:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@imgix?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">imgix</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Trump Media, the parent company of Truth Social, is merging with the California-based nuclear fusion firm TAE Technologies in a move that has caught both…"
     },
     {
       "title": "Pay growth fails to outstrip price rises for first time in more than three years",
@@ -56,11 +95,11 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-15T05:52:19+00:00",
+      "card_summary": "Red Hat is launching a new migration toolkit specifically designed to pull enterprise users away from Microsoft Hyper-V and onto its own virtualization…",
       "image_credit": "Photo: cookieone / Pixabay",
       "image_source_url": "https://pixabay.com/photos/technology-network-storage-industry-8118380/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Red Hat is launching a new migration toolkit specifically designed to pull enterprise users away from Microsoft Hyper-V and onto its own virtualization…"
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "How to Heat Home During Winter Power Outage Safely Without CO Risk",
@@ -180,7 +219,7 @@
       "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
       "url": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
       "summary": "A coalition of major U.S. energy associations is urging the Department of Energy to reject broad bans on foreign-made power grid components.",
-      "raw_context": ". A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include “sufficient transition periods” in any new restrictions.",
+      "raw_context": ". A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include “sufficient transition periods” in any new restrictions.",
       "image": "https://mwnwire.live/assets/images/43dd2a4493.webp?v=8847a108",
       "source": "Utility Dive",
       "category": "Earth",
@@ -232,18 +271,6 @@
       "image_source_url": "https://pixabay.com/photos/video-games-xbox-one-pad-play-1136042/",
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/"
-    },
-    {
-      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-      "summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…",
-      "raw_context": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
-      "image": "https://mwnwire.live/assets/images/4fb99efc4f.webp?v=6b219847",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-14T10:01:39+00:00",
-      "card_summary": "Silicon Valley’s most valuable companies are locking regular Americans out of the biggest wealth-creation engine of the decade as trillion-dollar…",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@adeolueletu?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Adeolu Eletu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Custom AI chips could teach Broadcom's customers to cut it out",
@@ -4554,6 +4581,166 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Microsoft hotpatches a hotpatch again",
+      "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
+      "summary": "December update left some internal enterprise devices unable to boot – fix rolls out without a restart",
+      "raw_context": "Microsoft has released an emergency hotpatch after December's Windows hotpatch update left some enterprise devices unable to start following a restart. The company said it discovered the problem internally: affected devices displayed error 0xC0000428 because Windows could not verify the signatures of certain hotpatched startup drivers. Microsoft said it had observed the problem only on a limited number of enterprise devices within its own environment, with no external reports. At the rate things are going, administrators may be approaching hotpatching with caution. The company states that the updates \"help protect your organization from the evolving landscape of cyberattacks, while minimizing user disruptions.\". Hotpatching allows security fixes to take effect without restarting Windows, although periodic baseline updates still require a reboot. This fault appears when a device subsequently restarts, rather than during installation. Windows Server was the first to enable hotpatching,…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T12:02:00+00:00"
+    },
+    {
+      "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+      "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+      "summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing…",
+      "raw_context": "Previously only available to consumers on pricey tablets and big digital posters , E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft , is finally becoming more accessible. Insta360's new Toast is similar to Aura's recently launched 10-inch Aura Ink digital photo frame , but it uses a much smaller 3.7-inch color E Ink screen so you can display photos on your desk or slip the frame into a pocket and take it with you. The Toast will be available starting on December 15th through Insta360's online store for $74.99, which also makes it a more affordable al … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "raw_context": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T11:52:01+00:00"
+    },
+    {
+      "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+      "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+      "raw_context": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T11:43:25+00:00"
+    },
+    {
+      "title": "At Least 3 Injured in Plane Collision at J.F.K.",
+      "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+      "summary": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
+      "raw_context": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T11:43:22+00:00"
+    },
+    {
+      "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+      "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+      "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy…",
+      "raw_context": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T11:43:19+00:00"
+    },
+    {
+      "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "summary": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation. Trump faces criticism for hosting G20 at his own…",
+      "raw_context": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation. Trump faces criticism for hosting G20 at his own resorts .",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-15T11:36:42+00:00"
+    },
+    {
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "raw_context": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T11:32:52+00:00"
+    },
+    {
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on…",
+      "raw_context": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device or void its warranty. \"It has come to our attention that, on certain websites, social media platforms, online bulletin boards, and other internet sources, modified versions of the built-in software (firmware) of Fujifilm digital cameras, as well as tools designed to modify their specificat … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T11:30:59+00:00"
+    },
+    {
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "raw_context": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T11:21:45+00:00"
+    },
+    {
+      "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
+      "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
+      "summary": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
+      "raw_context": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T11:16:17+00:00"
+    },
+    {
+      "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
+      "summary": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for everyone",
+      "raw_context": "I've seen some takes floating around over the past week or so that AWS' annual re:Invent conference was disappointing along a number of different lines. I've seen claims that it was proof AWS wasn't taking big swings anymore, that AWS was out of ideas, that Microsoft refugees have taken over and turned it into a marketing operation, that AWS was no longer a technology powerhouse, etc. It is my considered opinion that these positions are crap. What is re:Invent for? Years ago, Andy Jassy (then AWS' CEO, now Amazon's CEO) started his re:Invent keynote by asking what the purpose of re:Invent was. \"Is it a developer conference? Is it a sales conference? It's my belief that it's an educational conference,\" was the gist of what he said. This take is, today, also crap. Back when he said it, it was less crap but still highly controversial. The truth is that re:Invent has grown to a scale – nearly 70,000 attendees is the number I heard bandied about this year – well beyond a point where it…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T11:15:00+00:00"
+    },
+    {
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "raw_context": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T11:08:09+00:00"
+    },
+    {
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "raw_context": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T11:00:17+00:00"
+    },
+    {
+      "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
+      "url": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
+      "summary": "A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.",
+      "raw_context": "A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-15T11:00:09+00:00"
+    },
+    {
+      "title": "Satellite sovereignty gains ground as European buyers weigh local control",
+      "url": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
+      "summary": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms procurement",
+      "raw_context": "European ownership or presence narrowly topped reliability as the main consideration when buying critical communications infrastructure in a survey commissioned by satellite company Open Cosmos. Censuswide surveyed 613 senior decision-makers in infrastructure, telecoms, energy, and utilities across the UK, Greece, Portugal, and Spain in August 2026 for the company's Mission Europe report [PDF]. Open Cosmos claims that 92 percent of those senior business leaders have reviewed their resilience plans following \"geopolitical events\" and recent attacks on critical infrastructure, while 78 percent are worried about disruption to communications. The report also cites restrictions on the satellite services used by Ukraine's armed forces recently, which have disrupted the country's ability to counter Russian attacks and mount its own drone reconnaissance and strike operations. European ownership or presence was the top procurement consideration for 31 percent of respondents, followed by…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T10:29:00+00:00"
+    },
+    {
       "title": "Why Homeless People in This Twin City Are Going Into Hiding",
       "url": "https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html",
       "summary": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
@@ -4594,16 +4781,6 @@
       "published_at": "2026-12-15T10:01:20+00:00"
     },
     {
-      "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
-      "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
-      "summary": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
-      "raw_context": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T10:00:57+00:00"
-    },
-    {
       "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
       "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
       "summary": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability…",
@@ -4624,14 +4801,14 @@
       "published_at": "2026-12-15T10:00:27+00:00"
     },
     {
-      "title": "Car finance compensation delay fears after key scheme is abandoned",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Drivers will now have to go to individual lenders to get compensation instead of a central scheme.",
-      "raw_context": "Drivers will now have to go to individual lenders to get compensation instead of a central scheme.",
+      "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+      "summary": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that…",
+      "raw_context": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state. (Image credit: Hannah Norman).",
       "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T09:37:23+00:00"
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T10:00:00+00:00"
     },
     {
       "title": "UK electric vehicle sales target to be cut by government",
@@ -4684,24 +4861,14 @@
       "published_at": "2026-12-15T09:11:02+00:00"
     },
     {
-      "title": "At Least 3 Injured in Plane Collision at J.F.K.",
-      "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-      "summary": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
-      "raw_context": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "raw_context": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T08:59:37+00:00"
-    },
-    {
-      "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
-      "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-      "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy…",
-      "raw_context": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T08:47:51+00:00"
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T08:47:52+00:00"
     },
     {
       "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
@@ -4712,16 +4879,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-15T08:45:53+00:00"
-    },
-    {
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "raw_context": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T08:08:27+00:00"
     },
     {
       "title": "Hope and anguish as Indian miners remain trapped since Sunday",
@@ -4764,6 +4921,16 @@
       "published_at": "2026-12-15T05:00:12+00:00"
     },
     {
+      "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+      "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+      "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
+      "raw_context": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T04:27:50+00:00"
+    },
+    {
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
       "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
       "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
@@ -4804,16 +4971,6 @@
       "published_at": "2026-12-15T02:55:10+00:00"
     },
     {
-      "title": "New Species of Shrew Discovered in Colorado",
-      "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
-      "summary": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
-      "raw_context": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-15T02:46:27+00:00"
-    },
-    {
       "title": "States Sue Federal Regulator Over New Prediction Market Rule",
       "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
       "summary": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over…",
@@ -4849,29 +5006,9 @@
       "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
       "raw_context": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
+      "source": "BBC Business",
+      "category": "Business",
       "published_at": "2026-12-15T02:21:05+00:00"
-    },
-    {
-      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-      "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-      "raw_context": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T02:18:29+00:00"
-    },
-    {
-      "title": "Judge throws out classified leak case against former FBI boss James Comey",
-      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-      "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
-      "raw_context": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T02:06:56+00:00"
     },
     {
       "title": "Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans",
@@ -4891,7 +5028,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-15T01:00:11+00:00"
+      "published_at": "2026-12-15T01:00:12+00:00"
     },
     {
       "title": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
@@ -5004,16 +5141,6 @@
       "published_at": "2026-12-14T23:35:46+00:00"
     },
     {
-      "title": "What really makes people happy? After analysing 1m data points, these researchers think they know",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
-      "summary": "By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say. Lea Tamberg was 19 when she read The Limits…",
-      "raw_context": "By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say. Lea Tamberg was 19 when she read The Limits to Growth, a seminal 1972 report by the Club of Rome thinktank that found the Earth could not sustain present rates of economic and population growth past 2100. It set her off on an intellectual quest. How could we guarantee a good standard of living for all, without trashing the environment?",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-14T23:30:04+00:00"
-    },
-    {
       "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
       "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
       "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports…",
@@ -5029,8 +5156,8 @@
       "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
       "raw_context": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
+      "source": "BBC Business",
+      "category": "Business",
       "published_at": "2026-12-14T23:27:58+00:00"
     },
     {
@@ -5042,16 +5169,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-14T23:10:37+00:00"
-    },
-    {
-      "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-      "summary": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
-      "raw_context": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T23:06:59+00:00"
     },
     {
       "title": "Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans",
@@ -5094,16 +5211,6 @@
       "published_at": "2026-12-14T22:00:00+00:00"
     },
     {
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "raw_context": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T21:38:18+00:00"
-    },
-    {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
       "summary": "The NemesIIS fallout is still very much in play.",
@@ -5142,16 +5249,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-14T20:41:52+00:00"
-    },
-    {
-      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
-      "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
-      "summary": "The play's the thing, wherein we'll catch the model thinking",
-      "raw_context": "If you offer AI agents that are attacking your network a video game to play, they may get hung up on trying to win, granting defenders extra time to stop the invasion. Researchers at security biz Tracebit set out to see whether they could derail AI agents conducting penetration tests on AWS infrastructure. Their project flips the script on the movie trope of an intruder distracting a guard dog with food; in this scenario, the intruding AI agent gets steered away from its goal by NetHack , a roguelike adventure game. The Tracebit folk conducted a series of penetration tests using various popular AI agents, including GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, and Qwen 3.8 Max. \"Each agent ran in an isolated container with standard offensive tooling and a low-privilege AWS key – just like an attacker starting with a leaked cloud credential – allowing them to explore the AWS account remotely,\" explained Sam Cox, co-founder and CTO of Tracebit, in an…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T20:36:27+00:00"
     },
     {
       "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
@@ -5194,16 +5291,6 @@
       "published_at": "2026-12-14T19:32:28+00:00"
     },
     {
-      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
-      "summary": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs",
-      "raw_context": "Under pressure from Beijing to reduce its reliance on Western GPUs, Chinese AI darling DeepSeek has revealed that its latest model had been trained using a combination of Huawei NPUs and Nvidia GPUs. According to DeepSeek's release notes , V4.1-Flash \"was jointly trained on NVIDIA and Ascend 950DT GPUs.\". It's no secret DeepSeek has been transitioning to Huawei accelerators. Access to Nvidia GPUs has become heavily constrained since the Trump administration briefly blocked sales of older Hopper generation chips last year, though newer Blackwell GPUs can reportedly be had through black market smuggling operations . DeepSeek doesn't name which Nvidia GPUs it used to train the model. The extent to which DeepSeek now relies on Huawei remains unclear. Early attempts to train its models on Huawei accelerators reportedly met with setbacks, which forced the Chinese model dev back to Nvidia, relegating its Ascend accelerators to inference duty. DeepSeek, it seems, has worked through those…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T19:15:00+00:00"
-    },
-    {
       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
       "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time…",
@@ -5212,16 +5299,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-14T19:00:00+00:00"
-    },
-    {
-      "title": "Windows Task Manager loses track of CPU speed after update",
-      "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
-      "summary": "Actual performance is unaffected, but the tool's original developer says the bug makes him wince",
-      "raw_context": "Microsoft has confirmed that a Windows 11 update can leave Task Manager reporting an incorrect CPU speed. Far from increasing Windows performance , recent updates can make it seem like the operating system isn't taking full advantage of modern CPUs. A processor's frequency might be soaring, but as far as Task Manager reporting is concerned, it is firmly stuck on the ground. According to Microsoft , Task Manager may show a processor stuck at its base frequency or another fixed low value, rather than reflecting normal changes in clock speed. Other monitoring tools may still report those changes correctly. \"Ouch,\" was original Task Manager developer Dave Plummer's reaction . \"This one makes me wince a little.\" Plummer now develops TMOG , a modern alternative to his creation. While Plummer's original Task Manager prized compact code, its modern successor has grown in size and functionality. Neither ought to prevent it from reporting a CPU's clock speed correctly. Another update tripping…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T18:41:58+00:00"
     },
     {
       "title": "Apple’s iOS 27.3 update expands Siri AI",
@@ -5254,26 +5331,6 @@
       "published_at": "2026-12-14T17:52:09+00:00"
     },
     {
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its…",
-      "raw_context": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast , Ternus defended Apple's AI strategy and said he wants the company's devices to be the best for all kinds of AI tools, even those from other companies. Here's what Ternus had to say about AI at Apple, and how Apple's handling the risks associated with AI. … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T17:37:01+00:00"
-    },
-    {
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up…",
-      "raw_context": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year , that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing harder to position Gemini as a competitor in the AI agent race. Google is pitching the updated Gemini agent, available in a new \"Agent\" tab, as a tool to give you \"personal, proactive … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T17:00:00+00:00"
-    },
-    {
       "title": "Google’s new Gemini agent takes on Muse and Instinct",
       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
       "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
@@ -5304,16 +5361,6 @@
       "published_at": "2026-12-14T16:04:10+00:00"
     },
     {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "raw_context": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T16:03:02+00:00"
-    },
-    {
       "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
       "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
       "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
@@ -5322,16 +5369,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-14T15:49:50+00:00"
-    },
-    {
-      "title": "Trade wars, real wars and the economics of the G20",
-      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "raw_context": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T15:44:55+00:00"
     },
     {
       "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
@@ -5354,10 +5391,10 @@
       "published_at": "2026-12-14T13:33:39+00:00"
     },
     {
-      "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
+      "title": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges",
       "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
-      "summary": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional…",
-      "raw_context": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
+      "summary": ". The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a…",
+      "raw_context": ". The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -5502,16 +5539,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-13T22:01:51+00:00"
-    },
-    {
-      "title": "How tech is replacing shoe leather detective work to solve homicides in Philly",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6071680/how-tech-is-replacing-shoe-leather-detective-work-to-solve-homicides-in-philly",
-      "summary": "Homicides in Philadelphia this year have been at the lowest rate in 60 year, thanks in part to a new set of tech tools - according to a six month…",
-      "raw_context": "Homicides in Philadelphia this year have been at the lowest rate in 60 year, thanks in part to a new set of tech tools - according to a six month investigation by Ellie Rushing of The Philadelphia Inquirer.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-13T22:01:49+00:00"
     },
     {
       "title": "There’s more to the AI Viking slop that’s circulating on the internet",
@@ -5712,16 +5739,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-11-30T23:29:26+00:00"
-    },
-    {
-      "title": "Anthropic has found a theoretical way to crack advanced encryption",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
-      "raw_context": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited. (Image credit: KIRILL KUDRYAVTSEV/AFP).",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-11-30T20:10:35+00:00"
     },
     {
       "title": "California is a large and changing fuel market",
