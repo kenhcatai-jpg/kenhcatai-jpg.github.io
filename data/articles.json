@@ -7854,5 +7854,114 @@
     "image_source_url": "https://unsplash.com/photos/brown-house-covered-with-snow-near-trees-during-daytime-wMT5I7SRve0",
     "image_license_name": "Unsplash License",
     "image_license_url": "https://unsplash.com/license"
+  },
+  "https://www.cbsnews.com/video/121426-cbs-evening-news/": {
+    "byline": "MWN Washington & National Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Florida residents face dual challenges this weekend as heavy rain and tornado threats sweep the state while President Trump hosts world leaders for the G20 Summit, according to reporting from CBS News.",
+      "## What Happened",
+      "Forecasters are monitoring a volatile weather pattern threatening the Florida peninsula. The system brings the risk of flash flooding and isolated tornadoes, potentially disrupting travel and daily life for millions in the Southeast. Emergency officials are urging residents to stay alert for rapid changes in local conditions as the storm system progresses across the region.",
+      "On the global stage, President Trump is leading the G20 Summit, gathering heads of state to discuss international trade, security, and economic cooperation. This meeting serves as a platform for the administration to advance its domestic agenda through high-level foreign policy negotiations. The summit highlights the intersection of American leadership and global economic stability during a period of shifting international alliances. For related coverage, read our report on [Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by…](/articles/jensen-huang-nvidias-c-e-o-wont-be-among-the-billionaires-at-the-42dbf6.html).",
+      "## Why It Matters for U.S. Households",
+      "Severe weather events like those hitting Florida directly impact family safety and property security. Tornado threats require immediate action and reliable communication channels to prevent injury. Much like the preparation required for [Winter Blackout Readiness: How U.S. Households Can Survive 72 Hours Off-Grid], families in the path of these storms must secure their homes against sudden power failures and flooding risks.",
+      "The G20 Summit may seem distant, but the trade discussions held by President Trump influence the cost of goods for American consumers. Decisions made regarding global energy markets and manufacturing can eventually dictate gas prices and the availability of imported products. Similar to how [Senator Josh Hawley just introduced a bill to freeze all new data center construction] to protect local resources, these international talks aim to safeguard the domestic economy from external pressures.",
+      "## Key Takeaways & Practical Checklist",
+      "- Monitor local weather apps and have multiple ways to receive emergency alerts during active tornado watches.",
+      "- Clear gutters and storm drains around your home to mitigate flood risks from heavy rainfall.",
+      "- Track federal policy shifts following the G20 Summit for potential changes in trade regulations or consumer costs.",
+      "- Prepare an emergency kit including water, non-perishable food, and a battery-powered radio for severe weather events.",
+      "State and local emergency management teams are now coordinating response efforts to ensure public safety as the storm system moves through the region. Meanwhile, the outcomes of the G20 negotiations will likely shape upcoming legislative priorities regarding international trade and domestic economic growth. Affected residents can track local updates via our [live Florida weather alerts and 72-hour blackout checklist](/alerts/florida.html)."
+    ],
+    "faqs": [
+      {
+        "q": "What parts of Florida are under threat from the current weather system?",
+        "a": "The system targets the Florida peninsula with heavy rain and potential tornadoes, primarily affecting residents across the Southeast."
+      },
+      {
+        "q": "What is the primary objective of President Trump hosting the G20 Summit?",
+        "a": "The summit focuses on international trade, security, and economic cooperation to advance the administration's domestic agenda on a global stage."
+      }
+    ],
+    "written_at": "2026-12-15T06:05:39.621866+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/jensen-huang-nvidias-c-e-o-wont-be-among-the-billionaires-at-the-42dbf6.html",
+        "anchor": "Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by…"
+      },
+      {
+        "kind": "state_alert",
+        "matched": "Florida",
+        "href": "/alerts/florida.html",
+        "anchor": "live Florida weather alerts and 72-hour blackout checklist"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/jensen-huang-nvidias-c-e-o-wont-be-among-the-billionaires-at-the-42dbf6.html",
+      "anchor": "Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by…"
+    },
+    "card_summary": "Florida residents face dual challenges this weekend as heavy rain and tornado threats sweep the state while President Trump hosts world leaders for the…",
+    "image": "https://mwnwire.live/assets/images/2541180939.webp?v=e8ccc9fe",
+    "image_credit": "Photo: The White House / Openverse (PDM)",
+    "image_source_url": "https://www.flickr.com/photos/148748355@N05/35650347521",
+    "image_license_name": "Public Domain",
+    "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574": {
+    "byline": "MWN Tech & Silicon Valley Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "OpenAI launched Skydive on Monday, a fresh attempt at computer-use agents that allow software to operate PCs directly for users, according to reporting by The Register. This release follows the lackluster debut of the company's browser-based Operator tool.",
+      "## What Happened",
+      "Skydive marks a shift from simple chatbots to agentic systems that navigate a computer's operating system. Unlike previous iterations, this tool emphasizes faster response times and a new method of screen surveillance. OpenAI claims the system streams screen data without retaining it, a move intended to address some immediate privacy fears while leaving other security gaps open for debate. The system is designed to perform tasks by interacting with the desktop environment much like a human would.",
+      "This launch comes just months after OpenAI introduced Operator in January 2025. That earlier tool focused on browser-based tasks but struggled to gain traction because it made too many errors during initial reviews. Skydive enters a crowded field where tech giants like Google and Anthropic already offer tools that can interact with desktop environments. While developers currently use AI for coding tasks through tools like Claude Code or Codex, general-purpose agents that can drive an entire PC have not yet seen widespread adoption.",
+      "The technology relies on the ability to see and interpret what is happening on a screen in real-time. By utilizing faster processing, Skydive attempts to bridge the gap between a user's command and the actual execution of clicks and keystrokes. While AI agents already handle specific computer tools like bash effectively, the goal for Skydive is to expand these capabilities to broader, less structured tasks across various applications. For related coverage, read our report on [Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate](/articles/the-vast-shadow-stock-market-that-most-people-cant-partake-in-4fb99e.html).",
+      "## Why It Matters for U.S. Households",
+      "For the average American household, this technology represents a fundamental shift in how people interact with their personal devices. Instead of manually filling out forms, booking flights, or organizing files, users might soon hand those keys over to an autonomous agent. This transition moves AI from a passive advisor to an active participant in your digital life. It promises to save hours of mundane clerical work, but it also creates a direct line for third-party software to see every window and folder open on your desktop.",
+      "The trade-off between convenience and security hits home for anyone handling sensitive tax documents or private medical records on a home PC. While OpenAI promises not to store the live stream of your screen, the agent still requires deep access to the operating system to function. U.S. consumers must decide if the productivity gains of a digital assistant outweigh the inherent risks of a tool that can click buttons and enter text without constant human oversight. As these agents become more integrated into Windows and macOS, the boundary between user intent and automated action will likely blur.",
+      "## Key Takeaways & Practical Checklist",
+      "- Evaluate which tasks are safe for an agent to handle before granting full administrative access to your computer.",
+      "- Monitor the agent's actions in real-time to prevent automated mistakes in sensitive applications or web browsers.",
+      "- Review the specific privacy settings for screen streaming to ensure no data is inadvertently cached or shared.",
+      "- Compare Skydive's reliability against existing tools like Anthropic's computer-use capabilities for complex multi-step workflows.",
+      "Developers and early adopters will now determine if Skydive can overcome the reliability hurdles that sidelined previous agentic experiments. The success of this rollout depends on whether OpenAI can prove that its AI can click the right buttons every time without compromising the fundamental security of the user's desktop environment. Readers nationwide can monitor federal advisories via our [live U.S. severe weather alerts and 72-hour preparedness tracker](/alerts.html)."
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between Skydive and Operator?",
+        "a": "Skydive focuses on general computer-use capabilities to operate a PC directly, while the earlier Operator tool primarily used a browser to perform tasks."
+      },
+      {
+        "q": "Does Skydive store your screen data?",
+        "a": "OpenAI claims that Skydive uses streamed screen surveillance without the retention of that streamed data, though the company acknowledges other privacy gaps remain."
+      }
+    ],
+    "written_at": "2026-12-15T06:06:16.982502+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/the-vast-shadow-stock-market-that-most-people-cant-partake-in-4fb99e.html",
+        "anchor": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate"
+      },
+      {
+        "kind": "alerts_hub",
+        "matched": "federal",
+        "href": "/alerts.html",
+        "anchor": "live U.S. severe weather alerts and 72-hour preparedness tracker"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/the-vast-shadow-stock-market-that-most-people-cant-partake-in-4fb99e.html",
+      "anchor": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate"
+    },
+    "card_summary": "OpenAI launched Skydive on Monday, a fresh attempt at computer-use agents that allow software to operate PCs directly for users, according to reporting…",
+    "image": "https://mwnwire.live/assets/images/1abf97e252.webp?v=61999ba0",
+    "image_credit": "Photo: StockSnap / Pixabay",
+    "image_source_url": "https://pixabay.com/photos/coding-programming-working-macbook-924920/",
+    "image_license_name": "Pixabay Content License",
+    "image_license_url": "https://pixabay.com/service/license-summary/"
   }
 }

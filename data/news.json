@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T04:05:28.398815+00:00",
-  "total": 447,
+  "updated_at": "2026-12-15T06:05:26.279493+00:00",
+  "total": 445,
   "articles": [
     {
       "title": "How to Heat Home During Winter Power Outage Safely Without CO Risk",
@@ -58,6 +58,36 @@
       "published_at": "2026-12-15T00:03:13+00:00",
       "card_summary": "Nvidia faces a leadership crisis as a scandal involving its CEO threatens to disrupt the dominant position of the world’s most valuable semiconductor…",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@maxence_pira?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Maxence Pira</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+      "summary": "OpenAI launched Skydive on Monday, a fresh attempt at computer-use agents that allow software to operate PCs directly for users, according to reporting…",
+      "raw_context": "OpenAI on Monday introduced Skydive, the company's latest take on computer-use agents, which are intended to operate computers as directed by users. Skydive promises improved computer-use capabilities via faster response times and streamed screen surveillance without retention of streamed data – which doesn't cover other privacy gaps but counts for something. Students of ancient history may recall OpenAI's Operator , launched in January 2025 as \"an agent that can use its own browser to perform tasks for you.\". Initial reviews of Operator were lackluster because the AI model made too many mistakes. Other companies like Anthropic and Google have also bestowed AI agents with computer-use capabilities. While AI agents already use specific computer tools (e.g., bash) quite effectively and can drive specific applications via MCP servers, computer-use agents don't appear to be seeing widespread use. With AI agents like Claude Code or Codex able to carry out specific tasks on a computer like…",
+      "image": "https://mwnwire.live/assets/images/1abf97e252.webp?v=61999ba0",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T00:02:29+00:00",
+      "image_credit": "Photo: StockSnap / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/coding-programming-working-macbook-924920/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "OpenAI launched Skydive on Monday, a fresh attempt at computer-use agents that allow software to operate PCs directly for users, according to reporting…"
+    },
+    {
+      "title": "12/14: CBS Evening News",
+      "url": "https://www.cbsnews.com/video/121426-cbs-evening-news/",
+      "summary": "Florida residents face dual challenges this weekend as heavy rain and tornado threats sweep the state while President Trump hosts world leaders for the…",
+      "raw_context": "Heavy rain and tornado threats target Florida; President Trump hosts the G20 Summit.",
+      "image": "https://mwnwire.live/assets/images/2541180939.webp?v=e8ccc9fe",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T23:30:00+00:00",
+      "image_credit": "Photo: The White House / Openverse (PDM)",
+      "image_source_url": "https://www.flickr.com/photos/148748355@N05/35650347521",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "card_summary": "Florida residents face dual challenges this weekend as heavy rain and tornado threats sweep the state while President Trump hosts world leaders for the…"
     },
     {
       "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
@@ -4464,234 +4494,64 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-      "summary": "We'll stream your screen to our AI model and operate your computer for you",
-      "raw_context": "OpenAI on Monday introduced Skydive, the company's latest take on computer-use agents, which are intended to operate computers as directed by users. Skydive promises improved computer-use capabilities via faster response times and streamed screen surveillance without retention of streamed data – which doesn't cover other privacy gaps but counts for something. Students of ancient history may recall OpenAI's Operator , launched in January 2025 as \"an agent that can use its own browser to perform tasks for you.\". Initial reviews of Operator were lackluster because the AI model made too many mistakes. Other companies like Anthropic and Google have also bestowed AI agents with computer-use capabilities. While AI agents already use specific computer tools (e.g., bash) quite effectively and can drive specific applications via MCP servers, computer-use agents don't appear to be seeing widespread use. With AI agents like Claude Code or Codex able to carry out specific tasks on a computer like…",
+      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights. The soldiers, rifles slung over…",
+      "raw_context": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights. The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.”.",
       "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T00:02:29+00:00"
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-15T05:00:12+00:00"
     },
     {
-      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
-      "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch up",
-      "raw_context": "Meta is literally tearing apart physical books before sucking their contents into its AI-training machines as it races to catch competitors who have more training data, according to new court documents filed in November. The documents pertain to a case filed in July 2023 by comedian Sarah Silverman and other authors accusing Meta of copying books without permission and training its models on their content without paying authors. The authors have filed a similar, separate case against OpenAI. After a prior ruling scolding Meta for training on pirated ebooks , Zuckercorp took a page out of Anthropic’s playbook and pivoted to mass-scale physical book training, according to the latest court docments. A judge in the Anthropic case decided last year that ingesting physical books to train AI counted as fair use as long as the books were destroyed after scanning. In the Meta case, one new exhibit [PDF] detailed the performance hit Meta observed in experiments that removed pirated ebook…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T22:02:00+00:00"
-    },
-    {
-      "title": "What PJM’s capacity auction is telling us about the electricity market: COO Stu Bresler",
-      "url": "https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787/",
-      "summary": ". PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the…",
-      "raw_context": ". PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the possibility that this happens again, writes Bresler.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-14T13:03:35+00:00"
-    },
-    {
-      "title": "12/14: CBS Evening News",
-      "url": "https://www.cbsnews.com/video/121426-cbs-evening-news/",
-      "summary": "Heavy rain and tornado threats target Florida; President Trump hosts the G20 Summit.",
-      "raw_context": "Heavy rain and tornado threats target Florida; President Trump hosts the G20 Summit.",
+      "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+      "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+      "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
+      "raw_context": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-14T23:30:00+00:00"
+      "published_at": "2026-12-15T04:27:50+00:00"
     },
     {
-      "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
-      "summary": "The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.",
-      "raw_context": "The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "raw_context": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T23:50:01+00:00"
+      "source": "BBC Science",
+      "category": "Earth",
+      "published_at": "2026-12-15T04:14:31+00:00"
     },
     {
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "raw_context": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "raw_context": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
       "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-14T15:03:43+00:00"
+      "published_at": "2026-12-15T04:05:57+00:00"
     },
     {
-      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-      "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s…",
-      "raw_context": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-15T02:29:27+00:00"
-    },
-    {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "raw_context": "Perplexity's pivot to enterprise AI is working.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-14T20:41:52+00:00"
-    },
-    {
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up…",
-      "raw_context": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year , that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing harder to position Gemini as a competitor in the AI agent race. Google is pitching the updated Gemini agent, available in a new \"Agent\" tab, as a tool to give you \"personal, proactive … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T17:00:00+00:00"
-    },
-    {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "raw_context": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-14T19:38:11+00:00"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "raw_context": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-14T19:32:28+00:00"
-    },
-    {
-      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
-      "summary": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs",
-      "raw_context": "Under pressure from Beijing to reduce its reliance on Western GPUs, Chinese AI darling DeepSeek has revealed that its latest model had been trained using a combination of Huawei NPUs and Nvidia GPUs. According to DeepSeek's release notes , V4.1-Flash \"was jointly trained on NVIDIA and Ascend 950DT GPUs.\". It's no secret DeepSeek has been transitioning to Huawei accelerators. Access to Nvidia GPUs has become heavily constrained since the Trump administration briefly blocked sales of older Hopper generation chips last year, though newer Blackwell GPUs can reportedly be had through black market smuggling operations . DeepSeek doesn't name which Nvidia GPUs it used to train the model. The extent to which DeepSeek now relies on Huawei remains unclear. Early attempts to train its models on Huawei accelerators reportedly met with setbacks, which forced the Chinese model dev back to Nvidia, relegating its Ascend accelerators to inference duty. DeepSeek, it seems, has worked through those…",
+      "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
+      "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+      "summary": "Brings its serverless platform on-prem but only for big buyers",
+      "raw_context": "Cloudflare has created a version of some services that can run in customers’ on-prem infrastructure. Called “Cloudflare Everywhere,” the new offering means users can run “the building blocks of Cloudflare's platform in a private cloud or an on-premises data center.”. The company is pitching the offering as necessary to scale agentic workloads. “Demand for the processors (CPUs) that power agents is outpacing what the industry can build,” Cloudflare asserts. “There are not enough CPUs to give hundreds of millions, let alone billions, of agents their own virtual machines or containerized compute environments. Agents need a lighter way to run.”. Cloudflare’s preferred lighter way is its serverless “Workers” and “Durable Objects” – Workers with persistent storage. The company will only offer Everywhere to “select companies and sovereign entities.”. We’ve asked Cloudflare for details on what infrastructure is needed to adopt the service and will update this story if we receive a…",
       "image": "",
       "source": "The Register",
       "category": "Innovation",
-      "published_at": "2026-12-14T19:15:00+00:00"
+      "published_at": "2026-12-15T03:44:55+00:00"
     },
     {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time…",
-      "raw_context": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive , and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T19:00:00+00:00"
-    },
-    {
-      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
-      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
-      "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
-      "raw_context": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+      "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+      "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+      "summary": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+      "raw_context": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-14T16:04:10+00:00"
-    },
-    {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on…",
-      "raw_context": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year , in line with the iPhone's 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T18:32:19+00:00"
-    },
-    {
-      "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
-      "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
-      "summary": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems",
-      "raw_context": "Microsoft would like to remind you that, in just about a month, support is ending for Windows Server 2016 and Windows 10 Enterprise long-term servicing channel (LTSC) 2021. It might be time to upgrade, but there's a way to continue receiving security updates for eligible editions of both. Redmond updated the Windows Message Center on Friday with reminders about upcoming support changes for both platforms , as well as Windows 10 IoT Enterprise LTSC 2021. The support status of all three will change on January 13, 2027, though not in the same way. In the case of Server 2016 and Win 10 LTSC 2021 , the January 2027 security update will be the last provided under their standard support lifecycles. Customers who want to keep using eligible editions of either OS after that date can pay for Microsoft’s Extended Security Updates (ESU) program, which the company announced for Server 2016 in February 2026 and subsequently extended to Win 10 Enterprise LTSC 2021. In both cases, Microsoft would…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T18:10:00+00:00"
-    },
-    {
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its…",
-      "raw_context": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast , Ternus defended Apple's AI strategy and said he wants the company's devices to be the best for all kinds of AI tools, even those from other companies. Here's what Ternus had to say about AI at Apple, and how Apple's handling the risks associated with AI. … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T17:37:01+00:00"
-    },
-    {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "raw_context": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-14T17:00:00+00:00"
-    },
-    {
-      "title": "Anthropic has found a theoretical way to crack advanced encryption",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
-      "raw_context": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited. (Image credit: KIRILL KUDRYAVTSEV/AFP).",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-11-30T20:10:35+00:00"
-    },
-    {
-      "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
-      "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
-      "summary": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows…",
-      "raw_context": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-10T16:59:31+00:00"
-    },
-    {
-      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-      "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence…",
-      "raw_context": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-11T16:07:57+00:00"
-    },
-    {
-      "title": "Iran War Could Usher in a New Energy World Order",
-      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
-      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-12T10:01:04+00:00"
-    },
-    {
-      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and…",
-      "raw_context": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-12T10:00:10+00:00"
+      "published_at": "2026-12-15T03:32:34+00:00"
     },
     {
       "title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
@@ -4724,6 +4584,56 @@
       "published_at": "2026-12-15T02:46:27+00:00"
     },
     {
+      "title": "States Sue Federal Regulator Over New Prediction Market Rule",
+      "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
+      "summary": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over…",
+      "raw_context": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T02:31:28+00:00"
+    },
+    {
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s…",
+      "raw_context": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-15T02:29:27+00:00"
+    },
+    {
+      "title": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+      "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
+      "summary": "The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.",
+      "raw_context": "The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T02:28:49+00:00"
+    },
+    {
+      "title": "First major redesign of euro banknotes revealed",
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+      "raw_context": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T02:21:05+00:00"
+    },
+    {
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+      "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
+      "raw_context": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T02:18:29+00:00"
+    },
+    {
       "title": "Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans",
       "url": "https://www.nytimes.com/2026/12/14/us/campbells-cream-of-onion-soup-discontinued.html",
       "summary": "Cans of cream of onion soup disappeared from store shelves this fall after the company discontinued the product in September, a change shoppers recently…",
@@ -4742,6 +4652,16 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-15T01:00:11+00:00"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "raw_context": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T00:46:47+00:00"
     },
     {
       "title": "Community bands together to rescue dog who went missing and fell off cliff",
@@ -4824,6 +4744,26 @@
       "published_at": "2026-12-14T23:57:30+00:00"
     },
     {
+      "title": "AFRINIC exits receivership as court finds election results stand",
+      "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
+      "summary": "Regional internet registry still faces 40 unresolved court cases",
+      "raw_context": "Courts in Mauritius have ended the period of receivership at the African Network Information Centre (AFRINIC), the regional internet registry for Africa and the Indian Ocean. As The Register has previously reported, AFRINIC and a company called Cloud Innovation Limited (CIL) have for years fought dozens of interconnected legal battles that left the registry unable to convene a board. One of those actions saw courts appoint a receiver to oversee AFRINIC’s affairs – not because it was insolvent, but to run elections for the registry’s board and ensure continuity of operations. The receiver ran an election in June 2025 but annulled it after observing irregularities that have become the subject of a fraud investigation . AFRINIC ran a second election in September 2025 and the receiver appointed a board. CIL has claimed that the September election, and therefore AFRINIC’s board, was not legitimate. AFRINIC, and its receiver Mr. Gowtamsingh Dabee, applied to end the period of receivership…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T23:39:25+00:00"
+    },
+    {
+      "title": "The Internet Is Losing Its Mind Over This Bucket",
+      "url": "https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html",
+      "summary": "It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.",
+      "raw_context": "It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T23:35:46+00:00"
+    },
+    {
       "title": "What really makes people happy? After analysing 1m data points, these researchers think they know",
       "url": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
       "summary": "By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say. Lea Tamberg was 19 when she read The Limits…",
@@ -4832,6 +4772,26 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-14T23:30:04+00:00"
+    },
+    {
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports…",
+      "raw_context": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters . In a lawsuit filed on Monday , attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) lacks the authority to impose the rule, which would override state gambling laws. Finalized earlier this month , the CFTC's rule creates a framework for the agency to determine whether a particular event contract goes against the public interest - a change that would open the door to sports bettin … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T23:29:12+00:00"
+    },
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "raw_context": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T23:27:58+00:00"
     },
     {
       "title": "Congress juggles major legislation on key issues in final days",
@@ -4854,16 +4814,6 @@
       "published_at": "2026-12-14T23:10:37+00:00"
     },
     {
-      "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-      "summary": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
-      "raw_context": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T23:06:59+00:00"
-    },
-    {
       "title": "Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans",
       "url": "https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html",
       "summary": "She’s leaving the Senate just as Democrats claim a big majority.",
@@ -4872,116 +4822,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-14T23:02:00+00:00"
-    },
-    {
-      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-      "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the…",
-      "raw_context": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version. (Image credit: Aaron Schwartz).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T22:01:23+00:00"
-    },
-    {
-      "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-      "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year. Nils Pratley: The question for Burnham after BP’s exit:…",
-      "raw_context": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year. Nils Pratley: The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? . BP will leave the North Sea oil basin after six decades working in UK waters after striking a multimillion-pound deal to sell off its oil and gas fields. It will sell its North Sea business to a smaller British rival, Serica Energy, for as much as $3.6bn (£2.7bn) as part of a major overhaul of the 117-year-old company.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-14T20:52:48+00:00"
-    },
-    {
-      "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
-      "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
-      "summary": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
-      "raw_context": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T03:32:34+00:00"
-    },
-    {
-      "title": "States Sue Federal Regulator Over New Prediction Market Rule",
-      "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
-      "summary": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over…",
-      "raw_context": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T02:31:28+00:00"
-    },
-    {
-      "title": "China Wants to Encourage Spending, but Consumers Are Holding Back",
-      "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
-      "summary": "The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.",
-      "raw_context": "The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T02:28:49+00:00"
-    },
-    {
-      "title": "First major redesign of Euro banknotes revealed",
-      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-      "raw_context": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T02:21:05+00:00"
-    },
-    {
-      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-      "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-      "raw_context": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T02:18:29+00:00"
-    },
-    {
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "raw_context": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T00:57:29+00:00"
-    },
-    {
-      "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
-      "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
-      "summary": "Brings its serverless platform on-prem but only for big buyers",
-      "raw_context": "Cloudflare has created a version of some services that can run in customers’ on-prem infrastructure. Called “Cloudflare Everywhere,” the new offering means users can run “the building blocks of Cloudflare's platform in a private cloud or an on-premises data center.”. The company is pitching the offering as necessary to scale agentic workloads. “Demand for the processors (CPUs) that power agents is outpacing what the industry can build,” Cloudflare asserts. “There are not enough CPUs to give hundreds of millions, let alone billions, of agents their own virtual machines or containerized compute environments. Agents need a lighter way to run.”. Cloudflare’s preferred lighter way is its serverless “Workers” and “Durable Objects” – Workers with persistent storage. The company will only offer Everywhere to “select companies and sovereign entities.”. We’ve asked Cloudflare for details on what infrastructure is needed to adopt the service and will update this story if we receive a…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T03:44:55+00:00"
-    },
-    {
-      "title": "The Internet Is Losing Its Mind Over This Bucket",
-      "url": "https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html",
-      "summary": "It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.",
-      "raw_context": "It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T23:35:46+00:00"
-    },
-    {
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "raw_context": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T23:27:58+00:00"
     },
     {
       "title": "Morocco appoints first ambassador to Israel to deepen ties",
@@ -5004,74 +4844,24 @@
       "published_at": "2026-12-14T22:29:21+00:00"
     },
     {
-      "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
-      "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
-      "summary": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional…",
-      "raw_context": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-14T13:28:42+00:00"
-    },
-    {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "raw_context": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-15T00:46:47+00:00"
-    },
-    {
-      "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
-      "summary": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams. New testing has found microplastics in every…",
-      "raw_context": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams. New testing has found microplastics in every water sample pulled from the Chesapeake Bay over the last two years. The Chesapeake Bay watershed is home to 18 million people who draw their water from it, and its rivers and streams. The region holds a diverse ecosystem that stretches about 200 miles (320km) from northern Maryland to southern Virginia , and is among the world’s most productive estuaries. Its brackish saltwater is renowned for shellfish like oysters and blue crabs, the latter of which largely drives its $600m seafood industry, which sends its catch across the globe.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-14T13:00:52+00:00"
-    },
-    {
-      "title": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
-      "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
-      "summary": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.",
-      "raw_context": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-14T21:25:55+00:00"
-    },
-    {
-      "title": "AFRINIC exits receivership as court finds election results stand",
-      "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
-      "summary": "Regional internet registry still faces 40 unresolved court cases",
-      "raw_context": "Courts in Mauritius have ended the period of receivership at the African Network Information Centre (AFRINIC), the regional internet registry for Africa and the Indian Ocean. As The Register has previously reported, AFRINIC and a company called Cloud Innovation Limited (CIL) have for years fought dozens of interconnected legal battles that left the registry unable to convene a board. One of those actions saw courts appoint a receiver to oversee AFRINIC’s affairs – not because it was insolvent, but to run elections for the registry’s board and ensure continuity of operations. The receiver ran an election in June 2025 but annulled it after observing irregularities that have become the subject of a fraud investigation . AFRINIC ran a second election in September 2025 and the receiver appointed a board. CIL has claimed that the September election, and therefore AFRINIC’s board, was not legitimate. AFRINIC, and its receiver Mr. Gowtamsingh Dabee, applied to end the period of receivership…",
+      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+      "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch up",
+      "raw_context": "Meta is literally tearing apart physical books before sucking their contents into its AI-training machines as it races to catch competitors who have more training data, according to new court documents filed in November. The documents pertain to a case filed in July 2023 by comedian Sarah Silverman and other authors accusing Meta of copying books without permission and training its models on their content without paying authors. The authors have filed a similar, separate case against OpenAI. After a prior ruling scolding Meta for training on pirated ebooks , Zuckercorp took a page out of Anthropic’s playbook and pivoted to mass-scale physical book training, according to the latest court docments. A judge in the Anthropic case decided last year that ingesting physical books to train AI counted as fair use as long as the books were destroyed after scanning. In the Meta case, one new exhibit [PDF] detailed the performance hit Meta observed in experiments that removed pirated ebook…",
       "image": "",
       "source": "The Register",
       "category": "Innovation",
-      "published_at": "2026-12-14T23:39:25+00:00"
+      "published_at": "2026-12-14T22:02:00+00:00"
     },
     {
-      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports…",
-      "raw_context": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters . In a lawsuit filed on Monday , attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) lacks the authority to impose the rule, which would override state gambling laws. Finalized earlier this month , the CFTC's rule creates a framework for the agency to determine whether a particular event contract goes against the public interest - a change that would open the door to sports bettin … Read the full story at The Verge.",
+      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+      "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the…",
+      "raw_context": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version. (Image credit: Aaron Schwartz).",
       "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T23:29:12+00:00"
-    },
-    {
-      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-      "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands. Brazil’s most revered Indigenous leader,…",
-      "raw_context": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands. Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-14T20:12:46+00:00"
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T22:01:23+00:00"
     },
     {
       "title": "Kodiak launches daily driverless freight runs in Texas",
@@ -5084,6 +4874,26 @@
       "published_at": "2026-12-14T22:00:00+00:00"
     },
     {
+      "title": "Golden Trump Statue Greets G20 Dignitaries",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
+      "summary": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.",
+      "raw_context": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T21:39:40+00:00"
+    },
+    {
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+      "raw_context": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T21:38:18+00:00"
+    },
+    {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
       "summary": "The NemesIIS fallout is still very much in play.",
@@ -5094,44 +4904,24 @@
       "published_at": "2026-12-14T21:38:06+00:00"
     },
     {
-      "title": "What utilities must balance in the year ahead",
-      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
-      "summary": "The trends shaping Energy & Utilities in 2027.",
-      "raw_context": "The trends shaping Energy & Utilities in 2027.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-14T10:00:00+00:00"
-    },
-    {
-      "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
-      "url": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
-      "summary": "For power generators, recovery time is a measure of risk.",
-      "raw_context": "For power generators, recovery time is a measure of risk.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-14T10:00:00+00:00"
-    },
-    {
-      "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
-      "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
-      "summary": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is…",
-      "raw_context": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
+      "title": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
+      "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
+      "summary": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.",
+      "raw_context": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-14T18:07:08+00:00"
+      "published_at": "2026-12-14T21:25:55+00:00"
     },
     {
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-      "raw_context": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+      "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year. Nils Pratley: The question for Burnham after BP’s exit:…",
+      "raw_context": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year. Nils Pratley: The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? . BP will leave the North Sea oil basin after six decades working in UK waters after striking a multimillion-pound deal to sell off its oil and gas fields. It will sell its North Sea business to a smaller British rival, Serica Energy, for as much as $3.6bn (£2.7bn) as part of a major overhaul of the 117-year-old company.",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T18:06:30+00:00"
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-14T20:52:48+00:00"
     },
     {
       "title": "The EPA is about to pull the plug on 30 years of environmental records",
@@ -5142,6 +4932,136 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-14T20:48:44+00:00"
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "raw_context": "Perplexity's pivot to enterprise AI is working.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-14T20:41:52+00:00"
+    },
+    {
+      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+      "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+      "summary": "The play's the thing, wherein we'll catch the model thinking",
+      "raw_context": "If you offer AI agents that are attacking your network a video game to play, they may get hung up on trying to win, granting defenders extra time to stop the invasion. Researchers at security biz Tracebit set out to see whether they could derail AI agents conducting penetration tests on AWS infrastructure. Their project flips the script on the movie trope of an intruder distracting a guard dog with food; in this scenario, the intruding AI agent gets steered away from its goal by NetHack , a roguelike adventure game. The Tracebit folk conducted a series of penetration tests using various popular AI agents, including GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, and Qwen 3.8 Max. \"Each agent ran in an isolated container with standard offensive tooling and a low-privilege AWS key – just like an attacker starting with a leaked cloud credential – allowing them to explore the AWS account remotely,\" explained Sam Cox, co-founder and CTO of Tracebit, in an…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T20:36:27+00:00"
+    },
+    {
+      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+      "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands. Brazil’s most revered Indigenous leader,…",
+      "raw_context": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands. Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T20:12:46+00:00"
+    },
+    {
+      "title": "One label is about to change how you shop online",
+      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep…",
+      "raw_context": "People know that online marketplaces sell gadgets they probably shouldn't. Banned , hackable , misleading , unsafe , and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency will require every online marketplace to show you the valid FCC ID for every new radio-equipped device at the point of sale, before you buy it - letting you, and the US government, get a sense of who made it and whether it's legally authorized for sale. If you live in the United … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T19:41:50+00:00"
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "raw_context": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-14T19:38:11+00:00"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "raw_context": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-14T19:32:28+00:00"
+    },
+    {
+      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+      "summary": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs",
+      "raw_context": "Under pressure from Beijing to reduce its reliance on Western GPUs, Chinese AI darling DeepSeek has revealed that its latest model had been trained using a combination of Huawei NPUs and Nvidia GPUs. According to DeepSeek's release notes , V4.1-Flash \"was jointly trained on NVIDIA and Ascend 950DT GPUs.\". It's no secret DeepSeek has been transitioning to Huawei accelerators. Access to Nvidia GPUs has become heavily constrained since the Trump administration briefly blocked sales of older Hopper generation chips last year, though newer Blackwell GPUs can reportedly be had through black market smuggling operations . DeepSeek doesn't name which Nvidia GPUs it used to train the model. The extent to which DeepSeek now relies on Huawei remains unclear. Early attempts to train its models on Huawei accelerators reportedly met with setbacks, which forced the Chinese model dev back to Nvidia, relegating its Ascend accelerators to inference duty. DeepSeek, it seems, has worked through those…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T19:15:00+00:00"
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time…",
+      "raw_context": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive , and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T19:00:00+00:00"
+    },
+    {
+      "title": "Windows Task Manager loses track of CPU speed after update",
+      "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
+      "summary": "Actual performance is unaffected, but the tool's original developer says the bug makes him wince",
+      "raw_context": "Microsoft has confirmed that a Windows 11 update can leave Task Manager reporting an incorrect CPU speed. Far from increasing Windows performance , recent updates can make it seem like the operating system isn't taking full advantage of modern CPUs. A processor's frequency might be soaring, but as far as Task Manager reporting is concerned, it is firmly stuck on the ground. According to Microsoft , Task Manager may show a processor stuck at its base frequency or another fixed low value, rather than reflecting normal changes in clock speed. Other monitoring tools may still report those changes correctly. \"Ouch,\" was original Task Manager developer Dave Plummer's reaction . \"This one makes me wince a little.\" Plummer now develops TMOG , a modern alternative to his creation. While Plummer's original Task Manager prized compact code, its modern successor has grown in size and functionality. Neither ought to prevent it from reporting a CPU's clock speed correctly. Another update tripping…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T18:41:58+00:00"
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on…",
+      "raw_context": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year , in line with the iPhone's 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T18:32:19+00:00"
+    },
+    {
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have…",
+      "raw_context": "The Beats 360 are $100 off in several colors. | Image: The Verge If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon , Best Buy , and Walmart . Beats 360 headphones. Where to Buy: $349.99 $249 at Amazon . $349.99 $249.99 at Best Buy . Unlike most over-ear headphones, the 360 are built to better withstand sweaty workouts (or for rainy runs outside) thanks to their IPX4 water resistance rating and moisture-wicking knit ear cushions. The cushions are easy to remove and clean, and you can customize the look of the headphones with several different colors or swap with softer leather cushions that are sold separately. In our testing, the headphones remained comfortably in place during most exercises, though they can shift a little during more intense workouts like sprinting. The headphones deliver solid bass and automatically…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T18:17:55+00:00"
+    },
+    {
+      "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+      "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
+      "summary": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems",
+      "raw_context": "Microsoft would like to remind you that, in just about a month, support is ending for Windows Server 2016 and Windows 10 Enterprise long-term servicing channel (LTSC) 2021. It might be time to upgrade, but there's a way to continue receiving security updates for eligible editions of both. Redmond updated the Windows Message Center on Friday with reminders about upcoming support changes for both platforms , as well as Windows 10 IoT Enterprise LTSC 2021. The support status of all three will change on January 13, 2027, though not in the same way. In the case of Server 2016 and Win 10 LTSC 2021 , the January 2027 security update will be the last provided under their standard support lifecycles. Customers who want to keep using eligible editions of either OS after that date can pay for Microsoft’s Extended Security Updates (ESU) program, which the company announced for Server 2016 in February 2026 and subsequently extended to Win 10 Enterprise LTSC 2021. In both cases, Microsoft would…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T18:10:00+00:00"
+    },
+    {
+      "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
+      "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
+      "summary": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is…",
+      "raw_context": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T18:07:08+00:00"
     },
     {
       "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
@@ -5164,44 +5084,54 @@
       "published_at": "2026-12-14T17:52:09+00:00"
     },
     {
-      "title": "Father remembers son killed in Milwaukee mosque shooting",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
-      "summary": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee.",
-      "raw_context": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee. (Image credit: Andy Manis/Getty Images).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T09:16:45+00:00"
-    },
-    {
-      "title": "Milwaukee's Muslim community recount mosque shooting",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6077494/milwaukees-muslim-community-recount-mosque-shooting",
-      "summary": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
-      "raw_context": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T09:16:03+00:00"
-    },
-    {
-      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
-      "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
-      "summary": "The play's the thing, wherein we'll catch the model thinking",
-      "raw_context": "If you offer AI agents that are attacking your network a video game to play, they may get hung up on trying to win, granting defenders extra time to stop the invasion. Researchers at security biz Tracebit set out to see whether they could derail AI agents conducting penetration tests on AWS infrastructure. Their project flips the script on the movie trope of an intruder distracting a guard dog with food; in this scenario, the intruding AI agent gets steered away from its goal by NetHack , a roguelike adventure game. The Tracebit folk conducted a series of penetration tests using various popular AI agents, including GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, and Qwen 3.8 Max. \"Each agent ran in an isolated container with standard offensive tooling and a low-privilege AWS key – just like an attacker starting with a leaked cloud credential – allowing them to explore the AWS account remotely,\" explained Sam Cox, co-founder and CTO of Tracebit, in an…",
+      "title": "Memory price relief could arrive in early 2027 as device demand slumps",
+      "url": "https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466",
+      "summary": "Korean outfit forecasts NAND declines in Q1 and DRAM in Q2, but cheaper PCs and phones may take longer",
+      "raw_context": "Commodity memory prices could start falling in early 2027 as weak PC and smartphone demand leaves distribution channels piled with unsold devices, according to Kiwoom Securities . In a December 14 research note seen by The Register , the South Korean financial services firm forecasts NAND flash price declines in the first quarter, followed by DRAM in the second. \"Due to a sharp surge in inventory within PC and smartphone distribution channels, the downgrading of specifications for new products, and sluggish demand from Chinese cloud service providers (CSPs), the transition toward price declines for commodity memory is expected to occur sooner than previously anticipated,\" the note by analyst and senior research fellow Park Yu-ak says, according to a Google Translate rendering. Taiwanese market intelligence firm TrendForce had already predicted that NAND flash prices might fall in early 2027, due to large cutbacks in enterprise SSD orders from those China-based CSPs, but hadn't…",
       "image": "",
       "source": "The Register",
       "category": "Innovation",
-      "published_at": "2026-12-14T20:36:27+00:00"
+      "published_at": "2026-12-14T17:40:00+00:00"
     },
     {
-      "title": "One label is about to change how you shop online",
-      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep…",
-      "raw_context": "People know that online marketplaces sell gadgets they probably shouldn't. Banned , hackable , misleading , unsafe , and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency will require every online marketplace to show you the valid FCC ID for every new radio-equipped device at the point of sale, before you buy it - letting you, and the US government, get a sense of who made it and whether it's legally authorized for sale. If you live in the United … Read the full story at The Verge.",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its…",
+      "raw_context": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast , Ternus defended Apple's AI strategy and said he wants the company's devices to be the best for all kinds of AI tools, even those from other companies. Here's what Ternus had to say about AI at Apple, and how Apple's handling the risks associated with AI. … Read the full story at The Verge.",
       "image": "",
       "source": "The Verge",
       "category": "Innovation",
-      "published_at": "2026-12-14T19:41:50+00:00"
+      "published_at": "2026-12-14T17:37:01+00:00"
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up…",
+      "raw_context": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year , that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing harder to position Gemini as a competitor in the AI agent race. Google is pitching the updated Gemini agent, available in a new \"Agent\" tab, as a tool to give you \"personal, proactive … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "raw_context": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "raw_context": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-14T17:00:00+00:00"
     },
     {
       "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
@@ -5214,6 +5144,16 @@
       "published_at": "2026-12-14T16:23:19+00:00"
     },
     {
+      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+      "raw_context": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-14T16:04:10+00:00"
+    },
+    {
       "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
       "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
@@ -5222,16 +5162,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-14T16:03:02+00:00"
-    },
-    {
-      "title": "Windows Task Manager loses track of CPU speed after update",
-      "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
-      "summary": "Actual performance is unaffected, but the tool's original developer says the bug makes him wince",
-      "raw_context": "Microsoft has confirmed that a Windows 11 update can leave Task Manager reporting an incorrect CPU speed. Far from increasing Windows performance , recent updates can make it seem like the operating system isn't taking full advantage of modern CPUs. A processor's frequency might be soaring, but as far as Task Manager reporting is concerned, it is firmly stuck on the ground. According to Microsoft , Task Manager may show a processor stuck at its base frequency or another fixed low value, rather than reflecting normal changes in clock speed. Other monitoring tools may still report those changes correctly. \"Ouch,\" was original Task Manager developer Dave Plummer's reaction . \"This one makes me wince a little.\" Plummer now develops TMOG , a modern alternative to his creation. While Plummer's original Task Manager prized compact code, its modern successor has grown in size and functionality. Neither ought to prevent it from reporting a CPU's clock speed correctly. Another update tripping…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T18:41:58+00:00"
     },
     {
       "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
@@ -5254,24 +5184,14 @@
       "published_at": "2026-12-14T15:44:55+00:00"
     },
     {
-      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
-      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
-      "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have…",
-      "raw_context": "The Beats 360 are $100 off in several colors. | Image: The Verge If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon , Best Buy , and Walmart . Beats 360 headphones. Where to Buy: $349.99 $249 at Amazon . $349.99 $249.99 at Best Buy . Unlike most over-ear headphones, the 360 are built to better withstand sweaty workouts (or for rainy runs outside) thanks to their IPX4 water resistance rating and moisture-wicking knit ear cushions. The cushions are easy to remove and clean, and you can customize the look of the headphones with several different colors or swap with softer leather cushions that are sold separately. In our testing, the headphones remained comfortably in place during most exercises, though they can shift a little during more intense workouts like sprinting. The headphones deliver solid bass and automatically…",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "raw_context": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
       "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T18:17:55+00:00"
-    },
-    {
-      "title": "Memory price relief could arrive in early 2027 as device demand slumps",
-      "url": "https://www.theregister.com/personal-tech/2026/12/14/memory-price-relief-could-arrive-in-early-2027-as-device-demand-slumps/5316466",
-      "summary": "Korean outfit forecasts NAND declines in Q1 and DRAM in Q2, but cheaper PCs and phones may take longer",
-      "raw_context": "Commodity memory prices could start falling in early 2027 as weak PC and smartphone demand leaves distribution channels piled with unsold devices, according to Kiwoom Securities . In a December 14 research note seen by The Register , the South Korean financial services firm forecasts NAND flash price declines in the first quarter, followed by DRAM in the second. \"Due to a sharp surge in inventory within PC and smartphone distribution channels, the downgrading of specifications for new products, and sluggish demand from Chinese cloud service providers (CSPs), the transition toward price declines for commodity memory is expected to occur sooner than previously anticipated,\" the note by analyst and senior research fellow Park Yu-ak says, according to a Google Translate rendering. Taiwanese market intelligence firm TrendForce had already predicted that NAND flash prices might fall in early 2027, due to large cutbacks in enterprise SSD orders from those China-based CSPs, but hadn't…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T17:40:00+00:00"
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-14T15:03:43+00:00"
     },
     {
       "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
@@ -5282,16 +5202,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-14T14:34:54+00:00"
-    },
-    {
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "raw_context": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-14T17:00:00+00:00"
     },
     {
       "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
@@ -5314,6 +5224,56 @@
       "published_at": "2026-12-14T13:29:57+00:00"
     },
     {
+      "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
+      "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
+      "summary": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional…",
+      "raw_context": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-14T13:28:42+00:00"
+    },
+    {
+      "title": "What PJM’s capacity auction is telling us about the electricity market: COO Stu Bresler",
+      "url": "https://www.utilitydive.com/news/what-pjms-capacity-auction-is-telling-us-about-electricity-market/876787/",
+      "summary": ". PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the…",
+      "raw_context": ". PJM has fallen short of procuring the capacity required to meet its reliability standard in the last two auctions, and we should be prepared for the possibility that this happens again, writes Bresler.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-14T13:03:35+00:00"
+    },
+    {
+      "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+      "summary": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams. New testing has found microplastics in every…",
+      "raw_context": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams. New testing has found microplastics in every water sample pulled from the Chesapeake Bay over the last two years. The Chesapeake Bay watershed is home to 18 million people who draw their water from it, and its rivers and streams. The region holds a diverse ecosystem that stretches about 200 miles (320km) from northern Maryland to southern Virginia , and is among the world’s most productive estuaries. Its brackish saltwater is renowned for shellfish like oysters and blue crabs, the latter of which largely drives its $600m seafood industry, which sends its catch across the globe.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-14T13:00:52+00:00"
+    },
+    {
+      "title": "What utilities must balance in the year ahead",
+      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
+      "summary": "The trends shaping Energy & Utilities in 2027.",
+      "raw_context": "The trends shaping Energy & Utilities in 2027.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-14T10:00:00+00:00"
+    },
+    {
+      "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
+      "url": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
+      "summary": "For power generators, recovery time is a measure of risk.",
+      "raw_context": "For power generators, recovery time is a measure of risk.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-14T10:00:00+00:00"
+    },
+    {
       "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
       "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
       "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service. Somali Airlines aircraft have taken to…",
@@ -5322,6 +5282,56 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-14T09:57:54+00:00"
+    },
+    {
+      "title": "Father remembers son killed in Milwaukee mosque shooting",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
+      "summary": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee.",
+      "raw_context": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee. (Image credit: Andy Manis/Getty Images).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T09:16:45+00:00"
+    },
+    {
+      "title": "Milwaukee's Muslim community recount mosque shooting",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077494/milwaukees-muslim-community-recount-mosque-shooting",
+      "summary": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
+      "raw_context": "Members of Milwaukee's Muslim community are speaking out about the \"targeted attack\" on an Islamic center that killed a volunteer security guard.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T09:16:03+00:00"
+    },
+    {
+      "title": "Judge blocks Trump's DC golf course redo",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077455/judge-blocks-trumps-dc-golf-course-redo",
+      "summary": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C.,…",
+      "raw_context": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C., park and golf course.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-14T09:14:41+00:00"
+    },
+    {
+      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human…",
+      "raw_context": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Council meeting in Brussels on Sunday. Both sides were seeking to deepen ties at a time of acute volatility in the Middle East.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T05:00:27+00:00"
+    },
+    {
+      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+      "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+      "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06. The former Canadian prime…",
+      "raw_context": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06. The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the Liberal party, served as Canada’s 21st prime minister from 2003 to 2006.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-14T01:24:02+00:00"
     },
     {
       "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
@@ -5334,14 +5344,24 @@
       "published_at": "2026-12-14T01:09:17+00:00"
     },
     {
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-      "raw_context": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "title": "Should I ask my family to pay towards Christmas dinner?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "raw_context": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T06:57:45+00:00"
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-14T00:01:45+00:00"
+    },
+    {
+      "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
+      "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
+      "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
+      "raw_context": "The report is intended to guide the development of A.I. safety regulations for children.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-14T00:00:05+00:00"
     },
     {
       "title": "Asian communities grapple with fears of hate following killing of Jacky Liang",
@@ -5374,14 +5394,14 @@
       "published_at": "2026-12-13T22:01:43+00:00"
     },
     {
-      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human…",
-      "raw_context": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Council meeting in Brussels on Sunday. Both sides were seeking to deepen ties at a time of acute volatility in the Middle East.",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "raw_context": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
       "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-14T05:00:27+00:00"
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-13T16:00:00+00:00"
     },
     {
       "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
@@ -5394,6 +5414,16 @@
       "published_at": "2026-12-13T12:45:12+00:00"
     },
     {
+      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "raw_context": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-13T00:27:57+00:00"
+    },
+    {
       "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
       "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
       "summary": "Historic deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror. Death Valley national park, famed for its…",
@@ -5402,6 +5432,76 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-12T15:00:37+00:00"
+    },
+    {
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
+      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-12T10:01:04+00:00"
+    },
+    {
+      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and…",
+      "raw_context": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-12T10:00:10+00:00"
+    },
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "raw_context": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues . VMware has previously referred to KB as “at the very core of VMware Knowledge Management.”. This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article . Comments .",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-11T21:21:37+00:00"
+    },
+    {
+      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+      "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence…",
+      "raw_context": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-11T16:07:57+00:00"
+    },
+    {
+      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a…",
+      "raw_context": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-11T12:00:06+00:00"
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "raw_context": "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware. Microsoft patched the vulnerability on Tuesday as part of its monthly update cycle. Tracked as CVE-2026-142748 and under the name NemesIIS, the flaw affects Microsoft IIS ASP.NET, a web framework built on the Microsoft .NET Framework. Developers use it to build custom applications. ASP.NET is included in virtually all versions of Windows as part of the .NET Framework. The vulnerability stems from a series of logic flaws that can be exploited to inject malicious Visual Basic code into ASP.NET-generated source code. The vulnerability, which carries a severity rating of 9.8 out of a possible 10, was discovered by Searchlight Security, which over the past month has used OpenAI's Daybreak models to review IIS security. Read…",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-10T21:02:53+00:00"
+    },
+    {
+      "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
+      "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
+      "summary": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows…",
+      "raw_context": ". Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-10T16:59:31+00:00"
     },
     {
       "title": "The AP1000 is ready. No one wants to go first after Vogtle.",
@@ -5422,6 +5522,16 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-10T03:00:29+00:00"
+    },
+    {
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+      "raw_context": "Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. Last month, a Bluesky user reported finding “multiple trackers loaded on the interface for browsing uploaded files, including one for LinkedIn” on the enterprise storage service. Security researcher Simon Fondrie-Teitler shared purported screenshots showing the behavior when accessing B2’s file browsing page. He explained: It sends data to https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g when you click on the name of a file. But what is it sending? At first it looks like random or garbage data. But if you run the data through a base64 decode and then a gzip decompression, it reveals a JSON blob with a decent bit of metadata. At the bottom, in the ‘attributes’ section, is 'ata-file-details-name' with the clicked filename (it includes path data if the file isn't at the top level). It also includes 'data-file-details-id' with details about when the…",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-09T19:24:38+00:00"
     },
     {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -5454,6 +5564,16 @@
       "published_at": "2026-12-08T10:00:00+00:00"
     },
     {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "raw_context": "The US National Security Agency on Wednesday issued a statement advising the immediate transition to post-quantum cryptography. The world has known for decades that once quantum computers reach a certain maturity threshold, they will be able to break RSA and Elliptic Curve cryptosystems, which form the linchpin for most of today's security controls. The arrival of Q-day, as this future event has come to be known, has been under debate for nearly as long, with some people saying it's still decades out and others warning that it's much more imminent. The NSA statement is the latest signal that Q-day may arrive within the lifetimes of many more of us than expected, but the lack of detail from the agency and the tendency for many to respond to such developments with exaggerated panic makes it hard to know exactly what to think. Here's a list of questions and answers: Same recommendations, heightened urgency. Q: What did the NSA say, and how is it different from previous statements from…",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-03T19:28:02+00:00"
+    },
+    {
       "title": "Natural gas generation set summer record as renewables gained market share",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
       "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space…",
@@ -5484,6 +5604,26 @@
       "published_at": "2026-12-01T14:00:00+00:00"
     },
     {
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "summary": "\"We made our accounting folks extremely ecstatic.\"",
+      "raw_context": "One major challenge companies face when moving from VMware's virtualization platform is transitioning away from the technology and processes they've relied on for years. This involves learning new technologies, training staff, and identifying alternative ways to accomplish tasks that may rely on vSphere’s built-in features. But Curtis Hanible, senior manager of information technology at Romanoff Renovations, which migrated from VMware to Microsoft Hyper-V this year, tells Ars Technica: “You can’t be afraid of change.”. “We found that standing still makes it harder to become more efficient and harder to utilize other, newer technologies. … But once we were able to get over the hurdle, look around, see what was going on, put the competitors next to it, and then get a better understanding of everything, it was night and day,” he said. Read full article . Comments .",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-11-30T23:29:26+00:00"
+    },
+    {
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+      "raw_context": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited. (Image credit: KIRILL KUDRYAVTSEV/AFP).",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-11-30T20:10:35+00:00"
+    },
+    {
       "title": "California is a large and changing fuel market",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
       "summary": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense…",
@@ -5504,6 +5644,16 @@
       "published_at": "2026-11-27T14:00:00+00:00"
     },
     {
+      "title": "Backblaze explains why it's sharing customer information with advertisers",
+      "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
+      "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
+      "raw_context": "Some customers have raised concerns about Backblaze's privacy policy taking effect next month, which says the backup and cloud storage company may sell certain personal information to advertisers. Backblaze’s current privacy policy says that in addition to the personal information that users may provide, such as their email address when creating an account, it may also “automatically” collect information, such as “your software, the operating system you use when accessing our service, your Internet Protocol address, and the date and time of each request you make to Backblaze.”. The current policy adds: “Under no circumstances do we rent, trade, or share your address or e-mail address with any other company for their marketing purposes without your consent.” It also makes no mention of advertisers. Read full article . Comments .",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-11-25T18:38:29+00:00"
+    },
+    {
       "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
       "summary": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users,…",
@@ -5522,166 +5672,6 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-11-24T19:25:33+00:00"
-    },
-    {
-      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-      "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-      "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06. The former Canadian prime…",
-      "raw_context": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06. The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the Liberal party, served as Canada’s 21st prime minister from 2003 to 2006.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-14T01:24:02+00:00"
-    },
-    {
-      "title": "Should I ask my family to pay towards Christmas dinner?",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "raw_context": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T00:01:45+00:00"
-    },
-    {
-      "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
-      "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
-      "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
-      "raw_context": "The report is intended to guide the development of A.I. safety regulations for children.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-14T00:00:05+00:00"
-    },
-    {
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-      "raw_context": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-13T06:01:25+00:00"
-    },
-    {
-      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-      "raw_context": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-13T00:27:57+00:00"
-    },
-    {
-      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a…",
-      "raw_context": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-11T12:00:06+00:00"
-    },
-    {
-      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-      "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers. Eritrea has condemned the UK’s move to suspend…",
-      "raw_context": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers. Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-11T11:48:18+00:00"
-    },
-    {
-      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "raw_context": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-13T16:00:00+00:00"
-    },
-    {
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "raw_context": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues . VMware has previously referred to KB as “at the very core of VMware Knowledge Management.”. This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article . Comments .",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-11T21:21:37+00:00"
-    },
-    {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "raw_context": "A critical Windows vulnerability is under mass exploitation by dozens of distinct adversaries who are attempting—successfully, in many cases—to breach organizations’ cloud infrastructure, steal their credentials, and install cryptominers and other types of malware. Microsoft patched the vulnerability on Tuesday as part of its monthly update cycle. Tracked as CVE-2026-142748 and under the name NemesIIS, the flaw affects Microsoft IIS ASP.NET, a web framework built on the Microsoft .NET Framework. Developers use it to build custom applications. ASP.NET is included in virtually all versions of Windows as part of the .NET Framework. The vulnerability stems from a series of logic flaws that can be exploited to inject malicious Visual Basic code into ASP.NET-generated source code. The vulnerability, which carries a severity rating of 9.8 out of a possible 10, was discovered by Searchlight Security, which over the past month has used OpenAI's Daybreak models to review IIS security. Read…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-10T21:02:53+00:00"
-    },
-    {
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "raw_context": "Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. Last month, a Bluesky user reported finding “multiple trackers loaded on the interface for browsing uploaded files, including one for LinkedIn” on the enterprise storage service. Security researcher Simon Fondrie-Teitler shared purported screenshots showing the behavior when accessing B2’s file browsing page. He explained: It sends data to https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g when you click on the name of a file. But what is it sending? At first it looks like random or garbage data. But if you run the data through a base64 decode and then a gzip decompression, it reveals a JSON blob with a decent bit of metadata. At the bottom, in the ‘attributes’ section, is 'ata-file-details-name' with the clicked filename (it includes path data if the file isn't at the top level). It also includes 'data-file-details-id' with details about when the…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-09T19:24:38+00:00"
-    },
-    {
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "raw_context": "The US National Security Agency on Wednesday issued a statement advising the immediate transition to post-quantum cryptography. The world has known for decades that once quantum computers reach a certain maturity threshold, they will be able to break RSA and Elliptic Curve cryptosystems, which form the linchpin for most of today's security controls. The arrival of Q-day, as this future event has come to be known, has been under debate for nearly as long, with some people saying it's still decades out and others warning that it's much more imminent. The NSA statement is the latest signal that Q-day may arrive within the lifetimes of many more of us than expected, but the lack of detail from the agency and the tendency for many to respond to such developments with exaggerated panic makes it hard to know exactly what to think. Here's a list of questions and answers: Same recommendations, heightened urgency. Q: What did the NSA say, and how is it different from previous statements from…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-03T19:28:02+00:00"
-    },
-    {
-      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "summary": "\"We made our accounting folks extremely ecstatic.\"",
-      "raw_context": "One major challenge companies face when moving from VMware's virtualization platform is transitioning away from the technology and processes they've relied on for years. This involves learning new technologies, training staff, and identifying alternative ways to accomplish tasks that may rely on vSphere’s built-in features. But Curtis Hanible, senior manager of information technology at Romanoff Renovations, which migrated from VMware to Microsoft Hyper-V this year, tells Ars Technica: “You can’t be afraid of change.”. “We found that standing still makes it harder to become more efficient and harder to utilize other, newer technologies. … But once we were able to get over the hurdle, look around, see what was going on, put the competitors next to it, and then get a better understanding of everything, it was night and day,” he said. Read full article . Comments .",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-11-30T23:29:26+00:00"
-    },
-    {
-      "title": "Backblaze explains why it's sharing customer information with advertisers",
-      "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-      "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "raw_context": "Some customers have raised concerns about Backblaze's privacy policy taking effect next month, which says the backup and cloud storage company may sell certain personal information to advertisers. Backblaze’s current privacy policy says that in addition to the personal information that users may provide, such as their email address when creating an account, it may also “automatically” collect information, such as “your software, the operating system you use when accessing our service, your Internet Protocol address, and the date and time of each request you make to Backblaze.”. The current policy adds: “Under no circumstances do we rent, trade, or share your address or e-mail address with any other company for their marketing purposes without your consent.” It also makes no mention of advertisers. Read full article . Comments .",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-11-25T18:38:29+00:00"
-    },
-    {
-      "title": "Golden Trump Statue Greets G20 Dignitaries",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
-      "summary": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.",
-      "raw_context": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T21:39:40+00:00"
-    },
-    {
-      "title": "Judge blocks Trump's DC golf course redo",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6077455/judge-blocks-trumps-dc-golf-course-redo",
-      "summary": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C.,…",
-      "raw_context": "In a setback to President Trump's construction agenda, a federal judge has blocked the president's planned renovations to a historic Washington, D.C., park and golf course.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T09:14:41+00:00"
     }
   ]
 }
