@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:35:43.765470+00:00",
+  "updated_at": "2026-12-15T02:35:49.638828+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -69,7 +69,9 @@
       "photo_query": "how to heat home during winter power outage winter storm snow power lines neighborhood",
       "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
       "priority_score": 86.35,
-      "status": "queued"
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/how-to-heat-home-during-winter-power-outage-0e1f34.html",
+      "published_at": "2026-12-15T02:35:49.638828+00:00"
     },
     {
       "id": "how-long-does-food-last-without-power",
@@ -467,7 +469,9 @@
       "photo_query": "home backup power checklist home power outage flashlight emergency preparedness",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
       "priority_score": 66.0,
-      "status": "queued"
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/home-backup-power-checklist-3ce980.html",
+      "published_at": "2026-12-15T02:35:43.049851+00:00"
     },
     {
       "id": "rolling-blackout-preparation-tips",
