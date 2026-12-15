@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-15T00:05:26.614339+00:00",
+  "updated_at": "2026-12-15T02:05:28.095510+00:00",
   "total": 444,
   "articles": [
+    {
+      "title": "Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+      "summary": "Nvidia CEO Jensen Huang will skip the high-profile G20 dinner hosted by President-elect Donald Trump, marking a notable absence as other global leaders…",
+      "raw_context": "The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.",
+      "image": "https://mwnwire.live/assets/images/42dbf6caa4.webp?v=6a927471",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T01:18:39+00:00",
+      "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-09_033.jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "card_summary": "Nvidia CEO Jensen Huang will skip the high-profile G20 dinner hosted by President-elect Donald Trump, marking a notable absence as other global leaders…"
+    },
     {
       "title": "Will the Nvidia scandal help rival chip makers?",
       "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
@@ -11,8 +26,8 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-15T00:03:13+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@maxence_pira?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Maxence Pira</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Nvidia faces a leadership crisis as a scandal involving its CEO threatens to disrupt the dominant position of the world’s most valuable semiconductor…"
+      "card_summary": "Nvidia faces a leadership crisis as a scandal involving its CEO threatens to disrupt the dominant position of the world’s most valuable semiconductor…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@maxence_pira?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Maxence Pira</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
@@ -23,8 +38,8 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-14T21:15:00+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@lightsabercollection?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Lightsaber Collection</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Chinese-speaking cyberattackers used an agentic AI framework to breach NASA and the Department of Energy by exploiting a critical Microsoft .NET flaw…"
+      "card_summary": "Chinese-speaking cyberattackers used an agentic AI framework to breach NASA and the Department of Energy by exploiting a critical Microsoft .NET flaw…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@lightsabercollection?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Lightsaber Collection</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
@@ -40,6 +55,21 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Cacique_Raoni_(2013).jpg",
       "image_license_name": "CC BY 3.0 br",
       "image_license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en"
+    },
+    {
+      "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
+      "url": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
+      "summary": "A coalition of major U.S. energy associations is urging the Department of Energy to reject broad bans on foreign-made power grid components.",
+      "raw_context": ". A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include “sufficient transition periods” in any new restrictions.",
+      "image": "https://mwnwire.live/assets/images/43dd2a4493.webp?v=8847a108",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-14T14:31:22+00:00",
+      "image_credit": "Photo: Abhishek_Kumar / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/9283814@N02/3359906897",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "card_summary": "A coalition of major U.S. energy associations is urging the Department of Energy to reject broad bans on foreign-made power grid components."
     },
     {
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
@@ -4404,6 +4434,156 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s…",
+      "raw_context": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-15T01:53:03+00:00"
+    },
+    {
+      "title": "Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans",
+      "url": "https://www.nytimes.com/2026/12/14/us/campbells-cream-of-onion-soup-discontinued.html",
+      "summary": "Cans of cream of onion soup disappeared from store shelves this fall after the company discontinued the product in September, a change shoppers recently…",
+      "raw_context": "Cans of cream of onion soup disappeared from store shelves this fall after the company discontinued the product in September, a change shoppers recently began to notice.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T01:24:22+00:00"
+    },
+    {
+      "title": "The Universities Coming Out Ahead Under Trump",
+      "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
+      "summary": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the…",
+      "raw_context": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T01:00:11+00:00"
+    },
+    {
+      "title": "New Species of Shrew Discovered in Colorado",
+      "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+      "summary": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "raw_context": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-15T01:00:07+00:00"
+    },
+    {
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "raw_context": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T00:57:29+00:00"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "raw_context": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T00:46:47+00:00"
+    },
+    {
+      "title": "Community bands together to rescue dog who went missing and fell off Colorado cliff",
+      "url": "https://www.cbsnews.com/video/community-bands-together-rescue-dog-who-went-missing-fell-off-colorado-cliff/",
+      "summary": "Archie, a 9-year-old dog from Colorado, went missing last month for two days and nights. Somehow, he had fallen off a cliff, and the community came…",
+      "raw_context": "Archie, a 9-year-old dog from Colorado, went missing last month for two days and nights. Somehow, he had fallen off a cliff, and the community came together to rescue him. Now, he's serving as the grand marshal of the 2026 Christmas Parade. Tony Dokoupil has the story.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T00:44:26+00:00"
+    },
+    {
+      "title": "Wife of Killers guitarist jumps from window with baby in arms during robbery",
+      "url": "https://www.cbsnews.com/video/wife-killers-guitarist-jumps-window-baby-in-arms-robbery/",
+      "summary": "Wealthy homeowners in Los Angeles are worried amid a string of break-ins while police search for suspects. In one case, the wife of The Killers guitarist…",
+      "raw_context": "Wealthy homeowners in Los Angeles are worried amid a string of break-ins while police search for suspects. In one case, the wife of The Killers guitarist Dave Keuning said she had to jump from a second-story window with their baby to escape intruders. Carter Evans has more.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T00:42:08+00:00"
+    },
+    {
+      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’.",
+      "raw_context": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-15T00:39:41+00:00"
+    },
+    {
+      "title": "Philadelphia firefighter shot and killed after mistaking neighbor's house for his own",
+      "url": "https://www.cbsnews.com/video/philadelphia-firefighter-shot-killed-after-mistaking-neighbors-house-own/",
+      "summary": "An off-duty firefighter was shot and killed on Sunday by a neighbor after mistaking the neighbor's house for his own. Tom Hanson reports.",
+      "raw_context": "An off-duty firefighter was shot and killed on Sunday by a neighbor after mistaking the neighbor's house for his own. Tom Hanson reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T00:38:23+00:00"
+    },
+    {
+      "title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
+      "summary": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are…",
+      "raw_context": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T00:37:56+00:00"
+    },
+    {
+      "title": "Oklahoma officer repeatedly tases, pepper-sprays 70-year-old woman",
+      "url": "https://www.cbsnews.com/video/oklahoma-officer-repeatedly-tases-pepper-sprays-70-year-old-woman/",
+      "summary": "In Oklahoma, an entire small-town police force has resigned after one of its officers pepper-sprayed and repeatedly tased a 70-year-old woman. Jason…",
+      "raw_context": "In Oklahoma, an entire small-town police force has resigned after one of its officers pepper-sprayed and repeatedly tased a 70-year-old woman. Jason Allen reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T00:36:25+00:00"
+    },
+    {
+      "title": "New NYC subway video shows moments before Jacky Liang's beating death",
+      "url": "https://www.cbsnews.com/video/new-nyc-subway-video-shows-moments-before-jacky-liangs-beating-death/",
+      "summary": "Warning: Disturbing video. A 17-year-old, one of the three suspects charged in the murder of Jacky Liang, will be tried as an adult. Shanelle Kaul has…",
+      "raw_context": "Warning: Disturbing video. A 17-year-old, one of the three suspects charged in the murder of Jacky Liang, will be tried as an adult. Shanelle Kaul has more details on Monday's court proceedings.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T00:34:31+00:00"
+    },
+    {
+      "title": "Massive storm causes Florida flooding, Midwestern snow and hundreds of canceled flights",
+      "url": "https://www.cbsnews.com/video/massive-storm-causes-florida-flooding-midwestern-snow-hundreds-canceled-flights/",
+      "summary": "A large storm system affected tens of millions of people across the eastern half of the U.S. on Monday. It caused floods in Florida, while bringing snow…",
+      "raw_context": "A large storm system affected tens of millions of people across the eastern half of the U.S. on Monday. It caused floods in Florida, while bringing snow to the Plains and Midwest. Skyler Henry reports on the damage and Rob Marciano has the forecast.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T00:30:47+00:00"
+    },
+    {
+      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+      "summary": "We'll stream your screen to our AI model and operate your computer for you",
+      "raw_context": "OpenAI on Monday introduced Skydive, the company's latest take on computer-use agents, which are intended to operate computers as directed by users. Skydive promises improved computer-use capabilities via faster response times and streamed screen surveillance without retention of streamed data – which doesn't cover other privacy gaps but counts for something. Students of ancient history may recall OpenAI's Operator , launched in January 2025 as \"an agent that can use its own browser to perform tasks for you.\". Initial reviews of Operator were lackluster because the AI model made too many mistakes. Other companies like Anthropic and Google have also bestowed AI agents with computer-use capabilities. While AI agents already use specific computer tools (e.g., bash) quite effectively and can drive specific applications via MCP servers, computer-use agents don't appear to be seeing widespread use. With AI agents like Claude Code or Codex able to carry out specific tasks on a computer like…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T00:02:29+00:00"
+    },
+    {
       "title": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
       "url": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
       "summary": "Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his…",
@@ -4414,16 +4594,6 @@
       "published_at": "2026-12-14T23:57:30+00:00"
     },
     {
-      "title": "Border Agent Shooting in ‘Road Rage Incident’ Sparks Demand for Answers",
-      "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
-      "summary": "Few details have emerged in the days since Olivia Kim Quinn was fatally shot by an off-duty federal agent in San Francisco, and no arrests have been made.",
-      "raw_context": "Few details have emerged in the days since Olivia Kim Quinn was fatally shot by an off-duty federal agent in San Francisco, and no arrests have been made.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T23:53:49+00:00"
-    },
-    {
       "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
       "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
       "summary": "The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia.",
@@ -4432,6 +4602,16 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-14T23:50:01+00:00"
+    },
+    {
+      "title": "AFRINIC exits receivership as court finds election results stand",
+      "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
+      "summary": "Regional internet registry still faces 40 unresolved court cases",
+      "raw_context": "Courts in Mauritius have ended the period of receivership at the African Network Information Centre (AFRINIC), the regional internet registry for Africa and the Indian Ocean. As The Register has previously reported, AFRINIC and a company called Cloud Innovation Limited (CIL) have for years fought dozens of interconnected legal battles that left the registry unable to convene a board. One of those actions saw courts appoint a receiver to oversee AFRINIC’s affairs – not because it was insolvent, but to run elections for the registry’s board and ensure continuity of operations. The receiver ran an election in June 2025 but annulled it after observing irregularities that have become the subject of a fraud investigation . AFRINIC ran a second election in September 2025 and the receiver appointed a board. CIL has claimed that the September election, and therefore AFRINIC’s board, was not legitimate. AFRINIC, and its receiver Mr. Gowtamsingh Dabee, applied to end the period of receivership…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-14T23:39:25+00:00"
     },
     {
       "title": "The Internet Is Losing Its Mind Over This Bucket",
@@ -4454,7 +4634,7 @@
       "published_at": "2026-12-14T23:30:04+00:00"
     },
     {
-      "title": "States sue to block rule that would allow sports betting on prediction markets",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
       "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
       "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports…",
       "raw_context": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters . In a lawsuit filed on Monday , attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) lacks the authority to impose the rule, which would override state gambling laws. Finalized earlier this month , the CFTC's rule creates a framework for the agency to determine whether a particular event contract goes against the public interest - a change that would open the door to sports bettin … Read the full story at The Verge.",
@@ -4469,19 +4649,9 @@
       "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
       "raw_context": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
       "image": "",
-      "source": "BBC Business",
-      "category": "Business",
+      "source": "BBC World",
+      "category": "World",
       "published_at": "2026-12-14T23:27:58+00:00"
-    },
-    {
-      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-      "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s…",
-      "raw_context": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-14T23:24:35+00:00"
     },
     {
       "title": "Congress juggles major legislation on key issues in final days",
@@ -4492,16 +4662,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-14T23:20:51+00:00"
-    },
-    {
-      "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
-      "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
-      "summary": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most…",
-      "raw_context": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T23:12:38+00:00"
     },
     {
       "title": "Remains of 28 People Are Found in Stolen Moving Truck in California",
@@ -4554,16 +4714,6 @@
       "published_at": "2026-12-14T22:52:00+00:00"
     },
     {
-      "title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
-      "summary": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are…",
-      "raw_context": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T22:41:00+00:00"
-    },
-    {
       "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
       "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
       "summary": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.",
@@ -4576,22 +4726,12 @@
     {
       "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
       "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-      "summary": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for…",
-      "raw_context": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+      "summary": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
+      "raw_context": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
       "image": "",
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-14T22:25:15+00:00"
-    },
-    {
-      "title": "Congress Votes to Legalize Supersonic Flight Over U.S.",
-      "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
-      "summary": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be…",
-      "raw_context": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T22:03:06+00:00"
     },
     {
       "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
@@ -4622,16 +4762,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-14T22:00:00+00:00"
-    },
-    {
-      "title": "Off-duty Philadelphia firefighter fatally shot trying to enter wrong home, sources say",
-      "url": "https://www.cbsnews.com/news/cheltenham-shooting-philadelphia-firefighter-dead/",
-      "summary": "Richard Thomas III, a 12-year veteran, was trying to unlock the front door with his key when the homeowner shot him, investigators said.",
-      "raw_context": "Richard Thomas III, a 12-year veteran, was trying to unlock the front door with his key when the homeowner shot him, investigators said.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T21:57:00+00:00"
     },
     {
       "title": "Golden Trump Statue Greets G20 Dignitaries",
@@ -4674,16 +4804,6 @@
       "published_at": "2026-12-14T21:17:59+00:00"
     },
     {
-      "title": "Warren Buffett leaves Berkshire HQ workers at least $100K each",
-      "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
-      "summary": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and…",
-      "raw_context": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and longtime employees.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T21:08:00+00:00"
-    },
-    {
       "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
       "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
       "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year. Nils Pratley: The question for Burnham after BP’s exit:…",
@@ -4704,7 +4824,7 @@
       "published_at": "2026-12-14T20:48:44+00:00"
     },
     {
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "summary": "Perplexity's pivot to enterprise AI is working.",
       "raw_context": "Perplexity's pivot to enterprise AI is working.",
@@ -4712,16 +4832,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-14T20:41:52+00:00"
-    },
-    {
-      "title": "Principal 401(k) users can access accounts again after disruption",
-      "url": "https://www.cbsnews.com/news/principal-financial-group-account-access-restored-ceo/",
-      "summary": "Principal Financial's CEO said the company is restoring its systems after shutting them down earlier this month due to \"suspicious activity.\"",
-      "raw_context": "Principal Financial's CEO said the company is restoring its systems after shutting them down earlier this month due to \"suspicious activity.\"",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T20:40:38+00:00"
     },
     {
       "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
@@ -4744,16 +4854,6 @@
       "published_at": "2026-12-14T20:12:46+00:00"
     },
     {
-      "title": "Maps and charts show record number of measles cases in U.S. this year",
-      "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
-      "summary": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't…",
-      "raw_context": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T19:57:00+00:00"
-    },
-    {
       "title": "One label is about to change how you shop online",
       "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
       "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep…",
@@ -4774,16 +4874,6 @@
       "published_at": "2026-12-14T19:38:11+00:00"
     },
     {
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "raw_context": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T19:35:45+00:00"
-    },
-    {
       "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
       "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
       "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
@@ -4792,26 +4882,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-14T19:32:28+00:00"
-    },
-    {
-      "title": "What the new hemp ban means for THC-infused products",
-      "url": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
-      "summary": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
-      "raw_context": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T19:30:56+00:00"
-    },
-    {
-      "title": "‘I know what it means to wake up without water’: UN conference shines light on effect of scarcity",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
-      "summary": "State officials, philanthropic leaders and civil society groups met to try to address issue of water access in developing world. “I’m standing here as a…",
-      "raw_context": "State officials, philanthropic leaders and civil society groups met to try to address issue of water access in developing world. “I’m standing here as a minister of water, without water in my own village,” said South Africa’s Pemmy Majodina. “I know what it means to wake up without water, to wake up at 4am, walk 4km to fetch water and 4km back. I’m a village girl who never had water.”. Her testimony was delivered at last week’s UN water conference in Abu Dhabi, only the third to be held in nearly 50 years. Ministers and high-ranking officials from dozens of countries attended, along with philanthropic leaders and civil society groups.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-14T19:20:29+00:00"
     },
     {
       "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
@@ -4834,16 +4904,6 @@
       "published_at": "2026-12-14T19:00:00+00:00"
     },
     {
-      "title": "Entire police force resigns after bodycam shows woman's arrest",
-      "url": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/",
-      "summary": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying…",
-      "raw_context": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T18:56:00+00:00"
-    },
-    {
       "title": "Windows Task Manager loses track of CPU speed after update",
       "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
       "summary": "Actual performance is unaffected, but the tool's original developer says the bug makes him wince",
@@ -4862,16 +4922,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-14T18:32:19+00:00"
-    },
-    {
-      "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know.",
-      "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/",
-      "summary": "SpaceX shares gifted by SpaceX executive Gwynne Shotwell are starting to hit kids' Trump Accounts. Here's when the other two shares will arrive.",
-      "raw_context": "SpaceX shares gifted by SpaceX executive Gwynne Shotwell are starting to hit kids' Trump Accounts. Here's when the other two shares will arrive.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T18:19:17+00:00"
     },
     {
       "title": "The sweat-resistant Beats 360 headphones are back to their best price",
@@ -4974,26 +5024,6 @@
       "published_at": "2026-12-14T17:29:00+00:00"
     },
     {
-      "title": "Japanese choose 'storm' as nation's word of the year",
-      "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
-      "summary": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
-      "raw_context": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-14T17:17:00+00:00"
-    },
-    {
-      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
-      "summary": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course",
-      "raw_context": "International police seized millions of dollars in cryptocurrency and disrupted more than 300 servers and domains used by notorious ransomware gang Akira. The Russia-linked crew has targeted tens of thousands of businesses and critical infrastructure providers across Europe, North America, and Asia. The years-long effort, dubbed Operation Dystopia, culminated in a series of actions on December 9, including the arrest of one suspect in Romania who is believed to be a bulletproof hosting provider for Akira and other cybercrime groups. Law enforcement and judicial authorities also imaged more than 750 servers and sent more than 600 notifications to internet service providers about additional servers suspected of being used by Akira in violation of the providers’ terms of service. US authorities seized about $3 million in ransom payments, and beginning in November 2025, started to notify more than 1,650 victims worldwide, including more than 1,000 in America, that they were being…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T17:10:38+00:00"
-    },
-    {
       "title": "Gemini AI is getting a Muse-like agentic makeover",
       "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
       "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up…",
@@ -5022,16 +5052,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-14T17:00:00+00:00"
-    },
-    {
-      "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
-      "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
-      "summary": "Predator spyware has been central to egregious digital privacy violations worldwide",
-      "raw_context": "A team of investigators has identified US cybersecurity company Kryptos Logic as one of the primary providers of iOS and Android zero-day exploits to Intellexa, the company behind Predator spyware. Analysis carried out by Amnesty International’s Security Lab, one of the five organizations involved in the Hidden Exploits investigation, published today, led to the company's identification. Kryptos Logic is known for its role in identifying the WannaCry kill switch back in 2017. Marcus Hutchins was working for the company at the time, and together they helped stop what is still one of the most impactful ransomware attacks in history. However, according to recent reports and a lawsuit by former employee Avraham Rubinstein, filed after the company allegedly siphoned assets and diluted his shares, CEO Salim Neino signed a strategic partnership with Intellexa in 2020. Rubinstein, the man formerly responsible for purchasing exploits on behalf of Intellexa, alleged that the spyware vendor was…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T16:34:00+00:00"
     },
     {
       "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
@@ -5104,16 +5124,6 @@
       "published_at": "2026-12-14T14:34:54+00:00"
     },
     {
-      "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
-      "url": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
-      "summary": ". A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include “sufficient transition…",
-      "raw_context": ". A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include “sufficient transition periods” in any new restrictions.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-14T14:31:22+00:00"
-    },
-    {
       "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
       "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
       "summary": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
@@ -5144,10 +5154,10 @@
       "published_at": "2026-12-14T13:29:57+00:00"
     },
     {
-      "title": "Southeast utilities stymie regional transmission planning to boost profits: Complaint",
+      "title": "Southeast utilities stymie regional transmission planning to boost profits, complaint alleges",
       "url": "https://www.utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181/",
-      "summary": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional…",
-      "raw_context": ". The Southeastern Regional Transmission Planning process is designed to support utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
+      "summary": ". The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a…",
+      "raw_context": ". The Southeastern Regional Transmission Planning process favors utility-built local transmission and has never led to a regional project, according to a complaint at the Federal Energy Regulatory Commission.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -5354,6 +5364,16 @@
       "published_at": "2026-12-13T12:45:12+00:00"
     },
     {
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "raw_context": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-13T06:01:25+00:00"
+    },
+    {
       "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
       "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
       "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
@@ -5362,16 +5382,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-13T00:27:57+00:00"
-    },
-    {
-      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-      "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-      "raw_context": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-13T00:03:30+00:00"
     },
     {
       "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
