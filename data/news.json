@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-15T14:05:29.562851+00:00",
-  "total": 459,
+  "updated_at": "2026-12-15T16:05:27.429154+00:00",
+  "total": 462,
   "articles": [
+    {
+      "title": "Apple delays Watch features that overheard more than wearers bargained for",
+      "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+      "summary": "Apple pulled two controversial Watch features from its latest software update after U.S. state authorities and privacy advocates flagged concerns over…",
+      "raw_context": "Apple has delayed the public release of two Apple Watch features that listen to conversations and generate transcripts or summaries following privacy complaints and scrutiny from US state authorities. Siri Recap and Live Rewind were omitted from watchOS 27.3, released on Monday. Apple says both will remain available in developer and public betas while it addresses feedback. The features were announced in September to help wearers recall details from conversations. Live Rewind displays a transcript of the preceding 15 seconds when the wearer double-presses the Digital Crown. Siri Recap generates conversation summaries throughout the day. Both features require the wearer to opt in. Both make use of the new audio processing capabilities on Apple's S11 chip and rely on the device actively listening to users' conversations to gather the data. In a privacy overview document [PDF] published this month, Apple offered various explanations for how it plans to respect those who interact with…",
+      "image": "https://mwnwire.live/assets/images/63a4b71288.webp?v=9b64e1ed",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T15:46:00+00:00",
+      "image_credit": "Photo: fancycrave1 / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/smart-watch-apple-wrist-wristwatch-821557/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Apple pulled two controversial Watch features from its latest software update after U.S. state authorities and privacy advocates flagged concerns over…"
+    },
+    {
+      "title": "Banned Nvidia chips now powering some Chinese defense projects",
+      "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+      "summary": "High-end Nvidia artificial intelligence chips, restricted by U.S. export controls, are currently fueling Chinese national defense projects.",
+      "raw_context": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
+      "image": "https://mwnwire.live/assets/images/67091e4887.webp?v=98060b67",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T14:43:32+00:00",
+      "card_summary": "High-end Nvidia artificial intelligence chips, restricted by U.S. export controls, are currently fueling Chinese national defense projects.",
+      "image_credit": "Photo: Diego3336 / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/31018257@N00/25519026177",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
     {
       "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
       "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
@@ -26,26 +56,11 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-15T13:07:23+00:00",
+      "card_summary": "Sainsbury’s confirmed a targeted cyberattack on its Food to Order website, resulting in the theft of customer names, phone numbers, and physical…",
       "image_credit": "Photo: Stacey Harris / Wikimedia Commons (CC BY-SA 2.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_supermarket,_Greenwich.jpg",
       "image_license_name": "CC BY-SA 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "card_summary": "Sainsbury’s confirmed a targeted cyberattack on its Food to Order website, resulting in the theft of customer names, phone numbers, and physical…"
-    },
-    {
-      "title": "Banned Nvidia chips now powering some Chinese defense projects",
-      "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
-      "summary": "High-end Nvidia artificial intelligence chips, restricted by U.S. export controls, are currently fueling Chinese national defense projects.",
-      "raw_context": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
-      "image": "https://mwnwire.live/assets/images/67091e4887.webp?v=98060b67",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T11:14:05+00:00",
-      "card_summary": "High-end Nvidia artificial intelligence chips, restricted by U.S. export controls, are currently fueling Chinese national defense projects.",
-      "image_credit": "Photo: Diego3336 / Openverse (CC BY)",
-      "image_source_url": "https://www.flickr.com/photos/31018257@N00/25519026177",
-      "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
       "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
@@ -90,6 +105,18 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+      "summary": "Indiana lawmakers just passed a bipartisan measure targeting high hospital costs by threatening the tax-exempt status of major health systems that exceed…",
+      "raw_context": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state. (Image credit: Hannah Norman).",
+      "image": "https://mwnwire.live/assets/images/68c0497a85.webp?v=e8d5f9b8",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T10:00:00+00:00",
+      "card_summary": "Indiana lawmakers just passed a bipartisan measure targeting high hospital costs by threatening the tax-exempt status of major health systems that exceed…",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@ledc?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">LEDC</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
       "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
       "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
       "summary": "Trump Media, the parent company of Truth Social, is merging with the California-based nuclear fusion firm TAE Technologies in a move that has caught both…",
@@ -103,18 +130,6 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_with_his_cabinet_ministers_(2025).jpg",
       "image_license_name": "Public Domain",
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
-    },
-    {
-      "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-      "summary": "Indiana lawmakers just passed a bipartisan measure targeting high hospital costs by threatening the tax-exempt status of major health systems that exceed…",
-      "raw_context": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state. (Image credit: Hannah Norman).",
-      "image": "https://mwnwire.live/assets/images/68c0497a85.webp?v=e8d5f9b8",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T10:00:00+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@ledc?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">LEDC</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Indiana lawmakers just passed a bipartisan measure targeting high hospital costs by threatening the tax-exempt status of major health systems that exceed…"
     },
     {
       "title": "Pay growth fails to outstrip price rises for first time in more than three years",
@@ -4611,6 +4626,316 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows…",
+      "raw_context": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro , allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully customizable trading dashboard. The update comes as digital trading platforms make a push for AI trading tools, with Public giving traders the abil … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T16:03:16+00:00"
+    },
+    {
+      "title": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+      "summary": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental…",
+      "raw_context": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental justice. The US Environmental Protection Agency (EPA) is planning to shut down a massive public archive of records that chronicles decades of the agency’s policies and responses to environmental disasters. The searchable database of more than 116,000 documents published from the 1990s through the 2010s will be wiped from the EPA’s website on 31 December. The records, many of which can’t be found anywhere else, include old EPA webpages, research on the regional impacts of the climate crisis, soil sampling records at Superfund sites across the country, investigations into 3M’s groundwater contamination in Alabama and the agency’s response to the BP oil spill .",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-15T16:00:01+00:00"
+    },
+    {
+      "title": "AI agents: be prepared to fail",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
+      "summary": "SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan",
+      "raw_context": "Imagine a car insurer using an AI agent to process simple claims like windscreen damage. After a seamless start, staff discover that too many claims are being approved that should have been flagged for further investigation. The insurer has to suspend the automated claims processing and switch to manual handling while different teams investigate whether compromised credentials, a faulty update or incorrect reference documents caused the problem. And they can’t simply restore a database to fix incorrect permissions or reverse payments. Security, developers and data specialists must establish what changed, while the claims team identifies incorrect decisions and traces payments. Before automation resumes, they need to confirm the whole workflow runs correctly. But who should coordinate the work and authorise a restart? As more organisations delegate workflows like this to agents, they will need to account for failures in agentic processes within their business continuity strategy. An…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "summary": "US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to Europe. Trump faces criticism…",
+      "raw_context": "US president speaks at ceremony for trade and transportation corridor linking countries including Uzbekistan and Armenia to Europe. Trump faces criticism for hosting G20 at his own resorts . European leaders at G20 summit confront Vladimir Putin over Ukraine .",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-15T15:58:58+00:00"
+    },
+    {
+      "title": "Heavy storms continue, causing flooding",
+      "url": "https://www.cbsnews.com/video/heavy-storms-continue-causing-flooding/",
+      "summary": "Heavy rain and snow throughout the East and Midwest are wreaking havoc on communities and are set to continue Tuesday. Skyler Henry reports.",
+      "raw_context": "Heavy rain and snow throughout the East and Midwest are wreaking havoc on communities and are set to continue Tuesday. Skyler Henry reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T15:53:48+00:00"
+    },
+    {
+      "title": "2 hurt after hammer attack in Rockefeller Center subway station, police say",
+      "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
+      "summary": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
+      "raw_context": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T15:52:58+00:00"
+    },
+    {
+      "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+      "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+      "summary": "The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not…",
+      "raw_context": "The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T15:47:16+00:00"
+    },
+    {
+      "title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
+      "url": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
+      "summary": "Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.",
+      "raw_context": "Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T15:44:03+00:00"
+    },
+    {
+      "title": "The U.S. Has the Chips but China Controls the Robots",
+      "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+      "summary": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
+      "raw_context": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-15T15:37:58+00:00"
+    },
+    {
+      "title": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
+      "url": "https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html",
+      "summary": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
+      "raw_context": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T15:35:41+00:00"
+    },
+    {
+      "title": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
+      "url": "https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html",
+      "summary": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of…",
+      "raw_context": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T15:35:22+00:00"
+    },
+    {
+      "title": "The Dia browser is going all in on the split screen",
+      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+      "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't…",
+      "raw_context": "Dia still wants you to use AI — it’s just a little quieter about it. | Screenshot: David Pierce / The Verge The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it more than anything.\" That might sound like it puts an AI browser into a somewhat precarious position, but Miller actually seems thrilled, maybe even a little relieved. After getting a little lost in the all-AI-everything sauce (and being acquired by Atlassian ), The Browser Company is now back to just trying to build a really great web browser. There's still plenty of AI in the new version of Dia that's la … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T15:30:00+00:00"
+    },
+    {
+      "title": "Coyote grief study's federal funding pulled over alleged \"inhumane\" tactics",
+      "url": "https://www.cbsnews.com/news/funding-coyote-grief-study-pulled-usda-national-science-foundation-inhumane-tactics/",
+      "summary": "Federal funding for a study examining grief in coyotes has been terminated after the U.S. Department of Agriculture pulled its support from the project.",
+      "raw_context": "Federal funding for a study examining grief in coyotes has been terminated after the U.S. Department of Agriculture pulled its support from the project.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T15:28:38+00:00"
+    },
+    {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "raw_context": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T15:28:02+00:00"
+    },
+    {
+      "title": "Here's how big a pay hike most U.S. workers can expect in 2027",
+      "url": "https://www.cbsnews.com/news/2027-pay-raises-mercer-survey-compensation-budgets/",
+      "summary": "Pay raises in 2027 are likely to be similar to this year's merit increases, according to a recent survey of employers' compensation plans.",
+      "raw_context": "Pay raises in 2027 are likely to be similar to this year's merit increases, according to a recent survey of employers' compensation plans.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T15:19:41+00:00"
+    },
+    {
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "raw_context": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T15:14:24+00:00"
+    },
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control…",
+      "raw_context": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T15:11:14+00:00"
+    },
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "raw_context": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T15:06:25+00:00"
+    },
+    {
+      "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
+      "url": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
+      "summary": "Sherrod Brown, who represented Ohio in the Senate for almost two decades until he lost reelection in 2024, was sworn in early to return to the Senate.",
+      "raw_context": "Sherrod Brown, who represented Ohio in the Senate for almost two decades until he lost reelection in 2024, was sworn in early to return to the Senate.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T15:05:31+00:00"
+    },
+    {
+      "title": "Why Homeless People in This Twin City Are Going Into Hiding",
+      "url": "https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html",
+      "summary": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
+      "raw_context": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T15:01:38+00:00"
+    },
+    {
+      "title": "Tesla gets the green light for FSD rollout in Europe",
+      "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+      "summary": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out…",
+      "raw_context": "More European Tesla owners could soon make full use of the vehicle’s Full Self-Driving features. | Photo: Matteo Della Torre / NurPhoto via Getty Images Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is \"ready to go,\" and that rollout will begin once formal approval is published by the European Commission. More widely known as Full Self-Driving (FSD) Supervised mode, Tesla renamed the system to Assisted Driving on its European websites in October in response to regulatory concerns that the original name may mislead users into believing the feature provides a ful … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T14:57:35+00:00"
+    },
+    {
+      "title": "Easy holiday meals you can make that the whole family will love",
+      "url": "https://www.cbsnews.com/video/easy-holiday-meals-you-can-make-that-the-whole-family-will-love/",
+      "summary": "Chef and bestselling author Caroline Chambers joins \"CBS Mornings\" to share some of her favorite stress-free holiday recipes.",
+      "raw_context": "Chef and bestselling author Caroline Chambers joins \"CBS Mornings\" to share some of her favorite stress-free holiday recipes.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T14:55:59+00:00"
+    },
+    {
+      "title": "Tips for handling the holiday mental load from a board-certified psychiatrist",
+      "url": "https://www.cbsnews.com/video/tips-for-handling-the-holiday-mental-load-from-a-board-certified-psychiatrist/",
+      "summary": "Dr. Sue Varma, a board-certified psychiatrist, joins \"CBS Mornings\" to discuss ways people can navigate holiday stress.",
+      "raw_context": "Dr. Sue Varma, a board-certified psychiatrist, joins \"CBS Mornings\" to discuss ways people can navigate holiday stress.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T14:52:25+00:00"
+    },
+    {
+      "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+      "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+      "summary": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
+      "raw_context": "Sainsbury's has warned customers that intruders may have accessed personal information through its Christmas Food to Order website, days after rival Tesco disclosed a breach affecting its rapid delivery service. According to an email sent to those affected, seen by The Register , the UK's second-biggest supermarket chain said the impact was limited to its Food to Order website, which is operated separately from its main online groceries website and app. Mark Given, chief technology, marketing, and data officer, said potentially exposed information included names, email and home addresses, and phone numbers. \"We acted quickly to contain and resolve the incident, and our Food to Order website is secure,\" he wrote. \"We want to reassure you that your password, Nectar [ store loyalty card ] details, and payment card number have not been accessed, and your order has not been affected. Your order will go ahead as planned, and you can continue to use our Food to Order service as normal.\".…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T14:51:57+00:00"
+    },
+    {
+      "title": "Senators press airlines over refunds for canceled flights",
+      "url": "https://www.cbsnews.com/news/airlines-automatic-flight-refunds-warren/",
+      "summary": "Lawmakers push airlines for information amid rising flight disruptions and traveler complaints about not receiving prompt refunds.",
+      "raw_context": "Lawmakers push airlines for information amid rising flight disruptions and traveler complaints about not receiving prompt refunds.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T14:45:31+00:00"
+    },
+    {
+      "title": "Lawmakers race to finish defense, college sports, surveillance bills",
+      "url": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
+      "summary": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought…",
+      "raw_context": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought bills.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-15T14:39:16+00:00"
+    },
+    {
+      "title": "Car finance compensation scheme axed - how does it affect you?",
+      "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+      "raw_context": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T14:30:22+00:00"
+    },
+    {
+      "title": "Apple begins shipping Mac Minis assembled in Houston",
+      "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+      "summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach…",
+      "raw_context": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Ternus specified \"we're proud that final assembly is now taking place in Houston.\". Apple didn't specify how much of the production process for the M5 and M6-powered computers takes place in the US, or how many people have been hired, saying \"Apple's Houston operations will create thousands of jobs altogether.\". Apple announced plans to invest $60 … . Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T14:27:48+00:00"
+    },
+    {
+      "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+      "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded…",
+      "raw_context": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year . Today, Spotify is introducing a new Audiobooks Plus add-on that includes an additional 30 hours each month, giving Premium subscribers in the US, Germany, France, and the UK a monthly total of 45 hours. In addition to expanding monthly hours, Spotify also announced a new Audiobooks Plus for Family option available in New Zealand, Australia, Ireland, and Austria. Every member of a family plan will get their own m … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-15T14:18:38+00:00"
+    },
+    {
+      "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+      "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+      "summary": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities",
+      "raw_context": "Backblaze says hyperscaler demand for smaller capacity hard drives is pushing it toward larger models, with units of 20 TB or more accounting for 96 percent of its third-quarter deployments. In its Drive Stats report for Q3 2026, the California-based cloud storage firm analyzed the performance of the 369,682 drives under its management, saying it continues to expand its fleet without adding any new drive models, due to availability constraints. Western Digital and Seagate have both indicated their 2026 production is sold out, and hard drive prices have risen sharply since late 2025. In fact, the pair had already flogged all of their manufacturing output for this year back in February, as The Register reported at the time. Hyperscale operators are the largest customers for traditional rotating hard drives , as these provide high storage capacity at lower cost per gigabyte than flash SSDs. But AI demand doesn't automatically mean demand for bigger drives, Backblaze says. Many AI…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-15T14:07:00+00:00"
+    },
+    {
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "raw_context": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T14:06:38+00:00"
+    },
+    {
       "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
       "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
       "summary": "Our new media columnist looks at Silicon Valley’s colonization of media and what’s at stake for companies, creators and consumers.",
@@ -4619,6 +4944,26 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-15T14:01:23+00:00"
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "raw_context": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-15T14:00:00+00:00"
+    },
+    {
+      "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+      "summary": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers. Nearly 300 people were recorded…",
+      "raw_context": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers. Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that the true figures were likely to be higher. The UN human rights chief, Volker Türk, said the soaring toll raised questions about “the manner in which these operations were conducted”.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-15T13:59:12+00:00"
     },
     {
       "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
@@ -4631,16 +4976,6 @@
       "published_at": "2026-12-15T13:58:14+00:00"
     },
     {
-      "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
-      "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-      "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy…",
-      "raw_context": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T13:57:09+00:00"
-    },
-    {
       "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
       "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
       "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases. Venezuela’s interim president has announced a…",
@@ -4651,24 +4986,14 @@
       "published_at": "2026-12-15T13:52:00+00:00"
     },
     {
-      "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "summary": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation. Trump faces criticism for hosting G20 at his own…",
-      "raw_context": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation. Trump faces criticism for hosting G20 at his own resorts .",
+      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+      "raw_context": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
       "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-15T13:49:02+00:00"
-    },
-    {
-      "title": "Warren Buffett leaves Berkshire HQ workers at least $100K each",
-      "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
-      "summary": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and…",
-      "raw_context": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and longtime employees.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T13:47:40+00:00"
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-15T13:46:54+00:00"
     },
     {
       "title": "UK electric vehicle sales target to be cut by government",
@@ -4691,16 +5016,6 @@
       "published_at": "2026-12-15T13:29:00+00:00"
     },
     {
-      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "raw_context": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T13:18:32+00:00"
-    },
-    {
       "title": "Pilot Who Dropped Political Leaflets Over Cuba Is Arrested in Florida",
       "url": "https://www.nytimes.com/2026/12/15/us/steven-mylrea-canadian-pilot-cuba-arrested-florida.html",
       "summary": "Steven Mylrea, 37, was detained Saturday. The authorities said he had failed to identify himself to sheriff’s deputies and walked onto a highway after a…",
@@ -4709,16 +5024,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-15T13:11:37+00:00"
-    },
-    {
-      "title": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
-      "url": "https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html",
-      "summary": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
-      "raw_context": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T13:09:15+00:00"
     },
     {
       "title": "Is Oracle’s Good News Enough to Bolster the A.I. Rally?",
@@ -4734,7 +5039,7 @@
       "title": "Jumbo squid may invade California waters warmed by El Niño",
       "url": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
       "summary": "Scientists near Monterey Bay have spotted at least one large group of the voracious eaters, which can weigh as much as a small person. The last time a…",
-      "raw_context": "Scientists near Monterey Bay have spotted at least one large group of the voracious eaters, which can weigh as much as a small person. The last time a major El Niño warmed the waters off the coast of California, thousands of jumbo squid appeared in Monterey Bay. So when scientists with Monterey Bay Aquarium Research Institute (MBARI) saw a squad of jumbo squid during a remotely operated vehicle expedition offshore in October , they quickly alerted local fishers as well as state and federal agencies that the voracious southern cephalopods could be on their way back. Jumbo squid, also called Humboldt squid, can grow to 2m (6ft), weigh up to 45kg (100lb), and have a parrot-like beak that they use to tear apart prey. When they have appeared in large numbers in California in the past, they have eaten their fill of Pacific hake and market squids (a smaller, sought after species), leaving less for local fishers to take home, said Bruce Robison , a senior scientist with MBARI.",
+      "raw_context": "Scientists near Monterey Bay have spotted at least one large group of the voracious eaters, which can weigh as much as a small person. The last time a major El Niño warmed the waters off the coast of California, thousands of jumbo squid appeared in Monterey Bay. So when scientists with Monterey Bay Aquarium Research Institute (MBARI) saw a squad of jumbo squid during a remotely operated vehicle expedition offshore in October , they quickly alerted local fishers as well as state and federal agencies that the voracious southern cephalopods could be on their way back. Jumbo squid, also called Humboldt squid, can grow to 2m (6ft), weigh up to 45kg (100lb), and have a parrot-like beak that they use to tear apart prey. When they have appeared in large numbers in California in the past, they have eaten their fill of Pacific hake and market squids (a smaller, sought-after species), leaving less for local fishers to take home, said Bruce Robison , a senior scientist with MBARI.",
       "image": "",
       "source": "Guardian US Environment",
       "category": "Earth",
@@ -4749,6 +5054,16 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-15T13:00:06+00:00"
+    },
+    {
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "raw_context": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-15T12:51:18+00:00"
     },
     {
       "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
@@ -4781,26 +5096,6 @@
       "published_at": "2026-12-15T12:24:20+00:00"
     },
     {
-      "title": "Raccoon kills baby at Florida daycare; 2 charged, including deputy",
-      "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
-      "summary": "Cynthia and Robert Roe are both charged with aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
-      "raw_context": "Cynthia and Robert Roe are both charged with aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T12:24:04+00:00"
-    },
-    {
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "raw_context": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T12:06:41+00:00"
-    },
-    {
       "title": "Microsoft hotpatches a hotpatch again",
       "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
       "summary": "December update left some internal enterprise devices unable to boot – fix rolls out without a restart",
@@ -4831,16 +5126,6 @@
       "published_at": "2026-12-15T12:00:00+00:00"
     },
     {
-      "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
-      "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-      "summary": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
-      "raw_context": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T11:43:23+00:00"
-    },
-    {
       "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
       "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
       "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
@@ -4859,26 +5144,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-15T11:30:59+00:00"
-    },
-    {
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-      "raw_context": "Global standards on aircraft accident investigations require countries to make reports public.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T11:29:12+00:00"
-    },
-    {
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-      "raw_context": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T11:19:06+00:00"
     },
     {
       "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
@@ -4919,26 +5184,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-15T10:29:00+00:00"
-    },
-    {
-      "title": "Why Homeless People in This Twin City Are Going Into Hiding",
-      "url": "https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html",
-      "summary": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
-      "raw_context": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T10:02:04+00:00"
-    },
-    {
-      "title": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
-      "url": "https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html",
-      "summary": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of…",
-      "raw_context": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T10:01:44+00:00"
     },
     {
       "title": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations",
@@ -5071,16 +5316,6 @@
       "published_at": "2026-12-15T05:00:12+00:00"
     },
     {
-      "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
-      "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
-      "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
-      "raw_context": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T04:27:50+00:00"
-    },
-    {
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
       "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
       "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
@@ -5089,16 +5324,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-15T04:14:31+00:00"
-    },
-    {
-      "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
-      "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
-      "summary": "Brings its serverless platform on-prem but only for big buyers",
-      "raw_context": "Cloudflare has created a version of some services that can run in customers’ on-prem infrastructure. Called “Cloudflare Everywhere,” the new offering means users can run “the building blocks of Cloudflare's platform in a private cloud or an on-premises data center.”. The company is pitching the offering as necessary to scale agentic workloads. “Demand for the processors (CPUs) that power agents is outpacing what the industry can build,” Cloudflare asserts. “There are not enough CPUs to give hundreds of millions, let alone billions, of agents their own virtual machines or containerized compute environments. Agents need a lighter way to run.”. Cloudflare’s preferred lighter way is its serverless “Workers” and “Durable Objects” – Workers with persistent storage. The company will only offer Everywhere to “select companies and sovereign entities.”. We’ve asked Cloudflare for details on what infrastructure is needed to adopt the service and will update this story if we receive a…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T03:44:55+00:00"
     },
     {
       "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
@@ -5121,16 +5346,6 @@
       "published_at": "2026-12-15T02:55:10+00:00"
     },
     {
-      "title": "States Sue Federal Regulator Over New Prediction Market Rule",
-      "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
-      "summary": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over…",
-      "raw_context": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T02:31:28+00:00"
-    },
-    {
       "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
       "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
       "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s…",
@@ -5139,26 +5354,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-15T02:29:27+00:00"
-    },
-    {
-      "title": "China Wants to Encourage Spending, but Consumers Are Holding Back",
-      "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
-      "summary": "The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.",
-      "raw_context": "The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T02:28:49+00:00"
-    },
-    {
-      "title": "First major redesign of euro banknotes revealed",
-      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-      "raw_context": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T02:21:05+00:00"
     },
     {
       "title": "Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans",
@@ -5181,16 +5376,6 @@
       "published_at": "2026-12-15T01:00:12+00:00"
     },
     {
-      "title": "I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving",
-      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-      "raw_context": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T00:55:35+00:00"
-    },
-    {
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
@@ -5199,66 +5384,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-15T00:46:47+00:00"
-    },
-    {
-      "title": "Community bands together to rescue dog who went missing and fell off cliff",
-      "url": "https://www.cbsnews.com/video/community-bands-together-rescue-dog-who-went-missing-fell-off-cliff/",
-      "summary": "Archie, a 9-year-old dog, went missing last month for two days and nights. Somehow, he had fallen off a cliff, and the community came together to rescue…",
-      "raw_context": "Archie, a 9-year-old dog, went missing last month for two days and nights. Somehow, he had fallen off a cliff, and the community came together to rescue him. Now, he's serving as the grand marshal of the 2026 Christmas Parade. Tony Dokoupil has the story.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T00:44:00+00:00"
-    },
-    {
-      "title": "Wife of Killers guitarist jumps from window with baby in arms during robbery",
-      "url": "https://www.cbsnews.com/video/wife-killers-guitarist-jumps-window-baby-in-arms-robbery/",
-      "summary": "Wealthy homeowners in Los Angeles are worried amid a string of break-ins while police search for suspects. In one case, the wife of The Killers guitarist…",
-      "raw_context": "Wealthy homeowners in Los Angeles are worried amid a string of break-ins while police search for suspects. In one case, the wife of The Killers guitarist Dave Keuning said she had to jump from a second-story window with their baby to escape intruders. Carter Evans has more.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T00:42:08+00:00"
-    },
-    {
-      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-      "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’.",
-      "raw_context": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-15T00:39:41+00:00"
-    },
-    {
-      "title": "Philadelphia firefighter shot and killed after mistaking neighbor's house for his own",
-      "url": "https://www.cbsnews.com/video/philadelphia-firefighter-shot-killed-after-mistaking-neighbors-house-own/",
-      "summary": "An off-duty firefighter was shot and killed on Sunday by a neighbor after mistaking the neighbor's house for his own. Tom Hanson reports.",
-      "raw_context": "An off-duty firefighter was shot and killed on Sunday by a neighbor after mistaking the neighbor's house for his own. Tom Hanson reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T00:38:23+00:00"
-    },
-    {
-      "title": "Oklahoma officer repeatedly tases, pepper-sprays 70-year-old woman",
-      "url": "https://www.cbsnews.com/video/oklahoma-officer-repeatedly-tases-pepper-sprays-70-year-old-woman/",
-      "summary": "In Oklahoma, an entire small-town police force has resigned after one of its officers pepper-sprayed and repeatedly tased a 70-year-old woman. Jason…",
-      "raw_context": "In Oklahoma, an entire small-town police force has resigned after one of its officers pepper-sprayed and repeatedly tased a 70-year-old woman. Jason Allen reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-15T00:36:25+00:00"
-    },
-    {
-      "title": "AFRINIC exits receivership as court finds election results stand",
-      "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
-      "summary": "Regional internet registry still faces 40 unresolved court cases",
-      "raw_context": "Courts in Mauritius have ended the period of receivership at the African Network Information Centre (AFRINIC), the regional internet registry for Africa and the Indian Ocean. As The Register has previously reported, AFRINIC and a company called Cloud Innovation Limited (CIL) have for years fought dozens of interconnected legal battles that left the registry unable to convene a board. One of those actions saw courts appoint a receiver to oversee AFRINIC’s affairs – not because it was insolvent, but to run elections for the registry’s board and ensure continuity of operations. The receiver ran an election in June 2025 but annulled it after observing irregularities that have become the subject of a fraud investigation . AFRINIC ran a second election in September 2025 and the receiver appointed a board. CIL has claimed that the September election, and therefore AFRINIC’s board, was not legitimate. AFRINIC, and its receiver Mr. Gowtamsingh Dabee, applied to end the period of receivership…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-14T23:39:25+00:00"
     },
     {
       "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
@@ -5273,8 +5398,8 @@
     {
       "title": "Morocco appoints first ambassador to Israel to deepen ties",
       "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-      "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government. Morocco’s King Mohammed…",
-      "raw_context": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government. Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said Israeli prime minister ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants.",
+      "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government. Morocco’s King Mohammed VI appointed Zineb…",
+      "raw_context": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government. Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
@@ -5311,16 +5436,6 @@
       "published_at": "2026-12-14T21:38:06+00:00"
     },
     {
-      "title": "The EPA is about to pull the plug on 30 years of environmental records",
-      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of…",
-      "raw_context": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save money. But facing similar pushback at the time, the agency kept the archive alive until now. The EPA didn't answer The Verge 's question about why it is making the decision to take the archive down now. But since his first term in office, Donald Trump has worked to gut environmental protections … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T20:48:44+00:00"
-    },
-    {
       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "summary": "Perplexity's pivot to enterprise AI is working.",
@@ -5341,16 +5456,6 @@
       "published_at": "2026-12-14T20:12:46+00:00"
     },
     {
-      "title": "One label is about to change how you shop online",
-      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep…",
-      "raw_context": "People know that online marketplaces sell gadgets they probably shouldn't. Banned , hackable , misleading , unsafe , and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency will require every online marketplace to show you the valid FCC ID for every new radio-equipped device at the point of sale, before you buy it - letting you, and the US government, get a sense of who made it and whether it's legally authorized for sale. If you live in the United … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T19:41:50+00:00"
-    },
-    {
       "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
       "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
@@ -5369,56 +5474,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-14T19:32:28+00:00"
-    },
-    {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time…",
-      "raw_context": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive , and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T19:00:00+00:00"
-    },
-    {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on…",
-      "raw_context": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September , with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year , in line with the iPhone's 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T18:32:19+00:00"
-    },
-    {
-      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
-      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
-      "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have…",
-      "raw_context": "The Beats 360 are $100 off in several colors. | Image: The Verge If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon , Best Buy , and Walmart . Beats 360 headphones. Where to Buy: $349.99 $249 at Amazon . $349.99 $249.99 at Best Buy . Unlike most over-ear headphones, the 360 are built to better withstand sweaty workouts (or for rainy runs outside) thanks to their IPX4 water resistance rating and moisture-wicking knit ear cushions. The cushions are easy to remove and clean, and you can customize the look of the headphones with several different colors or swap with softer leather cushions that are sold separately. In our testing, the headphones remained comfortably in place during most exercises, though they can shift a little during more intense workouts like sprinting. The headphones deliver solid bass and automatically…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-14T18:17:55+00:00"
-    },
-    {
-      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-      "raw_context": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-14T17:52:09+00:00"
-    },
-    {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "raw_context": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-14T17:00:00+00:00"
     },
     {
       "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
@@ -5649,26 +5704,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-11T21:21:37+00:00"
-    },
-    {
-      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-      "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence…",
-      "raw_context": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution. Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful air pollutants that contribute to the formation of smog and acid rain, across the US.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-11T16:07:57+00:00"
-    },
-    {
-      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-      "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a…",
-      "raw_context": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management. The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-11T12:00:06+00:00"
     },
     {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
