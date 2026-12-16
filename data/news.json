@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-16T04:05:24.591207+00:00",
-  "total": 425,
+  "updated_at": "2026-12-16T06:05:33.498072+00:00",
+  "total": 417,
   "articles": [
+    {
+      "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+      "summary": "The diplomatic strategy centered on four personal meetings between Trump and Xi with the specific goal of turning China into a cooperative partner.",
+      "raw_context": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.",
+      "image": "https://mwnwire.live/assets/images/c467ae0403.webp?v=d932139e",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T03:09:35+00:00",
+      "image_credit": "Photo: The White House / Wikimedia Commons (Public Domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_greets_Chinese_President_Xi_Jinping_before_a_bilateral_meeting_at_the_Gimhae_International_Airport_terminal_(54890669668).jpg",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "card_summary": "The diplomatic strategy centered on four personal meetings between Trump and Xi with the specific goal of turning China into a cooperative partner."
+    },
     {
       "title": "New York Orders Utilities to Fortify Grid Against AI Cyberattacks: Household Blackout Readiness",
       "summary": "New York regulators ordered utilities to upgrade encryption and prepare manual grid controls. Here is how to prep for a grid blackout.",
@@ -42,11 +57,11 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-15T22:06:56+00:00",
+      "card_summary": "The tension in Washington stems from a divide over how to fund long-term safety nets versus short-term relief.",
       "image_credit": "Photo: USDAgov / Wikimedia Commons (Public Domain)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Day_6_of_The_Great_American_Farmers_Market-_Family_and_Farmer_First_(54774030905).jpg",
       "image_license_name": "Public Domain",
-      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "card_summary": "The tension in Washington stems from a divide over how to fund long-term safety nets versus short-term relief."
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
       "title": "Government faces rash of cyberattacks fueled by \"dirt cheap\" AI",
@@ -87,8 +102,8 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-15T19:19:27+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@thejmoore?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Jon Moore</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "This pricing shift marks a significant move toward more affordable grid-scale batteries."
+      "card_summary": "This pricing shift marks a significant move toward more affordable grid-scale batteries.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@thejmoore?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Jon Moore</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Banned Nvidia chips now powering some Chinese defense projects",
@@ -158,7 +173,7 @@
       "image": "https://mwnwire.live/assets/images/920da270d0.webp?v=485d18d1",
       "source": "NYT Tech",
       "category": "Innovation",
-      "published_at": "2026-12-15T13:59:20+00:00",
+      "published_at": "2026-12-15T13:59:21+00:00",
       "card_summary": "Microsoft confirmed that issues impacting its Azure cloud computing platform were largely resolved by Monday morning.",
       "image_credit": "Photo: Carl Lender from Sunrise, USA / Wikimedia Commons (CC BY 2.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
@@ -3966,6 +3981,76 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Government to propose mandatory £150 fee on all households to fund BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+      "raw_context": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-16T05:59:53+00:00"
+    },
+    {
+      "title": "The key questions Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+      "raw_context": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-16T05:55:59+00:00"
+    },
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI…",
+      "raw_context": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T05:53:15+00:00"
+    },
+    {
+      "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
+      "url": "https://www.cbsnews.com/news/timothy-busfield-child-sexual-abuse-charges-refiled-new-mexico/",
+      "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by…",
+      "raw_context": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by a judge.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T05:02:25+00:00"
+    },
+    {
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense…",
+      "raw_context": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires. Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years. Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-16T05:00:30+00:00"
+    },
+    {
+      "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find. Heatwaves can render male zebrafish sterile, according to…",
+      "raw_context": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find. Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts . Increasing prevalence of plastics , forever chemicals , air pollution , unhealthy lifestyles and even the use of smartphones have all been touted as causes.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-16T05:00:29+00:00"
+    },
+    {
+      "title": "2 hurt after hammer attack in NYC subway station, police say",
+      "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
+      "summary": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
+      "raw_context": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T04:18:00+00:00"
+    },
+    {
       "title": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
       "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
       "summary": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food…",
@@ -4016,16 +4101,6 @@
       "published_at": "2026-12-16T03:16:51+00:00"
     },
     {
-      "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
-      "summary": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are…",
-      "raw_context": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T03:09:34+00:00"
-    },
-    {
       "title": "The U.S. Has the Chips but China Controls the Robots",
       "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
       "summary": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
@@ -4038,8 +4113,8 @@
     {
       "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
       "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-      "raw_context": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "raw_context": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
       "image": "",
       "source": "BBC Business",
       "category": "Business",
@@ -4066,16 +4141,6 @@
       "published_at": "2026-12-16T02:53:30+00:00"
     },
     {
-      "title": "2 hurt after hammer attack in NYC subway station, police say",
-      "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
-      "summary": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
-      "raw_context": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T02:52:43+00:00"
-    },
-    {
       "title": "F.B.I. Investigating Tasering of 70-Year-Old Woman in Oklahoma",
       "url": "https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html",
       "summary": "Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s…",
@@ -4084,16 +4149,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-16T02:35:08+00:00"
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI…",
-      "raw_context": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-16T02:34:59+00:00"
     },
     {
       "title": "5 Takeaways From the G20 Summit",
@@ -4216,26 +4271,6 @@
       "published_at": "2026-12-16T00:42:00+00:00"
     },
     {
-      "title": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
-      "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
-      "summary": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
-      "raw_context": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T00:41:36+00:00"
-    },
-    {
-      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-      "summary": "Meet 'dynamic weird machine programming'",
-      "raw_context": "Exploiting vulnerabilities just got easier, thanks to AI models, but not for the obvious reason. It's already well-established that AI models can accelerate the discovery of software vulnerabilities, some of which may be exploitable. But the security impact of AI-aided bug hunting is partially mitigated by the effort usually required to turn a vulnerability into a functioning exploit. Now OpenAI has found a way to reduce that effort so defenders have even less time to respond. Take cold comfort in the fact that the biz makes bank selling AI to extinguish the blaze stoked by AI. The ChatGPT maker has proposed an exploitation enhancement technique called \"dynamic weird machine programming,\" in which an AI model \"can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents.\". The term represents an expansion of \"weird machine programming,\" described in a 2011 research paper by…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-16T00:27:41+00:00"
-    },
-    {
       "title": "Tesco plans grocery deliveries by drone",
       "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
       "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
@@ -4296,16 +4331,6 @@
       "published_at": "2026-12-15T22:52:17+00:00"
     },
     {
-      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-      "raw_context": "An unknown, AI-assisted criminal - and possibly others - exploited a critical VMware vCenter authentication-bypass bug (CVE-2026-123903) to hijack its Single Sign-On (SSO) directory and steal a SAML token-signing private key. Broadcom disclosed the vulnerability in the VMware Directory Service just ahead of the Thanksgiving holiday, alongside three other critical flaws. CVE-2026-123903 earned a 9.8 out of 10 CVSS rating, and the vendor urged customers to upgrade to a fixed version of vCenter. On Tuesday, the US Cybersecurity and Infrastructure Security Agency (CISA) added the CVE to its Known Exploited Vulnerabilities catalog , setting a Friday deadline for federal agencies to patch the hole. “An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information,” CISA warned. It appears this…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T22:21:04+00:00"
-    },
-    {
       "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
       "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
       "summary": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been…",
@@ -4313,7 +4338,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-15T22:16:14+00:00"
+      "published_at": "2026-12-15T22:16:15+00:00"
     },
     {
       "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
@@ -4324,16 +4349,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-15T22:06:06+00:00"
-    },
-    {
-      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-      "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
-      "raw_context": "A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it. Successful exploitation of the vulnerability chain, dubbed “hotd0g” by GitHub user lostfnm, who published the discovery on Friday, could let a malicious app on a vulnerable iOS device access files outside its sandbox – including local content associated with other apps and files in the mobile user’s Library directory. Lost said in a post on X that the vulnerability appears to remain unfixed in the stable release of iOS 27.3. According to Lost’s GitHub write-up on the vulnerability, iOS’ siriactionsd system service, which is responsible for handling Shortcuts, isn’t properly checking permissions when it processes file bookmarks. Pair that with a failure to validate the integrity of file identifiers in bookmark data, and a malicious app could gain unauthorized access to files outside its own sandbox. Add in a path traversal issue in the…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T21:58:23+00:00"
     },
     {
       "title": "When Disaster Aid Suddenly Stops",
@@ -4384,16 +4399,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-15T21:09:49+00:00"
-    },
-    {
-      "title": "I spy with my little AI",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
-      "summary": "Bots are faster and cheaper than private investigators",
-      "raw_context": "Who needs Jim Rockford, Sam Spade, or Thomas Magnum when you can fire up an AI agent that will look into your partner's alleged infidelity or grab a stranger's address faster and cheaper than a private eye? Researchers affiliated with ETH Zurich, Cedar Research, and METR say AI agents are changing the economics of private investigation, making mass profiling financially viable. \"Until recently, most people were simply not worth the expense of a detailed personal investigation,\" said Simon Lermen, director at Cedar Research, in an online post . \"What happens when that is no longer true?\". Lermen and colleagues Daniel Paleka (METR/ETH Zurich), Guy Galun (ETH Zurich), and Florian Tramèr (ETH Zurich) have an answer: \" AI Agents Enable Mass Profiling ,\" as the title of their pre-print paper suggests. The researchers set out to measure how AI agents compare with professional private investigators. In one experiment to assess cost, AI agents and human investigators were asked to answer 88…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T21:08:31+00:00"
     },
     {
       "title": "A new kind of cyberattack is targeting coding agents",
@@ -4454,16 +4459,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-15T19:48:51+00:00"
-    },
-    {
-      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-      "summary": "Crims put victim discovery on autopilot",
-      "raw_context": "Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's .NET Framework, are using a worm named NemesIIS Autohunt to automate victim discovery and infection, according to ESET researchers. “The worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,” the endpoint security shop warned in a series of posts on X. The worm delivers a downloader designed to fetch and execute additional malware, according to ESET principal malware researcher Anton Cherepanov. “Attackers may deliver different payloads to different victims,” Cherepanov told The Register . “In some cases, we observed the attackers behind this worm deploying a Monero cryptocurrency miner,” he said. “However, this does not mean it is the only payload they can deliver to compromised systems.”. ESET has observed “a few dozen” instances of the worm, in addition to 91 web shells deployed across 48 vulnerable servers. The worm campaign “is likely more…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T19:44:59+00:00"
     },
     {
       "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
@@ -4566,16 +4561,6 @@
       "published_at": "2026-12-15T18:46:25+00:00"
     },
     {
-      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
-      "raw_context": "Oracle's contracted revenue backlog fell by $26 billion in its latest quarter as it delivered services and removed contracts affected by new US restrictions on remote access to advanced chips. Big Red posted total quarterly revenues of $22.1 billion for Q2 of its 2027 financial year, up 38 percent on the same period last year. Operating income, a measure of profit, was up 57 percent to $7.4 billion for the quarter, which ended November 30. Remaining performance obligations (RPO), a measure of contracted revenue yet to be recognized, fell from $664 billion in Q1 to $638 billion in Q2 , despite $42 billion in new cloud infrastructure contracts. The backlog remained $115 billion above its year-earlier level. Speaking to investors, Oracle CFO Hilary Maxson said some of the RPOs had been translated into actual revenue, but others had been canceled. \"RPO at the end of this Q2 does reflect the removal of certain contracts following the US Department of Commerce's new interim final rule…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T18:38:00+00:00"
-    },
-    {
       "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
       "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
       "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
@@ -4594,26 +4579,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-15T18:02:43+00:00"
-    },
-    {
-      "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
-      "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
-      "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help",
-      "raw_context": "If you're reading this on a recent Apple silicon MacBook, its sensors can feel the vibrations from your typing, allowing software to infer your keystrokes without a traditional keylogger. French software developer and security researcher Kimi Kuc demonstrates in an open source app he calls “ keytremor ” how that’s possible using the accelerometer and gyroscope inside an Apple silicon MacBook. Kuc’s keytremor is his own independent implementation of a side-channel attack dubbed BRUTUS, which was described in a preprint paper posted in September. Both BRUTUS and keytremor rely on Apple silicon MacBook inertial measurement units, or IMUs, which consist of the aforementioned accelerometer and gyroscope. Both methods use neural networks to interpret the data coming out of the IMU, then use language models to refine those predictions and get a pretty accurate estimate of what was typed. “Every keystroke shakes the laptop a tiny bit, and each key shakes it a little differently because it…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T17:59:00+00:00"
-    },
-    {
-      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-      "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
-      "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
-      "raw_context": "Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the company said Windows x64 installation and update packages for version 4.38.2 of Mailbird Next, its newer email client, had been modified to include malware. The dodgy downloads and their legitimate counterparts both carried the 4.38.2 version number, so running that version doesn't necessarily mean a user's machine is infected. Mailbird says it has notified all potentially affected customers, but hasn't said how many there are and didn’t respond to The Register’s questions. Mac and mobile users escaped the attack. The company released version 4.39.1, which automatically checks for and removes the identified malware and displays an in-app security alert if it finds anything nasty lurking on the machine. However, Mailbird is recommending that customers whose computers were…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T17:33:00+00:00"
     },
     {
       "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
@@ -4676,16 +4641,6 @@
       "published_at": "2026-12-15T16:46:39+00:00"
     },
     {
-      "title": "Windows 11 throws a TPM tantrum after November update",
-      "url": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
-      "summary": "Missing security modules and some virtual configurations linked to CPU spikes, slow sign-ins, and freezes",
-      "raw_context": "Microsoft is investigating high CPU usage, slow sign-ins, and freezes on some Windows 11 devices without a Trusted Platform Module (TPM) or using certain third-party virtual TPM configurations following November's security update. The Windows Service Host process, svchost.exe, which hosts background services, might show high CPU usage in Task Manager, and there's a chance Event Viewer will report repeated KeyPreGenTask failures with error codes 0x80090010 or 0x80090030 . Microsoft says the issue can also affect virtual desktop infrastructure (VDI) environments. Windows 11 requires TPM 2.0, although workarounds allow installation without meeting that requirement. The reported problems involve missing TPMs and some virtual implementations, but Microsoft has not yet explained the underlying fault. Microsoft recommends enabling TPM 2.0 where available. Administrators unable to do so immediately can apply a Known Issue Rollback through a configured Group Policy, followed by a restart.…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T16:28:00+00:00"
-    },
-    {
       "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
       "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
       "summary": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of records. The US Environmental…",
@@ -4694,16 +4649,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-15T16:00:01+00:00"
-    },
-    {
-      "title": "AI agents: be prepared to fail",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
-      "summary": "SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan",
-      "raw_context": "Imagine a car insurer using an AI agent to process simple claims like windscreen damage. After a seamless start, staff discover that too many claims are being approved that should have been flagged for further investigation. The insurer has to suspend the automated claims processing and switch to manual handling while different teams investigate whether compromised credentials, a faulty update or incorrect reference documents caused the problem. And they can’t simply restore a database to fix incorrect permissions or reverse payments. Security, developers and data specialists must establish what changed, while the claims team identifies incorrect decisions and traces payments. Before automation resumes, they need to confirm the whole workflow runs correctly. But who should coordinate the work and authorise a restart? As more organisations delegate workflows like this to agents, they will need to account for failures in agentic processes within their business continuity strategy. An…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T16:00:00+00:00"
     },
     {
       "title": "DOE makes $47M available for HVAC, other building innovations",
@@ -4776,16 +4721,6 @@
       "published_at": "2026-12-15T14:46:47+00:00"
     },
     {
-      "title": "Car finance compensation scheme axed - how does it affect you?",
-      "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-      "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
-      "raw_context": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T14:30:22+00:00"
-    },
-    {
       "title": "Tesla's self-driving system approved for whole of EU",
       "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
       "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
@@ -4824,16 +4759,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-15T13:52:00+00:00"
-    },
-    {
-      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-      "raw_context": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T13:46:54+00:00"
     },
     {
       "title": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano",

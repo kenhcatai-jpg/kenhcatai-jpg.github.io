@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/the-nvidia-scandal-and-a-i-are-disrupting-trumps-detente-with-ch-c467ae.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T03:09:35+00:00</news:publication_date>
+      <news:title>The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/c467ae0403.webp?v=d932139e</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/new-york-grid-cyberattack-blackout-readiness-62aa20.html</loc>
     <news:news>
       <news:publication>
@@ -147,7 +161,7 @@
         <news:name>Meridian World News (MWN)</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T13:59:20+00:00</news:publication_date>
+      <news:publication_date>2026-12-15T13:59:21+00:00</news:publication_date>
       <news:title>Microsoft Outage Affects Cloud Services, a Month After Major Disruption</news:title>
     </news:news>
     <image:image>
@@ -404,20 +418,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/a94cc72c0e.webp?v=2261b3b9</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/anthropic-boss-says-we-don-t-know-how-ai-models-work-b3e895.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T04:45:19+00:00</news:publication_date>
-      <news:title>Anthropic boss says &#x27;we don&#x27;t know how&#x27; AI models work</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/b3e89556f2.webp?v=38b1027c</image:loc>
     </image:image>
   </url>
 </urlset>
