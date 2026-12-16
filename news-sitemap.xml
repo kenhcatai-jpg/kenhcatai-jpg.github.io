@@ -1,13 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/will-inflation-ever-drop-and-other-key-economic-questions-for-20-8060dc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:00:15+00:00</news:publication_date>
+      <news:title>Will inflation ever drop, and other key economic questions for 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/8060dccb72.webp?v=e630030e</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/uk-inflation-rate-remains-at-3-6-d1d1c6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:11:30+00:00</news:publication_date>
+      <news:title>UK inflation rate remains at 3.6%</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/d1d1c646fe.webp?v=b2cc2517</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/stolen-nvidia-chips-worth-200-million-are-recovered-in-californi-056fdd.html</loc>
     <news:news>
       <news:publication>
         <news:name>Meridian World News (MWN)</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T07:15:02+00:00</news:publication_date>
+      <news:publication_date>2026-12-16T07:15:03+00:00</news:publication_date>
       <news:title>Stolen Nvidia Chips Worth $200 Million Are Recovered in California</news:title>
     </news:news>
     <image:image>
@@ -432,20 +460,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/c5e131e5cc.webp?v=eb7322ec</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/custom-ai-chips-could-teach-broadcom-s-customers-to-cut-it-out-a94cc7.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:31:00+00:00</news:publication_date>
-      <news:title>Custom AI chips could teach Broadcom&#x27;s customers to cut it out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/a94cc72c0e.webp?v=2261b3b9</image:loc>
     </image:image>
   </url>
 </urlset>

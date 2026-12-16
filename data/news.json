@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-16T08:05:28.456544+00:00",
+  "updated_at": "2026-12-16T10:05:31.701103+00:00",
   "total": 427,
   "articles": [
+    {
+      "title": "Will inflation ever drop, and other key economic questions for 2027",
+      "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
+      "summary": "Investors and business owners are looking for signals that the current cycle of high interest rates and elevated prices might finally ease.",
+      "raw_context": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027.",
+      "image": "https://mwnwire.live/assets/images/8060dccb72.webp?v=e630030e",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T10:00:15+00:00",
+      "image_credit": "Photo: Squirrel_photos / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/supermarket-shelf-blur-yogurt-milk-4052658/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Investors and business owners are looking for signals that the current cycle of high interest rates and elevated prices might finally ease."
+    },
+    {
+      "title": "UK inflation rate remains at 3.6%",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "summary": "This reading from the Office for National Statistics, reported by BBC Business, suggests a stabilization in inflationary pressures across the Atlantic.",
+      "raw_context": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "image": "https://mwnwire.live/assets/images/d1d1c646fe.webp?v=b2cc2517",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-16T09:11:30+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@john_cameron?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">John Cameron</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "This reading from the Office for National Statistics, reported by BBC Business, suggests a stabilization in inflationary pressures across the Atlantic."
+    },
     {
       "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
       "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
@@ -10,9 +37,9 @@
       "image": "https://mwnwire.live/assets/images/056fdd319b.webp?v=7eca7ebc",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-16T07:15:02+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@christianw?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Christian Wiediger</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Police discovered the massive haul of high-end processors after they were diverted by an organized theft ring."
+      "published_at": "2026-12-16T07:15:03+00:00",
+      "card_summary": "Police discovered the massive haul of high-end processors after they were diverted by an organized theft ring.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@christianw?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Christian Wiediger</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
@@ -23,11 +50,11 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-16T05:00:30+00:00",
+      "card_summary": "This shift marks a significant escalation in wildfire intensity within conservation zones.",
       "image_credit": "Photo: pcdazero / Pixabay",
       "image_source_url": "https://pixabay.com/photos/fire-forest-autumn-fog-mist-2831075/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "This shift marks a significant escalation in wildfire intensity within conservation zones."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
@@ -124,7 +151,7 @@
       "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
       "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
       "summary": "This pricing shift marks a significant move toward more affordable grid-scale batteries.",
-      "raw_context": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%. But it’s unclear whether the pattern will hold for much longer.",
+      "raw_context": "Average prices for utility-scale energy storage systems fell 9% year over year in the quarter. It’s unclear whether the pattern will hold for much longer, however.",
       "image": "https://mwnwire.live/assets/images/e283d231c8.webp?v=5a11d9a4",
       "source": "Utility Dive",
       "category": "Earth",
@@ -4008,6 +4035,46 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Is Turning Point USA at Its Own Turning Point?",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/is-turning-point-usa-at-its-own-turning-point.html",
+      "summary": "As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.",
+      "raw_context": "As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T10:03:36+00:00"
+    },
+    {
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "raw_context": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T10:02:36+00:00"
+    },
+    {
+      "title": "How Hackers Are Stealing Your Deepest Secrets",
+      "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+      "summary": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
+      "raw_context": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T10:02:31+00:00"
+    },
+    {
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+      "summary": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
+      "raw_context": "Airbus recorded 65 top-priority security vulnerabilities by the end of August, compared with ten throughout 2025, according to digital executive vice president Catherine Jestin, who linked the surge to AI. These \"priority zero\" vulnerabilities trigger an \"all hands on deck\" response from the aerospace company's internal security team to limit exposure and fix the flaws as quickly as possible. \"This year, [by the] end of August, we already had 65,\" Jestin told The Register . Attackers are also moving much faster. Jestin expects the time needed to exploit a publicly disclosed vulnerability to shrink to an hour or less by the end of 2026. \"If you look at the time to exploit vulnerabilities, it went from 20 days two years ago. It was around one to two days at the beginning of the year, and it's now in hours,\" she told The Register . \"And we think that by the end of the year, it will be one hour max.\" . \"The volume of disclosed flaws has shot up too. I think it has tripled in Q3 this year…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T09:35:00+00:00"
+    },
+    {
       "title": "Government to propose £150 fee on all households to fund BBC",
       "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
       "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
@@ -4015,7 +4082,27 @@
       "image": "",
       "source": "BBC Business",
       "category": "Business",
-      "published_at": "2026-12-16T07:59:26+00:00"
+      "published_at": "2026-12-16T09:09:25+00:00"
+    },
+    {
+      "title": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
+      "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
+      "summary": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out…",
+      "raw_context": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T09:01:49+00:00"
+    },
+    {
+      "title": "Security through obscurity is over: All software must now be open source",
+      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "summary": "Until we adopt radical transparency, the security beatings will continue",
+      "raw_context": "People don't like change, which means organisations – made up of people – don't like change squared . We'll keep plugging along at something long past its use-by date, because that's the way it's always been done, until it fails catastrophically. This looks to be where we find ourselves in 2026, after Mythos found more software flaws than anyone can handle and Artex made it easy to target them. We've tried to scale our defenses but it hasn't worked. Doing better and trying harder only take you so far. Beyond that point comes a top-down rethink of security. Start with the soft underbelly: closed-source software. Relying on vendors to stay ahead of every possible combination of exploits has turned out to be asking for trouble. By the time the vendor gets a patch out, it's already being exploited . Since the vendor is the only one with the source, they're the only one who can patch it. I know this may sound like crazy talk, but what if we abandon closed-source software altogether? That…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T08:32:00+00:00"
     },
     {
       "title": "Tesco plans grocery deliveries by drone",
@@ -4038,16 +4125,6 @@
       "published_at": "2026-12-16T07:00:31+00:00"
     },
     {
-      "title": "The U.S. Has the Chips but China Controls the Robots",
-      "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
-      "summary": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
-      "raw_context": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-16T06:52:43+00:00"
-    },
-    {
       "title": "Some RIPE Atlas location reports have been off the map for years",
       "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
       "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
@@ -4066,16 +4143,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-16T05:55:59+00:00"
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI…",
-      "raw_context": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-16T05:53:15+00:00"
     },
     {
       "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
@@ -4198,16 +4265,6 @@
       "published_at": "2026-12-16T02:53:30+00:00"
     },
     {
-      "title": "5 Takeaways From the G20 Summit",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
-      "summary": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the…",
-      "raw_context": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T02:13:49+00:00"
-    },
-    {
       "title": "Border Patrol agent charged with murder in Alex Pretti's death",
       "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
       "summary": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities…",
@@ -4306,16 +4363,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-16T00:42:30+00:00"
-    },
-    {
-      "title": "Supreme Court won't intervene in fight over transgender athlete policy",
-      "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
-      "summary": "Justices Samuel Alito and Clarence Thomas dissented from the Supreme Court's decision.",
-      "raw_context": "Justices Samuel Alito and Clarence Thomas dissented from the Supreme Court's decision.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T00:42:00+00:00"
     },
     {
       "title": "OpenAI floats a technique that makes exploits become more effective as they run",
@@ -4668,26 +4715,6 @@
       "published_at": "2026-12-15T18:02:43+00:00"
     },
     {
-      "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
-      "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
-      "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help",
-      "raw_context": "If you're reading this on a recent Apple silicon MacBook, its sensors can feel the vibrations from your typing, allowing software to infer your keystrokes without a traditional keylogger. French software developer and security researcher Kimi Kuc demonstrates in an open source app he calls “ keytremor ” how that’s possible using the accelerometer and gyroscope inside an Apple silicon MacBook. Kuc’s keytremor is his own independent implementation of a side-channel attack dubbed BRUTUS, which was described in a preprint paper posted in September. Both BRUTUS and keytremor rely on Apple silicon MacBook inertial measurement units, or IMUs, which consist of the aforementioned accelerometer and gyroscope. Both methods use neural networks to interpret the data coming out of the IMU, then use language models to refine those predictions and get a pretty accurate estimate of what was typed. “Every keystroke shakes the laptop a tiny bit, and each key shakes it a little differently because it…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T17:59:00+00:00"
-    },
-    {
-      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-      "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
-      "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
-      "raw_context": "Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the company said Windows x64 installation and update packages for version 4.38.2 of Mailbird Next, its newer email client, had been modified to include malware. The dodgy downloads and their legitimate counterparts both carried the 4.38.2 version number, so running that version doesn't necessarily mean a user's machine is infected. Mailbird says it has notified all potentially affected customers, but hasn't said how many there are and didn’t respond to The Register’s questions. Mac and mobile users escaped the attack. The company released version 4.39.1, which automatically checks for and removes the identified malware and displays an in-app security alert if it finds anything nasty lurking on the machine. However, Mailbird is recommending that customers whose computers were…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T17:33:00+00:00"
-    },
-    {
       "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
       "url": "https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508/",
       "summary": ". Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes Kit Carson Electric…",
@@ -4826,16 +4853,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-15T14:46:47+00:00"
-    },
-    {
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "raw_context": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T14:06:38+00:00"
     },
     {
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -5118,20 +5135,20 @@
       "published_at": "2026-12-14T13:00:52+00:00"
     },
     {
-      "title": "What utilities must balance in the year ahead",
-      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
-      "summary": "The trends shaping Energy & Utilities in 2027.",
-      "raw_context": "The trends shaping Energy & Utilities in 2027.",
+      "title": "3 ways grid software scales faster than infrastructure",
+      "url": "https://www.utilitydive.com/spons/3-ways-grid-software-scales-faster-than-infrastructure/877327/",
+      "summary": "Discover how grid intelligence unlocks capacity, accelerates connections and reduces infrastructure costs.",
+      "raw_context": "Discover how grid intelligence unlocks capacity, accelerates connections and reduces infrastructure costs.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-14T10:00:00+00:00"
     },
     {
-      "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
-      "url": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
-      "summary": "For power generators, recovery time is a measure of risk.",
-      "raw_context": "For power generators, recovery time is a measure of risk.",
+      "title": "What utilities must balance in the year ahead",
+      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
+      "summary": "The trends shaping Energy & Utilities in 2027.",
+      "raw_context": "The trends shaping Energy & Utilities in 2027.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -5186,16 +5203,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-12T15:00:37+00:00"
-    },
-    {
-      "title": "Iran War Could Usher in a New Energy World Order",
-      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-      "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices.…",
-      "raw_context": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-12T10:01:04+00:00"
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
