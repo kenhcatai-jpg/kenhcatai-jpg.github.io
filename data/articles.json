@@ -8552,5 +8552,60 @@
     "image_source_url": "https://pixabay.com/photos/smart-watch-apple-wrist-wristwatch-821557/",
     "image_license_name": "Pixabay Content License",
     "image_license_url": "https://pixabay.com/service/license-summary/"
+  },
+  "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems/": {
+    "byline": "MWN Washington & National Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "U.S. government agencies are grappling with a surge in cyberattacks as bad actors leverage inexpensive artificial intelligence to target sensitive citizen data, according to a report by CBS News. These low-cost digital tools allow hackers to exploit public databases with unprecedented speed.",
+      "## What Happened",
+      "Cybersecurity experts warn that federal and state agencies have become primary targets because they house massive amounts of consumer information. This data includes everything from social security numbers to tax records, creating a lucrative environment for digital criminals seeking to exploit public trust.",
+      "The accessibility of AI has fundamentally changed the threat level across the country. Previously, sophisticated attacks required significant technical skill and financial backing. Now, \"dirt cheap\" AI programs enable less-experienced hackers to automate the discovery of vulnerabilities in government networks that were once considered secure.",
+      "As reported by CBS News, this technological shift has led to a rash of breaches across various levels of government. The sheer volume of these automated attempts is straining existing security protocols designed for more traditional, human-led intrusions, forcing a reevaluation of how agencies protect the public's most sensitive information. For related coverage, read our report on [Why U.S. resources to fight the worst wildfires could shrink even more](/articles/why-u-s-resources-to-fight-the-worst-wildfires-could-shrink-even-a2fb5b.html).",
+      "## Why It Matters for U.S. Households",
+      "For the average American, these attacks translate directly into a higher risk of identity theft and financial fraud. When a government database is compromised, personal details often end up on the dark web, where they are sold to the highest bidder for use in fraudulent credit applications or tax refund scams. This puts a heavy burden on families to monitor their financial health constantly.",
+      "Beyond personal privacy, these breaches threaten the reliability of essential public services that households depend on daily. If a state agency loses control of its data, citizens might face delays in receiving unemployment benefits, processing driver licenses, or accessing health services. The cost of remediating these attacks often falls on taxpayers, as agencies must divert funds to hire forensic experts and upgrade aging digital infrastructure.",
+      "## Key Takeaways & Practical Checklist",
+      "- Monitor personal credit reports monthly to spot unauthorized accounts or inquiries that could stem from a public sector data breach.",
+      "- Use unique, complex passwords for all government portals and enable multi-factor authentication to add a layer of defense against AI-driven login attempts.",
+      "- Be skeptical of unsolicited emails or texts claiming to be from government agencies, as hackers often use stolen data to craft convincing phishing messages.",
+      "- Freeze credit files with major bureaus if you receive a notification that your information was part of a recent government security incident.",
+      "Federal agencies are now under pressure to update procurement rules and security standards to keep pace with these rapidly evolving AI tools. Congress is weighing new funding requests to harden digital defenses even as the cost of offensive software continues to drop. The outcome of these budget negotiations will determine whether public data remains secure or becomes an easy target for low-cost digital exploitation. Readers preparing for grid or severe-weather disruptions can browse our [U.S. household emergency readiness and blackout hub](/readiness.html)."
+    ],
+    "faqs": [
+      {
+        "q": "Why are government agencies being targeted by AI attacks?",
+        "a": "Experts state that government agencies are prime targets because they store vast amounts of sensitive consumer data that can be exploited for financial gain."
+      },
+      {
+        "q": "How has AI changed the nature of cyber threats?",
+        "a": "The availability of low-cost AI allows hackers to automate attacks and find network vulnerabilities more easily and cheaply than traditional methods allowed."
+      }
+    ],
+    "written_at": "2026-12-16T00:05:38.344701+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/why-u-s-resources-to-fight-the-worst-wildfires-could-shrink-even-a2fb5b.html",
+        "anchor": "Why U.S. resources to fight the worst wildfires could shrink even more"
+      },
+      {
+        "kind": "readiness_hub",
+        "matched": "readiness_hub",
+        "href": "/readiness.html",
+        "anchor": "U.S. household emergency readiness and blackout hub"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/why-u-s-resources-to-fight-the-worst-wildfires-could-shrink-even-a2fb5b.html",
+      "anchor": "Why U.S. resources to fight the worst wildfires could shrink even more"
+    },
+    "card_summary": "These low-cost digital tools allow hackers to exploit public databases with unprecedented speed.",
+    "image": "https://mwnwire.live/assets/images/1e0fcb9abf.webp?v=61865018",
+    "image_credit": "Photo: Elchinator / Pixabay",
+    "image_source_url": "https://pixabay.com/photos/source-code-software-computer-4280758/",
+    "image_license_name": "Pixabay Content License",
+    "image_license_url": "https://pixabay.com/service/license-summary/"
   }
 }

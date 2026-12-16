@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-15T16:06:51.684737+00:00",
+  "updated_at": "2026-12-16T00:06:04.648051+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-15T22:44:33+07:00",
-  "topic_weights_updated_at": "2026-12-15T22:44:34+07:00",
-  "total_sessions_7d": 304,
+  "ga4_updated_at": "2026-12-16T06:11:37+07:00",
+  "topic_weights_updated_at": "2026-12-15T23:29:17+07:00",
+  "total_sessions_7d": 277,
   "threshold_sessions": 200,
   "mode": "full_70_30",
   "mode_label": "Tối ưu đầy đủ (70/30)",
@@ -38,60 +38,19 @@
   ],
   "top_duration_samples": [
     {
-      "page_path": "/articles/nantuckets-christmas-stroll-has-turned-into-a-day-drinking-bange-d01f27.html",
-      "title": "Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger",
-      "lead": "Nantucket’s storied Christmas Stroll is trading its quiet, historic charm for high-octane chaos as wealthy tourists and social media influencers flood the islan",
-      "avg_duration_sec": 445.7,
-      "sessions": 1,
-      "engaged_sessions": 1
-    },
-    {
-      "page_path": "/articles/chicago-med-star-marlyne-barrett-dies-aged-48-71184f.html",
-      "title": "Chicago Med Star Marlyne Barrett Dies Aged 48",
-      "lead": "Marlyne Barrett, a veteran of American television known for her roles in Chicago Med and The Wire, has died at the age of 48. A representative for the actress c",
-      "avg_duration_sec": 286.6,
-      "sessions": 2,
-      "engaged_sessions": 2
-    },
-    {
-      "page_path": "/articles/winter-blackout-readiness-how-u-s-households-can-survive-72-hour-e3b46b.html",
-      "title": "Winter Blackout Readiness: How U.S. Households Can Survive 72 Hours Off-Grid",
-      "lead": "Winter storms and freezing rain are more than just a commute nuisance for millions of Americans. When regional transmission lines fail under the weight of ice,",
-      "avg_duration_sec": 161.3,
-      "sessions": 1,
-      "engaged_sessions": 1
+      "page_path": "/articles/after-5-000-operations-a-surgeon-faces-a-new-challenge-retiremen-9263ba.html",
+      "title": "After 5 000 Operations A Surgeon Faces A New Challenge Retiremen",
+      "lead": "After a career spanning 5,000 surgical procedures, Dr. Peter McCann is entering a retirement phase that highlights the broader professional transition currently",
+      "avg_duration_sec": 73.9,
+      "sessions": 45,
+      "engaged_sessions": 32
     }
   ],
-  "avoid_bounce_samples": [
-    {
-      "page_path": "/articles/ai-may-have-become-dangerously-radioactive-microsoft-president-w-b3e567.html",
-      "title": "AI may have become dangerously radioactive, Microsoft president warns",
-      "lead": "The Microsoft president warned that artificial intelligence has become radioactive, according to The Register, signaling a sharp pivot in corporate strategy. Th",
-      "avg_duration_sec": 0.0,
-      "sessions": 3,
-      "engaged_sessions": 0
-    },
-    {
-      "page_path": "/articles/texas-approves-500m-gas-plant-for-meta-what-it-means-for-u-s-pow-d610bf.html",
-      "title": "Texas Approves $500M Gas Plant for Meta: What It Means for U.S. Power Bills",
-      "lead": "Texas utility regulators have approved a $500 million natural gas power plant proposed by El Paso Electric to supply a Meta data center, according to Utility Di",
-      "avg_duration_sec": 0.0,
-      "sessions": 3,
-      "engaged_sessions": 0
-    },
-    {
-      "page_path": "/articles/senator-hawley-introduces-a-data-center-moratorium-bill-the-firs-b2b842.html",
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "lead": "Senator Josh Hawley introduced a bill calling for a moratorium on new data center construction, marking the first time a Republican lawmaker has backed such a f",
-      "avg_duration_sec": 3.4,
-      "sessions": 3,
-      "engaged_sessions": 1
-    }
-  ],
+  "avoid_bounce_samples": [],
   "last_run_summary": {
     "wrote": 1,
     "held": 0,
-    "internal_links_inserted": 1,
-    "candidates": 18
+    "internal_links_inserted": 2,
+    "candidates": 31
   }
 }
