@@ -8,6 +8,11 @@ on:
       - 'tests/**'
       - '*.js'
       - '.github/workflows/**'
+      - '.gitignore'
+      - 'AGENTS.md'
+      - 'docs/**'
+      - 'LESSONS_LEARNED.md'
+      - '.agents/**'
   pull_request:
     branches: [main]
   workflow_dispatch:

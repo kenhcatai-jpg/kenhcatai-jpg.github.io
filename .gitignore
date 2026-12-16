@@ -11,3 +11,13 @@ out/
 .env.*
 CREDENTIALS_LOCAL.md
 graphify-out/
+
+# OPSEC: never publish internal ops/agent memory to public GitHub Pages
+AGENTS.md
+CLAUDE.md
+LESSONS_LEARNED.md
+docs/
+.agents/
+.gitattributes
+ops_rules.json
+channels.json

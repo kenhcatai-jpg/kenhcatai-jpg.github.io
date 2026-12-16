@@ -1,15 +1,49 @@
+import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-SCRIPTS_DIR = Path(__file__).resolve().parents[1] / "scripts"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+SCRIPTS_DIR = REPO_ROOT / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 import check_undefined_names as cun
 import fetch_feeds as ff
+
+FORBIDDEN_PUBLIC_PREFIXES = (
+    "AGENTS.md",
+    "CLAUDE.md",
+    "LESSONS_LEARNED.md",
+    "docs/",
+    ".agents/",
+    "graphify-out/",
+    "CREDENTIALS_LOCAL.md",
+    ".gitattributes",
+)
+FORBIDDEN_PUBLIC_BASENAMES = {
+    "AGENTS.md",
+    "CLAUDE.md",
+    "LESSONS_LEARNED.md",
+    "CREDENTIALS_LOCAL.md",
+    "ops_rules.json",
+    "channels.json",
+    ".gitattributes",
+}
+
+
+def find_opsec_violations(tracked_paths: list[str]) -> list[str]:
+    violations: list[str] = []
+    for rel in tracked_paths:
+        norm = rel.replace("\\", "/").lstrip("./")
+        base = norm.rsplit("/", 1)[-1]
+        if base in FORBIDDEN_PUBLIC_BASENAMES or any(
+            norm == p.rstrip("/") or norm.startswith(p) for p in FORBIDDEN_PUBLIC_PREFIXES
+        ):
+            violations.append(norm)
+    return violations
 
 
 class TestWebGuardrails(unittest.TestCase):
@@ -47,6 +81,28 @@ def parse_it(raw: str) -> dict:
     def test_fetch_feeds_stub_title_filter(self):
         self.assertTrue(ff.is_stub_title("The Latest"))
         self.assertFalse(ff.is_stub_title("Texas grid operators issue summer reliability alert for ERCOT"))
+
+    def test_opsec_matcher_blocks_forbidden_paths(self):
+        sample = [
+            "index.html",
+            "scripts/fetch_feeds.py",
+            "AGENTS.md",
+            "docs/LESSONS_LEARNED.md",
+            "graphify-out/graph.json",
+            "data/ops_rules.json",
+        ]
+        self.assertEqual(
+            find_opsec_violations(sample),
+            ["AGENTS.md", "docs/LESSONS_LEARNED.md", "graphify-out/graph.json", "data/ops_rules.json"],
+        )
+
+    def test_public_repo_opsec_no_internal_files_tracked(self):
+        out = subprocess.check_output(["git", "-C", str(REPO_ROOT), "ls-files"], text=True)
+        tracked = [line.strip() for line in out.splitlines() if line.strip()]
+        self.assertEqual(find_opsec_violations(tracked), [])
+        gi = (REPO_ROOT / ".gitignore").read_text(encoding="utf-8")
+        for token in ("AGENTS.md", "docs/", "LESSONS_LEARNED.md", "graphify-out/"):
+            self.assertIn(token, gi)
 
 
 if __name__ == "__main__":
