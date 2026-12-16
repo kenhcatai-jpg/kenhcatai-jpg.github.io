@@ -4,7 +4,7 @@ Multi-desk Official RSS Wire Aggregator (BBC-style dense newsroom layout).
 Fetches ONLY public RSS metadata (headline, brief excerpt <= 155 chars,
 official RSS photojournalism thumbnail, timestamp, source, direct link).
 """
-import json, html, re, time, urllib.request
+import json, html, re, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -231,6 +231,7 @@ def fetch_feed(feed: dict) -> list[dict]:
 
 def main():
     all_items, seen = [], set()
+    feed_errors = 0
     for feed in FEEDS:
         try:
             fetched = fetch_feed(feed)
@@ -241,7 +242,14 @@ def main():
                     seen.add(it["url"])
                     all_items.append(it)
         except Exception as e:
+            feed_errors += 1
             print(f"[WARN] {feed['source']}: {e}")
+    if not all_items and feed_errors > 0:
+        print(
+            f"[FATAL] 0 items fetched across {len(FEEDS)} feeds ({feed_errors} errors). "
+            "Aborting to prevent silent-green run."
+        )
+        sys.exit(1)
     # Permanently preserve every published article whose URL is in data/articles.json
     p = Path("data/news.json")
     art_path = Path("data/articles.json")
