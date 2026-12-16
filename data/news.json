@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-16T10:05:31.701103+00:00",
-  "total": 427,
+  "updated_at": "2026-12-16T12:05:28.383585+00:00",
+  "total": 430,
   "articles": [
+    {
+      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "summary": "The legal action characterizes the development of advanced AI models as an ultrahazardous activity comparable to nuclear weapons, according to NYT Tech.",
+      "raw_context": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+      "image": "https://mwnwire.live/assets/images/4c38134184.webp?v=1def6397",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-16T11:54:38+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@tvick?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Taylor Vick</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "The legal action characterizes the development of advanced AI models as an ultrahazardous activity comparable to nuclear weapons, according to NYT Tech."
+    },
+    {
+      "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California",
+      "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+      "summary": "Police discovered the massive haul of high-end processors after they were diverted by an organized theft ring.",
+      "raw_context": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
+      "image": "https://mwnwire.live/assets/images/056fdd319b.webp?v=7eca7ebc",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T11:35:24+00:00",
+      "card_summary": "Police discovered the massive haul of high-end processors after they were diverted by an organized theft ring.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@christianw?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Christian Wiediger</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
     {
       "title": "Will inflation ever drop, and other key economic questions for 2027",
       "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
@@ -10,15 +34,30 @@
       "image": "https://mwnwire.live/assets/images/8060dccb72.webp?v=e630030e",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-16T10:00:15+00:00",
+      "published_at": "2026-12-16T10:16:29+00:00",
+      "card_summary": "Investors and business owners are looking for signals that the current cycle of high interest rates and elevated prices might finally ease.",
       "image_credit": "Photo: Squirrel_photos / Pixabay",
       "image_source_url": "https://pixabay.com/photos/supermarket-shelf-blur-yogurt-milk-4052658/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Investors and business owners are looking for signals that the current cycle of high interest rates and elevated prices might finally ease."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
-      "title": "UK inflation rate remains at 3.6%",
+      "title": "How Nvidia’s Chips Transformed A.I. Technology",
+      "url": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+      "summary": "Originally, Nvidia designed graphics processing units to handle the complex, simultaneous calculations required for high-end video game visuals.",
+      "raw_context": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
+      "image": "https://mwnwire.live/assets/images/4596ecacfd.webp?v=e4040d41",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T10:06:29+00:00",
+      "image_credit": "Photo: nanadua11 / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/nvidia-graphic-card-rtx-gtx-1080-5264914/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Originally, Nvidia designed graphics processing units to handle the complex, simultaneous calculations required for high-end video game visuals."
+    },
+    {
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
       "summary": "This reading from the Office for National Statistics, reported by BBC Business, suggests a stabilization in inflationary pressures across the Atlantic.",
       "raw_context": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
@@ -26,20 +65,8 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-16T09:11:30+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@john_cameron?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">John Cameron</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "This reading from the Office for National Statistics, reported by BBC Business, suggests a stabilization in inflationary pressures across the Atlantic."
-    },
-    {
-      "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
-      "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
-      "summary": "Police discovered the massive haul of high-end processors after they were diverted by an organized theft ring.",
-      "raw_context": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
-      "image": "https://mwnwire.live/assets/images/056fdd319b.webp?v=7eca7ebc",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T07:15:03+00:00",
-      "card_summary": "Police discovered the massive haul of high-end processors after they were diverted by an organized theft ring.",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@christianw?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Christian Wiediger</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+      "card_summary": "This reading from the Office for National Statistics, reported by BBC Business, suggests a stabilization in inflationary pressures across the Atlantic.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@john_cameron?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">John Cameron</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
@@ -151,7 +178,7 @@
       "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
       "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
       "summary": "This pricing shift marks a significant move toward more affordable grid-scale batteries.",
-      "raw_context": "Average prices for utility-scale energy storage systems fell 9% year over year in the quarter. It’s unclear whether the pattern will hold for much longer, however.",
+      "raw_context": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%. But it’s unclear whether the pattern will hold for much longer.",
       "image": "https://mwnwire.live/assets/images/e283d231c8.webp?v=5a11d9a4",
       "source": "Utility Dive",
       "category": "Earth",
@@ -190,13 +217,13 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "title": "Europe votes to develop independent astronaut programme",
       "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
       "summary": "The decision came during a high-level meeting where European leaders voted to establish a regional space programme.",
       "raw_context": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
       "image": "https://mwnwire.live/assets/images/22b9284ec4.webp?v=2d5a7123",
-      "source": "BBC World",
-      "category": "World",
+      "source": "BBC Science",
+      "category": "Earth",
       "published_at": "2026-12-15T16:49:01+00:00",
       "card_summary": "The decision came during a high-level meeting where European leaders voted to establish a regional space programme.",
       "image_credit": "Photo: VitVit / Wikimedia Commons (CC BY-SA 4.0)",
@@ -438,8 +465,8 @@
       "summary": "His passing ends a multi-decade era of international advocacy that pressured world leaders to safeguard the rainforest.",
       "raw_context": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy. (Image credit: Evaristo Sa).",
       "image": "https://mwnwire.live/assets/images/fbe445b475.webp?v=890276e0",
-      "source": "NPR National",
-      "category": "US & Canada",
+      "source": "NPR Science",
+      "category": "Earth",
       "published_at": "2026-12-14T19:04:49+00:00",
       "card_summary": "His passing ends a multi-decade era of international advocacy that pressured world leaders to safeguard the rainforest.",
       "image_credit": "Photo: Valter Campanato/ABr / Wikimedia Commons (CC BY 3.0 br)",
@@ -4035,8 +4062,118 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "raw_context": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-16T12:01:59+00:00"
+    },
+    {
+      "title": "Outlet shopping 101: How to tell if you're really getting a deal",
+      "url": "https://www.cbsnews.com/news/holiday-shopping-2026-outlet-deals/",
+      "summary": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what…",
+      "raw_context": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what they're cracked up to be.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T12:00:02+00:00"
+    },
+    {
+      "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
+      "url": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
+      "summary": "The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
+      "raw_context": "The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T11:45:27+00:00"
+    },
+    {
+      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
+      "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
+      "summary": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
+      "raw_context": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T11:42:17+00:00"
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "raw_context": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T11:36:02+00:00"
+    },
+    {
+      "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas…",
+      "raw_context": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year. The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP).",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-16T11:01:36+00:00"
+    },
+    {
+      "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
+      "summary": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’. A UK-based “blue…",
+      "raw_context": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’. A UK-based “blue tick” seafood sustainability label is under pressure from unions, migrant workers and rights groups to suspend a large tuna fishery from its certification assessment , after widespread allegations of forced labour onboard its distant water vessels. The Trans-Pacific tuna longline fishery supplies tuna to StarKist, a leading US canned tuna brand, and is being assessed against sustainability standards set by the UK’s Marine Stewardship Council. In November, StarKist announced an investigation into some of the forced labour allegations that were revealed by Global Labor Justice (GLJ), a US-based workers rights organisation.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-16T11:00:36+00:00"
+    },
+    {
+      "title": "Senate panel seeks years' worth of intel on tech diversion to China",
+      "url": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/",
+      "summary": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips…",
+      "raw_context": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips and tech to China.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T11:00:02+00:00"
+    },
+    {
+      "title": "UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs",
+      "url": "https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757",
+      "summary": "Three-year deal covers four new manufacturing facilities at Derby site as part of wider £6B program",
+      "raw_context": "Britain has awarded Rolls-Royce a £600 million contract to design manufacturing facilities for the nuclear reactors that will power future UK and Australian submarines. The Ministry of Defence says the contract is the next step in a long-term investment plan for the Raynesway site in Derby, England. It's part of a £6 billion ($7.7 billion) commitment to what the department is calling a continuous submarine build program. Rolls-Royce Submarines is set to manufacture the nuclear propulsion plants at the site for a forthcoming next generation of attack subs that will be operated by both the Royal Navy and the Royal Australian Navy. These submarines, which will be nuclear-powered but conventionally armed, will incorporate technology from the US, the UK, and Australia, under the AUKUS trilateral security partnership. Construction of the first British unit is set to begin in 2027 at BAE Systems' shipyard at Barrow-in-Furness on the coast of Cumbria, while the Australians will build their…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T11:00:00+00:00"
+    },
+    {
+      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
+      "raw_context": "Downing Street has described a Russian cyberattack on Britain's energy sector as the first of its kind – leaving an awkward question about the previous Russian intrusions the government itself has publicly documented. The UK and Poland announced the attribution on Monday. Downing Street described it as \"the first-known offensive cyber-attack against Britain by the Russian state.\". The announcement did not identify the target organization in the UK's energy sector, and assured the public that the impact was \"limited,\" and in no way threatened the country's energy supply. Burnham said the FSB's Center 16 offensive cyber unit was \"almost certainly\" responsible for the attack, the same outfit that carried out an attack on Poland's energy grid last year – an incident the UK and EU formally attributed to Russia. \"Russian aggression doesn't stop at Ukraine's borders,\" said Burnham as he arrived for the G20 summit this week. \"This cyberattack on our energy sector shows the lengths the…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T10:14:00+00:00"
+    },
+    {
+      "title": "How to Protect Your Private Information From Hackers",
+      "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+      "summary": "You can’t prevent data breaches, but you can try to limit your exposure.",
+      "raw_context": "You can’t prevent data breaches, but you can try to limit your exposure.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T10:04:28+00:00"
+    },
+    {
       "title": "Is Turning Point USA at Its Own Turning Point?",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/is-turning-point-usa-at-its-own-turning-point.html",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html",
       "summary": "As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.",
       "raw_context": "As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.",
       "image": "",
@@ -4075,6 +4212,16 @@
       "published_at": "2026-12-16T09:35:00+00:00"
     },
     {
+      "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+      "summary": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration's aggressive immigration crackdown in Minnesota in…",
+      "raw_context": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration's aggressive immigration crackdown in Minnesota in January.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T09:09:36+00:00"
+    },
+    {
       "title": "Government to propose £150 fee on all households to fund BBC",
       "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
       "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
@@ -4098,7 +4245,7 @@
       "title": "Security through obscurity is over: All software must now be open source",
       "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
       "summary": "Until we adopt radical transparency, the security beatings will continue",
-      "raw_context": "People don't like change, which means organisations – made up of people – don't like change squared . We'll keep plugging along at something long past its use-by date, because that's the way it's always been done, until it fails catastrophically. This looks to be where we find ourselves in 2026, after Mythos found more software flaws than anyone can handle and Artex made it easy to target them. We've tried to scale our defenses but it hasn't worked. Doing better and trying harder only take you so far. Beyond that point comes a top-down rethink of security. Start with the soft underbelly: closed-source software. Relying on vendors to stay ahead of every possible combination of exploits has turned out to be asking for trouble. By the time the vendor gets a patch out, it's already being exploited . Since the vendor is the only one with the source, they're the only one who can patch it. I know this may sound like crazy talk, but what if we abandon closed-source software altogether? That…",
+      "raw_context": "People don't like change, which means organizations – made up of people – don't like change squared . We'll keep plugging along at something long past its use-by date, because that's the way it's always been done, until it fails catastrophically. This looks to be where we find ourselves in 2026, after Mythos found more software flaws than anyone can handle and Artex made it easy to target them. We've tried to scale our defenses but it hasn't worked. Doing better and trying harder only take you so far. Beyond that point comes a top-down rethink of security. Start with the soft underbelly: closed-source software. Relying on vendors to stay ahead of every possible combination of exploits has turned out to be asking for trouble. By the time the vendor gets a patch out, it's already being exploited . Since the vendor is the only one with the source, they're the only one who can patch it. I know this may sound like crazy talk, but what if we abandon closed-source software altogether? That…",
       "image": "",
       "source": "The Register",
       "category": "Innovation",
@@ -4128,7 +4275,7 @@
       "title": "Some RIPE Atlas location reports have been off the map for years",
       "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
       "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
-      "raw_context": "RIPE Atlas, the internet measurement network run by the RIPE Network Coordination Centre (RIPE NCC), is a highly regarded source of data for internetworking researchers because its 15,800-plus probes offer an unmatched view of global traffic flows. But around two percent of those probes have reported incorrect geolocations over the past seven years. Those errors are the subject of a paper [PDF] titled “Rooting Out Incorrect RIPE Atlas Probe Geolocations” presented at October’s Association for Computing Machinery Internet Measurement Conference, and on Wednesday explained by co-author Katherine Izhikevich on the Internet Society’s blog . RIPE Atlas gathers data with “Probes” and “Anchors,” devices that participants connect to a router and observe the traffic passing through it. RIPE recommends Probes for home users, while Anchors are typically deployed by large organizations or network operators. Internet researchers refer to both devices as “vantage points.”. Izhikevich, a PhD…",
+      "raw_context": "RIPE Atlas, the internet measurement network run by the RIPE Network Coordination Centre (RIPE NCC), is a highly regarded source of data for internetworking researchers because its 15,800-plus probes offer an unmatched view of global traffic flows. But around two percent of those probes have reported incorrect geolocations over the past seven years. Those errors are the subject of a paper [PDF] titled “Rooting Out Incorrect RIPE Atlas Probe Geolocations” presented at October’s Association for Computing Machinery Internet Measurement Conference, and on Wednesday explained by co-author Katherine Izhikevich on the Internet Society’s blog . RIPE Atlas gathers data with “Probes” and “Anchors,” devices that participants connect to a router and observe the traffic passing through it. RIPE NCC recommends Probes for home users, while Anchors are typically deployed by large organizations or network operators. Internet researchers refer to both devices as “vantage points.”. Izhikevich, a PhD…",
       "image": "",
       "source": "The Register",
       "category": "Innovation",
@@ -4153,16 +4300,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-16T05:02:25+00:00"
-    },
-    {
-      "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-      "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find. Heatwaves can render male zebrafish sterile, according to…",
-      "raw_context": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find. Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts . Increasing prevalence of plastics , forever chemicals , air pollution , unhealthy lifestyles and even the use of smartphones have all been touted as causes.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-16T05:00:29+00:00"
     },
     {
       "title": "2 hurt after hammer attack in NYC subway station, police say",
@@ -4255,26 +4392,6 @@
       "published_at": "2026-12-16T02:54:56+00:00"
     },
     {
-      "title": "Alex Pretti’s Fatal Encounter With Immigration Agents: A Second-by-Second Account",
-      "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-jesus-ochoa-shooting-timeline.html",
-      "summary": "The criminal complaint against Jesus Ochoa, one of the agents who shot Alex Pretti in January, details the cascade of events that unfolded over a short…",
-      "raw_context": "The criminal complaint against Jesus Ochoa, one of the agents who shot Alex Pretti in January, details the cascade of events that unfolded over a short period of time.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T02:53:30+00:00"
-    },
-    {
-      "title": "Border Patrol agent charged with murder in Alex Pretti's death",
-      "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
-      "summary": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities…",
-      "raw_context": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities in Minneapolis in less than three weeks.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T02:01:01+00:00"
-    },
-    {
       "title": "House passes sweeping college sports overhaul on 2nd try",
       "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
       "summary": "The House passed a revised bill that would overhaul college sports by regulating the flood of cash that has entered the field, after lawmakers rejected…",
@@ -4345,26 +4462,6 @@
       "published_at": "2026-12-16T00:49:30+00:00"
     },
     {
-      "title": "FDA approves blood test that can look for cancer in healthy people",
-      "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
-      "summary": "Grail Inc.'s Galleri becomes the first test ever cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood…",
-      "raw_context": "Grail Inc.'s Galleri becomes the first test ever cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T00:46:00+00:00"
-    },
-    {
-      "title": "Morgan State University offers 10-year-old pre-admission after he became its youngest donor",
-      "url": "https://www.cbsnews.com/video/morgan-state-university-offers-10-year-old-pre-admission-became-youngest-donor/",
-      "summary": "A 10-year-old kid from Baltimore had such a good time at the Morgan State University math and science camp that he's been donating 20% of his allowance…",
-      "raw_context": "A 10-year-old kid from Baltimore had such a good time at the Morgan State University math and science camp that he's been donating 20% of his allowance to help it grow. Now, the school is offering him pre-admission. Tony Dokoupil has the story.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T00:42:30+00:00"
-    },
-    {
       "title": "OpenAI floats a technique that makes exploits become more effective as they run",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
       "summary": "Meet 'dynamic weird machine programming'",
@@ -4433,16 +4530,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-15T22:21:04+00:00"
-    },
-    {
-      "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-      "summary": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been…",
-      "raw_context": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T22:16:15+00:00"
     },
     {
       "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
@@ -4575,16 +4662,6 @@
       "published_at": "2026-12-15T19:48:51+00:00"
     },
     {
-      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-      "summary": "Crims put victim discovery on autopilot",
-      "raw_context": "Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's .NET Framework, are using a worm named NemesIIS Autohunt to automate victim discovery and infection, according to ESET researchers. “The worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,” the endpoint security shop warned in a series of posts on X. The worm delivers a downloader designed to fetch and execute additional malware, according to ESET principal malware researcher Anton Cherepanov. “Attackers may deliver different payloads to different victims,” Cherepanov told The Register . “In some cases, we observed the attackers behind this worm deploying a Monero cryptocurrency miner,” he said. “However, this does not mean it is the only payload they can deliver to compromised systems.”. ESET has observed “a few dozen” instances of the worm, in addition to 91 web shells deployed across 48 vulnerable servers. The worm campaign “is likely more…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T19:44:59+00:00"
-    },
-    {
       "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
       "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
       "summary": "A newly approved cancer-detection test could lead to confusion and huge demand for follow-up testing.",
@@ -4685,16 +4762,6 @@
       "published_at": "2026-12-15T18:46:25+00:00"
     },
     {
-      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
-      "raw_context": "Oracle's contracted revenue backlog fell by $26 billion in its latest quarter as it delivered services and removed contracts affected by new US restrictions on remote access to advanced chips. Big Red posted total quarterly revenues of $22.1 billion for Q2 of its 2027 financial year, up 38 percent on the same period last year. Operating income, a measure of profit, was up 57 percent to $7.4 billion for the quarter, which ended November 30. Remaining performance obligations (RPO), a measure of contracted revenue yet to be recognized, fell from $664 billion in Q1 to $638 billion in Q2 , despite $42 billion in new cloud infrastructure contracts. The backlog remained $115 billion above its year-earlier level. Speaking to investors, Oracle CFO Hilary Maxson said some of the RPOs had been translated into actual revenue, but others had been canceled. \"RPO at the end of this Q2 does reflect the removal of certain contracts following the US Department of Commerce's new interim final rule…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-15T18:38:00+00:00"
-    },
-    {
       "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
       "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
       "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
@@ -4740,8 +4807,8 @@
       "summary": "General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms.…",
       "raw_context": "General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-15T17:23:10+00:00"
     },
     {
@@ -4795,16 +4862,6 @@
       "published_at": "2026-12-15T15:50:23+00:00"
     },
     {
-      "title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
-      "url": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
-      "summary": "Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.",
-      "raw_context": "Some college tech prodigies, lured by the A.I. boom, are putting jobs over education — but still feel uneasy enough to hedge their bets.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T15:44:03+00:00"
-    },
-    {
       "title": "How the permitting law creates opportunity and risk for electric utilities",
       "url": "https://www.utilitydive.com/news/how-the-permitting-law-creates-opportunity-and-risk-for-electric-utilities/877355/",
       "summary": ". Reforms could speed project construction, but utilities must ensure they are “not running so fast that they don't have clear traceability of the…",
@@ -4813,16 +4870,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-15T15:16:50+00:00"
-    },
-    {
-      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-      "raw_context": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-15T15:14:24+00:00"
     },
     {
       "title": "New York orders utilities to improve encryption, develop manual operation plans",
@@ -5135,20 +5182,20 @@
       "published_at": "2026-12-14T13:00:52+00:00"
     },
     {
-      "title": "3 ways grid software scales faster than infrastructure",
-      "url": "https://www.utilitydive.com/spons/3-ways-grid-software-scales-faster-than-infrastructure/877327/",
-      "summary": "Discover how grid intelligence unlocks capacity, accelerates connections and reduces infrastructure costs.",
-      "raw_context": "Discover how grid intelligence unlocks capacity, accelerates connections and reduces infrastructure costs.",
+      "title": "What utilities must balance in the year ahead",
+      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
+      "summary": "The trends shaping Energy & Utilities in 2027.",
+      "raw_context": "The trends shaping Energy & Utilities in 2027.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-14T10:00:00+00:00"
     },
     {
-      "title": "What utilities must balance in the year ahead",
-      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
-      "summary": "The trends shaping Energy & Utilities in 2027.",
-      "raw_context": "The trends shaping Energy & Utilities in 2027.",
+      "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
+      "url": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
+      "summary": "For power generators, recovery time is a measure of risk.",
+      "raw_context": "For power generators, recovery time is a measure of risk.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -5183,16 +5230,6 @@
       "source": "BBC Science",
       "category": "Earth",
       "published_at": "2026-12-14T01:09:17+00:00"
-    },
-    {
-      "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
-      "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
-      "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
-      "raw_context": "The report is intended to guide the development of A.I. safety regulations for children.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-14T00:00:05+00:00"
     },
     {
       "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
