@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-16T16:05:27.712514+00:00",
-  "total": 433,
+  "updated_at": "2026-12-16T18:05:31.945350+00:00",
+  "total": 434,
   "articles": [
     {
-      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-      "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
-      "summary": "This performance relies on a strategy called disaggregated inference, which separates the two distinct phases of running an AI model.",
-      "raw_context": "Gimlet Labs unveiled a new inference offering this week capable of serving Meta's 816-billion parameter Muse Spark Open, an open weight model, at over 1,600 tokens per second by combining Nvidia GPU racks with Cerebras' dinner plate-sized AI accelerators. The offering, which is now live on Gimlet Cloud, works by breaking model serving down into two parts, a process called disaggregated inference. Compute-heavy prompt processing, also known as prefill, runs on Nvidia NVL72 racks, while token-generation, aka decode, is offloaded to Cerebras' CS-3 systems. With the advent of AI agents and code assistants, ultra-low-latency inference and long-context reasoning have fueled demand for these kinds of disaggregated compute architectures and offered many chip startups a second chance to make their mark. Higher interactivity means less waiting on multi-step agentic workflows and is therefore worth a premium — or that's the idea anyway. Gimlet co-founder Natalie Serrino compares the shift to…",
-      "image": "https://mwnwire.live/assets/images/9d1d1912a9.webp?v=ec7d8883",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@hieu101193?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Đào Hiếu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "This performance relies on a strategy called disaggregated inference, which separates the two distinct phases of running an AI model."
+      "title": "Democrats want to tax AI data centers as utility bills climb",
+      "url": "https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/",
+      "summary": "As these centers expand across the country, they place a significant strain on the aging American power grid.",
+      "raw_context": "New legislation would tax data centers based on their energy use, potentially raising hundreds of millions of dollars.",
+      "image": "https://mwnwire.live/assets/images/6c77538266.webp?v=f5a8ad0a",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T17:51:25+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@ismailenesayhan?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">İsmail Enes Ayhan</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "As these centers expand across the country, they place a significant strain on the aging American power grid."
     },
     {
       "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
@@ -22,21 +22,48 @@
       "image": "https://mwnwire.live/assets/images/4c38134184.webp?v=1def6397",
       "source": "NYT Tech",
       "category": "Innovation",
-      "published_at": "2026-12-16T15:25:46+00:00",
+      "published_at": "2026-12-16T16:58:15+00:00",
       "card_summary": "The legal action characterizes the development of advanced AI models as an ultrahazardous activity comparable to nuclear weapons, according to NYT Tech.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@tvick?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Taylor Vick</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "summary": "These restrictions aim to preserve American technological dominance by limiting the computing power available to geopolitical rivals.",
+      "raw_context": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+      "image": "https://mwnwire.live/assets/images/4fdbc23603.webp?v=db0e9378",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T16:54:35+00:00",
+      "card_summary": "These restrictions aim to preserve American technological dominance by limiting the computing power available to geopolitical rivals.",
+      "image_credit": "Photo: axonite / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/cyber-security-network-internet-2377718/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+      "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+      "summary": "This performance relies on a strategy called disaggregated inference, which separates the two distinct phases of running an AI model.",
+      "raw_context": "Gimlet Labs unveiled a new inference offering this week capable of serving Meta's 816-billion parameter Muse Spark Open, an open weight model, at over 1,600 tokens per second by combining Nvidia GPU racks with Cerebras' dinner plate-sized AI accelerators. The offering, which is now live on Gimlet Cloud, works by breaking model serving down into two parts, a process called disaggregated inference. Compute-heavy prompt processing, also known as prefill, runs on Nvidia NVL72 racks, while token-generation, aka decode, is offloaded to Cerebras' CS-3 systems. With the advent of AI agents and code assistants, ultra-low-latency inference and long-context reasoning have fueled demand for these kinds of disaggregated compute architectures and offered many chip startups a second chance to make their mark. Higher interactivity means less waiting on multi-step agentic workflows and is therefore worth a premium — or that's the idea anyway. Gimlet co-founder Natalie Serrino compares the shift to…",
+      "image": "https://mwnwire.live/assets/images/9d1d1912a9.webp?v=ec7d8883",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "card_summary": "This performance relies on a strategy called disaggregated inference, which separates the two distinct phases of running an AI model.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@hieu101193?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Đào Hiếu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
       "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
       "summary": "Their analysis focused on per- and polyfluoroalkyl substances, commonly known as PFAS.",
-      "raw_context": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers finds. A new study led by researchers at Harvard has found that in the weeks following the January 2025 wildfires in Los Angeles , there were elevated levels of “potentially toxic” Pfas , commonly known as “forever chemicals”, in the soil and ash collected from homes both within and outside the areas most affected. Published on Tuesday, the new study was led by researchers at Harvard TH Chan School of Public Health and Harvard John A Paulson School of Engineering and Applied Sciences (Harvard SEAS).",
+      "raw_context": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers finds. A new study led by researchers at Harvard has found that in the weeks following the January 2025 wildfires in Los Angeles , there were elevated levels of “potentially toxic” Pfas , commonly known as “forever chemicals”, in the soil and ash collected from homes both within and outside the areas most affected. Published on Tuesday, the new study was led by researchers at the Harvard TH Chan School of Public Health and the Harvard John A Paulson School of Engineering and Applied Sciences (Harvard SEAS).",
       "image": "https://mwnwire.live/assets/images/524138fd94.webp?v=0ddf4cae",
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-16T14:42:15+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@ventiviews?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Venti Views</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Their analysis focused on per- and polyfluoroalkyl substances, commonly known as PFAS."
+      "card_summary": "Their analysis focused on per- and polyfluoroalkyl substances, commonly known as PFAS.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@ventiviews?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Venti Views</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "What does 2027 hold for the economy? Experts predict 6 key issues.",
@@ -65,21 +92,6 @@
       "card_summary": "The states contend that the current pace of innovation outstrips the ability of regulators to manage the potential fallout.",
       "image_credit": "Photo: qimono / Pixabay",
       "image_source_url": "https://pixabay.com/photos/gavel-auction-law-hammer-symbol-2492011/",
-      "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/"
-    },
-    {
-      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-      "summary": "These restrictions aim to preserve American technological dominance by limiting the computing power available to geopolitical rivals.",
-      "raw_context": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
-      "image": "https://mwnwire.live/assets/images/4fdbc23603.webp?v=db0e9378",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-16T12:57:16+00:00",
-      "card_summary": "These restrictions aim to preserve American technological dominance by limiting the computing power available to geopolitical rivals.",
-      "image_credit": "Photo: axonite / Pixabay",
-      "image_source_url": "https://pixabay.com/photos/cyber-security-network-internet-2377718/",
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
@@ -4116,14 +4128,274 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-      "raw_context": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "title": "Why the Agent Who Shot Alex Pretti Was Charged With Murder",
+      "url": "https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html",
+      "summary": "On Tuesday, Minnesota state prosecutors charged a Border Patrol agent, Jesus Ochoa, with two counts of second-degree murder. The case comes amid Trump…",
+      "raw_context": "On Tuesday, Minnesota state prosecutors charged a Border Patrol agent, Jesus Ochoa, with two counts of second-degree murder. The case comes amid Trump administration efforts to limit investigations into federal agents. Our reporter Devlin Barrett explains.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T18:04:42+00:00"
+    },
+    {
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade…",
+      "raw_context": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T17:57:16+00:00"
+    },
+    {
+      "title": "Supreme Court won't intervene in fight over transgender athlete policy",
+      "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+      "summary": "Justices Samuel Alito and Clarence Thomas dissented from the Supreme Court's decision.",
+      "raw_context": "Justices Samuel Alito and Clarence Thomas dissented from the Supreme Court's decision.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T17:53:05+00:00"
+    },
+    {
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "raw_context": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
       "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-16T16:02:12+00:00"
+      "published_at": "2026-12-16T17:46:06+00:00"
+    },
+    {
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "raw_context": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T17:45:34+00:00"
+    },
+    {
+      "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
+      "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
+      "summary": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
+      "raw_context": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T17:41:07+00:00"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "raw_context": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-16T17:39:53+00:00"
+    },
+    {
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "raw_context": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T17:32:12+00:00"
+    },
+    {
+      "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+      "summary": "The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.",
+      "raw_context": "The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T17:32:11+00:00"
+    },
+    {
+      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift.…",
+      "raw_context": "The AirPods Pro 3 are $100 off once again. | Photo: Amelia Holowaty Krales / The Verge With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest AirPods Pro , Octobuddy’s suction mount , and Amazon’s new Alexa Photo Frame . To help you narrow down your options, we’ve rounded up the best deals on Verge -approved gifts that should still arrive in time for Christmas. We sprinkled in recommendations for a wide range of budgets and passions, including an old-school PlayStation ornament for retro gaming fans, a smart bird feeder for nature lovers, and a crafting machine for creative types. We’ve also included more practical picks that can make everyday life a little easier or more comfortable, from a self-heating smart mug to a…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-16T17:26:06+00:00"
+    },
+    {
+      "title": "Top prosecutor accuses big banks of \"debanking\" Trump supporters",
+      "url": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/",
+      "summary": "The top federal prosecutor in Washington, D.C., accused some of the nation's largest banks of discriminating against right-leaning businesses, nonprofits…",
+      "raw_context": "The top federal prosecutor in Washington, D.C., accused some of the nation's largest banks of discriminating against right-leaning businesses, nonprofits and individuals.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T17:24:03+00:00"
+    },
+    {
+      "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
+      "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
+      "summary": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
+      "raw_context": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-16T17:23:42+00:00"
+    },
+    {
+      "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+      "summary": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.",
+      "raw_context": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T17:13:28+00:00"
+    },
+    {
+      "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
+      "url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
+      "summary": "Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not…",
+      "raw_context": "Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter’s companies. But his investment conglomerate does not appear to have been sent a similar letter.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T17:08:50+00:00"
+    },
+    {
+      "title": "Supreme Court tosses finding that Alabama map was discriminatory",
+      "url": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/",
+      "summary": "The Supreme Court tossed out a lower court decision that found an Alabama congressional map​ redrawn in 2023 was intentionally discriminatory against…",
+      "raw_context": "The Supreme Court tossed out a lower court decision that found an Alabama congressional map​ redrawn in 2023 was intentionally discriminatory against Black voters.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T17:05:29+00:00"
+    },
+    {
+      "title": "China Fends Off Another Push to Curb Its Cheap Exports",
+      "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+      "summary": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
+      "raw_context": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T17:01:08+00:00"
+    },
+    {
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "raw_context": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T16:54:50+00:00"
+    },
+    {
+      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "raw_context": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T16:46:13+00:00"
+    },
+    {
+      "title": "Democrats want AI datacenters to pay for their power habit",
+      "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+      "summary": "Sponsors say levy could raise $440B over a decade to support workers and families",
+      "raw_context": "Democrats in Congress have proposed taxing the electricity that large datacenters use, aiming to raise more than $440 billion over a decade to help workers and families shoulder the costs of AI's expansion. Senators Elizabeth Warren and Lisa Blunt Rochester and Representative Brad Schneider introduced the Tax AI Data Centers Act [PDF] on December 15. The bill would tax electricity used by qualifying datacenters at 10 cents per kilowatt-hour for facilities with peak power demand of 20 MW to 500 MW, doubling to 20 cents per kilowatt-hour for those exceeding 500 MW. On his official website, Representative Schneider says large-scale server farm development, with its vast electricity use, is driving up household utility bills and is dominated by Big Tech companies that expect to win big from the AI boom. By taxing the energy used by these facilities, the federal government could generate revenue to address some of the key downsides of AI, such as layoffs, rising electricity bills, and…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T16:45:00+00:00"
+    },
+    {
+      "title": "4 states sue AI companies to halt \"high-risk AI models\"",
+      "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+      "summary": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
+      "raw_context": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T16:43:59+00:00"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of…",
+      "raw_context": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom. In an interview with The Verge , Sottiaux says OpenAI … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-16T16:33:19+00:00"
+    },
+    {
+      "title": "Woman fired over Charlie Kirk posts reaches $400,000 settlement",
+      "url": "https://www.cbsnews.com/news/tennessee-woman-fired-charlie-kirk-posts-settlement/",
+      "summary": "Pam Owens, 79, was among many people who lost their jobs or faced other backlash due to comments or posts they made in the wake of Kirk's death.",
+      "raw_context": "Pam Owens, 79, was among many people who lost their jobs or faced other backlash due to comments or posts they made in the wake of Kirk's death.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T16:32:53+00:00"
+    },
+    {
+      "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
+      "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher…",
+      "raw_context": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs. (Image credit: Andrew Matthews).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T16:32:04+00:00"
+    },
+    {
+      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New…",
+      "raw_context": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-16T16:31:39+00:00"
+    },
+    {
+      "title": "As demand rises, EV charging is a market-driven tool to strengthen the grid: EVgo CEO",
+      "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890/",
+      "summary": "Power demand is growing faster than the systems designed to manage it, but electric vehicle charging offers utilities a unique value proposition, writes…",
+      "raw_context": "Power demand is growing faster than the systems designed to manage it, but electric vehicle charging offers utilities a unique value proposition, writes EVgo CEO Badar Khan.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-16T16:21:23+00:00"
+    },
+    {
+      "title": "Storms wreak havoc on travel, cause ground stops across the U.S.",
+      "url": "https://www.cbsnews.com/video/storms-wreak-havoc-on-travel-cause-ground-stops-across-the-u-s/",
+      "summary": "Storms led to ground stops at East Coast airports, while snow and ice caused accidents and traffic delays in the Midwest. Rob Marciano reports.",
+      "raw_context": "Storms led to ground stops at East Coast airports, while snow and ice caused accidents and traffic delays in the Midwest. Rob Marciano reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T16:20:17+00:00"
+    },
+    {
+      "title": "How to Protect Your Private Information From Hackers",
+      "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+      "summary": "You can’t prevent data breaches, but you can try to limit your exposure.",
+      "raw_context": "You can’t prevent data breaches, but you can try to limit your exposure.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T16:11:02+00:00"
     },
     {
       "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
@@ -4136,7 +4408,7 @@
       "published_at": "2026-12-16T16:00:00+00:00"
     },
     {
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
       "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI…",
       "raw_context": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
@@ -4166,16 +4438,6 @@
       "published_at": "2026-12-16T15:50:29+00:00"
     },
     {
-      "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
-      "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
-      "summary": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean…",
-      "raw_context": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T15:50:08+00:00"
-    },
-    {
       "title": "Photoshop and Lightroom will let you disable generative AI",
       "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is…",
@@ -4184,26 +4446,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-16T15:45:27+00:00"
-    },
-    {
-      "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-      "summary": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.",
-      "raw_context": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T15:44:23+00:00"
-    },
-    {
-      "title": "Soldier who made $400,000 on Maduro bet takes the stand",
-      "url": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
-      "summary": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
-      "raw_context": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T15:41:34+00:00"
     },
     {
       "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
@@ -4226,36 +4468,6 @@
       "published_at": "2026-12-16T15:34:00+00:00"
     },
     {
-      "title": "Outlet shopping 101: How to tell if you're really getting a deal",
-      "url": "https://www.cbsnews.com/news/holiday-shopping-2026-outlet-deals/",
-      "summary": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what…",
-      "raw_context": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what they're cracked up to be.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T15:14:25+00:00"
-    },
-    {
-      "title": "No charges filed in shooting of teen killed while camping",
-      "url": "https://www.cbsnews.com/news/carey-vinson-florida-camping-shooting-no-charges/",
-      "summary": "Santa Rosa County Sheriff Bob Johnson said that no criminal charges will be filed in the death of Carey Vinson, 19, after interviewing four men…",
-      "raw_context": "Santa Rosa County Sheriff Bob Johnson said that no criminal charges will be filed in the death of Carey Vinson, 19, after interviewing four men identified as persons of interest last month.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T15:11:36+00:00"
-    },
-    {
-      "title": "No charges filed in fatal Florida campsite shooting of 19-year-old",
-      "url": "https://www.cbsnews.com/video/no-charges-filed-in-fatal-florida-campsite-shooting-of-19-year-old/",
-      "summary": "Authorities announced no charges will be filed in the fatal shooting of 19-year-old Carey Washington Vinson at a Florida campsite. Tom Hanson reports.",
-      "raw_context": "Authorities announced no charges will be filed in the fatal shooting of 19-year-old Carey Washington Vinson at a Florida campsite. Tom Hanson reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T15:10:40+00:00"
-    },
-    {
       "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
       "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
       "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft…",
@@ -4266,16 +4478,6 @@
       "published_at": "2026-12-16T15:09:30+00:00"
     },
     {
-      "title": "FDA approves blood test that can look for cancer in healthy people",
-      "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
-      "summary": "Grail Inc.'s Galleri becomes the first test cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
-      "raw_context": "Grail Inc.'s Galleri becomes the first test cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T14:48:14+00:00"
-    },
-    {
       "title": "Autonomy for the Europeans: ESA given the go for astro launching",
       "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
       "summary": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about it",
@@ -4284,36 +4486,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-16T14:44:00+00:00"
-    },
-    {
-      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New…",
-      "raw_context": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-16T14:40:45+00:00"
-    },
-    {
-      "title": "China Fends Off Another Push to Curb Its Cheap Exports",
-      "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
-      "summary": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and couched himself as a free trade evangelist.",
-      "raw_context": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and couched himself as a free trade evangelist.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-16T14:37:19+00:00"
-    },
-    {
-      "title": "Tennessee wants to keep Christa Pike's execution drug supplier secret",
-      "url": "https://www.cbsnews.com/news/christa-pike-botched-execution-tennessee-test-drugs-wants-supplier-secret/",
-      "summary": "Tennessee said it's prepared to test the drugs used in Christa Pike's failed execution, but the state is concerned that turning over the evidence would…",
-      "raw_context": "Tennessee said it's prepared to test the drugs used in Christa Pike's failed execution, but the state is concerned that turning over the evidence would expose its lethal drug supplier.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T14:31:07+00:00"
     },
     {
       "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
@@ -4346,7 +4518,7 @@
       "published_at": "2026-12-16T14:22:58+00:00"
     },
     {
-      "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
       "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
       "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
       "raw_context": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
@@ -4356,23 +4528,13 @@
       "published_at": "2026-12-16T14:21:56+00:00"
     },
     {
-      "title": "New Legislation Would Prohibit Betting on Drug Trials and Approvals",
-      "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
-      "summary": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
-      "raw_context": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-16T14:21:19+00:00"
-    },
-    {
       "title": "How Hackers Are Stealing Your Deepest Secrets",
       "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
       "summary": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
       "raw_context": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-16T14:15:31+00:00"
     },
     {
@@ -4386,16 +4548,6 @@
       "published_at": "2026-12-16T14:12:01+00:00"
     },
     {
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "raw_context": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-16T14:08:06+00:00"
-    },
-    {
       "title": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
       "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
       "summary": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out…",
@@ -4404,16 +4556,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-16T14:06:03+00:00"
-    },
-    {
-      "title": "Murder charges filed against Border Patrol agent who fatally shot Alex Pretti",
-      "url": "https://www.cbsnews.com/video/murder-charges-filed-against-border-patrol-agent-who-fatally-shot-alex-pretti/",
-      "summary": "Minnesota state officials filed second-degree murder charges against the Border Patrol agent who fatally shot Alex Pretti in Minneapolis in January.…",
-      "raw_context": "Minnesota state officials filed second-degree murder charges against the Border Patrol agent who fatally shot Alex Pretti in Minneapolis in January. Jonah Kaplan reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T14:05:29+00:00"
     },
     {
       "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
@@ -4526,16 +4668,6 @@
       "published_at": "2026-12-16T13:08:42+00:00"
     },
     {
-      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-      "summary": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch…",
-      "raw_context": "Siri AI is finally taking up residence in Apple’s entry-level smart speaker. | Photo by Jennifer Pattison Tuohy / The Verge You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week , Siri AI is finally on the HomePod Mini 2 , and the unofficial tagline of Apple's smart speaker may be heading for retirement. The smarter assistant arrives a month and a half after the second-gen smart speaker shipped, and three months after Siri AI landed on the iPhone . And thanks to its broad world knowledge, it's much better at answering your questions than Siri Classic. Going from Siri Classic on the OG Mini to Siri AI on the Mini 2 is like upgrading from a broom … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T13:00:00+00:00"
-    },
-    {
       "title": "Why cyber hacking is helping revive technology many thought obsolete",
       "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
       "summary": "A family business is helping Kodak's return to the international microfilm market.",
@@ -4586,16 +4718,6 @@
       "published_at": "2026-12-16T11:45:27+00:00"
     },
     {
-      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
-      "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
-      "summary": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
-      "raw_context": "Hammad Obaida was one of at least 31 civilian sailors killed in attacks on ships. His family worked for three months to get his remains sent home.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-16T11:42:17+00:00"
-    },
-    {
       "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
       "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
       "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a…",
@@ -4636,16 +4758,6 @@
       "published_at": "2026-12-16T10:14:00+00:00"
     },
     {
-      "title": "How to Protect Your Private Information From Hackers",
-      "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
-      "summary": "You can’t prevent data breaches, but you can try to limit your exposure.",
-      "raw_context": "You can’t prevent data breaches, but you can try to limit your exposure.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-16T10:04:28+00:00"
-    },
-    {
       "title": "Is Turning Point USA at Its Own Turning Point?",
       "url": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html",
       "summary": "As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.",
@@ -4684,16 +4796,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-16T09:09:25+00:00"
-    },
-    {
-      "title": "Security through obscurity is over: All software must now be open source",
-      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
-      "summary": "Until we adopt radical transparency, the security beatings will continue",
-      "raw_context": "People don't like change, which means organizations – made up of people – don't like change squared . We'll keep plugging along at something long past its use-by date, because that's the way it's always been done, until it fails catastrophically. This looks to be where we find ourselves in 2026, after Mythos found more software flaws than anyone can handle and Artex made it easy to target them. We've tried to scale our defenses but it hasn't worked. Doing better and trying harder only take you so far. Beyond that point comes a top-down rethink of security. Start with the soft underbelly: closed-source software. Relying on vendors to stay ahead of every possible combination of exploits has turned out to be asking for trouble. By the time the vendor gets a patch out, it's already being exploited . Since the vendor is the only one with the source, they're the only one who can patch it. I know this may sound like crazy talk, but what if we abandon closed-source software altogether? That…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-16T08:32:00+00:00"
     },
     {
       "title": "Tesco plans grocery deliveries by drone",
@@ -4746,16 +4848,6 @@
       "published_at": "2026-12-16T03:42:00+00:00"
     },
     {
-      "title": "5 Takeaways on the Charges in Alex Pretti’s Death",
-      "url": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
-      "summary": "Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the fatal January shooting of Mr. Pretti, a nurse and U.S. citizen.",
-      "raw_context": "Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the fatal January shooting of Mr. Pretti, a nurse and U.S. citizen.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T03:30:53+00:00"
-    },
-    {
       "title": "Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms",
       "url": "https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html",
       "summary": "Gov. Andy Beshear of Kentucky, a Democrat expected to run for president, gathered more than 100 potential supporters for a strategy session this week in…",
@@ -4766,16 +4858,6 @@
       "published_at": "2026-12-16T03:24:47+00:00"
     },
     {
-      "title": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
-      "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html",
-      "summary": "The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.",
-      "raw_context": "The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T03:16:51+00:00"
-    },
-    {
       "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
       "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
       "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
@@ -4784,16 +4866,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-16T03:00:46+00:00"
-    },
-    {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "raw_context": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-16T01:44:27+00:00"
     },
     {
       "title": "Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting",
@@ -4846,16 +4918,6 @@
       "published_at": "2026-12-15T23:35:00+00:00"
     },
     {
-      "title": "When Disaster Aid Suddenly Stops",
-      "url": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
-      "summary": "The Trump administration has halted assistance to Minnesota, and more news.",
-      "raw_context": "The Trump administration has halted assistance to Minnesota, and more news.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-15T21:45:47+00:00"
-    },
-    {
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
       "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first…",
@@ -4894,16 +4956,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-15T19:58:18+00:00"
-    },
-    {
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "raw_context": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-15T19:48:51+00:00"
     },
     {
       "title": "Dive into the most loved marine content from 2026",
@@ -5126,16 +5178,6 @@
       "published_at": "2026-12-15T02:55:10+00:00"
     },
     {
-      "title": "New Species of Shrew Discovered in Colorado",
-      "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
-      "summary": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
-      "raw_context": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-15T02:46:27+00:00"
-    },
-    {
       "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
       "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
       "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s…",
@@ -5154,16 +5196,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-14T22:54:23+00:00"
-    },
-    {
-      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-      "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the…",
-      "raw_context": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version. (Image credit: Aaron Schwartz).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-14T22:01:23+00:00"
     },
     {
       "title": "A North Carolina county uses a dog to smell for water pollution",
@@ -5194,16 +5226,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-14T20:12:46+00:00"
-    },
-    {
-      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
-      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
-      "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
-      "raw_context": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-14T16:04:10+00:00"
     },
     {
       "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
@@ -5254,16 +5276,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-14T13:00:52+00:00"
-    },
-    {
-      "title": "3 ways grid software scales faster than infrastructure",
-      "url": "https://www.utilitydive.com/spons/3-ways-grid-software-scales-faster-than-infrastructure/877327/",
-      "summary": "Discover how grid intelligence unlocks capacity, accelerates connections and reduces infrastructure costs.",
-      "raw_context": "Discover how grid intelligence unlocks capacity, accelerates connections and reduces infrastructure costs.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-14T10:00:00+00:00"
     },
     {
       "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",

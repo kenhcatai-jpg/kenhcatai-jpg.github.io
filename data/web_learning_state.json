@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16T16:07:08.408147+00:00",
+  "updated_at": "2026-12-16T18:06:22.502386+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-16T22:11:44+07:00",
-  "topic_weights_updated_at": "2026-12-16T15:32:03+07:00",
-  "total_sessions_7d": 276,
+  "ga4_updated_at": "2026-12-17T00:11:43+07:00",
+  "topic_weights_updated_at": "2026-12-16T23:29:23+07:00",
+  "total_sessions_7d": 253,
   "threshold_sessions": 200,
   "mode": "full_70_30",
   "mode_label": "Tối ưu đầy đủ (70/30)",
@@ -44,16 +44,16 @@
       "page_path": "/articles/after-5-000-operations-a-surgeon-faces-a-new-challenge-retiremen-9263ba.html",
       "title": "After 5 000 Operations A Surgeon Faces A New Challenge Retiremen",
       "lead": "After a career spanning 5,000 surgical procedures, Dr. Peter McCann is entering a retirement phase that highlights the broader professional transition currently",
-      "avg_duration_sec": 72.3,
-      "sessions": 46,
-      "engaged_sessions": 32
+      "avg_duration_sec": 74.9,
+      "sessions": 44,
+      "engaged_sessions": 31
     }
   ],
   "avoid_bounce_samples": [],
   "last_run_summary": {
-    "wrote": 2,
+    "wrote": 1,
     "held": 0,
-    "internal_links_inserted": 3,
-    "candidates": 26
+    "internal_links_inserted": 2,
+    "candidates": 27
   }
 }

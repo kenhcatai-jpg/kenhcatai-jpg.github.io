@@ -9392,5 +9392,55 @@
     "card_summary": "Their analysis focused on per- and polyfluoroalkyl substances, commonly known as PFAS.",
     "image": "https://mwnwire.live/assets/images/524138fd94.webp?v=0ddf4cae",
     "image_credit": "Photo by <a href=\"https://unsplash.com/@ventiviews?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Venti Views</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+  },
+  "https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/": {
+    "byline": "MWN Washington & National Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Congressional Democrats are introducing legislation to tax artificial intelligence data centers based on their massive energy consumption, a move aimed at offsetting rising utility costs for everyday Americans, according to CBS News. The proposal could generate hundreds of millions in revenue.",
+      "## What Happened",
+      "The proposed legislation targets the high-intensity facilities that power generative AI, which require vast amounts of electricity to run processors and cooling systems. As these centers expand across the country, they place a significant strain on the aging American power grid. Lawmakers argue that the current system allows these tech giants to consume resources without paying their fair share for necessary infrastructure upgrades.",
+      "According to CBS News, the revenue generated from this energy-use tax would be redirected to help stabilize energy markets or provide direct relief to consumers. The push comes as utility companies frequently petition state regulators for rate hikes to build new substations and transmission lines specifically to handle the surge in data center demand, often leaving residential customers to pick up the bill. For related coverage, read our report on [An Ad Campaign Urges Democrats Not to Be the Anti-Data-Center Party](/articles/data-center-wars-coming-to-the-early-states-of-2028-democratic-p-d903bb.html).",
+      "## Why It Matters for U.S. Households",
+      "For the average American family, this legislative effort addresses the direct link between the tech boom and monthly expenses. When a massive data center moves into a region, the local utility must often invest in expensive hardware to prevent blackouts. Traditionally, these costs are passed down to every customer on the grid, meaning a household might see their bill rise simply to support a global tech corporation.",
+      "By shifting the financial burden onto high-density energy users, this tax seeks to decouple residential rates from the industrial demands of AI. If passed, the measure would create a new fiscal framework where the companies profiting from AI development contribute directly to the maintenance of the public utilities they rely on most heavily. This could prevent the hidden tax of higher electric bills that many communities face during the rapid expansion of digital infrastructure.",
+      "## Key Takeaways & Practical Checklist",
+      "- Monitor local utility commission filings for requests to build new transmission lines specifically for data centers.",
+      "- Check if your state representatives support a federal energy-use tax to offset residential rate increases.",
+      "- Track the growth of AI infrastructure in your county to understand potential long-term impacts on grid reliability.",
+      "The success of this proposal depends on whether it can gain traction in a divided Congress where tech industry lobbyists hold significant influence. While proponents frame it as a matter of fairness for the middle class, opponents warn that higher taxes could slow the pace of American innovation in the global AI race. A formal committee review will eventually determine how the tax revenue would be allocated across different state energy programs. Households preparing for service disruptions can review our [72-hour blackout and power outage kit guide](/guides/best-72-hour-blackout-power-outage-kit.html)."
+    ],
+    "faqs": [
+      {
+        "q": "Why are data centers being targeted for new taxes?",
+        "a": "Data centers require immense amounts of electricity for AI processing, which strains the power grid and contributes to rising utility bills for residential customers."
+      },
+      {
+        "q": "How would the tax revenue be used?",
+        "a": "The proposed legislation aims to use the hundreds of millions of dollars collected from energy-use taxes to provide relief to households facing higher energy costs."
+      }
+    ],
+    "written_at": "2026-12-16T18:05:53.911288+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/data-center-wars-coming-to-the-early-states-of-2028-democratic-p-d903bb.html",
+        "anchor": "An Ad Campaign Urges Democrats Not to Be the Anti-Data-Center Party"
+      },
+      {
+        "kind": "guide",
+        "matched": "blackout_72h",
+        "href": "/guides/best-72-hour-blackout-power-outage-kit.html",
+        "anchor": "72-hour blackout and power outage kit guide"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/data-center-wars-coming-to-the-early-states-of-2028-democratic-p-d903bb.html",
+      "anchor": "An Ad Campaign Urges Democrats Not to Be the Anti-Data-Center Party"
+    },
+    "card_summary": "As these centers expand across the country, they place a significant strain on the aging American power grid.",
+    "image": "https://mwnwire.live/assets/images/6c77538266.webp?v=f5a8ad0a",
+    "image_credit": "Photo by <a href=\"https://unsplash.com/@ismailenesayhan?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">İsmail Enes Ayhan</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
   }
 }
