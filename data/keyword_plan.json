@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:23:19.013033+00:00",
+  "updated_at": "2026-12-16T16:07:15.003701+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -12,7 +12,7 @@
       "min_impressions": 2
     },
     "cluster_rotation_counts": {
-      "blackout_72h": 5,
+      "blackout_72h": 6,
       "winter_freeze": 6,
       "hurricane_gobag": 9,
       "water_filtration": 0,
@@ -24,7 +24,7 @@
     "queued": 18,
     "published": 9,
     "update_existing": 0,
-    "excluded_commercial": 2,
+    "excluded_commercial": 10,
     "by_cluster": {
       "water_filtration": {
         "queued": 4,
@@ -77,7 +77,7 @@
       "seo_title": "How To Boil Water During Power Outage?",
       "photo_query": "how to boil water during power outage emergency drinking water storage bottles",
       "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 114.4,
+      "priority_score": 122.72,
       "status": "queued"
     },
     {
@@ -100,7 +100,7 @@
       "seo_title": "How To Make Baby Formula In A Power Cut?",
       "photo_query": "how to make baby formula in a power cut emergency drinking water storage bottles",
       "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 106.15,
+      "priority_score": 113.87,
       "status": "queued"
     },
     {
@@ -120,7 +120,7 @@
       "seo_title": "How Much Emergency Water To Store Per Person?",
       "photo_query": "how much emergency water to store per person emergency drinking water storage bottles",
       "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 101.2,
+      "priority_score": 108.56,
       "status": "queued"
     },
     {
@@ -140,7 +140,7 @@
       "seo_title": "How To Purify Water In An Emergency Without Power?",
       "photo_query": "how to purify water in an emergency without power emergency drinking water storage bottles",
       "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 101.2,
+      "priority_score": 108.56,
       "status": "queued"
     },
     {
@@ -160,7 +160,7 @@
       "seo_title": "Ercot Rolling Blackout Tips: U.S. Guide",
       "photo_query": "ercot rolling blackout tips portable solar panel charging power bank outdoor",
       "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
-      "priority_score": 74.8,
+      "priority_score": 80.24,
       "status": "queued"
     },
     {
@@ -185,7 +185,7 @@
       "seo_title": "How To Run Cpap During Power Outage?",
       "photo_query": "how to run cpap during power outage portable solar panel charging power bank outdoor",
       "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
-      "priority_score": 74.25,
+      "priority_score": 79.65,
       "status": "queued"
     },
     {
@@ -205,7 +205,7 @@
       "seo_title": "How Many Watts Solar Panel To Charge Power Bank?",
       "photo_query": "how many watts solar panel to charge power bank portable solar panel charging power bank o",
       "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
-      "priority_score": 66.0,
+      "priority_score": 70.8,
       "status": "queued"
     },
     {
@@ -225,7 +225,7 @@
       "seo_title": "How To Make Cell Phone Battery Last During Power Outage?",
       "photo_query": "how to make cell phone battery last during power outage portable solar panel charging powe",
       "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
-      "priority_score": 66.0,
+      "priority_score": 70.8,
       "status": "queued"
     },
     {
@@ -251,7 +251,7 @@
       "seo_title": "How Long Does Food Last Without Power?",
       "photo_query": "how long does food last without power home power outage flashlight emergency preparedness",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
-      "priority_score": 62.7,
+      "priority_score": 67.26,
       "status": "queued"
     },
     {
@@ -277,7 +277,7 @@
       "seo_title": "What To Pack For Emergency Evacuation?",
       "photo_query": "what to pack for emergency evacuation emergency evacuation go bag backpack flashlight",
       "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
-      "priority_score": 62.7,
+      "priority_score": 67.26,
       "status": "queued"
     },
     {
@@ -303,7 +303,7 @@
       "seo_title": "How To Open Electric Garage Door During Power Outage?",
       "photo_query": "how to open electric garage door during power outage home power outage flashlight emergenc",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
-      "priority_score": 56.1,
+      "priority_score": 60.18,
       "status": "queued"
     },
     {
@@ -323,7 +323,7 @@
       "seo_title": "Storm Outage Tips By State: U.S. Guide",
       "photo_query": "storm outage tips by state home power outage flashlight emergency preparedness",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
-      "priority_score": 55.0,
+      "priority_score": 59.0,
       "status": "queued"
     },
     {
@@ -342,7 +342,7 @@
       "seo_title": "Florida Hurricane Power Outage Checklist: U.S. Guide",
       "photo_query": "florida hurricane power outage checklist emergency evacuation go bag backpack flashlight",
       "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
-      "priority_score": 55.0,
+      "priority_score": 59.0,
       "status": "queued"
     },
     {
@@ -366,7 +366,7 @@
       "seo_title": "How To Keep Insulin Cold During Power Outage?",
       "photo_query": "how to keep insulin cold during power outage home power outage flashlight emergency prepar",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
-      "priority_score": 52.8,
+      "priority_score": 56.64,
       "status": "queued"
     },
     {
@@ -389,7 +389,7 @@
       "seo_title": "What To Keep In Car During Snow Storm?",
       "photo_query": "what to keep in car during snow storm winter storm snow power lines neighborhood",
       "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
-      "priority_score": 51.15,
+      "priority_score": 54.87,
       "status": "queued"
     },
     {
@@ -412,7 +412,7 @@
       "seo_title": "How To Thaw Frozen Pipes Safely?",
       "photo_query": "how to thaw frozen pipes safely winter storm snow power lines neighborhood",
       "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
-      "priority_score": 51.15,
+      "priority_score": 54.87,
       "status": "queued"
     },
     {
@@ -432,7 +432,7 @@
       "seo_title": "Rolling Blackout Preparation Tips: U.S. Guide",
       "photo_query": "rolling blackout preparation tips home power outage flashlight emergency preparedness",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
-      "priority_score": 46.2,
+      "priority_score": 49.56,
       "status": "queued"
     },
     {
@@ -452,7 +452,7 @@
       "seo_title": "72 Hour Blackout Kit For Apartment: U.S. Guide",
       "photo_query": "72 hour blackout kit for apartment home power outage flashlight emergency preparedness",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
-      "priority_score": 46.2,
+      "priority_score": 49.56,
       "status": "queued"
     },
     {
@@ -478,7 +478,7 @@
       "seo_title": "How To Prepare For Winter Blackout?",
       "photo_query": "how to prepare for winter blackout winter storm snow power lines neighborhood",
       "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
-      "priority_score": 71.5,
+      "priority_score": 76.7,
       "status": "published"
     },
     {
@@ -504,7 +504,7 @@
       "seo_title": "How To Heat Home During Winter Power Outage?",
       "photo_query": "how to heat home during winter power outage winter storm snow power lines neighborhood",
       "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
-      "priority_score": 66.55,
+      "priority_score": 71.39,
       "status": "published"
     },
     {
@@ -530,7 +530,7 @@
       "seo_title": "How To Keep Pipes From Freezing Without Power?",
       "photo_query": "how to keep pipes from freezing without power winter storm snow power lines neighborhood",
       "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
-      "priority_score": 62.7,
+      "priority_score": 67.26,
       "status": "published"
     },
     {
@@ -556,7 +556,7 @@
       "seo_title": "How To Prepare For A Power Outage?",
       "photo_query": "how to prepare for a power outage home power outage flashlight emergency preparedness",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
-      "priority_score": 57.75,
+      "priority_score": 61.95,
       "status": "published"
     },
     {
@@ -575,7 +575,7 @@
       "seo_title": "Texas Winter Blackout Preparation: U.S. Guide",
       "photo_query": "texas winter blackout preparation winter storm snow power lines neighborhood",
       "official_refs": "FEMA single warm-room insulation, Red Cross faucet drip guidance, NWS winter storm safety",
-      "priority_score": 55.0,
+      "priority_score": 59.0,
       "status": "published"
     },
     {
@@ -594,7 +594,7 @@
       "seo_title": "California Wildfire Evacuation Checklist: U.S. Guide",
       "photo_query": "california wildfire evacuation checklist emergency evacuation go bag backpack flashlight",
       "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
-      "priority_score": 55.0,
+      "priority_score": 59.0,
       "status": "published"
     },
     {
@@ -614,7 +614,7 @@
       "seo_title": "Home Backup Power Checklist: U.S. Guide",
       "photo_query": "home backup power checklist home power outage flashlight emergency preparedness",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
-      "priority_score": 46.2,
+      "priority_score": 49.56,
       "status": "published"
     },
     {
@@ -634,7 +634,7 @@
       "seo_title": "Hurricane Evacuation Go Bag Checklist: U.S. Guide",
       "photo_query": "hurricane evacuation go bag checklist emergency evacuation go bag backpack flashlight",
       "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
-      "priority_score": 46.2,
+      "priority_score": 49.56,
       "status": "published"
     },
     {
@@ -654,7 +654,7 @@
       "seo_title": "How Deep Is Too Deep To Drive Through Flood Water?",
       "photo_query": "how deep is too deep to drive through flood water emergency evacuation go bag backpack fla",
       "official_refs": "FEMA 72-hour go-bag checklist, NWS Turn Around Don't Drown 6-inch & 12-inch flood rules",
-      "priority_score": 46.2,
+      "priority_score": 49.56,
       "status": "published"
     }
   ]

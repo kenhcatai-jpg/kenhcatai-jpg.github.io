@@ -1,17 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-9d1d19.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00+00:00</news:publication_date>
+      <news:title>Gimlet Labs serves up Nvidia GPUs on Cerebras&#x27; dinner-plate-sized chips for super-fast inference</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/9d1d1912a9.webp?v=ec7d8883</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/states-sue-a-i-companies-over-ultrahazardous-activity-4c3813.html</loc>
     <news:news>
       <news:publication>
         <news:name>Meridian World News (MWN)</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T13:52:29+00:00</news:publication_date>
+      <news:publication_date>2026-12-16T15:25:46+00:00</news:publication_date>
       <news:title>States Sue A.I. Companies Over ‘Ultrahazardous Activity’</news:title>
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/4c38134184.webp?v=1def6397</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/high-levels-of-forever-chemicals-found-in-wake-of-2025-los-angel-524138.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:42:15+00:00</news:publication_date>
+      <news:title>High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/524138fd94.webp?v=0ddf4cae</image:loc>
     </image:image>
   </url>
   <url>
@@ -49,7 +77,7 @@
         <news:name>Meridian World News (MWN)</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T12:57:15+00:00</news:publication_date>
+      <news:publication_date>2026-12-16T12:57:16+00:00</news:publication_date>
       <news:title>Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’</news:title>
     </news:news>
     <image:image>
@@ -474,20 +502,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/fbe445b475.webp?v=890276e0</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreig-43dd2a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:31:22+00:00</news:publication_date>
-      <news:title>Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/43dd2a4493.webp?v=8847a108</image:loc>
     </image:image>
   </url>
 </urlset>

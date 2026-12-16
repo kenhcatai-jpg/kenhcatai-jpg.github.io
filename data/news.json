@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-16T14:05:35.452205+00:00",
-  "total": 431,
+  "updated_at": "2026-12-16T16:05:27.712514+00:00",
+  "total": 433,
   "articles": [
+    {
+      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+      "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+      "summary": "This performance relies on a strategy called disaggregated inference, which separates the two distinct phases of running an AI model.",
+      "raw_context": "Gimlet Labs unveiled a new inference offering this week capable of serving Meta's 816-billion parameter Muse Spark Open, an open weight model, at over 1,600 tokens per second by combining Nvidia GPU racks with Cerebras' dinner plate-sized AI accelerators. The offering, which is now live on Gimlet Cloud, works by breaking model serving down into two parts, a process called disaggregated inference. Compute-heavy prompt processing, also known as prefill, runs on Nvidia NVL72 racks, while token-generation, aka decode, is offloaded to Cerebras' CS-3 systems. With the advent of AI agents and code assistants, ultra-low-latency inference and long-context reasoning have fueled demand for these kinds of disaggregated compute architectures and offered many chip startups a second chance to make their mark. Higher interactivity means less waiting on multi-step agentic workflows and is therefore worth a premium — or that's the idea anyway. Gimlet co-founder Natalie Serrino compares the shift to…",
+      "image": "https://mwnwire.live/assets/images/9d1d1912a9.webp?v=ec7d8883",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@hieu101193?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Đào Hiếu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "This performance relies on a strategy called disaggregated inference, which separates the two distinct phases of running an AI model."
+    },
     {
       "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
       "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
@@ -10,9 +22,21 @@
       "image": "https://mwnwire.live/assets/images/4c38134184.webp?v=1def6397",
       "source": "NYT Tech",
       "category": "Innovation",
-      "published_at": "2026-12-16T13:52:29+00:00",
+      "published_at": "2026-12-16T15:25:46+00:00",
       "card_summary": "The legal action characterizes the development of advanced AI models as an ultrahazardous activity comparable to nuclear weapons, according to NYT Tech.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@tvick?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Taylor Vick</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+      "summary": "Their analysis focused on per- and polyfluoroalkyl substances, commonly known as PFAS.",
+      "raw_context": "Samples from homes showed elevated levels of ‘potentially toxic’ Pfas, study by Harvard researchers finds. A new study led by researchers at Harvard has found that in the weeks following the January 2025 wildfires in Los Angeles , there were elevated levels of “potentially toxic” Pfas , commonly known as “forever chemicals”, in the soil and ash collected from homes both within and outside the areas most affected. Published on Tuesday, the new study was led by researchers at Harvard TH Chan School of Public Health and Harvard John A Paulson School of Engineering and Applied Sciences (Harvard SEAS).",
+      "image": "https://mwnwire.live/assets/images/524138fd94.webp?v=0ddf4cae",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-16T14:42:15+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@ventiviews?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Venti Views</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Their analysis focused on per- and polyfluoroalkyl substances, commonly known as PFAS."
     },
     {
       "title": "What does 2027 hold for the economy? Experts predict 6 key issues.",
@@ -38,11 +62,11 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-16T13:13:06+00:00",
+      "card_summary": "The states contend that the current pace of innovation outstrips the ability of regulators to manage the potential fallout.",
       "image_credit": "Photo: qimono / Pixabay",
       "image_source_url": "https://pixabay.com/photos/gavel-auction-law-hammer-symbol-2492011/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "The states contend that the current pace of innovation outstrips the ability of regulators to manage the potential fallout."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
@@ -52,12 +76,12 @@
       "image": "https://mwnwire.live/assets/images/4fdbc23603.webp?v=db0e9378",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-16T12:57:15+00:00",
+      "published_at": "2026-12-16T12:57:16+00:00",
+      "card_summary": "These restrictions aim to preserve American technological dominance by limiting the computing power available to geopolitical rivals.",
       "image_credit": "Photo: axonite / Pixabay",
       "image_source_url": "https://pixabay.com/photos/cyber-security-network-internet-2377718/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "These restrictions aim to preserve American technological dominance by limiting the computing power available to geopolitical rivals."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California",
@@ -4092,6 +4116,156 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "raw_context": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T16:02:12+00:00"
+    },
+    {
+      "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+      "summary": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws…",
+      "raw_context": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-sublimated PBT keycaps with a shiny metallic finish. Although the GameCube initially launched in black and indigo color options, Nintendo later introduced a platinum version of the console with a silver finish that the new Retro 68HE replicates. The Retro 68HE Gaming Keyboard is available for preorder starting today for $179.99 but isn't expected to … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-16T16:00:00+00:00"
+    },
+    {
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI…",
+      "raw_context": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-16T15:54:58+00:00"
+    },
+    {
+      "title": "U.K. probes leak of envoy's criticism of Trump-Putin relationship",
+      "url": "https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/",
+      "summary": "U.K. Prime Minister Andy Burnham was attending the G20 summit of world leaders in Miami when the leaked note emerged.",
+      "raw_context": "U.K. Prime Minister Andy Burnham was attending the G20 summit of world leaders in Miami when the leaked note emerged.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T15:53:17+00:00"
+    },
+    {
+      "title": "Supreme Court to decide whether states can ban large gun magazines",
+      "url": "https://www.cbsnews.com/news/supreme-court-new-jersey-large-capacity-magazines-10-rounds/",
+      "summary": "The Supreme Court will weigh whether the Second Amendment prohibits states from restricting gun magazines that can hold more than 10 rounds of ammunition.",
+      "raw_context": "The Supreme Court will weigh whether the Second Amendment prohibits states from restricting gun magazines that can hold more than 10 rounds of ammunition.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T15:50:29+00:00"
+    },
+    {
+      "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
+      "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
+      "summary": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean…",
+      "raw_context": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T15:50:08+00:00"
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is…",
+      "raw_context": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely . The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work. The setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web). This update … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-16T15:45:27+00:00"
+    },
+    {
+      "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+      "summary": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.",
+      "raw_context": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T15:44:23+00:00"
+    },
+    {
+      "title": "Soldier who made $400,000 on Maduro bet takes the stand",
+      "url": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
+      "summary": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
+      "raw_context": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T15:41:34+00:00"
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "raw_context": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-16T15:34:04+00:00"
+    },
+    {
+      "title": "Robotaxi charging depots proliferate across the US",
+      "url": "https://www.utilitydive.com/news/robotaxi-charging-depots-proliferate-across-the-us/877368/",
+      "summary": "Fleet-charging company Voltera added 400 new charging stalls in six cities this year, with more coming in the next two years, the company said.",
+      "raw_context": "Fleet-charging company Voltera added 400 new charging stalls in six cities this year, with more coming in the next two years, the company said.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-16T15:34:00+00:00"
+    },
+    {
+      "title": "Outlet shopping 101: How to tell if you're really getting a deal",
+      "url": "https://www.cbsnews.com/news/holiday-shopping-2026-outlet-deals/",
+      "summary": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what…",
+      "raw_context": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what they're cracked up to be.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T15:14:25+00:00"
+    },
+    {
+      "title": "No charges filed in shooting of teen killed while camping",
+      "url": "https://www.cbsnews.com/news/carey-vinson-florida-camping-shooting-no-charges/",
+      "summary": "Santa Rosa County Sheriff Bob Johnson said that no criminal charges will be filed in the death of Carey Vinson, 19, after interviewing four men…",
+      "raw_context": "Santa Rosa County Sheriff Bob Johnson said that no criminal charges will be filed in the death of Carey Vinson, 19, after interviewing four men identified as persons of interest last month.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T15:11:36+00:00"
+    },
+    {
+      "title": "No charges filed in fatal Florida campsite shooting of 19-year-old",
+      "url": "https://www.cbsnews.com/video/no-charges-filed-in-fatal-florida-campsite-shooting-of-19-year-old/",
+      "summary": "Authorities announced no charges will be filed in the fatal shooting of 19-year-old Carey Washington Vinson at a Florida campsite. Tom Hanson reports.",
+      "raw_context": "Authorities announced no charges will be filed in the fatal shooting of 19-year-old Carey Washington Vinson at a Florida campsite. Tom Hanson reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T15:10:40+00:00"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
+      "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
+      "summary": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft…",
+      "raw_context": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI . If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing for the physical version. Originally $69.99, it’s down to $62.99 exclusively for Prime members for a limited time. The digital edition remains available for $54.99, a $5 discount that has been available since before Black Friday. The Legend of Zelda: Ocarina of Time. Where to Buy: $69 $63 at Amazon (Physical) . $59.99 $54.99 at Amazon (Digital) . $69 $62.99 at Costco (Physical) . The Ocarina of Time for the Nintendo Switch 2 is a faithful recreation of the 1998 hit Nintendo 64 game, complete with modernized graphics, quality-of-life improvements to the control scheme and to some of the game’s temples. Plus, it adds voice acting to some of the cutscenes, and includes a game…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-16T15:09:30+00:00"
+    },
+    {
       "title": "FDA approves blood test that can look for cancer in healthy people",
       "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
       "summary": "Grail Inc.'s Galleri becomes the first test cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
@@ -4099,7 +4273,157 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-16T14:02:39+00:00"
+      "published_at": "2026-12-16T14:48:14+00:00"
+    },
+    {
+      "title": "Autonomy for the Europeans: ESA given the go for astro launching",
+      "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
+      "summary": "European Space Agency clambers into the pilot's seat. Or at least starts thinking about it",
+      "raw_context": "The European Space Agency (ESA) plans to develop its own means of sending astronauts to space after receiving the green light from member states, although major budget decisions are still a few years away. The resolution [PDF] from the agency's Intermediate Ministerial Meeting 2026 (IMM26) gives approval to ambitions that include an autonomous European human space transport capability, astronauts and science on the Moon, and robotic exploration of Mars. \"Imagine that ten years from now,\" said ESA boss Josef Aschbacher [PDF], \"December 2036, a European astronaut is preparing to launch into orbit aboard a European spacecraft, on a European rocket, from a European launch base.\". Stirring stuff, but the devil is in the detail. Yesterday's resolution was just that – a resolution. The real funding (likely to be €10 billion or more) won't be decided or approved until a meeting in two years. This week, the resolution was all about kicking off studies and reallocating funds. €100 million is…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T14:44:00+00:00"
+    },
+    {
+      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New…",
+      "raw_context": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-16T14:40:45+00:00"
+    },
+    {
+      "title": "China Fends Off Another Push to Curb Its Cheap Exports",
+      "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+      "summary": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and couched himself as a free trade evangelist.",
+      "raw_context": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and couched himself as a free trade evangelist.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T14:37:19+00:00"
+    },
+    {
+      "title": "Tennessee wants to keep Christa Pike's execution drug supplier secret",
+      "url": "https://www.cbsnews.com/news/christa-pike-botched-execution-tennessee-test-drugs-wants-supplier-secret/",
+      "summary": "Tennessee said it's prepared to test the drugs used in Christa Pike's failed execution, but the state is concerned that turning over the evidence would…",
+      "raw_context": "Tennessee said it's prepared to test the drugs used in Christa Pike's failed execution, but the state is concerned that turning over the evidence would expose its lethal drug supplier.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T14:31:07+00:00"
+    },
+    {
+      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
+      "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
+      "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based…",
+      "raw_context": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture . The Razr Flex features a 6.92-inch foldable AMOLED display with a resolution of 2,364 x 1,728 pixels and an adjustable refresh rate that maxes out at 165Hz. The 4.97-inch outer display has a resolution of 1,736 x 1,140 pixels and is protected by Corning Gorilla Glass 3 that's curved at the edges of the display. The iPhone Duo, by comparison, has a 7.6-inch inner screen and a 5.4-inch outer screen … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-16T14:30:39+00:00"
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "raw_context": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-16T14:30:12+00:00"
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "raw_context": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T14:22:58+00:00"
+    },
+    {
+      "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "raw_context": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T14:21:56+00:00"
+    },
+    {
+      "title": "New Legislation Would Prohibit Betting on Drug Trials and Approvals",
+      "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
+      "summary": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
+      "raw_context": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T14:21:19+00:00"
+    },
+    {
+      "title": "How Hackers Are Stealing Your Deepest Secrets",
+      "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+      "summary": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
+      "raw_context": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-16T14:15:31+00:00"
+    },
+    {
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "raw_context": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-16T14:12:01+00:00"
+    },
+    {
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "raw_context": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-16T14:08:06+00:00"
+    },
+    {
+      "title": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
+      "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
+      "summary": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out…",
+      "raw_context": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T14:06:03+00:00"
+    },
+    {
+      "title": "Murder charges filed against Border Patrol agent who fatally shot Alex Pretti",
+      "url": "https://www.cbsnews.com/video/murder-charges-filed-against-border-patrol-agent-who-fatally-shot-alex-pretti/",
+      "summary": "Minnesota state officials filed second-degree murder charges against the Border Patrol agent who fatally shot Alex Pretti in Minneapolis in January.…",
+      "raw_context": "Minnesota state officials filed second-degree murder charges against the Border Patrol agent who fatally shot Alex Pretti in Minneapolis in January. Jonah Kaplan reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-16T14:05:29+00:00"
+    },
+    {
+      "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+      "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum.",
+      "raw_context": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-16T14:00:41+00:00"
     },
     {
       "title": "Microsoft extends classic Outlook's life support to at least 2035",
@@ -4132,16 +4456,6 @@
       "published_at": "2026-12-16T14:00:00+00:00"
     },
     {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about…",
-      "raw_context": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-16T14:00:00+00:00"
-    },
-    {
       "title": "Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk",
       "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
       "summary": "Flowers Foods, the owner of brands including Dave’s Killer Bread, Great Value and Nature’s Own, issued recalls covering 36 of its products after pieces…",
@@ -4149,17 +4463,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-16T13:50:29+00:00"
-    },
-    {
-      "title": "Senators expected to press Lutnick on Cantor ties to AI firm in Asia",
-      "url": "https://www.cbsnews.com/news/congress-lutnick-cantor-fitzgerald-bitdeer-singapore/",
-      "summary": "Commerce Secretary Howard Lutnick is testifying about AI chip and technology diversion to China before a Senate panel Thursday.",
-      "raw_context": "Commerce Secretary Howard Lutnick is testifying about AI chip and technology diversion to China before a Senate panel Thursday.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T13:48:00+00:00"
+      "published_at": "2026-12-16T13:50:30+00:00"
     },
     {
       "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
@@ -4202,26 +4506,6 @@
       "published_at": "2026-12-16T13:27:46+00:00"
     },
     {
-      "title": "Travelodge criticised for ending bookings for rough sleepers",
-      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-      "raw_context": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-16T13:25:40+00:00"
-    },
-    {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-      "raw_context": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-16T13:16:43+00:00"
-    },
-    {
       "title": "NHS board's 5-character password minimum earns it a £103k telling off",
       "url": "https://www.theregister.com/cyber-crime/2026/12/16/nhs-boards-5-character-password-minimum-earns-it-a-103k-telling-off/5317017",
       "summary": "No MFA, poor monitoring, and 4.7TB of data gone proved too much for even the ICO, usually shy about fining public sector orgs",
@@ -4252,26 +4536,6 @@
       "published_at": "2026-12-16T13:00:00+00:00"
     },
     {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm…",
-      "raw_context": "Skydive is a good listener. I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's available only for MacOS right now. You need a Pro account ($100/mo) or higher to access it, and need to let Skydive record your audio and screen content. It'll also need access your microphone. Not for the faint of heart, although OpenAI says it doesn't save images or video of what's on your screen. Once it's enabled, a pers … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T13:00:00+00:00"
-    },
-    {
-      "title": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
-      "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
-      "summary": "Post-credits scenes and stingers are an integral part of the Marvel cinematic experience, but that's about to change with Avengers: Doomsday. Citing…",
-      "raw_context": "Post-credits scenes and stingers are an integral part of the Marvel cinematic experience, but that's about to change with Avengers: Doomsday . Citing confirmation from a Disney representative, IGN reports that Avengers: Doomsday 's post-credits scene will only be shown in Infinity Vision screenings of the film - a format limited to around 5,500 screens as of October 2026. That means anyone who can only watch in a regular theater when Doomsday launches in the US on Friday will be missing out. It'll suck for unaware cinemagoers who sit around until the end of the credits - a well-established expectation for any Marvel movie - only to be met wit … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T12:50:16+00:00"
-    },
-    {
       "title": "Why cyber hacking is helping revive technology many thought obsolete",
       "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
       "summary": "A family business is helping Kodak's return to the international microfilm market.",
@@ -4280,16 +4544,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-16T12:39:36+00:00"
-    },
-    {
-      "title": "Soldier who made $400,000 on Maduro bet takes the stand",
-      "url": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
-      "summary": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
-      "raw_context": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T12:35:15+00:00"
     },
     {
       "title": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
@@ -4320,36 +4574,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-16T12:01:59+00:00"
-    },
-    {
-      "title": "Outlet shopping 101: How to tell if you're really getting a deal",
-      "url": "https://www.cbsnews.com/news/holiday-shopping-2026-outlet-deals/",
-      "summary": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what…",
-      "raw_context": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what they're cracked up to be.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T12:00:02+00:00"
-    },
-    {
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly…",
-      "raw_context": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as we understand it was typically done by a store clerk, who did the actual collecting of grocery items on behalf of the customer. It seems obvious now, but at the time it was revolutionary. As Lisa C. Tolbert writes in the book Beyond Piggly Wiggly: Inventing the American Self-Service Grocery Store , the change from … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T12:00:00+00:00"
-    },
-    {
-      "title": "Detroit can’t hide from Chinese cars forever",
-      "url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
-      "summary": "This month, the House of Representatives unanimously passed the Connected Vehicle Security Act of 2026, a bipartisan bill backed by General Motors, Ford,…",
-      "raw_context": "New IM5 electric cars wait for shipment overseas in a port in Yantai in eastern China's Shandong province. | Photo: Feature China / Future Publishing via Getty Images This month, the House of Representatives unanimously passed the Connected Vehicle Security Act of 2026 , a bipartisan bill backed by General Motors, Ford, and Stellantis (Detroit's so-called \"Big Three\" automakers) that bans the import and sale of Chinese cars in the US through at least 2042. While the bill faces friction in the Senate - Rand Paul has pushed back against fast-track approval over concerns about how the ownership rules affect automakers like Mercedes-Benz, in which Chinese investors have a stake - the House vote makes the intent clear: build a 15-year regulatory moat around American dealerships before US buyers ever get a tast … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T12:00:00+00:00"
     },
     {
       "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
@@ -4390,16 +4614,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-16T11:00:36+00:00"
-    },
-    {
-      "title": "Senate panel seeks years' worth of intel on tech diversion to China",
-      "url": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/",
-      "summary": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips…",
-      "raw_context": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips and tech to China.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T11:00:02+00:00"
     },
     {
       "title": "UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs",
@@ -4452,16 +4666,6 @@
       "published_at": "2026-12-16T10:02:36+00:00"
     },
     {
-      "title": "How Hackers Are Stealing Your Deepest Secrets",
-      "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
-      "summary": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
-      "raw_context": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-16T10:02:31+00:00"
-    },
-    {
       "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
       "url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
       "summary": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
@@ -4472,16 +4676,6 @@
       "published_at": "2026-12-16T09:35:00+00:00"
     },
     {
-      "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
-      "summary": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration's aggressive immigration crackdown in Minnesota in…",
-      "raw_context": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration's aggressive immigration crackdown in Minnesota in January.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T09:09:36+00:00"
-    },
-    {
       "title": "Government to propose £150 fee on all households to fund BBC",
       "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
       "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
@@ -4490,16 +4684,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-16T09:09:25+00:00"
-    },
-    {
-      "title": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
-      "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
-      "summary": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out…",
-      "raw_context": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T09:01:49+00:00"
     },
     {
       "title": "Security through obscurity is over: All software must now be open source",
@@ -4542,36 +4726,6 @@
       "published_at": "2026-12-16T07:00:31+00:00"
     },
     {
-      "title": "Some RIPE Atlas location reports have been off the map for years",
-      "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
-      "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
-      "raw_context": "RIPE Atlas, the internet measurement network run by the RIPE Network Coordination Centre (RIPE NCC), is a highly regarded source of data for internetworking researchers because its 15,800-plus probes offer an unmatched view of global traffic flows. But around two percent of those probes have reported incorrect geolocations over the past seven years. Those errors are the subject of a paper [PDF] titled “Rooting Out Incorrect RIPE Atlas Probe Geolocations” presented at October’s Association for Computing Machinery Internet Measurement Conference, and on Wednesday explained by co-author Katherine Izhikevich on the Internet Society’s blog . RIPE Atlas gathers data with “Probes” and “Anchors,” devices that participants connect to a router and observe the traffic passing through it. RIPE NCC recommends Probes for home users, while Anchors are typically deployed by large organizations or network operators. Internet researchers refer to both devices as “vantage points.”. Izhikevich, a PhD…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-16T06:13:40+00:00"
-    },
-    {
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-      "raw_context": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-16T06:09:13+00:00"
-    },
-    {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "raw_context": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-16T05:55:59+00:00"
-    },
-    {
       "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
       "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
       "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
@@ -4580,36 +4734,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-16T05:41:11+00:00"
-    },
-    {
-      "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
-      "url": "https://www.cbsnews.com/news/timothy-busfield-child-sexual-abuse-charges-refiled-new-mexico/",
-      "summary": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by…",
-      "raw_context": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by a judge.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T05:02:25+00:00"
-    },
-    {
-      "title": "2 hurt after hammer attack in NYC subway station, police say",
-      "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
-      "summary": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
-      "raw_context": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T04:18:00+00:00"
-    },
-    {
-      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-      "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
-      "raw_context": "What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and .NET Framework. On Tuesday, the Tokyo-headquartered company revealed unknown attackers exploited the flaw on one server and gained access to a partner portal. The attacker stole partner company names, usernames, email addresses, and passwords. The security company quickly changed all partners’ passwords and says it has found no unauthorized logins. Other Trend Micro customers may have something to worry about, too, as machine translation of the company’s announcement states “some customers” are also impacted. The document also includes a request for customers to consider changing any passwords they re-use, and to be careful of suspicious emails that might be…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-16T03:50:45+00:00"
     },
     {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -4662,26 +4786,6 @@
       "published_at": "2026-12-16T03:00:46+00:00"
     },
     {
-      "title": "Hiker Survives a Frigid Night Lost on Colorado’s Tallest Mountain",
-      "url": "https://www.nytimes.com/2026/12/15/us/colorado-lost-hiker-survives-mount-elbert.html",
-      "summary": "When he awoke the next morning, surprised to be alive, Aidan Albidrez made his way to a home, broke in and called for help.",
-      "raw_context": "When he awoke the next morning, surprised to be alive, Aidan Albidrez made his way to a home, broke in and called for help.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T02:54:56+00:00"
-    },
-    {
-      "title": "House passes sweeping college sports overhaul on 2nd try",
-      "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
-      "summary": "The House passed a revised bill that would overhaul college sports by regulating the flood of cash that has entered the field, after lawmakers rejected…",
-      "raw_context": "The House passed a revised bill that would overhaul college sports by regulating the flood of cash that has entered the field, after lawmakers rejected an earlier version.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T01:47:23+00:00"
-    },
-    {
       "title": "G20 exposes rifts between Trump and allies on Russia",
       "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
@@ -4702,23 +4806,13 @@
       "published_at": "2026-12-16T01:19:58+00:00"
     },
     {
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful)…",
-      "raw_context": "This image LG shared is labeled “AI-generated,” but it’s unclear if that referred only to the picture on the TV or to the entire photo. | Image: LG LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model . Paired with an optimized color filter engineered to work with the new backlight configuration, LG claims the MRGB99 TV covers up to 130 percent of the BT.2020 color space area (RGB LED TVs of 2026 claimed up to 100 percent coverage). The backlight on the MRGB99 consists of LED chips with red, green, blue, and cyan light sources and are 33 percent smaller than the RGB … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T01:00:00+00:00"
-    },
-    {
       "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
       "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
       "summary": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
       "raw_context": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-16T00:12:24+00:00"
     },
     {
@@ -4750,16 +4844,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-15T23:35:00+00:00"
-    },
-    {
-      "title": "Trump to Be Deposed in BBC Case in January",
-      "url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html",
-      "summary": "The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.",
-      "raw_context": "The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-15T22:52:17+00:00"
     },
     {
       "title": "When Disaster Aid Suddenly Stops",
@@ -4822,16 +4906,6 @@
       "published_at": "2026-12-15T19:48:51+00:00"
     },
     {
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "raw_context": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T19:32:53+00:00"
-    },
-    {
       "title": "Dive into the most loved marine content from 2026",
       "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
       "summary": "Dive into the most loved marine content from 2026. . . Sea lions swim underwater. Credit: NOAA Fisheries/David Huff. . (Image credit: NOAA…",
@@ -4850,16 +4924,6 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-12-15T19:24:55+00:00"
-    },
-    {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "raw_context": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-15T18:02:43+00:00"
     },
     {
       "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
@@ -4940,26 +5004,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-15T15:13:57+00:00"
-    },
-    {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control…",
-      "raw_context": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-15T15:11:14+00:00"
-    },
-    {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "raw_context": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-15T14:00:00+00:00"
     },
     {
       "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
@@ -5080,6 +5124,16 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-15T02:55:10+00:00"
+    },
+    {
+      "title": "New Species of Shrew Discovered in Colorado",
+      "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+      "summary": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "raw_context": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-15T02:46:27+00:00"
     },
     {
       "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
@@ -5212,16 +5266,6 @@
       "published_at": "2026-12-14T10:00:00+00:00"
     },
     {
-      "title": "What utilities must balance in the year ahead",
-      "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
-      "summary": "The trends shaping Energy & Utilities in 2027.",
-      "raw_context": "The trends shaping Energy & Utilities in 2027.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-14T10:00:00+00:00"
-    },
-    {
       "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
       "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
       "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service. Somali Airlines aircraft have taken to…",
@@ -5232,16 +5276,6 @@
       "published_at": "2026-12-14T09:57:54+00:00"
     },
     {
-      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human…",
-      "raw_context": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels. The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Council meeting in Brussels on Sunday. Both sides were seeking to deepen ties at a time of acute volatility in the Middle East.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-14T05:00:27+00:00"
-    },
-    {
       "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
       "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
       "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
@@ -5250,16 +5284,6 @@
       "source": "BBC Science",
       "category": "Earth",
       "published_at": "2026-12-14T01:09:17+00:00"
-    },
-    {
-      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-      "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-      "summary": "Historic deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror. Death Valley national park, famed for its…",
-      "raw_context": "Historic deluge has restored Lake Manly and transformed the dry and cracked salt flats into a silvery mirror. Death Valley national park, famed for its dramatic and harsh desert landscapes, has undergone a transformation after last week’s record rains. Vast low-lying salt flats that stretch across roughly 200 sq miles and sweep into towering peaks on all sides have been left gleaming under a large ancient lake that reappeared with help from the storms. Lake Manly once blanketed what’s now considered the lowest, driest spot in North America. The glacial lake was nearly 100 miles long and 600ft deep before it slowly succumbed to changing conditions when the Pleistocene ice age gave way to the Holocene more than 10,000 years ago.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-12T15:00:37+00:00"
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",

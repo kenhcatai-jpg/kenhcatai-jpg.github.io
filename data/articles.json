@@ -9294,5 +9294,103 @@
     "image_source_url": "https://pixabay.com/photos/cyber-security-network-internet-2377718/",
     "image_license_name": "Pixabay Content License",
     "image_license_url": "https://pixabay.com/service/license-summary/"
+  },
+  "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845": {
+    "byline": "MWN Tech & Silicon Valley Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Gimlet Labs is pairing Nvidia dominant GPUs with Cerebras Systems massive dinner-plate-sized chips to accelerate Metas largest open-weight AI model to record speeds, according to a report from The Register. The new cloud offering aims to eliminate the lag in complex AI agent workflows by splitting the heavy lifting across two different types of specialized hardware.",
+      "## What Happened",
+      "Gimlet Labs launched a new inference service this week on its cloud platform that achieves speeds exceeding 1,600 tokens per second for Metas 816-billion parameter Muse Spark Open model. This performance relies on a strategy called disaggregated inference, which separates the two distinct phases of running an AI model. In this setup, Nvidia NVL72 racks handle the initial prompt processing, while Cerebras CS-3 systems take over the actual generation of text and code.",
+      "The Register reports that this hybrid approach addresses a fundamental bottleneck in modern computing. Standard chips often struggle to maintain high speeds when AI models reach the massive scale of Muse Spark Open. By offloading the token-generation phase to Cerebras specialized wafer-scale engines, Gimlet Labs claims it can provide the ultra-low latency required for the next generation of digital assistants. Natalie Serrino, co-founder of Gimlet, suggests this shift allows for more fluid interactions with complex software.",
+      "Many chip startups have struggled to compete directly with Nvidia market dominance, but this architecture provides a new path forward. Instead of trying to replace Nvidia entirely, companies like Cerebras are finding roles as specialized accelerators that handle specific parts of the AI workload more efficiently than general-purpose hardware. This integration is already live on Gimlet Cloud, targeting developers who build multi-step agentic workflows. For related coverage, read our report on [States Sue A.I. Companies Over ‘Ultrahazardous Activity’](/articles/states-sue-a-i-companies-over-ultrahazardous-activity-4c3813.html).",
+      "## Why It Matters for U.S. Households",
+      "For the average American household, this technical shift translates into AI tools that actually feel like they are thinking in real-time. Current AI assistants often suffer from a noticeable pause or a slow, typewriter-style output when asked to perform complex tasks like writing code or planning a multi-city travel itinerary. By boosting speeds to over 1,600 tokens per second, these systems can complete entire pages of work in the blink of an eye, making digital agents far more practical for daily household management and professional productivity.",
+      "This development also impacts the cost and accessibility of high-end AI. As companies find ways to run massive models more efficiently using a mix of hardware, the price of using these advanced tools may eventually stabilize or drop. Faster processing means less time spent occupying expensive data center resources. For families using AI for tutoring, home automation, or small business administrative work, this efficiency could lead to more responsive services that do not require a high-end personal computer to operate.",
+      "## Key Takeaways & Practical Checklist",
+      "- Gimlet Labs uses a hybrid hardware approach to run Metas 816-billion parameter model at speeds exceeding 1,600 tokens per second.",
+      "- The process, known as disaggregated inference, uses Nvidia chips for understanding prompts and Cerebras chips for generating responses.",
+      "- Developers can now access this high-speed infrastructure through Gimlet Cloud to build more responsive AI agents and coding assistants.",
+      "- Reduced latency in AI tools means less waiting for users during multi-step tasks, though these high-speed services often carry a premium price tag.",
+      "The move toward hybrid hardware clusters signals a shift away from the idea that a single chip type can handle every part of the AI revolution. While Nvidia remains the foundation for processing data, specialized startups like Cerebras are proving they can own the speed-critical generation phase. The next major milestone involves whether developers will pay the premium for this speed or if software optimizations will eventually make such massive hardware configurations unnecessary for standard consumer applications."
+    ],
+    "faqs": [
+      {
+        "q": "What is disaggregated inference and why does it make AI faster?",
+        "a": "Disaggregated inference splits the AI workload into two parts, letting Nvidia chips handle the initial request while Cerebras chips generate the actual response. This specialization allows each chip to focus on what it does best, resulting in speeds over 1,600 tokens per second."
+      },
+      {
+        "q": "Will this new hardware setup make AI assistants cheaper for regular users?",
+        "a": "While the increased speed improves efficiency, the specialized hardware is currently marketed as a premium service for developers. Long-term, these efficiencies might lower operational costs, but initial access is focused on high-performance business and coding applications."
+      }
+    ],
+    "written_at": "2026-12-16T16:05:46.435938+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/states-sue-a-i-companies-over-ultrahazardous-activity-4c3813.html",
+        "anchor": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/states-sue-a-i-companies-over-ultrahazardous-activity-4c3813.html",
+      "anchor": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’"
+    },
+    "card_summary": "This performance relies on a strategy called disaggregated inference, which separates the two distinct phases of running an AI model.",
+    "image": "https://mwnwire.live/assets/images/9d1d1912a9.webp?v=ec7d8883",
+    "image_credit": "Photo by <a href=\"https://unsplash.com/@hieu101193?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Đào Hiếu</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+  },
+  "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study": {
+    "byline": "MWN Weather & Infrastructure Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Harvard researchers identified elevated concentrations of potentially toxic forever chemicals in the soil and ash around Los Angeles homes following the January 2025 wildfires, according to a report by Guardian US Environment.",
+      "## What Happened",
+      "Researchers from the Harvard TH Chan School of Public Health and the Harvard John A Paulson School of Engineering and Applied Sciences led the study to evaluate post-fire contamination. Their analysis focused on per- and polyfluoroalkyl substances, commonly known as PFAS. These synthetic compounds are widely used in consumer products and industrial applications due to their resistance to water, heat, and stains. Because they do not break down naturally in the environment, they have earned the nickname forever chemicals.",
+      "The study examined samples collected in the weeks following the January 2025 fires. Findings revealed that elevated PFAS levels were not confined solely to the primary burn zones. Instead, the researchers discovered these chemicals in the soil and ash of residential properties both within and outside the most severely affected areas. This suggests that wind and smoke can distribute hazardous particles across a much broader geographic footprint than previously understood by many local residents.",
+      "The data indicates that the combustion of modern household materials, which often contain PFAS in everything from upholstery to electronics, releases these substances into the local ecosystem. As reported by Guardian US Environment, the study provides some of the first concrete evidence linking major urban wildfires directly to increased PFAS exposure in residential neighborhoods. For related coverage, read our report on [Why Europe’s protected areas are increasingly at risk of wildfire](/articles/why-europes-protected-areas-are-increasingly-at-risk-of-wildfire-009305.html).",
+      "## Why It Matters for U.S. Households",
+      "For American families living in fire-prone regions, this discovery changes the calculus of post-disaster recovery. Traditional cleanup efforts often focus on removing visible debris and rebuilding structures, but the presence of invisible forever chemicals in the soil poses a different set of challenges. These substances can migrate into local groundwater systems or be tracked into homes on shoes and pets, leading to long-term exposure for inhabitants long after the smoke clears.",
+      "The infrastructure of a typical U.S. home is filled with materials that, when incinerated, become a source of chemical pollution. From non-stick coatings to flame retardants and weather-resistant building materials, the chemical makeup of our living spaces becomes a liability during a wildfire. This research suggests that the health risks associated with wildfires extend far beyond the immediate danger of the fire front or the respiratory issues caused by smoke inhalation. It points to a lingering environmental legacy that may require specialized remediation techniques to ensure that suburban land remains safe for gardening and outdoor recreation.",
+      "## Key Takeaways & Practical Checklist",
+      "- Treat all post-fire ash and dust as potentially hazardous material rather than simple soot or wood ash.",
+      "- Use professional-grade personal protective equipment, including N95 masks and heavy-duty gloves, if you must enter a property affected by wildfire smoke or ash.",
+      "- Avoid using leaf blowers or dry sweeping methods that kick up dust into the air, as this can redistribute PFAS and other toxins into the breathing zone.",
+      "- Consider soil testing for residential gardens located near recent fire zones to ensure that homegrown produce is not being raised in contaminated earth.",
+      "Local health departments and environmental agencies now face the task of integrating chemical monitoring into standard disaster response protocols. The Harvard study provides a framework for how cities like Los Angeles must manage the toxic footprint of urban-interface fires as climate patterns continue to influence fire frequency. State regulators must decide whether to implement stricter cleanup standards for fire-damaged residential lots to prevent these persistent chemicals from entering the broader municipal water supply. Households preparing for service disruptions can review our [hurricane and severe-storm evacuation go-bag checklist](/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html)."
+    ],
+    "faqs": [
+      {
+        "q": "What specific chemicals were found after the Los Angeles wildfires?",
+        "a": "Researchers found elevated levels of per- and polyfluoroalkyl substances, also known as PFAS or forever chemicals, in the soil and ash of homes."
+      },
+      {
+        "q": "Were these chemicals only found in homes that burned down?",
+        "a": "No, the Harvard study found elevated levels of these potentially toxic chemicals in properties both within and outside the areas most affected by the fires."
+      }
+    ],
+    "written_at": "2026-12-16T16:06:18.844395+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/why-europes-protected-areas-are-increasingly-at-risk-of-wildfire-009305.html",
+        "anchor": "Why Europe’s protected areas are increasingly at risk of wildfire"
+      },
+      {
+        "kind": "guide",
+        "matched": "hurricane_gobag",
+        "href": "/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html",
+        "anchor": "hurricane and severe-storm evacuation go-bag checklist"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/why-europes-protected-areas-are-increasingly-at-risk-of-wildfire-009305.html",
+      "anchor": "Why Europe’s protected areas are increasingly at risk of wildfire"
+    },
+    "card_summary": "Their analysis focused on per- and polyfluoroalkyl substances, commonly known as PFAS.",
+    "image": "https://mwnwire.live/assets/images/524138fd94.webp?v=0ddf4cae",
+    "image_credit": "Photo by <a href=\"https://unsplash.com/@ventiviews?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Venti Views</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
   }
 }
