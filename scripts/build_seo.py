@@ -444,6 +444,15 @@ _INTERNAL_LINK_RE = re.compile(
 def render_paragraph_html(text: str) -> str:
     """Escape text and safely render allowlisted internal /alerts/, /guides/, and /articles/ links."""
     s = re.sub(r"\[([^\[\]]+)\]\(https?://[^)]+\)", r"\1", text or "")
+    s = re.sub(
+        r"\[([^\[\]]+)\]\((?!/(?:readiness|alerts(?:/[a-z0-9-]+)?|guides/[a-z0-9-]+|articles/[a-z0-9-]+)\.html\))[^)]+\)",
+        r"\1",
+        s,
+    )
+    s = re.sub(r"\[(?:internal\s+link[^\]]*|https?://[^\]]+)\]", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\[([A-Z][^\[\]]{18,})\](?!\()", r"\1", s)
+    s = re.sub(r"[ \t]{2,}", " ", s)
+    s = re.sub(r"\s+([.,;:!?])", r"\1", s).strip()
     out: list[str] = []
     pos = 0
     for m in _INTERNAL_LINK_RE.finditer(s):
@@ -699,7 +708,7 @@ def build_article_html(
         safe_cred = sanitize_credit_html(cred_text)
         if lic_u.startswith("https://") and lic_u.lower() not in safe_cred.lower():
             lic_pat = re.compile(
-                r"\(((?:CC\s*BY(?:-[A-Z]+)*(?:\s+\d+(?:\.\d+)?)?|CC0(?:\s+\d+(?:\.\d+)?)?|Public\s+Domain))\)",
+                r"\(((?:CC[\s-]*BY(?:-[A-Z]+)*(?:\s+\d+(?:\.\d+)?)?|CC0(?:\s+\d+(?:\.\d+)?)?|Public\s+Domain))\)",
                 re.IGNORECASE,
             )
             linked_cred, n_subs = lic_pat.subn(
@@ -993,7 +1002,7 @@ def build_article_html(
   <meta name="apple-mobile-web-app-title" content="MWN Wire" />
   <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png?v=2" />
   <script src="../analytics.js" defer></script>
-  <script src="../promo.js?v=5" defer></script>
+  <script src="../promo.js?v=6" defer></script>
   <script src="/pwa.js?v=5" defer></script>
   {GROW_SCRIPT}
 </head>
@@ -1366,6 +1375,7 @@ def _resolve_static_lastmod(
                     ["git", "log", "-1", "--format=%cI", "--", rel],
                     stderr=subprocess.DEVNULL,
                     text=True,
+                    timeout=15,
                 ).strip()
                 if out and _parse_iso_utc(out) is not None:
                     lastmod = out

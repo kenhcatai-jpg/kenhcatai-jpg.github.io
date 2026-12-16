@@ -50,22 +50,52 @@ jobs:
           fi
           python3 scripts/build_seo.py
       - name: Commit vetted local assets, report & rebuilt SEO pages
+        if: always()
         run: |
           rm -rf scripts/__pycache__
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          STAGE_PATHS="assets/images data/articles.json data/news.json data/home_feed.json data/slugs.json data/sitemap_lastmod.json data/used_media_history.json data/used_media_urls.json data/image_requests.json articles index.html readiness.html alerts guides sitemap.xml news-sitemap.xml feed.xml"
+          for p in $STAGE_PATHS; do
+            if [ -e "$p" ]; then git add "$p"; fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m "chore(media): Gemini Vision vetted 1200x675 local images across mwnwire.live"
+            BACKUP_DIR="/tmp/mwn_backfill_backup"
+            rm -rf "$BACKUP_DIR"
+            mkdir -p "$BACKUP_DIR/assets" "$BACKUP_DIR/data"
+            cp -r assets/images "$BACKUP_DIR/assets/images" 2>/dev/null || true
+            for df in data/articles.json data/used_media_history.json data/used_media_urls.json data/image_requests.json; do
+              if [ -f "$df" ]; then cp "$df" "$BACKUP_DIR/$df"; fi
+            done
             for i in 1 2 3 4 5; do
-              if git pull --rebase --autostash -X theirs origin main && git push origin main; then
+              if git pull --rebase --autostash origin main && git push origin main; then
                 break
               fi
               git rebase --abort 2>/dev/null || true
+              git fetch origin main
+              git reset --hard origin/main
+              cp -r "$BACKUP_DIR/assets/images/"* assets/images/ 2>/dev/null || true
+              for df in data/used_media_history.json data/used_media_urls.json data/image_requests.json; do
+                if [ -f "$BACKUP_DIR/$df" ]; then cp "$BACKUP_DIR/$df" "$df"; fi
+              done
+              python3 scripts/build_seo.py
+              for p in $STAGE_PATHS; do
+                if [ -e "$p" ]; then git add "$p"; fi
+              done
+              if git diff --cached --quiet; then
+                break
+              fi
+              git commit -m "chore(media): Gemini Vision vetted 1200x675 local images across mwnwire.live"
+              if git push origin main; then
+                break
+              fi
               if [ "$i" -eq 5 ]; then
                 echo "Failed to rebase/push after 5 attempts" >&2
+                rm -rf "$BACKUP_DIR"
                 exit 1
               fi
               sleep $((i * 5))
             done
+            rm -rf "$BACKUP_DIR"
           fi

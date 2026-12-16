@@ -20,6 +20,7 @@ STUB_TITLE_RE = re.compile(
     r"live\s+updates?:?|"
     r"what\s+to\s+know\.?|"
     r"(?:morning|evening)\s+briefing\.?|"
+    r"\d{1,2}/\d{1,2}\s*:\s*(?:cbs\s+evening\s+news|face\s+the\s+nation|nbc\s+nightly\s+news|abc\s+world\s+news|60\s+minutes|pbs\s+newshour|sunday\s+morning).*|"
     r"(?:watch|listen|video|audio|podcast|photos?|in\s+pictures|gallery)\s*:.*|"
     r"\[(?:watch|listen|video|audio|podcast|photos?|gallery)\]\s*.*"
     r")$",

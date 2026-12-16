@@ -91,7 +91,7 @@
     }),
     "highcountry-cook-system": withMeta(ES_META, {
       handle: "highcountry-cook-system",
-      title: "HIGHCOUNTRY COOK SYSTEM",
+      title: "Highcountry Compact Camp Cook System",
       tag: "OFF-GRID KITCHEN",
       price: "$199.00",
       why: "All-in-one camp and emergency cooking system for hot meals and safe boiled water anywhere.",
@@ -140,28 +140,28 @@
     /* Lojesi (3 SKUs) */
     "brushless-1-4-in-quiet-hydraulic-impact-driver-tool-only": withMeta(LOJESI_META, {
       handle: "brushless-1-4-in-quiet-hydraulic-impact-driver-tool-only",
-      title: "DeWalt DCF850 20V Brushless 1/4-in. Impact Driver",
+      title: "DeWalt 20V Brushless 1/4-in. Quiet Hydraulic Impact Driver",
       tag: "CORDLESS IMPACT DRIVER",
       price: "$219.00",
-      why: "Ultra-compact 20V brushless impact driver for home repairs, cabinetry, and tight-space DIY builds.",
+      why: "Ultra-compact 20V brushless quiet hydraulic impact driver (tool only) for home repairs, cabinetry, and tight-space DIY builds.",
       img: "/assets/gear/lojesi-dcf850-impact-driver.webp",
       url: "https://lojesi.com/products/brushless-1-4-in-quiet-hydraulic-impact-driver-tool-only"
     }),
     "usb-rechargeable-4v-cordless-dual-drive-ratchet-wrench-with-10-piece-set": withMeta(LOJESI_META, {
       handle: "usb-rechargeable-4v-cordless-dual-drive-ratchet-wrench-with-10-piece-set",
-      title: "SKIL 4V USB-C Rechargeable Wrench & 28-Pc Bit Set",
+      title: "SKIL 4V USB-C Cordless Dual-Drive Ratchet Wrench (10-Pc Set)",
       tag: "DIY POWER TOOL KIT",
       price: "$169.00",
-      why: "USB-C rechargeable cordless wrench with 28-piece bit set for quick household fixes and assembly.",
+      why: "USB-C rechargeable cordless dual-drive ratchet wrench with 10-piece bit & socket set for quick household fixes and assembly.",
       img: "/assets/gear/lojesi-skil-4v-wrench-set.webp",
       url: "https://lojesi.com/products/usb-rechargeable-4v-cordless-dual-drive-ratchet-wrench-with-10-piece-set"
     }),
     "high-output-cp-2-5ah-battery-pack": withMeta(LOJESI_META, {
       handle: "high-output-cp-2-5ah-battery-pack",
-      title: "High Output CP 2.5Ah Replacement Battery Pack",
+      title: "Milwaukee M12 REDLITHIUM High Output CP 2.5Ah Battery Pack",
       tag: "TOOL BATTERY PACK",
       price: "$79.00",
-      why: "Compact high-output replacement lithium battery pack for longer runtime on cordless DIY tools.",
+      why: "Compact Milwaukee M12 REDLITHIUM high-output lithium battery pack for longer runtime on cordless DIY tools.",
       img: "/assets/gear/lojesi-cp25-battery-pack.webp",
       url: "https://lojesi.com/products/high-output-cp-2-5ah-battery-pack"
     }),
@@ -263,7 +263,7 @@
       return false;
     }
     if (sec === "earth" || sec === "readiness") return true;
-    return /\b(storm|tornado|hurricane|flood|blackout|power outage|grid outage|electrical outage|water outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|readiness|72-hour|backup power|generator|substation|ercot|nerc|ferc|fema|noaa|evacuation|boil water)\b/i.test(getArticleText());
+    return /\b(storm|tornado|hurricane|flood|blackout|power outage|grid outage|electrical outage|water outage|power grid|grid|utility|wildfire|blizzard|freeze|ice storm|heatwave|emergency|severe weather|earthquake|preparedness|readiness|72-hour|backup power|generator|solar|home battery|substation|ercot|nerc|ferc|fema|noaa|evacuation|boil water)\b/i.test(getArticleText());
   }
 
   function detectDirectStore() {
@@ -274,7 +274,7 @@
     if (/\b(winter driving|road|roads|highway|highways|car|cars|driver|drivers|driving|motorist|travel|traveler|flight|flights|airline|commute|commuter|snow|ice|freeze)\b/i.test(txt)) {
       return "lumivorah";
     }
-    if (/\b(home repair|housing|renovation|construction|diy|tools|tool|drill|infrastructure|homeowner|homeowners|solar|home battery)\b/i.test(txt)) {
+    if (/\b(home repair|housing|renovation|construction|diy|tools|tool|drill|infrastructure|homeowner|homeowners)\b/i.test(txt)) {
       return "lojesi";
     }
     if (/\b(sleep|sleeping|sleeper|insomnia|pillow|mattress|neck pain|shoulder pain|rotator cuff|back pain|posture|ergonomic|orthopedic|chiropractor|physical therapy)\b/i.test(txt)) {
@@ -556,6 +556,7 @@
     bar.innerHTML = `
       <img id="es-ms-img" src="" alt="" />
       <div class="es-mob-sticky-txt">
+        <span class="es-ms-partner" style="display:inline-block;font-size:9px;font-weight:700;letter-spacing:.06em;color:#94a3b8;text-transform:uppercase;margin-right:4px;">PARTNER</span>
         <strong id="es-ms-title"></strong>
         <span id="es-ms-price"></span>
       </div>

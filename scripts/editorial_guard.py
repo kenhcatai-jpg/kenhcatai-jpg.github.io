@@ -24,7 +24,10 @@ _BANNED_PATTERNS = [
 ]
 
 PLACEHOLDER_PATTERNS = (
-    re.compile(r"\[(?:insert|source|citation|link|name|date|tbd|todo|placeholder|your [^\]]+)[^\]]*\]", re.IGNORECASE),
+    re.compile(r"\[(?:insert|source|citation|link|internal\s+link|name|date|tbd|todo|placeholder|your [^\]]+)[^\]]*\]", re.IGNORECASE),
+    re.compile(r"\[https?://[^\]]+\]", re.IGNORECASE),
+    re.compile(r"\b(?:mwnews|mwn|mwn-news|mwnewsroom)\.com\b", re.IGNORECASE),
+    re.compile(r"\[[A-Z][^\[\]]{18,}\](?!\()"),
     re.compile(r"\blorem ipsum\b", re.IGNORECASE),
     re.compile(r"\bTBD\b"),
     re.compile(r"\bTODO\b"),
@@ -50,6 +53,7 @@ _STUB_TITLE_RE = re.compile(
     r"watch live|"
     r"breaking news|"
     r"(?:morning|evening)\s+briefing|"
+    r"\d{1,2}/\d{1,2}\s*:\s*(?:cbs\s+evening\s+news|face\s+the\s+nation|nbc\s+nightly\s+news|abc\s+world\s+news|60\s+minutes|pbs\s+newshour|sunday\s+morning).*|"
     r"(?:watch|listen|video|audio|podcast|photos?|in\s+pictures|gallery)\s*:.*|"
     r"\[(?:watch|listen|video|audio|podcast|photos?|gallery)\]\s*.*"
     r")\.?$",
@@ -91,6 +95,14 @@ def strip_markdown(text: str) -> str:
     s = re.sub(r"__(.+?)__", r"\1", s)
     s = re.sub(r"`([^`]+)`", r"\1", s)
     s = re.sub(r"\[([^\[\]]+)\]\(https?://[^)]+\)", r"\1", s)
+    s = re.sub(
+        r"\[([^\[\]]+)\]\((?!/(?:readiness|alerts(?:/[a-z0-9-]+)?|guides/[a-z0-9-]+|articles/[a-z0-9-]+)\.html\))[^)]+\)",
+        r"\1",
+        s,
+    )
+    s = re.sub(r"\[(?:internal\s+link[^\]]*|https?://[^\]]+)\]", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\[([A-Z][^\[\]]{18,})\](?!\()", r"\1", s)
+    s = re.sub(r"[ \t]{2,}", " ", s)
     return prefix + s.strip()
 
 

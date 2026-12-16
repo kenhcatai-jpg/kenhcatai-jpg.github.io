@@ -347,22 +347,47 @@
         target = target.parentElement;
       }
       if (!target || typeof target.closest !== "function") return;
-      var link = target.closest('a[href*="elesurvivor.com"]');
-      if (!link) return;
+      var esLink = target.closest('a[href*="elesurvivor.com"]');
+      if (esLink) {
+        if (typeof window.gtag === "function") {
+          var attr = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
+            ? window.mwnAttribution.get()
+            : {};
+          window.gtag("event", "elesurvivor_click", {
+            link_url: esLink.href,
+            placement: detectPlacement(esLink),
+            page_path: window.location.pathname || "/",
+            origin_source: attr.utm_source || "(direct)",
+            origin_medium: attr.utm_medium || "(none)",
+            origin_campaign: attr.utm_campaign || "",
+            origin_content: attr.utm_content || "",
+            first_source: attr.first_source || "",
+            us_state: attr.us_state || "",
+            transport_type: "beacon"
+          });
+        }
+        return;
+      }
+      var partnerLink = target.closest('a[href*="lojesi.com"], a[href*="lumivorah.com"], a[href*="sleepershoulder.com"]');
+      if (!partnerLink) return;
+      if (partnerLink.closest("#es-rail-wrap, #es-mob-inline, #es-mob-sticky")) return;
       if (typeof window.gtag === "function") {
-        var attr = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
+        var attrP = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
           ? window.mwnAttribution.get()
           : {};
-        window.gtag("event", "elesurvivor_click", {
-          link_url: link.href,
-          placement: detectPlacement(link),
+        var hrefLow = (partnerLink.href || "").toLowerCase();
+        var storeName = hrefLow.indexOf("lojesi.com") !== -1 ? "lojesi" : (hrefLow.indexOf("lumivorah.com") !== -1 ? "lumivorah" : "sleepershoulder");
+        window.gtag("event", "partner_click", {
+          store: storeName,
+          link_url: partnerLink.href,
+          placement: detectPlacement(partnerLink),
           page_path: window.location.pathname || "/",
-          origin_source: attr.utm_source || "(direct)",
-          origin_medium: attr.utm_medium || "(none)",
-          origin_campaign: attr.utm_campaign || "",
-          origin_content: attr.utm_content || "",
-          first_source: attr.first_source || "",
-          us_state: attr.us_state || "",
+          origin_source: attrP.utm_source || "(direct)",
+          origin_medium: attrP.utm_medium || "(none)",
+          origin_campaign: attrP.utm_campaign || "",
+          origin_content: attrP.utm_content || "",
+          first_source: attrP.first_source || "",
+          us_state: attrP.us_state || "",
           transport_type: "beacon"
         });
       }

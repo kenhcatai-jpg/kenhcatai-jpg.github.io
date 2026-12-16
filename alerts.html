@@ -28,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script src="analytics.js" defer></script>
-  <script src="promo.js?v=3" defer></script>
+  <script src="promo.js?v=6" defer></script>
   <script src="/pwa.js?v=5" defer></script>
   <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
 </head>
@@ -950,6 +950,31 @@
             const loaderSrc = (cfg && String(cfg.beehiiv_loader_src || "").trim()) || "https://subscribe-forms.beehiiv.com/v3/loader.js";
             if (formId && /^[a-z0-9-]+$/i.test(formId) && /^https:\/\/subscribe-forms\.beehiiv\.com\//i.test(loaderSrc)) {
               form.hidden = true;
+              if (!document.querySelector('script[src*="beehiiv.com/attribution.js"]')) {
+                const attrScript = document.createElement("script");
+                attrScript.async = true;
+                attrScript.src = "https://subscribe-forms.beehiiv.com/attribution.js";
+                document.head.appendChild(attrScript);
+              }
+              if (!window.__mwnIabBeehiivListener) {
+                window.__mwnIabBeehiivListener = true;
+                window.addEventListener("message", function (ev) {
+                  if (!ev || !ev.origin || ev.origin.indexOf("beehiiv.com") === -1) return;
+                  var raw = typeof ev.data === "string" ? ev.data : JSON.stringify(ev.data || {});
+                  if (/subscrib|signup|success|submitted/i.test(raw)) {
+                    try { localStorage.setItem("mwn_newsletter_subscribed", "1"); } catch (_) {}
+                    if (typeof window.gtag === "function") {
+                      var attr = (window.mwnAttribution && typeof window.mwnAttribution.get === "function") ? window.mwnAttribution.get() : {};
+                      window.gtag("event", "newsletter_signup", {
+                        source: "alerts_iab_beehiiv",
+                        page_path: window.location.pathname || "/alerts.html",
+                        origin_source: attr.utm_source || "(direct)",
+                        us_state: attr.us_state || ""
+                      });
+                    }
+                  }
+                });
+              }
               const s = document.createElement("script");
               s.async = true;
               s.src = loaderSrc;
@@ -1288,6 +1313,6 @@
       });
     })();
   </script>
-  <script src="newsletter.js?v=5" defer></script>
+  <script src="newsletter.js?v=7" defer></script>
 </body>
 </html>

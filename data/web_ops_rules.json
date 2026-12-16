@@ -15,6 +15,6 @@
     }
   },
   "gemini_prompt_directives": {
-    "article_structure": "Lead with concrete U.S. impact, include state/household specifics, weave 2 contextual internal links naturally mid-body, and never fabricate statistics or quotes."
+    "article_structure": "Lead with concrete U.S. impact, include state/household specifics, write plain prose without raw markdown links or bracket placeholders (internal links are injected programmatically), and never fabricate statistics or quotes."
   }
 }

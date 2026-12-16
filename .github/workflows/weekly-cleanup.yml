@@ -35,7 +35,7 @@ jobs:
             python3 scripts/cleanup_storage.py
           fi
       - name: Commit pruned log files
-        if: always() && inputs.dry_run != true
+        if: success() && inputs.dry_run != true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

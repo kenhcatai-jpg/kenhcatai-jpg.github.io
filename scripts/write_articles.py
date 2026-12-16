@@ -38,7 +38,8 @@ _DEFAULT_OPS_RULES = {
     "gemini_prompt_directives": {
         "article_structure": (
             "Lead with concrete U.S. impact, include state/household specifics, "
-            "weave 2 contextual internal links naturally mid-body, and never fabricate statistics or quotes."
+            "write plain prose without raw markdown links or bracket placeholders (internal links are injected programmatically), "
+            "and never fabricate statistics or quotes."
         ),
     },
 }
@@ -284,7 +285,7 @@ REQUIRED STRUCTURE (use exact "## " section headings as separate strings in the 
 STRICT EDITORIAL RULES:
 1. NEVER invent quotes, statistics, dates, polling numbers, or names not present in the input. NEVER use direct quotation marks ("...") unless quoting exact words from the input. NEVER introduce numbers, dollar amounts, or percentages in the Lead or "What Happened" section that are not in the input. You may add accurate, concise general context that helps a U.S. reader understand why the story matters.
 {attr_rule}
-3. Mix short punchy sentences (8-12 words) with fuller analytical ones, using active voice and concrete verbs. No inline markdown (**bold**, __italic__, `code`) inside paragraphs.
+3. Mix short punchy sentences (8-12 words) with fuller analytical ones, using active voice and concrete verbs. No inline markdown (**bold**, __italic__, `code`) inside paragraphs. Never write markdown links ([text](url)), URLs, or bracket placeholders ([internal link], [Title]).
 4. Strictly BANNED AI clichés: never use "delve", "tapestry", "landscape", "underscore", "testament", "pivotal", "crucial", "game-changer", "moreover", "furthermore", "paramount", "realm", "empower", "in conclusion", "in today's fast-paced world", "it is worth noting", "remains to be seen", "a stark reminder", "navigating the complexities", or "raises important questions".
 5. Return ONLY valid JSON with keys: "byline" (use "{byline_hint}"), "read_time" (e.g. "3 min read" or "4 min read"), "paragraphs" (array of strings matching the structure above, totaling {word_range[0]}-{word_range[1]} words), and optional "faqs" (an array of exactly 2 objects {{"q": "...", "a": "..."}} containing realistic questions U.S. readers search about this story and concise 1-2 sentence answers strictly grounded in the input with no invented statistics or numbers).
 """
