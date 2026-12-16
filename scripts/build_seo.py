@@ -1002,7 +1002,7 @@ def build_article_html(
   <meta name="apple-mobile-web-app-title" content="MWN Wire" />
   <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png?v=2" />
   <script src="../analytics.js" defer></script>
-  <script src="../promo.js?v=6" defer></script>
+  <script src="../promo.js?v=7" defer></script>
   <script src="/pwa.js?v=5" defer></script>
   {GROW_SCRIPT}
 </head>

@@ -1,3 +1,4 @@
+import re
 import subprocess
 import sys
 import tempfile
@@ -103,6 +104,28 @@ def parse_it(raw: str) -> dict:
         gi = (REPO_ROOT / ".gitignore").read_text(encoding="utf-8")
         for token in ("AGENTS.md", "docs/", "LESSONS_LEARNED.md", "graphify-out/"):
             self.assertIn(token, gi)
+
+    def test_desktop_promo_rail_appended_at_bottom_and_non_sticky(self):
+        promo_js = (REPO_ROOT / "promo.js").read_text(encoding="utf-8")
+        m_fn = re.search(
+            r"function\s+mountDesktopRail\s*\(\)\s*\{(.*?)function\s+mountMobileInArticle\s*\(",
+            promo_js,
+            re.DOTALL,
+        )
+        self.assertIsNotNone(m_fn, "mountDesktopRail() block not found in promo.js")
+        body = m_fn.group(1)
+        self.assertIn("sidebar.appendChild(wrap)", body)
+        self.assertNotIn("sidebar.prepend(", body)
+        self.assertNotIn("sidebar.insertBefore(", body)
+        self.assertNotIn("es-rail-top", body)
+
+        styles_css = (REPO_ROOT / "styles.css").read_text(encoding="utf-8")
+        m_css = re.search(r"\.es-rail-wrap\s*\{([^}]*)\}", styles_css)
+        self.assertIsNotNone(m_css, ".es-rail-wrap rule not found in styles.css")
+        rule = m_css.group(1)
+        self.assertIn("position: static", rule)
+        self.assertNotIn("position: sticky", rule)
+        self.assertNotIn("position: fixed", rule)
 
 
 if __name__ == "__main__":

@@ -176,9 +176,8 @@ html.mwn-pwa-installed .nav-scroll .nav-link-alerts { order: 0; }
 }
 
 
-/* ===== EleSurvivor Partner Sticky Sidebar & Mobile Units ===== */
-.es-rail-wrap { position: sticky; top: 112px; margin-top: 28px; }
-.es-rail-wrap.es-rail-top { margin-top: 0; margin-bottom: 24px; }
+/* ===== EleSurvivor Partner Sidebar & Mobile Units ===== */
+.es-rail-wrap { position: static; margin-top: 28px; }
 .es-rail-card {
   background: linear-gradient(180deg, #0b1120 0%, #111827 100%);
   color: #f8fafc; border-radius: 12px; overflow: hidden;
