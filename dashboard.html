@@ -1005,7 +1005,13 @@
           <div id="daily-chart" class="bar-chart dual-chart"></div>
         </div>
         <div class="panel">
-          <h2>Top Fanpage theo Reach <span class="badge sky">Bấm tên để mở</span></h2>
+          <h2>
+            <span class="panel-title-wrap">
+              <span>Top Fanpage theo Reach</span>
+              <span id="top-pages-date-badge" class="badge sky">Hôm nay</span>
+            </span>
+            <span class="badge sky">Bấm tên để mở</span>
+          </h2>
           <div id="top-pages" class="h-list"></div>
         </div>
       </div>
@@ -1588,6 +1594,11 @@
       });
       const ranked = Object.values(pageMap).sort((a, b) => b.daily_reach - a.daily_reach || (b.lifetime_reach || 0) - (a.lifetime_reach || 0) || b.followers - a.followers);
       const maxP = Math.max(1, ...ranked.map(p => p.daily_reach));
+      const topPagesDateBadge = document.getElementById("top-pages-date-badge");
+      if (topPagesDateBadge) {
+        topPagesDateBadge.textContent = isDeltaMode ? `Hôm nay · ${fmtShortDate(latest.date)}` : fmtShortDate(latest.date);
+        topPagesDateBadge.title = `Reach phát sinh mới riêng ngày ${latest.date} (ngày nào tính ngày đó)`;
+      }
 
       document.getElementById("top-pages").innerHTML = ranked.map(p => {
         const w = p.daily_reach > 0 ? Math.max(4, Math.round((p.daily_reach / maxP) * 100)) : 2;
