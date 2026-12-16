@@ -8703,5 +8703,52 @@
     "image_source_url": "https://commons.wikimedia.org/w/index.php?curid=84567973",
     "image_license_name": "CC BY",
     "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "https://mwnwire.live/articles/new-york-grid-cyberattack-blackout-readiness-62aa20.html": {
+    "byline": "MWN U.S. Readiness Desk",
+    "read_time": "4 min read",
+    "paragraphs": [
+      "New York utility regulators have ordered electric companies across the state to harden grid communications against artificial intelligence-driven cyberattacks and prepare to run critical infrastructure manually if digital networks are compromised, according to Utility Dive. The Public Service Commission directive requires utilities to accelerate transitions to post-quantum cryptography while maintaining unnetworked electromechanical and local controls as a fallback.",
+      "Public Service Commission Chair Rory Christian said in a Saturday statement that New York is taking decisive action because rapidly advancing AI models could soon breach traditional encryption protecting critical infrastructure. New York Gov. Kathy Hochul followed on Monday by urging federal officials to restore Cybersecurity and Infrastructure Security Agency staffing and reauthorize state and local cybersecurity grant programs before a major grid disruption occurs.",
+      "## What Happened in New York's Grid Security Order",
+      "Regulators acted after the National Institute of Standards and Technology adopted post-quantum cryptography standards in August 2024, released its finalized transition roadmap in October 2026, and advised organizations on Dec. 3 to aggressively accelerate deployment. Under the New York order, electric utilities must review National Security Agency cybersecurity advisories, draft concrete timelines to replace vulnerable encryption, and demonstrate that operators can switch to manual procedures if automated control rooms lose trusted connectivity.",
+      "The commission directed utilities to evaluate defense-in-depth safeguards, including unnetworked local controls that cannot be tripped remotely over the internet or corporate networks. To remove financial delays, regulators ruled that operations and maintenance costs prudently incurred to meet the order may be deferred and reviewed in each utility's next formal rate proceeding, giving grid operators immediate room to upgrade hardware and staff training.",
+      "For residents tracking [live New York utility and weather alerts](/alerts/new-york.html), the order highlights an operational reality: modern substations, smart meters, and dispatch centers depend heavily on encrypted telemetry. When utilities fall back to manual switching during a cyber incident or severe storm, crews must physically travel to substations and isolation points, which stretches restoration windows compared with automated remote rerouting.",
+      "## Why Manual Utility Controls Matter for Winter Reliability",
+      "Manual grid operation is a vital safety net because isolated mechanical switches cannot be hijacked by remote software exploits, yet manual restoration takes longer in freezing weather. Automated SCADA networks normally isolate faulted feeders and reroute electricity within seconds, whereas manual dispatch requires engineers to verify voltage, coordinate safety clearances by radio, and send lineworkers across icy roads to throw physical breakers. Across the Northeast, interconnected transmission lines link utility territories in New York with neighboring [New Jersey outage alerts](/alerts/new-jersey.html) and [Pennsylvania grid alerts](/alerts/pennsylvania.html), meaning a cyber disruption or cold-snap load trip in one corridor can ripple across regional feeder networks. See also our related readiness guide: [DOE Grid Supply Risks: Essential Home Backup Power Checklist for U.S. Blackouts](/articles/home-backup-power-checklist-3ce980.html).",
+      "During an extended utility outage caused by either a cyber event or ice storm, cellular towers and broadband nodes often run out of battery backup within hours, cutting off outage maps and digital payment terminals. Even heating systems that burn natural gas or propane still rely on small amounts of grid electricity to run furnace blowers, ignition boards, and circulator pumps. Preparing your home ahead of winter storm peaks follows the same baseline principles covered in our [72-hour blackout and power outage kit guide](/guides/best-72-hour-blackout-power-outage-kit.html) and our [winter freeze and ice storm home survival guide](/guides/winter-freeze-ice-storm-home-survival-kit.html).",
+      "Households should assume that a cyber-triggered grid incident could disrupt automated customer portals, online bill alerts, smart-thermostat schedules, and electronic garage or building access systems alongside wall power. Municipal water pumping stations and elevator banks in multi-story apartment buildings can also lose pressure or service when substation feeders stay offline overnight. Having analog backups ready keeps families warm, informed, and supplied while utility engineers isolate compromised servers and dispatch field crews to restore circuits manually.",
+      "## Household Checklist for a Cyber-Driven Power Outage",
+      "- Store at least 1 gallon of drinking water per person per day for 3 to 7 days, plus shelf-stable ready-to-eat meals that require no electric stovetop or microwave.",
+      "- Keep a battery-powered or hand-crank NOAA Weather Radio and printed copies of local utility phone numbers, medical prescriptions, and emergency contacts in case cellular data drops.",
+      "- Maintain at least half a tank of fuel in household vehicles and keep small-denomination cash on hand because gas pumps and point-of-sale card readers go offline during grid blackouts.",
+      "- Pre-charge high-capacity USB power banks and verify manual release cords on electric garage doors so vehicles can exit safely without utility power.",
+      "- Place carbon monoxide detectors with fresh battery backups in sleeping areas and run portable generators strictly outdoors at least 20 feet away from windows, doors, and vents.",
+      "When power fails during freezing temperatures, close off unused rooms, hang blankets over drafty window frames, and keep refrigerator doors shut so food stays cold for up to 4 hours, or 48 hours inside a full freezer. Families relying on powered medical devices such as CPAP machines or oxygen concentrators should register with their electric utility's medical-priority list now and confirm backup battery runtime before winter storms arrive. See also our related readiness guide: [PJM Grid Strain Deepens: How to Prepare for a Power Outage as Winter Demand Rises](/articles/how-to-prepare-for-a-power-outage-1e5f7f.html).",
+      "Utilities across New York must now map vulnerable encryption assets, align protocols with NSA guidance, and document manual fallback drills while state regulators prepare to audit compliance expenditures in upcoming rate cases."
+    ],
+    "schema_type": "NewsArticle",
+    "written_at": "2026-12-16T02:34:22.697915+00:00",
+    "image": "https://mwnwire.live/assets/images/5d11fe716f.webp?v=275e951f",
+    "image_credit": "Photo by <a href=https://unsplash.com/@kn3446?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Kiran Naidu</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
+    "niche_source_url": "https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/",
+    "niche_seo": {
+      "primary_keyword": "new york grid cyberattack blackout readiness",
+      "secondary_keywords": [
+        "manual grid operation power outage prep",
+        "utility cyberattack emergency checklist",
+        "new york winter blackout preparedness",
+        "offline power outage communication plan"
+      ],
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_slug": "new-york-grid-cyberattack-blackout-readiness",
+      "seo_title": "New York Grid Cyber Order: Blackout Prep Checklist"
+    },
+    "seo_title": "New York Grid Cyber Order: Blackout Prep Checklist",
+    "image_source_url": "https://unsplash.com/photos/utility-pole-with-two-electrical-transformers-ONBqQkBk7m0",
+    "image_license_name": "Unsplash License",
+    "image_license_url": "https://unsplash.com/license",
+    "card_summary": "New York regulators ordered utilities to upgrade encryption and prepare manual grid controls. Here is how to prep for a grid blackout."
   }
 }
