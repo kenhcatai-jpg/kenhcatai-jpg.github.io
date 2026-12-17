@@ -483,5 +483,28 @@
     "reason": "Round1-6Src REJECTED ALL (No relevant editorial photo for AI lawsuit story) -> Round2-Context-6Src REJECTED ALL (Vision API unavailable)",
     "requested_at": 1797465983,
     "fulfilled_at": 1797474895
+  },
+  {
+    "img_id": "7058b70e45",
+    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "category": "Business",
+    "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    "requires_real_photo": true,
+    "allows_ai_illustration": false,
+    "search_queries": [
+      "Microsoft and Amazon join Trump's A",
+      "Business photography"
+    ],
+    "context_queries": [
+      "software coding laptop",
+      "data center servers",
+      "modern tech office"
+    ],
+    "ai_prompt": "",
+    "target_path": "assets/images/7058b70e45.webp",
+    "status": "pending",
+    "reason": "Round1-6Src REJECTED ALL (No relevant photos depicting Microsoft, Amazon, or cybersecurity) -> Round2-Context-6Src REJECTED ALL (Vision API ",
+    "requested_at": 1797480390
   }
 ]

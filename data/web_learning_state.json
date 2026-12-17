@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17T00:06:59.074634+00:00",
+  "updated_at": "2026-12-17T04:06:52.625754+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-17T06:11:40+07:00",
-  "topic_weights_updated_at": "2026-12-16T23:29:23+07:00",
-  "total_sessions_7d": 259,
+  "ga4_updated_at": "2026-12-17T10:11:38+07:00",
+  "topic_weights_updated_at": "2026-12-17T07:29:27+07:00",
+  "total_sessions_7d": 260,
   "threshold_sessions": 200,
   "mode": "full_70_30",
   "mode_label": "Tối ưu đầy đủ (70/30)",
@@ -22,13 +22,13 @@
     ]
   },
   "applied_category_weights": {
-    "Readiness": 1.18,
-    "Earth": 1.06,
+    "Readiness": 1.15,
+    "Earth": 1.14,
     "Personal Finance": 0.9,
     "Economy": 0.9,
     "Markets": 0.9,
-    "Business": 1.16,
-    "US & Canada": 1.19,
+    "Business": 1.15,
+    "US & Canada": 1.15,
     "Innovation": 1.08,
     "World": 1.6,
     "Culture": 0.9,
@@ -54,6 +54,6 @@
     "wrote": 1,
     "held": 1,
     "internal_links_inserted": 2,
-    "candidates": 36
+    "candidates": 34
   }
 }
