@@ -503,9 +503,10 @@
     ],
     "ai_prompt": "",
     "target_path": "assets/images/7058b70e45.webp",
-    "status": "pending",
+    "status": "done",
     "reason": "Round1-6Src REJECTED ALL (No relevant photos depicting Microsoft, Amazon, or cybersecurity) -> Round2-Context-6Src REJECTED ALL (Vision API ",
-    "requested_at": 1797480390
+    "requested_at": 1797480390,
+    "fulfilled_at": 1797489167
   },
   {
     "img_id": "a607d9f645",
@@ -526,8 +527,9 @@
     ],
     "ai_prompt": "Modern editorial journalism illustration in the style of The Economist and Bloomberg, clean conceptual visual metaphor for Google launches Titanium, its first dedicated frontier cyber model, sophisticated color palette, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos",
     "target_path": "assets/images/a607d9f645.webp",
-    "status": "pending",
+    "status": "done",
     "reason": "Round1-6Src REJECTED ALL (No relevant images for Google cyber model and zero-days) -> Round2-Context-6Src REJECTED ALL (Vision API unavailab",
-    "requested_at": 1797487584
+    "requested_at": 1797487584,
+    "fulfilled_at": 1797489208
   }
 ]
