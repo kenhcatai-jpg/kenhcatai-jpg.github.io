@@ -136,6 +136,34 @@ def parse_it(raw: str) -> dict:
         self.assertIsNotNone(m_active)
         self.assertNotIn('"cc"', m_active.group(1))
 
+    def test_dashboard_focuses_exclusively_on_flagships_mwnd_and_fw(self):
+        dash = (REPO_ROOT / "dashboard.html").read_text(encoding="utf-8")
+        for retired_pid in (
+            "1523656500824745",
+            "1515558098297111",
+            "1514664931722380",
+            "1438934415976685",
+            "1452019097996971",
+            "1530560513468874",
+        ):
+            self.assertNotIn(retired_pid, dash)
+        for retired_name in (
+            "Atlas Macro",
+            "Stormline Ready",
+            "Everyday Dollar",
+            "Silicon Shift",
+            "Home Grid Guide",
+            "Plain Context",
+        ):
+            self.assertNotIn(retired_name, dash)
+        m_active = re.search(r"ACTIVE_FB_CHANNELS\s*=\s*new Set\(\[(.*?)\]\)", dash)
+        self.assertIsNotNone(m_active)
+        active_set = {x.strip().strip('"').strip("'") for x in m_active.group(1).split(",") if x.strip()}
+        self.assertEqual(active_set, {"mwnd", "fw"})
+        self.assertIn("RETIRED_OPS_KEYS", dash)
+        self.assertIn("fb_reels_acc2", dash)
+        self.assertIn("fb_reels_acc3", dash)
+
 
 if __name__ == "__main__":
     unittest.main()
