@@ -1,7 +1,64 @@
 {
-  "updated_at": "2026-12-17T18:05:31.204964+00:00",
-  "total": 454,
+  "updated_at": "2026-12-17T20:05:27.991288+00:00",
+  "total": 459,
   "articles": [
+    {
+      "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+      "summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry.",
+      "raw_context": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
+      "image": "https://mwnwire.live/assets/images/97bc5f2a36.webp?v=9e5448f1",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:25:32+00:00",
+      "card_summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry.",
+      "image_credit": "Photo: Daniel Torok / Wikimedia Commons (Public Domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
+      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+      "summary": "Review existing corporate compliance protocols to ensure full adherence to federal semiconductor export restrictions.",
+      "raw_context": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
+      "image": "https://mwnwire.live/assets/images/df9fa0716b.webp?v=af31b29f",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:14:22+00:00",
+      "card_summary": "Review existing corporate compliance protocols to ensure full adherence to federal semiconductor export restrictions.",
+      "image_credit": "Photo: ColossusCloud / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/server-cloud-development-business-1235959/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "European Central Bank Raises Rates for Third Time This Year",
+      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+      "summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business.",
+      "raw_context": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+      "image": "https://mwnwire.live/assets/images/166a52a3e1.webp?v=3cc9f196",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T19:06:37+00:00",
+      "card_summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business.",
+      "image_credit": "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+      "image_license_name": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
+      "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+      "summary": "This request highlights a growing crisis as the digital infrastructure boom outpaces the nation's energy supply.",
+      "raw_context": "The US’ largest power grid operator wants the authority to throttle electricity demand from new datacenters - and is warning of possible rolling blackouts as early as summer 2027 amid growing pressure on the grid. PJM Interconnection, which serves all or parts of 13 US states from New Jersey to Illinois, as well as Washington, D.C., operates a grid encompassing the world's largest datacenter market in Northern Virginia, just west of the capital. Datacenter demand has helped drive up wholesale power costs across PJM, which rose 75.5 percent year over year in the first quarter of 2026. Growing demand has also helped put PJM at what its senior vice president of operations, Mike Bryson, described as a “ reliability crossroads ” in a December 16 company blog post. “Since 2023, PJM has been warning that the supply-and-demand balance that keeps power flowing is getting increasingly tight, threatening the reliability that our customers expect,” Bryson reflected. “What we once warned was a…",
+      "image": "https://mwnwire.live/assets/images/9ffabf3115.webp?v=217af0c5",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T18:09:41+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@metelevan?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Andrey Metelev</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "This request highlights a growing crisis as the digital infrastructure boom outpaces the nation's energy supply."
+    },
     {
       "title": "Senators Ask Nvidia’s Board and Others to Testify",
       "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
@@ -11,23 +68,8 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-17T17:41:16+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@timmossholder?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Tim Mossholder</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Lawmakers are specifically targeting Nvidia’s leadership and a high-ranking Commerce Department official to appear before the committee."
-    },
-    {
-      "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
-      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
-      "summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry.",
-      "raw_context": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
-      "image": "https://mwnwire.live/assets/images/97bc5f2a36.webp?v=9e5448f1",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T17:33:10+00:00",
-      "card_summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry.",
-      "image_credit": "Photo: Daniel Torok / Wikimedia Commons (Public Domain)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
-      "image_license_name": "Public Domain",
-      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      "card_summary": "Lawmakers are specifically targeting Nvidia’s leadership and a high-ranking Commerce Department official to appear before the committee.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@timmossholder?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Tim Mossholder</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run",
@@ -73,21 +115,6 @@
       "image_source_url": "https://pixabay.com/photos/mumbai-india-the-central-bank-4660039/",
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/"
-    },
-    {
-      "title": "European Central Bank Raises Rates for Third Time This Year",
-      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-      "summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business.",
-      "raw_context": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
-      "image": "https://mwnwire.live/assets/images/166a52a3e1.webp?v=3cc9f196",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T14:55:36+00:00",
-      "card_summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business.",
-      "image_credit": "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
-      "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
@@ -188,21 +215,6 @@
       "published_at": "2026-12-17T01:19:32+00:00",
       "card_summary": "The legal action, reported by BBC Business, demands mandatory safety protocols and strict corporate liability for damages caused by these advanced models.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@wocintechchat?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Christina @ wocintechchat.com M</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
-    },
-    {
-      "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
-      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
-      "summary": "Review existing corporate compliance protocols to ensure full adherence to federal semiconductor export restrictions.",
-      "raw_context": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
-      "image": "https://mwnwire.live/assets/images/df9fa0716b.webp?v=af31b29f",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T00:32:09+00:00",
-      "card_summary": "Review existing corporate compliance protocols to ensure full adherence to federal semiconductor export restrictions.",
-      "image_credit": "Photo: ColossusCloud / Pixabay",
-      "image_source_url": "https://pixabay.com/photos/server-cloud-development-business-1235959/",
-      "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -4369,6 +4381,356 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Stocks Rally After Months of Steep Losses",
+      "url": "https://www.nytimes.com/2026/12/17/business/stocks-rally-after-months-of-steep-losses.html",
+      "summary": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
+      "raw_context": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T20:00:57+00:00"
+    },
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "raw_context": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T19:55:41+00:00"
+    },
+    {
+      "title": "If Scaring People on Climate Change Didn’t Work, What Will?",
+      "url": "https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html",
+      "summary": "We stopped talking about climate change. Politics can — and should — fix that.",
+      "raw_context": "We stopped talking about climate change. Politics can — and should — fix that.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-17T19:55:00+00:00"
+    },
+    {
+      "title": "Assisted Living Home Owner Charged With Manslaughter After Deadly Fire",
+      "url": "https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-charges.html",
+      "summary": "A devastating blaze killed 10 people at Gabriel House in Fall River, Mass., last year. The owner plans to plead not guilty, his lawyer said.",
+      "raw_context": "A devastating blaze killed 10 people at Gabriel House in Fall River, Mass., last year. The owner plans to plead not guilty, his lawyer said.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:54:47+00:00"
+    },
+    {
+      "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
+      "summary": "Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.",
+      "raw_context": "Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:49:58+00:00"
+    },
+    {
+      "title": "The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?",
+      "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html",
+      "summary": "The court’s chief justice wants a grand jury to examine a bar exam rigging scandal. Her move raises the question: Who should investigate when a state’s…",
+      "raw_context": "The court’s chief justice wants a grand jury to examine a bar exam rigging scandal. Her move raises the question: Who should investigate when a state’s highest legal authority is involved?",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:49:21+00:00"
+    },
+    {
+      "title": "When Will New Epstein Files Be Released? It Could Take a While.",
+      "url": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html",
+      "summary": "The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in…",
+      "raw_context": "The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:45:31+00:00"
+    },
+    {
+      "title": "Lutnick says he expects Alice Huang indictment \"very soon\"",
+      "url": "https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/",
+      "summary": "Commerce Secretary Howard Lutnick said he expects former Megaspeed executive Alice Huang to be indicted \"very, very soon,\" but Attorney General Todd…",
+      "raw_context": "Commerce Secretary Howard Lutnick said he expects former Megaspeed executive Alice Huang to be indicted \"very, very soon,\" but Attorney General Todd Blanche said he is unaware of imminent charges",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:42:53+00:00"
+    },
+    {
+      "title": "FBI offers $10 million for alleged cartel boss on most wanted list",
+      "url": "https://www.cbsnews.com/news/fbi-10-million-reward-cartel-boss-timeshare-scam-americans/",
+      "summary": "Julio Cesar Montero Pinzon is accused of running a scam targeting American timeshare owners to support Jalisco New Generation Cartel.",
+      "raw_context": "Julio Cesar Montero Pinzon is accused of running a scam targeting American timeshare owners to support Jalisco New Generation Cartel.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:33:21+00:00"
+    },
+    {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture…",
+      "raw_context": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T19:30:32+00:00"
+    },
+    {
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "raw_context": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T19:29:17+00:00"
+    },
+    {
+      "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+      "summary": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on…",
+      "raw_context": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:27:36+00:00"
+    },
+    {
+      "title": "DOJ charges 5 for allegedly selling access to security clearances",
+      "url": "https://www.cbsnews.com/news/justice-department-security-clearance-charges/",
+      "summary": "Federal prosecutors unveiled criminal charges against five people, including two U.S. Navy employees, over their alleged role in selling access to…",
+      "raw_context": "Federal prosecutors unveiled criminal charges against five people, including two U.S. Navy employees, over their alleged role in selling access to security clearances.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:27:25+00:00"
+    },
+    {
+      "title": "Illinois accuses Bayer of fraud over sales of insecticide-coated seeds",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/illinois-bayer-insecticide-seeds-neonicotinoid-lawsuit",
+      "summary": "Action focuses on neonicotinoid chemicals, which critics say harm bees and other pollinators and possibly humans. Bayer has engaged in consumer fraud in…",
+      "raw_context": "Action focuses on neonicotinoid chemicals, which critics say harm bees and other pollinators and possibly humans. Bayer has engaged in consumer fraud in its sales and marketing of seeds coated with insecticides, according to a lawsuit filed in St Clair county circuit court on Wednesday by the Illinois attorney general’s office against a US unit of the German conglomerate. The suit alleges the company coerced farmers into paying millions of dollars for chemicals that do little to enhance crop yields but can be widely harmful to the environment. The action focuses on Bayer’s role in promoting the agricultural use of neonicotinoid chemicals, often referred to as neonics, as coatings on corn and soybean seeds and other crops. The chemicals move into and through the plant as it grows, and are aimed at killing crop-damaging insects.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-17T19:24:22+00:00"
+    },
+    {
+      "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
+      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+      "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action.…",
+      "raw_context": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T19:24:08+00:00"
+    },
+    {
+      "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+      "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+      "raw_context": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T19:22:20+00:00"
+    },
+    {
+      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+      "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+      "summary": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+      "raw_context": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T19:21:57+00:00"
+    },
+    {
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro. The international criminal court…",
+      "raw_context": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro. The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro . Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-17T19:21:42+00:00"
+    },
+    {
+      "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+      "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+      "summary": "The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump’s veto.",
+      "raw_context": "The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump’s veto.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T19:09:20+00:00"
+    },
+    {
+      "title": "The AI boom is showing cracks. Here's what it means for your money.",
+      "url": "https://www.cbsnews.com/news/ai-spending-growth-2027-economy-401k/",
+      "summary": "AI spending will remain strong, but will grow more slowly next year, economists predict. Here is what that means for the rest of the economy.",
+      "raw_context": "AI spending will remain strong, but will grow more slowly next year, economists predict. Here is what that means for the rest of the economy.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:08:11+00:00"
+    },
+    {
+      "title": "What to Know About the Historic Decline in U.S. Immigration",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
+      "summary": "For the first time since the 1930s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.",
+      "raw_context": "For the first time since the 1930s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:04:50+00:00"
+    },
+    {
+      "title": "Blanche says DOJ will challenge new Epstein files law in court",
+      "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+      "summary": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd…",
+      "raw_context": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T19:02:30+00:00"
+    },
+    {
+      "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
+      "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
+      "summary": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
+      "raw_context": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T18:57:49+00:00"
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship…",
+      "raw_context": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are ty … . Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T18:53:08+00:00"
+    },
+    {
+      "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+      "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+      "summary": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an…",
+      "raw_context": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T18:48:54+00:00"
+    },
+    {
+      "title": "Congress passes bill to ban Chinese vehicles in U.S.",
+      "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/",
+      "summary": "The Connected Vehicle Security Act of 2026 would ban connected Chinese cars from the U.S. until at least 2042.",
+      "raw_context": "The Connected Vehicle Security Act of 2026 would ban connected Chinese cars from the U.S. until at least 2042.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T18:46:30+00:00"
+    },
+    {
+      "title": "Trump Fires Tammy Bruce as Deputy U.N. Ambassador",
+      "url": "https://www.nytimes.com/2026/12/17/us/trump-fires-deputy-un-ambassador-tammy-bruce.html",
+      "summary": "Ms. Bruce, a former Fox News contributor, was dismissed after less than a year on the job following reports of infighting among top officials at the U.S.…",
+      "raw_context": "Ms. Bruce, a former Fox News contributor, was dismissed after less than a year on the job following reports of infighting among top officials at the U.S. mission to the United Nations.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T18:42:29+00:00"
+    },
+    {
+      "title": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html",
+      "summary": "Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or…",
+      "raw_context": "Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or require specific actions by the Justice Department.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T18:37:05+00:00"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it…",
+      "raw_context": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T18:29:37+00:00"
+    },
+    {
+      "title": "SpaceX gears up for first Florida launch of Starship-Super Heavy rocket",
+      "url": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/",
+      "summary": "The first Starship booster to reach Florida was hauled to the launch pad for a fueling test in a major milestone for Elon Musk's rocket company.",
+      "raw_context": "The first Starship booster to reach Florida was hauled to the launch pad for a fueling test in a major milestone for Elon Musk's rocket company.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T18:22:20+00:00"
+    },
+    {
+      "title": "Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say",
+      "url": "https://www.nytimes.com/2026/12/17/us/learjet-plane-crash-florida-ntsb-report.html",
+      "summary": "The plane, heading from Texas to the Bahamas, crashed in early November in stormy weather, killing nine people on board.",
+      "raw_context": "The plane, heading from Texas to the Bahamas, crashed in early November in stormy weather, killing nine people on board.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T18:22:00+00:00"
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and…",
+      "raw_context": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in \"almost any\" other app or website, except for terminals or password fields … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T18:12:25+00:00"
+    },
+    {
+      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo…",
+      "raw_context": "Nintendo Switch Sports Resort features a variety of games that use the console’s motion controls, including bowling. | Image: Nintendo If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle , which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort , is available for $499 ($30 off) at Walmart and Best Buy . What’s more, if you’re an Amazon Prime member, you can save an additional $20 on the bundle right now, dropping the final price to $479 ($50 off) for a limited time. Nintendo Switch 2 and Nintendo Switch Sports Resort Bundle. Where to Buy: $529.99 $479 at Amazon . $529.99 $499 at Walmart . $529.99 $499.99 at Best Buy . In addition, Nintendo is offering $20 off a host of great games for both the original Switch and the Switch 2, many of which are available at competing retailers for…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T18:12:00+00:00"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "raw_context": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T18:09:35+00:00"
+    },
+    {
+      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+      "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+      "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for…",
+      "raw_context": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T18:03:34+00:00"
+    },
+    {
       "title": "Meta’s Muse wants to be the voice of your app",
       "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
       "summary": "The same model powering Muse's voice interactions is now available to developers.",
@@ -4389,34 +4751,24 @@
       "published_at": "2026-12-17T18:00:08+00:00"
     },
     {
-      "title": "House overrides Trump's veto of bill to release more Epstein files",
-      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
-      "summary": "House Republicans rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
-      "raw_context": "House Republicans rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
+      "title": "States file FERC complaint over PJM governance, citing permitting reform law",
+      "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
+      "summary": ". Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the…",
+      "raw_context": ". Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
       "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T17:49:48+00:00"
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-17T18:00:00+00:00"
     },
     {
-      "title": "Key hearing set for man who was on brink of execution 3 times",
-      "url": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/",
-      "summary": "Richard Glossip received nine separate execution dates and three \"last meals\" in Oklahoma before his murder conviction was thrown out in 2025.",
-      "raw_context": "Richard Glossip received nine separate execution dates and three \"last meals\" in Oklahoma before his murder conviction was thrown out in 2025.",
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. A lawyer for ousted Venezuelan president Nicolás…",
+      "raw_context": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country. Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy.",
       "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T17:49:09+00:00"
-    },
-    {
-      "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
-      "summary": "The House voted on Thursday morning to override President Trump’s decision to block the release of more files on the sex offender Jeffrey Epstein,…",
-      "raw_context": "The House voted on Thursday morning to override President Trump’s decision to block the release of more files on the sex offender Jeffrey Epstein, sending the matter to the Senate.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T17:43:15+00:00"
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-17T17:52:54+00:00"
     },
     {
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
@@ -4427,16 +4779,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-17T17:42:57+00:00"
-    },
-    {
-      "title": "Assisted Living Home Owner Charged With Manslaughter After Deadly Fire",
-      "url": "https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-charges.html",
-      "summary": "A devastating blaze killed 10 people at Gabriel House in Fall River, Mass., last year. The owner plans to plead not guilty, his lawyer said.",
-      "raw_context": "A devastating blaze killed 10 people at Gabriel House in Fall River, Mass., last year. The owner plans to plead not guilty, his lawyer said.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T17:39:11+00:00"
     },
     {
       "title": "Trump Said He’d Keep Vetoing the Epstein Bill. That’s Not How It Works.",
@@ -4459,36 +4801,6 @@
       "published_at": "2026-12-17T17:35:00+00:00"
     },
     {
-      "title": "Congress Sends Trump a Bipartisan Public Lands Bill",
-      "url": "https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html",
-      "summary": "The America the Beautiful Act would provide up to $3.6 billion over two years for maintenance projects at national parks and other public sites.",
-      "raw_context": "The America the Beautiful Act would provide up to $3.6 billion over two years for maintenance projects at national parks and other public sites.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-17T17:24:42+00:00"
-    },
-    {
-      "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
-      "summary": "During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal…",
-      "raw_context": "During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T17:20:07+00:00"
-    },
-    {
-      "title": "Immigration in Outright Decline, for First Time Since 1930s",
-      "url": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
-      "summary": "More people left the country than arrived in the last year, according to the U.S. Census Bureau.",
-      "raw_context": "More people left the country than arrived in the last year, according to the U.S. Census Bureau.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T17:12:00+00:00"
-    },
-    {
       "title": "Christmas at the Supreme Court Has Not Always Been Merry",
       "url": "https://www.nytimes.com/2026/12/17/us/politics/the-docket-supreme-court-christmas.html",
       "summary": "Its holiday party has a surprisingly contentious history.",
@@ -4499,16 +4811,6 @@
       "published_at": "2026-12-17T17:08:17+00:00"
     },
     {
-      "title": "Slain woman identified over 50 years after her remains found",
-      "url": "https://www.cbsnews.com/news/slain-woman-identified-half-century-remains-found-oil-worker-dna/",
-      "summary": "Advanced DNA testing helped authorities identify a woman whose remains were discovered in a shallow grave in Oklahoma in 1974.",
-      "raw_context": "Advanced DNA testing helped authorities identify a woman whose remains were discovered in a shallow grave in Oklahoma in 1974.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T17:06:36+00:00"
-    },
-    {
       "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its…",
@@ -4517,16 +4819,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "title": "Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say",
-      "url": "https://www.nytimes.com/2026/12/17/us/learjet-plane-crash-florida-ntsb-report.html",
-      "summary": "The plane, heading from Texas to the Bahamas, crashed in early November in stormy weather, killing nine people on board.",
-      "raw_context": "The plane, heading from Texas to the Bahamas, crashed in early November in stormy weather, killing nine people on board.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T16:53:22+00:00"
     },
     {
       "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
@@ -4599,36 +4891,6 @@
       "published_at": "2026-12-17T16:30:26+00:00"
     },
     {
-      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
-      "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-      "summary": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
-      "raw_context": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T16:25:06+00:00"
-    },
-    {
-      "title": "Pilot of missing NH plane believed to have left country",
-      "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
-      "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-      "raw_context": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T16:09:49+00:00"
-    },
-    {
-      "title": "Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China",
-      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-      "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
-      "raw_context": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T16:07:28+00:00"
-    },
-    {
       "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
       "summary": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
@@ -4689,16 +4951,6 @@
       "published_at": "2026-12-17T15:50:56+00:00"
     },
     {
-      "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
-      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-      "summary": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
-      "raw_context": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T15:48:55+00:00"
-    },
-    {
       "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
       "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
       "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
@@ -4729,16 +4981,6 @@
       "published_at": "2026-12-17T15:34:00+00:00"
     },
     {
-      "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device",
-      "url": "https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html",
-      "summary": "The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a…",
-      "raw_context": "The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a phone at anything.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T15:33:38+00:00"
-    },
-    {
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
@@ -4747,26 +4989,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-17T15:21:16+00:00"
-    },
-    {
-      "title": "How to prevent a Christmas tree fire in your home",
-      "url": "https://www.cbsnews.com/video/how-to-prevent-a-christmas-tree-fire-in-your-home/",
-      "summary": "A Christmas tree can add some holiday joy to a home, but in rare instances, it can also catch fire. Kris Van Cleave shares fire safety tips.",
-      "raw_context": "A Christmas tree can add some holiday joy to a home, but in rare instances, it can also catch fire. Kris Van Cleave shares fire safety tips.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T15:07:29+00:00"
-    },
-    {
-      "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
-      "summary": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
-      "raw_context": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T15:00:04+00:00"
     },
     {
       "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
@@ -4807,26 +5029,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-17T14:54:28+00:00"
-    },
-    {
-      "title": "Report lays out final minutes before plane's fatal nosedive",
-      "url": "https://www.cbsnews.com/video/report-lays-out-final-minutes-before-planes-fatal-nosedive/",
-      "summary": "The National Transportation Safety Board released a preliminary report on the deadly Learjet plane crash in Florida.",
-      "raw_context": "The National Transportation Safety Board released a preliminary report on the deadly Learjet plane crash in Florida.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T14:53:57+00:00"
-    },
-    {
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "raw_context": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T14:42:20+00:00"
     },
     {
       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
@@ -4909,16 +5111,6 @@
       "published_at": "2026-12-17T13:52:29+00:00"
     },
     {
-      "title": "Trump expected to meet with new Israeli prime minister, sources say",
-      "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
-      "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
-      "raw_context": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T13:45:39+00:00"
-    },
-    {
       "title": "What's happening to UK interest rates and what does it mean for mortgages?",
       "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
       "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
@@ -4939,26 +5131,6 @@
       "published_at": "2026-12-17T13:30:00+00:00"
     },
     {
-      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
-      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. The former Venezuelan president Nicolás…",
-      "raw_context": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from their Caracas home in January. Their lawyers will make oral arguments aimed at winning dismissal of an indictment that was updated in October to accuse the couple of leading a state-sponsored repression campaign that resulted in the torture of numerous victims, including three Americans.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-17T13:24:54+00:00"
-    },
-    {
-      "title": "What are the export controls at issue in Lutnick’s testimony?",
-      "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
-      "summary": "The restrictions have been used for years as a regulatory tool to protect national security and American economic power.",
-      "raw_context": "The restrictions have been used for years as a regulatory tool to protect national security and American economic power.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T13:16:36+00:00"
-    },
-    {
       "title": "Howard Lutnick in the Hot Seat",
       "url": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
       "summary": "Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.",
@@ -4977,16 +5149,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-17T13:14:00+00:00"
-    },
-    {
-      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-      "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before…",
-      "raw_context": "A rendering that Govee uses to market its Christmas lights. | Image: Govee 'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized he could spook nearly 15 million Govee customers by remotely controlling their devices from anywhere in the world. How do I know? He wrote \"I See You\" in creepy letters using the Govee smart home lights in my colleague Jen Tuohy' s backyard. He turned off her outdoor lights, stranding her out in the dark. He turned on the Govee electric kettle in her … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-17T13:00:00+00:00"
     },
     {
       "title": "Teacher fined for taping children's mouths in Swedish preschool class",
@@ -5017,16 +5179,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-17T12:02:26+00:00"
-    },
-    {
-      "title": "Tesla spent 2026 quietly quitting the car business",
-      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of…",
-      "raw_context": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas , earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineering under the hood but no clear reason to exist. The other a gilded two-seater lacking traditional controls like a steering wheel and pedals. Neither is a car in the traditional sense. And neither is currently available for you to buy. Tesla has never had a robust vehicle lineup, but that was because it hardly needed one. The Model S and Model X … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-17T12:00:00+00:00"
     },
     {
       "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
@@ -5069,16 +5221,6 @@
       "published_at": "2026-12-17T11:00:40+00:00"
     },
     {
-      "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
-      "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
-      "summary": "Must have been a lot of red faces in Redmond..",
-      "raw_context": "Microsoft's Raymond Chen explained why notification icons hung around in the Windows notification area until the mouse pointer moved over them. Part of the reason was to shame developers into fixing buggy code. The notification area turned up with Windows 95. It's the area to the far right of the Windows taskbar, next to the clock, and shows a variety of icons. Some come from Windows; others come from third-party applications. Some are orphans, left over when an application doesn't tidy up after itself when it closes. According to Chen, this lingering of icons was the result of an engineering trade-off in Windows 95: \"a bias toward not wasting code and memory to mitigate the effects of people doing things that should have been caught during acceptance testing.\". In those days, Windows didn't have a thread pool (Chen wrote that one wouldn't arrive until Windows 2000), so the Windows Explorer team would have had to come up with their own miniature thread pool. Then Explorer could have…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-17T10:15:00+00:00"
-    },
-    {
       "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
       "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
       "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
@@ -5107,36 +5249,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-17T10:06:00+00:00"
-    },
-    {
-      "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-      "summary": "Commerce Secretary Howard Lutnick will face a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales to China.",
-      "raw_context": "Commerce Secretary Howard Lutnick will face a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales to China.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T10:05:04+00:00"
-    },
-    {
-      "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
-      "url": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
-      "summary": "A City Council vote on Thursday could force Amazon to change its relationships with the firms that use vans and e-cargo bikes to deliver its packages.",
-      "raw_context": "A City Council vote on Thursday could force Amazon to change its relationships with the firms that use vans and e-cargo bikes to deliver its packages.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T10:04:30+00:00"
-    },
-    {
-      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "raw_context": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T10:04:18+00:00"
     },
     {
       "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
@@ -5189,16 +5301,6 @@
       "published_at": "2026-12-17T09:22:27+00:00"
     },
     {
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "raw_context": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-17T06:22:05+00:00"
-    },
-    {
       "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
       "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
       "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent. Four Peruvians at risk of losing their…",
@@ -5207,26 +5309,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-17T05:00:05+00:00"
-    },
-    {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "raw_context": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-17T04:53:24+00:00"
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "raw_context": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-17T01:09:22+00:00"
     },
     {
       "title": "How Trump's tariffs are reshaping Irish whiskey sales",
@@ -5267,16 +5349,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-16T21:01:58+00:00"
-    },
-    {
-      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia. The head of Canada ’s spy agency says a…",
-      "raw_context": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia. The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-16T20:48:09+00:00"
     },
     {
       "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
@@ -5449,16 +5521,6 @@
       "published_at": "2026-12-15T15:16:50+00:00"
     },
     {
-      "title": "New York orders utilities to improve encryption, develop manual operation plans",
-      "url": "https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/",
-      "summary": ". Advances in cryptanalysis by artificial intelligence models “pose new threats to cybersecurity systems,” New York utility regulators warned. Utilities…",
-      "raw_context": ". Advances in cryptanalysis by artificial intelligence models “pose new threats to cybersecurity systems,” New York utility regulators warned. Utilities must adopt post-quantum cryptography for the most critical systems by March 15, 2027.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-15T15:13:57+00:00"
-    },
-    {
       "title": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano",
       "url": "https://www.noaa.gov/office-education/epp-msi/news/noaa-academic-partnership-program-honors-legacy-of-congressman-jos-e-serrano",
       "summary": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano. . . The university campuses of the four lead Cooperative Science…",
@@ -5557,16 +5619,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-14T13:33:39+00:00"
-    },
-    {
-      "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
-      "summary": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams. New testing has found microplastics in every…",
-      "raw_context": "Research team conducted tests and found microplastic pollution throughout bay and its rivers and streams. New testing has found microplastics in every water sample pulled from the Chesapeake Bay over the last two years. The Chesapeake Bay watershed is home to 18 million people who draw their water from it, and its rivers and streams. The region holds a diverse ecosystem that stretches about 200 miles (320km) from northern Maryland to southern Virginia , and is among the world’s most productive estuaries. Its brackish saltwater is renowned for shellfish like oysters and blue crabs, the latter of which largely drives its $600m seafood industry, which sends its catch across the globe.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-14T13:00:52+00:00"
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
