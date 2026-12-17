@@ -1017,7 +1017,7 @@
       </div>
 
       <div class="panel">
-        <h2 id="fb-table-title">Chi tiết 2 Flagship Fanpage trong kỳ</h2>
+        <h2 id="fb-table-title">Chi tiết 3 Flagship Fanpage trong kỳ</h2>
         <div class="table-wrap desktop-table">
           <table>
             <thead>
@@ -1038,6 +1038,33 @@
           </table>
         </div>
         <div id="pages-mobile-cards" class="m-card-list"></div>
+      </div>
+
+      <div class="panel panel-stack" id="daily-schedule-panel">
+        <h2>
+          <span class="panel-title-wrap">
+            <span>Lịch chạy hàng ngày &amp; Sức khỏe Cụm (Daily Schedule Dashboard)</span>
+            <span id="daily-schedule-badge" class="badge sky">Đang tải…</span>
+          </span>
+          <span id="daily-schedule-meta" class="sub" style="font-size:11.5px;">Đồng bộ cron-job.org &amp; Composio Cluster 2 / Cluster 3</span>
+        </h2>
+        <div class="table-wrap desktop-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Kênh &amp; Engine</th>
+                <th>Cụm / Composio Health</th>
+                <th>Lịch Cron Hàng Ngày</th>
+                <th>Lần Chạy Kế Tiếp</th>
+                <th class="num">Lần Chạy Gần Nhất &amp; Trạng Thái</th>
+              </tr>
+            </thead>
+            <tbody id="daily-schedule-tbody">
+              <tr><td colspan="5" style="color:var(--muted);text-align:center;padding:18px;">Đang tải lịch chạy hàng ngày…</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div id="daily-schedule-mobile-cards" class="m-card-list"></div>
       </div>
     </section>
 
@@ -1341,6 +1368,10 @@
       "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/ops_summary.json",
       "https://cdn.jsdelivr.net/gh/kenhcatai-jpg/mwn-reels-studio@main/data/ops_summary.json"
     ];
+    const DAILY_SCHEDULE_URLS = [
+      "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/daily_schedule.json",
+      "https://cdn.jsdelivr.net/gh/kenhcatai-jpg/mwn-reels-studio@main/data/daily_schedule.json"
+    ];
     const OPT_DATA_URLS = [
       "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/topic_weights.json",
       "https://cdn.jsdelivr.net/gh/kenhcatai-jpg/mwn-reels-studio@main/data/topic_weights.json"
@@ -1373,13 +1404,15 @@
     const pctStr = (v, tot) => tot > 0 ? `${Math.round((v / tot) * 100)}%` : "0%";
     const PAGE_ID_TO_REF = {
       "1655842717605731": "fb_mwnd",
-      "1509029975620907": "fb_fw"
+      "1509029975620907": "fb_fw",
+      "1590059920848200": "fb_sigd"
     };
     const ACTIVE_PAGE_IDS = new Set(Object.keys(PAGE_ID_TO_REF));
-    const ACTIVE_FB_CHANNELS = new Set(["mwnd", "fw"]);
+    const ACTIVE_FB_CHANNELS = new Set(["mwnd", "fw", "sigd"]);
     const PAGE_COLORS = {
       fb_mwnd: "#E11D48",
-      fb_fw: "#D97706"
+      fb_fw: "#D97706",
+      fb_sigd: "#EF4444"
     };
 
     function mergeReferrers(refs) {
@@ -1461,9 +1494,9 @@
       );
       const pageCount = activePages.length;
       if (pageCount > 0) {
-        document.getElementById("tab-btn-fb").textContent = pageCount <= 2 ? `${pageCount} Flagship Fanpage` : `${pageCount} Fanpage`;
+        document.getElementById("tab-btn-fb").textContent = pageCount <= 3 ? `${pageCount} Flagship Fanpage` : `${pageCount} Fanpage`;
         const fbTitle = document.getElementById("fb-title");
-        if (fbTitle) fbTitle.textContent = pageCount <= 2 ? `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Flagship Fanpage)` : `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Fanpage)`;
+        if (fbTitle) fbTitle.textContent = pageCount <= 3 ? `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Flagship Fanpage)` : `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Fanpage)`;
         const folSub = document.getElementById("k-fol-sub");
         if (folSub) folSub.textContent = `${pageCount} Flagship đang theo dõi`;
         const tblTitle = document.getElementById("fb-table-title");
@@ -1601,9 +1634,9 @@
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
         const col = PAGE_COLORS[refKey] || "#38bdf8";
         const chTag = refKey ? refKey.replace(/^fb_/, "").toUpperCase() : "";
-        const grp = p.account_group || (["mwnd", "fw"].includes(p.channel) ? "acc2" : "acc1");
-        const grpLabel = grp === "acc2" ? "Flagship (acc2)" : "Cụm 1";
-        const grpCol = grp === "acc2" ? "#22d3ee" : "#94a3b8";
+        const grp = p.account_group || (["mwnd", "fw"].includes(p.channel) ? "acc2" : (p.channel === "sigd" ? "acc3" : "acc1"));
+        const grpLabel = grp === "acc2" ? "Flagship (acc2)" : (grp === "acc3" ? "Cluster 3 (acc3)" : "Cụm 1");
+        const grpCol = grp === "acc2" ? "#22d3ee" : (grp === "acc3" ? "#f59e0b" : "#94a3b8");
         const lifeReachTxt = p.lifetime_reach != null ? fmt(p.lifetime_reach) : "—";
         const lifeTip = p.lifetime_reach != null ? `Lũy kế 30 bài: ${fmt(p.lifetime_reach)} reach · ${fmt(p.lifetime_views || 0)} views · ${fmt(p.lifetime_engagement || 0)} tương tác` : "";
         return `
@@ -1804,6 +1837,7 @@
         const utmLabels = {
           fb_mwnd: "MWN Dispatch (fb_mwnd)",
           fb_fw: "Folded World (fb_fw)",
+          fb_sigd: "Signal Desk (fb_sigd)",
           telegram: "Telegram (telegram)",
           instagram: "Instagram (instagram)",
           bsky: "Bluesky (bsky)",
@@ -1811,7 +1845,7 @@
           yt_fw: "YouTube @FoldedWorldv1 (yt_fw)"
         };
         const ALWAYS_SHOW_UTMS = [
-          "fb_mwnd", "fb_fw",
+          "fb_mwnd", "fb_fw", "fb_sigd",
           "youtube", "yt_fw",
           "instagram", "bsky", "telegram"
         ];
@@ -1836,7 +1870,8 @@
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
             const isFlagship = ch === "fb_mwnd" || ch === "fb_fw";
-            const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isFlagship ? "#22d3ee" : "#94a3b8"};color:${isFlagship ? "#22d3ee" : "#94a3b8"};">${isFlagship ? "Flagship (acc2)" : "Cụm 1"}</span>` : "";
+            const isAcc3 = ch === "fb_sigd";
+            const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};color:${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};">${isFlagship ? "Flagship (acc2)" : (isAcc3 ? "Cluster 3 (acc3)" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<tr>
               <td class="mono">${esc(chLabel)}${grpTag}${noTrafficTag}</td>
@@ -1860,7 +1895,8 @@
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
             const isFlagship = ch === "fb_mwnd" || ch === "fb_fw";
-            const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isFlagship ? "#22d3ee" : "#94a3b8"};color:${isFlagship ? "#22d3ee" : "#94a3b8"};">${isFlagship ? "Flagship (acc2)" : "Cụm 1"}</span>` : "";
+            const isAcc3 = ch === "fb_sigd";
+            const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};color:${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};">${isFlagship ? "Flagship (acc2)" : (isAcc3 ? "Cluster 3 (acc3)" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<div class="m-card">
               <div class="m-card-head">
@@ -2309,7 +2345,91 @@
       .catch(() => { document.getElementById("web-meta-line").textContent = "Chưa tải được dữ liệu sức khỏe Website — vui lòng tải lại sau 30 giây."; });
     fetchJsonWithFallback(YT_DATA_URLS).then(d => { ytData = d; renderYT(); })
       .catch(() => { document.getElementById("yt-meta-line").textContent = "Chưa tải được dữ liệu YouTube — vui lòng tải lại sau 30 giây."; });
-    fetchJsonWithFallback(OPS_DATA_URLS).then(d => { if (d) { opsData = d; renderOpsBar(); } })
+    let scheduleData = null;
+
+    function renderDailySchedule() {
+      const tbody = document.getElementById("daily-schedule-tbody");
+      const mCards = document.getElementById("daily-schedule-mobile-cards");
+      const badge = document.getElementById("daily-schedule-badge");
+      const meta = document.getElementById("daily-schedule-meta");
+      if (!tbody) return;
+
+      const rows = (opsData && Array.isArray(opsData.daily_schedule) && opsData.daily_schedule.length)
+        ? opsData.daily_schedule
+        : (scheduleData && Array.isArray(scheduleData.schedules) ? scheduleData.schedules : []);
+
+      if (!rows.length) {
+        if (badge) badge.textContent = "Chờ đồng bộ";
+        tbody.innerHTML = '<tr><td colspan="5" style="color:var(--muted);text-align:center;padding:18px;">Chưa có dữ liệu lịch chạy hàng ngày.</td></tr>';
+        if (mCards) mCards.innerHTML = "";
+        return;
+      }
+
+      const activeCnt = rows.filter(r => (r.cluster_status || "") !== "paused").length;
+      if (badge) {
+        badge.className = "badge";
+        badge.textContent = `${activeCnt}/${rows.length} luồng đang bật`;
+      }
+      if (meta) {
+        const ts = (opsData && opsData.updated_at) || (scheduleData && scheduleData.updated_at) || "";
+        meta.textContent = ts ? `Cập nhật ${fmtTimestamp(ts)} · Múi giờ Asia/Ho_Chi_Minh (VN) & US ET` : "Đồng bộ cron-job.org & Composio";
+      }
+
+      const stBadge = st => {
+        const s = String(st || "").toLowerCase();
+        const cls = (s === "ok" || s === "active") ? "" : (s === "warn" || s === "scheduled" ? "warn" : (s === "paused" ? "sky" : "err"));
+        return `<span class="badge ${cls}">${esc(st || "unknown")}</span>`;
+      };
+
+      tbody.innerHTML = rows.map(r => {
+        const healthOk = r.token_health === "ok" || r.token_health === "active";
+        const healthTxt = `${r.cluster || "—"} · ${r.connection_id || "—"}`;
+        const nextTxt = r.next_run_vn ? fmtTimestamp(r.next_run_vn) : "—";
+        const lastTxt = r.last_run_at ? fmtTimestamp(r.last_run_at) : "Chưa có";
+        return `<tr>
+          <td>
+            <div><strong>${esc(r.name)}</strong> <span class="mono" style="font-size:11px;color:var(--muted);">(${esc(r.channel)})</span></div>
+            <div class="mono" style="font-size:11px;color:var(--muted);">${esc(r.engine_standard || "")} · ID ${esc(r.page_id || "—")}</div>
+          </td>
+          <td>
+            <div>${stBadge(r.token_health || r.cluster_status)} <span class="mono" style="font-size:11px;">${esc(healthTxt)}</span></div>
+            <div class="mono" style="font-size:11px;color:${healthOk ? "var(--green)" : "var(--amber)"};">${esc(r.composio_key_env || "")}</div>
+          </td>
+          <td>
+            <div>${esc(r.schedule_label_vn || "—")}</div>
+            <div class="mono" style="font-size:11px;color:var(--muted);">${esc(r.schedule_label_us || "")} · Cron #${esc(r.cron_job_id || "—")}</div>
+          </td>
+          <td class="mono">${esc(nextTxt)}</td>
+          <td class="num">
+            <div>${stBadge(r.last_run_status)} <span class="mono" style="font-size:11px;">${esc(lastTxt)}</span></div>
+            <div class="mono" style="font-size:11px;color:var(--muted);">${esc(r.last_run_detail || `${r.posts_24h || 0}/24h · ${r.posts_7d || 0}/7d`)}</div>
+          </td>
+        </tr>`;
+      }).join("");
+
+      if (mCards) {
+        mCards.innerHTML = rows.map(r => {
+          const nextTxt = r.next_run_vn ? fmtTimestamp(r.next_run_vn) : "—";
+          const lastTxt = r.last_run_at ? fmtTimestamp(r.last_run_at) : "Chưa có";
+          return `<div class="m-card">
+            <div class="m-card-head">
+              <span style="font-weight:700;color:var(--text);">${esc(r.name)} <span class="mono" style="font-size:11px;color:var(--muted);">(${esc(r.cluster)})</span></span>
+              ${stBadge(r.last_run_status)}
+            </div>
+            <div class="m-card-metrics cols-2">
+              <div class="m-metric"><div class="m-metric-lbl">Lịch Cron VN</div><div class="m-metric-val">${esc(r.schedule_label_vn || "—")}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Kế tiếp</div><div class="m-metric-val">${esc(nextTxt)}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Cluster Health</div><div class="m-metric-val">${esc(r.token_health || "active")} (${esc(r.connection_id || "—")})</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Gần nhất</div><div class="m-metric-val muted">${esc(lastTxt)}</div></div>
+            </div>
+          </div>`;
+        }).join("");
+      }
+    }
+
+    fetchJsonWithFallback(OPS_DATA_URLS).then(d => { if (d) { opsData = d; renderOpsBar(); renderDailySchedule(); } })
+      .catch(() => {});
+    fetchJsonWithFallback(DAILY_SCHEDULE_URLS).then(d => { if (d) { scheduleData = d; renderDailySchedule(); } })
       .catch(() => {});
     fetchJsonWithFallback(OPT_DATA_URLS).then(d => {
       if (d) { optData = d; renderOptimizer(); }
