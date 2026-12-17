@@ -81,6 +81,7 @@ GUIDES = [
         "slug": "best-72-hour-blackout-power-outage-kit",
         "kicker": "GRID & BLACKOUT READINESS",
         "title": "Best 72-Hour Blackout & Power Outage Kit (2026 U.S. Household Guide)",
+        "seo_title": "Best 72-Hour Blackout & Power Outage Kit (2026) — MWN",
         "desc": "A practical, no-fluff 72-hour power outage kit covering backup phone power, vehicle recovery, and off-grid water boiling for U.S. grid blackouts.",
         "scenario": "grid_outage",
         "products": ["power1024", "auvely", "voltsafe", "stormstove", "highcountry"],
@@ -101,6 +102,7 @@ GUIDES = [
         "slug": "emergency-water-filtration-storage-guide",
         "kicker": "WATER & SANITATION",
         "title": "Emergency Water Filtration & Storage Guide (3-Day to 2-Week Plan)",
+        "seo_title": "Emergency Water Filtration & Storage Guide (2026) — MWN",
         "desc": "How much emergency water U.S. households really need for blackouts, floods, and boil-water notices—plus how to boil and store water safely off-grid.",
         "scenario": "grid_outage",
         "products": ["stormstove", "highcountry", "auvely"],
@@ -121,6 +123,7 @@ GUIDES = [
         "slug": "solar-power-bank-emergency-charging-guide",
         "kicker": "OFF-GRID POWER",
         "title": "Emergency Power Bank & Off-Grid Charging Guide for Outages",
+        "seo_title": "Emergency Power Bank & Off-Grid Charging Guide — MWN",
         "desc": "How to size portable emergency power banks and 4-in-1 jump starters so phones, NOAA radios, and emergency lights never go dark during U.S. outages.",
         "scenario": "grid_outage",
         "products": ["auvely", "voltsafe", "stormstove"],
@@ -141,6 +144,7 @@ GUIDES = [
         "slug": "hurricane-severe-storm-evacuation-go-bag-checklist",
         "kicker": "HURRICANE & STORM PREP",
         "title": "Hurricane & Severe Storm Evacuation Go-Bag Checklist (72-Hour Plan)",
+        "seo_title": "72-Hour Hurricane Evacuation Go-Bag Checklist — MWN",
         "desc": "What to pack in a 72-hour hurricane evacuation go-bag: vehicle readiness, backup phone power, waterproof documents, and family storm cooking gear.",
         "scenario": "hurricane",
         "products": ["auvely", "voltsafe", "highcountry", "stormstove"],
@@ -161,6 +165,7 @@ GUIDES = [
         "slug": "winter-freeze-ice-storm-home-survival-kit",
         "kicker": "WINTER FREEZE & ICE STORMS",
         "title": "Winter Freeze & Ice Storm Home Survival Kit (Sub-Zero Blackout Guide)",
+        "seo_title": "Winter Freeze & Ice Storm Home Survival Kit — MWN",
         "desc": "How to prepare your home and vehicle for sub-zero blizzards and ice-storm blackouts: cold-weather power, off-grid hot meals, and dead-battery recovery.",
         "scenario": "winter_freeze",
         "products": ["auvely", "stormstove", "voltsafe", "highcountry"],
@@ -287,7 +292,7 @@ def build_guide_html(g: dict, now_iso: str) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <title>{esc(g["title"])} — MWN Readiness</title>
+  <title>{esc(g.get("seo_title") or g["title"])}</title>
   <meta name="description" content="{esc(g["desc"])}" />
   <link rel="canonical" href="{esc(canonical)}" />
   <link rel="manifest" href="/manifest.webmanifest" />

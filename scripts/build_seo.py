@@ -967,7 +967,8 @@ def build_article_html(
         doc_title = f"{seo_title} — MWN" if len(seo_title) <= 54 else seo_title
         social_title = seo_title
     else:
-        doc_title = f"{a['title']} — MWN"
+        fitted_title = fit_seo_title(a["title"], max_len=60)
+        doc_title = f"{fitted_title} — MWN" if len(fitted_title) <= 54 else fitted_title
         social_title = a["title"]
 
     return f"""<!DOCTYPE html>
@@ -1441,6 +1442,77 @@ def build_llms_txt(selected: list[tuple[dict, str]]) -> str:
     return "\n".join(lines) + "\n"
 
 
+_REL_STOPWORDS = frozenset({
+    "the", "and", "for", "with", "that", "this", "from", "into", "over", "after",
+    "about", "under", "what", "when", "where", "which", "while", "will", "would",
+    "could", "should", "have", "been", "being", "their", "there", "these", "those",
+    "your", "more", "than", "says", "said", "amid", "near", "how", "why",
+})
+
+
+def select_related_articles(
+    selected: list[tuple[dict, str]],
+    idx: int,
+    by_cat: dict[str, list[int]],
+    count: int = 4,
+) -> list[tuple[dict, str]]:
+    """Select related articles with circular category neighbors + global Hamiltonian cycle so 0 pages are orphaned."""
+    n = len(selected)
+    if n <= 1:
+        return []
+    a, _ = selected[idx]
+    cat = a.get("category", "")
+    cat_idxs = by_cat.get(cat, [])
+    chosen_idxs: list[int] = []
+    seen = {idx}
+
+    def _add(cand: int) -> None:
+        if cand not in seen and len(chosen_idxs) < count:
+            seen.add(cand)
+            chosen_idxs.append(cand)
+
+    pos = cat_idxs.index(idx) if idx in cat_idxs else -1
+    if pos != -1:
+        if len(cat_idxs) > 1:
+            _add(cat_idxs[(pos + 1) % len(cat_idxs)])
+        if len(cat_idxs) > 2:
+            _add(cat_idxs[(pos - 1) % len(cat_idxs)])
+
+    # Guaranteed global Hamiltonian cycle link so even singleton categories get >=1 inbound link
+    _add((idx + 1) % n)
+
+    if len(chosen_idxs) < count and len(cat_idxs) > 1:
+        title_tokens = {
+            t for t in re.findall(r"[a-z0-9]+", str(a.get("title") or "").lower())
+            if len(t) >= 4 and t not in _REL_STOPWORDS
+        }
+        cands: list[tuple[int, int, int]] = []
+        m = len(cat_idxs)
+        for c_pos, c_idx in enumerate(cat_idxs):
+            if c_idx in seen:
+                continue
+            c_title = str(selected[c_idx][0].get("title") or "").lower()
+            c_tokens = {
+                t for t in re.findall(r"[a-z0-9]+", c_title)
+                if len(t) >= 4 and t not in _REL_STOPWORDS
+            }
+            overlap = len(title_tokens & c_tokens)
+            dist = (c_pos - pos) % m if pos != -1 else c_pos
+            cands.append((overlap, -dist, c_idx))
+        cands.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        for _, _, c_idx in cands:
+            _add(c_idx)
+            if len(chosen_idxs) >= count:
+                break
+
+    step = 2
+    while len(chosen_idxs) < min(count, n - 1) and step < n:
+        _add((idx + step) % n)
+        step += 1
+
+    return [selected[i] for i in chosen_idxs[:count]]
+
+
 def main():
     news = json.loads(Path("data/news.json").read_text(encoding="utf-8"))
     art_path = Path("data/articles.json")
@@ -1508,11 +1580,13 @@ def main():
             cid = infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), reports.get(a["url"]))
             readiness_by_cluster.setdefault(cid, []).append((a, slug))
 
+    by_cat: dict[str, list[int]] = {}
+    for c_idx, (ca, _) in enumerate(selected):
+        by_cat.setdefault(ca.get("category", ""), []).append(c_idx)
+
     written_html = 0
-    for a, slug in selected:
-        related = [(ra, rslug) for ra, rslug in selected if rslug != slug and ra["category"] == a["category"]][:4]
-        if len(related) < 4:
-            related += [(ra, rslug) for ra, rslug in selected if rslug != slug and (ra, rslug) not in related][: 4 - len(related)]
+    for idx, (a, slug) in enumerate(selected):
+        related = select_related_articles(selected, idx, by_cat, count=4)
         cluster_sibs: list[tuple[dict, str]] = []
         if (a.get("category") or "").strip().lower() == "readiness":
             cid = infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), reports.get(a["url"]))

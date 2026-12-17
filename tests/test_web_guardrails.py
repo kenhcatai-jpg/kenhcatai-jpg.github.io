@@ -1,9 +1,10 @@
+import html
 import re
 import subprocess
 import sys
 import tempfile
 import unittest
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from unittest.mock import patch
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -11,7 +12,9 @@ SCRIPTS_DIR = REPO_ROOT / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+import build_seo as bs
 import check_undefined_names as cun
+import editorial_guard as eg
 import fetch_feeds as ff
 
 FORBIDDEN_PUBLIC_PREFIXES = (
@@ -163,6 +166,112 @@ def parse_it(raw: str) -> dict:
         self.assertIn("RETIRED_OPS_KEYS", dash)
         self.assertIn("fb_reels_acc2", dash)
         self.assertIn("fb_reels_acc3", dash)
+
+    def test_select_related_articles_eliminates_orphans(self):
+        selected = [
+            ({"title": f"US grid power alert story {i}", "category": "US & Canada" if i < 6 else ("Business" if i < 11 else "World")}, f"story-{i}")
+            for i in range(12)
+        ]
+        by_cat: dict[str, list[int]] = {}
+        for idx, (art, _) in enumerate(selected):
+            by_cat.setdefault(art["category"], []).append(idx)
+
+        inbound = {s: 0 for _, s in selected}
+        for idx, (_, slug) in enumerate(selected):
+            rel = bs.select_related_articles(selected, idx, by_cat, count=4)
+            rel_slugs = [rslug for _, rslug in rel]
+            self.assertEqual(len(rel_slugs), 4)
+            self.assertEqual(len(set(rel_slugs)), 4)
+            self.assertNotIn(slug, rel_slugs)
+            for rslug in rel_slugs:
+                inbound[rslug] += 1
+
+        self.assertTrue(all(cnt >= 1 for cnt in inbound.values()), f"Orphaned slugs: {inbound}")
+
+    def test_fit_meta_description_skips_injected_boilerplate(self):
+        paras = [
+            "Affected residents can monitor [live Texas weather alerts and 72-hour blackout checklist](/alerts/texas.html).",
+            "Texas grid regulators launched a residential virtual power plant pilot to stabilize peak summer demand across 12,000 homes.",
+        ]
+        desc = eg.fit_meta_description("", paras, "Texas Virtual Power Plant Pilot", min_len=90, max_len=155)
+        self.assertNotIn("Affected residents can monitor", desc)
+        self.assertIn("virtual power plant", desc.lower())
+
+    @staticmethod
+    def _sitemap_paths() -> list[tuple[str, str]]:
+        sm_txt = (REPO_ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        return re.findall(r"<loc>(https://mwnwire\.live([^<]*))</loc>", sm_txt)
+
+    @staticmethod
+    def _url_to_file(path: str) -> Path:
+        return REPO_ROOT / "index.html" if path in ("", "/") else REPO_ROOT / path.lstrip("/")
+
+    def test_sitemap_has_zero_orphan_pages(self):
+        sm_urls = self._sitemap_paths()
+        all_paths = {(p or "/") for _, p in sm_urls}
+        inbound = {p: 0 for p in all_paths}
+
+        for _, path in sm_urls:
+            cur = path or "/"
+            f = self._url_to_file(path)
+            self.assertTrue(f.exists(), f"Missing sitemap file: {path}")
+            txt = f.read_text(encoding="utf-8", errors="ignore")
+            for href in re.findall(r'href="([^"#?]+)"', txt, re.I):
+                if href.startswith("https://mwnwire.live"):
+                    target = href[len("https://mwnwire.live"):] or "/"
+                elif href.startswith("/"):
+                    target = href
+                elif href.startswith("../"):
+                    target = "/" + href[3:]
+                elif href.endswith(".html"):
+                    bd = "/" + str(PurePosixPath(cur).parent).lstrip("/.")
+                    target = ("" if bd == "/" else bd) + "/" + href
+                else:
+                    continue
+                if target in ("/index.html", ""):
+                    target = "/"
+                if target in inbound and target != cur:
+                    inbound[target] += 1
+
+        orphans = [p for p, cnt in inbound.items() if p != "/" and cnt == 0]
+        self.assertEqual(orphans, [], f"Found orphan pages in sitemap: {orphans[:10]}")
+
+    def test_sitemap_pages_seo_invariants(self):
+        sm_urls = self._sitemap_paths()
+        seen_titles: dict[str, str] = {}
+        seen_descs: dict[str, str] = {}
+
+        for full_url, path in sm_urls:
+            cur = path or "/"
+            f = self._url_to_file(path)
+            self.assertTrue(f.exists(), f"Missing sitemap file: {path}")
+            txt = f.read_text(encoding="utf-8", errors="ignore")
+
+            m_rob = re.search(r'<meta\s+name="robots"\s+content="([^"]+)"', txt, re.I)
+            if m_rob is not None:
+                self.assertNotIn("noindex", m_rob.group(1).lower(), f"Noindex in sitemap: {cur}")
+
+            m_can = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', txt, re.I)
+            self.assertIsNotNone(m_can, f"Missing canonical: {cur}")
+            self.assertEqual(m_can.group(1).rstrip("/"), full_url.rstrip("/"), f"Canonical mismatch: {cur}")
+
+            h1s = re.findall(r"<h1\b", txt, re.I)
+            self.assertEqual(len(h1s), 1, f"Expected exactly 1 <h1> on {cur}, found {len(h1s)}")
+
+            m_t = re.search(r"<title>(.*?)</title>", txt, re.S | re.I)
+            self.assertIsNotNone(m_t, f"Missing <title>: {cur}")
+            title = html.unescape(re.sub(r"\s+", " ", m_t.group(1)).strip())
+            self.assertNotIn(title, seen_titles, f"Duplicate title {title!r} on {cur} and {seen_titles.get(title)}")
+            seen_titles[title] = cur
+            if cur.startswith(("/articles/", "/guides/")):
+                self.assertLessEqual(len(title), 65, f"Title too long ({len(title)} chars) on {cur}: {title}")
+
+            m_d = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', txt, re.I)
+            self.assertIsNotNone(m_d, f"Missing meta description: {cur}")
+            desc = html.unescape(m_d.group(1).strip())
+            self.assertTrue(bool(desc), f"Empty meta description: {cur}")
+            self.assertNotIn(desc, seen_descs, f"Duplicate meta desc on {cur} and {seen_descs.get(desc)}: {desc}")
+            seen_descs[desc] = cur
 
 
 if __name__ == "__main__":

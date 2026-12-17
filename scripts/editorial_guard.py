@@ -554,6 +554,12 @@ def make_meta_description(preferred: str = "", paragraphs: list[str] | None = No
     return make_card_summary(paragraphs or [], pref, title, max_len=max_len)
 
 
+_META_BOILERPLATE_RE = re.compile(
+    r"^(?:affected residents can monitor\b|for step-by-step kit sizing,\s*review our\b|see also our related readiness guide:)",
+    re.IGNORECASE,
+)
+
+
 def fit_meta_description(
     preferred: str = "",
     paragraphs: list[str] | None = None,
@@ -563,6 +569,8 @@ def fit_meta_description(
 ) -> str:
     """Fit a clean meta description into [min_len, max_len] (140-155 chars) without unnecessary ellipsis."""
     text = sanitize_card_summary(preferred)
+    if text and _META_BOILERPLATE_RE.search(text):
+        text = ""
     body_pool: list[str] = []
     for p in paragraphs or []:
         clean = sanitize_card_summary(str(p or ""))
@@ -570,7 +578,7 @@ def fit_meta_description(
             continue
         for sent in _split_sentences(clean):
             s = sent.strip()
-            if len(s) >= 20:
+            if len(s) >= 20 and not _META_BOILERPLATE_RE.search(s):
                 body_pool.append(s)
 
     impact_pats = re.compile(r"(\$[\d,.]+|\d+(?:\.\d+)?%|\b\d{2,}\b|\bU\.S\.|\bAmerican|\bhousehold|\bgrid|\bpower|\bbill|\bfamil)", re.I)
