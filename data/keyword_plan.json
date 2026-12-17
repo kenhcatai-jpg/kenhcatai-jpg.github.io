@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:08:40.375504+00:00",
+  "updated_at": "2026-12-17T22:33:01.942287+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -21,14 +21,14 @@
   },
   "stats": {
     "total": 27,
-    "queued": 18,
-    "published": 9,
+    "queued": 17,
+    "published": 10,
     "update_existing": 0,
     "excluded_commercial": 10,
     "by_cluster": {
       "water_filtration": {
-        "queued": 4,
-        "published": 0,
+        "queued": 3,
+        "published": 1,
         "update_existing": 0
       },
       "solar_power_bank": {
@@ -78,7 +78,9 @@
       "photo_query": "how to boil water during power outage emergency drinking water storage bottles",
       "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
       "priority_score": 119.6,
-      "status": "queued"
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/how-to-boil-water-during-power-outage-a7bd8a.html",
+      "published_at": "2026-12-17T22:33:01.942287+00:00"
     },
     {
       "id": "how-to-make-baby-formula-in-a-power-cut",
