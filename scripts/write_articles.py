@@ -5,7 +5,7 @@ Automated Newsroom Article Writer for MWN (runs in GitHub Actions).
 - Dynamic 3-5 paragraph structure with "Why it matters" U.S. reader angle
 - Strict anti-AI cliché rules + 100% factual grounding (never invents quotes/stats)
 - Permanent article archive (no 120-article cap)
-- Multi-key rotation via GEMINI_API_KEYS on gemini-3-flash-preview
+- Multi-key rotation via GEMINI_API_KEYS on gemini-4-hydrogen (fallback 3.8-flash -> 3.6-flash -> 3.5-flash-lite)
 """
 import argparse
 import json
@@ -23,7 +23,7 @@ import media_engine
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 API_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
 MODEL_CHAIN = eg.build_model_chain(MODEL)
 MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "2"))
 MAX_DAILY_ARTICLES = int(os.environ.get("MAX_DAILY_ARTICLES", "18"))
@@ -343,10 +343,10 @@ def generate_article(
         payload = json.dumps({
             "systemInstruction": {"parts": [{"text": sys_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-            "generationConfig": {"temperature": 0.72, "maxOutputTokens": 4096, "responseMimeType": "application/json"},
+            "generationConfig": {"temperature": 0.72, "maxOutputTokens": 16384, "responseMimeType": "application/json"},
         }).encode("utf-8")
 
-        parsed = eg.call_gemini_json(payload, API_KEYS, MODEL_CHAIN, key_idx, timeout=45)
+        parsed = eg.call_gemini_json(payload, API_KEYS, MODEL_CHAIN, key_idx, timeout=50)
 
         if not parsed or not isinstance(parsed.get("paragraphs"), list):
             if status_out is not None:

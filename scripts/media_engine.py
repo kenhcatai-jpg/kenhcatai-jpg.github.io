@@ -63,9 +63,10 @@ _load_local_env()
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 GEMINI_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
 GEMINI_MODELS = list(dict.fromkeys([
-    os.environ.get("GEMINI_VISION_MODEL", "gemini-2.5-flash-lite"),
-    "gemini-2.5-flash",
-    "gemini-3-flash-preview",
+    os.environ.get("GEMINI_VISION_MODEL", "gemini-3.8-flash"),
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
 ]))
 KEY_IDX = [0]
 _MODEL_COOLDOWN: dict[str, float] = {}
@@ -426,6 +427,13 @@ def _gemini_json_call(system_prompt: str, parts: list[dict], max_tokens: int = 1
             "responseMimeType": "application/json",
             "maxOutputTokens": max_tokens,
         }
+        if model_name.startswith("gemini-4-") or "3.8" in model_name:
+            gen_cfg["thinkingConfig"] = {"thinkingLevel": "LOW"}
+            gen_cfg["maxOutputTokens"] = max(max_tokens, 2048)
+            if model_name.startswith("gemini-4-"):
+                gen_cfg.pop("temperature", None)
+        elif "3.6" in model_name or "3.5-flash-lite" in model_name:
+            gen_cfg["thinkingConfig"] = {"thinkingLevel": "MINIMAL"}
 
         payload = json.dumps({
             "systemInstruction": {"parts": [{"text": system_prompt}]},
@@ -450,7 +458,10 @@ def _gemini_json_call(system_prompt: str, parts: list[dict], max_tokens: int = 1
             try:
                 with urllib.request.urlopen(req, timeout=25) as r:
                     data = json.loads(r.read().decode("utf-8"))
-                txt = data["candidates"][0]["content"]["parts"][0]["text"]
+                parts_out = (data.get("candidates") or [{}])[0].get("content", {}).get("parts") or []
+                txt = "".join(p.get("text", "") for p in parts_out if not p.get("thought") and p.get("text"))
+                if not txt and parts_out:
+                    txt = parts_out[0].get("text", "")
                 parsed = _extract_json_obj(txt)
                 if parsed is not None:
                     return parsed
@@ -466,7 +477,11 @@ def _gemini_json_call(system_prompt: str, parts: list[dict], max_tokens: int = 1
                     continue
                 rate_limited = False
                 attempts += 1
-            except Exception:
+            except Exception as e:
+                if isinstance(e, (TimeoutError, urllib.error.URLError)):
+                    _MODEL_COOLDOWN[model_name] = time.time() + 60.0
+                    rate_limited = False
+                    break
                 rate_limited = False
                 attempts += 1
         if rate_limited:

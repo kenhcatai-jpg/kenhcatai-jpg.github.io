@@ -48,7 +48,7 @@ GSC_MIN_IMPRESSIONS = int(os.environ.get("GSC_MIN_IMPRESSIONS", "2"))
 
 RAW_KEYS = os.environ.get("GEMINI_API_KEYS", "") or os.environ.get("GEMINI_API_KEY", "")
 API_KEYS = list(dict.fromkeys(k.strip() for k in RAW_KEYS.split(",") if k.strip()))
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
 MODEL_CHAIN = eg.build_model_chain(MODEL)
 
 _UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
@@ -670,10 +670,10 @@ def generate_evergreen_article(topic: dict, key_idx: list[int]) -> dict | None:
         payload = json.dumps({
             "systemInstruction": {"parts": [{"text": sys_prompt}]},
             "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-            "generationConfig": {"temperature": 0.65, "responseMimeType": "application/json"},
+            "generationConfig": {"temperature": 0.65, "maxOutputTokens": 16384, "responseMimeType": "application/json"},
         }).encode("utf-8")
 
-        parsed = eg.call_gemini_json(payload, API_KEYS, MODEL_CHAIN, key_idx, timeout=45, log_prefix="EVERGREEN")
+        parsed = eg.call_gemini_json(payload, API_KEYS, MODEL_CHAIN, key_idx, timeout=50, log_prefix="EVERGREEN")
         if not parsed or not isinstance(parsed.get("paragraphs"), list):
             return None
 

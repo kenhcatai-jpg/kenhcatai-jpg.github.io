@@ -322,12 +322,56 @@ def is_duplicate_topic(
     return False, ""
 
 
-DEFAULT_GEMINI_MODELS = ("gemini-3-flash-preview", "gemini-2.5-flash", "gemini-2.5-flash-lite")
+DEFAULT_GEMINI_MODELS = (
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+)
 
 
 def build_model_chain(primary_model: str) -> list[str]:
     """Return deduplicated Gemini model fallback chain starting with primary_model."""
     return list(dict.fromkeys([m for m in (primary_model, *DEFAULT_GEMINI_MODELS) if m]))
+
+
+def _extract_gemini_text(data: dict) -> str:
+    """Extract non-thought text parts from a generateContent response."""
+    parts = ((data.get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
+    non_thought = [p.get("text", "") for p in parts if not p.get("thought") and isinstance(p.get("text"), str)]
+    if non_thought:
+        return "".join(non_thought)
+    if parts and isinstance(parts[0].get("text"), str):
+        return parts[0]["text"]
+    return ""
+
+
+def _adapt_payload_for_model(payload_bytes: bytes, model: str) -> bytes:
+    """Adapt generationConfig (thinkingLevel / sampling params) for Gemini 4 and 3.8 compatibility."""
+    try:
+        obj = json.loads(payload_bytes.decode("utf-8"))
+    except Exception:
+        return payload_bytes
+    if not isinstance(obj, dict):
+        return payload_bytes
+    gen_cfg = dict(obj.get("generationConfig") or {})
+    if model.startswith("gemini-4-"):
+        for k in ("temperature", "topP", "topK"):
+            gen_cfg.pop(k, None)
+        tc = dict(gen_cfg.get("thinkingConfig") or {})
+        lvl = str(tc.get("thinkingLevel") or "").strip().upper()
+        if not lvl:
+            tc["thinkingLevel"] = "MEDIUM"
+        elif lvl == "MINIMAL":
+            tc["thinkingLevel"] = "LOW"
+        gen_cfg["thinkingConfig"] = tc
+    elif "3.8" in model:
+        tc = dict(gen_cfg.get("thinkingConfig") or {})
+        if str(tc.get("thinkingLevel") or "").strip().upper() == "MINIMAL":
+            tc["thinkingLevel"] = "LOW"
+            gen_cfg["thinkingConfig"] = tc
+    obj["generationConfig"] = gen_cfg
+    return json.dumps(obj).encode("utf-8")
 
 
 def call_gemini_json(
@@ -344,6 +388,7 @@ def call_gemini_json(
     temp_model_idx = state[0]
     while temp_model_idx < len(models):
         model = models[temp_model_idx]
+        model_payload = _adapt_payload_for_model(payload_bytes, model)
         start_key = state[1] if temp_model_idx == state[0] else 0
         key_idx = start_key
         overloaded_5xx = False
@@ -352,7 +397,7 @@ def call_gemini_json(
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
             req = urllib.request.Request(
                 url,
-                data=payload_bytes,
+                data=model_payload,
                 method="POST",
                 headers={"Content-Type": "application/json", "User-Agent": ua},
             )
@@ -361,7 +406,7 @@ def call_gemini_json(
                 try:
                     with urllib.request.urlopen(req, timeout=timeout) as resp:
                         data = json.loads(resp.read().decode("utf-8"))
-                    raw = data["candidates"][0]["content"]["parts"][0]["text"]
+                    raw = _extract_gemini_text(data)
                     try:
                         return json.loads(raw)
                     except json.JSONDecodeError as je:
@@ -406,6 +451,11 @@ def call_gemini_json(
                         key_idx = len(api_keys)
                         break
                     raise
+                except (TimeoutError, urllib.error.URLError, OSError) as e:
+                    print(f"[{pfx}TIMEOUT/NET] {model} Key #{key_idx + 1} failed ({type(e).__name__}: {e}), trying next model...")
+                    hit_5xx = True
+                    overloaded_5xx = True
+                    break
             if hit_5xx:
                 break
         if overloaded_5xx:

@@ -276,6 +276,72 @@ def parse_it(raw: str) -> dict:
             self.assertNotIn(desc, seen_descs, f"Duplicate meta desc on {cur} and {seen_descs.get(desc)}: {desc}")
             seen_descs[desc] = cur
 
+    def test_gemini_model_chains_and_timeout_thought_fallback(self):
+        import json
+        import media_engine as me
+        import write_articles as wa
+        import write_evergreen_seo as wes
+
+        self.assertEqual(
+            eg.DEFAULT_GEMINI_MODELS,
+            ("gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"),
+        )
+        self.assertEqual(wa.MODEL, "gemini-4-hydrogen")
+        self.assertEqual(wes.MODEL, "gemini-4-hydrogen")
+        self.assertEqual(me.GEMINI_MODELS, ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"])
+
+        dead_models = ("gemini-3.1-flash-lite-preview", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-3-flash-preview")
+        for py_file in SCRIPTS_DIR.glob("*.py"):
+            txt = py_file.read_text(encoding="utf-8", errors="ignore")
+            for dead in dead_models:
+                self.assertNotIn(dead, txt, f"Dead/deprecated model {dead!r} still referenced in {py_file.name}")
+
+        # Verify _adapt_payload_for_model strips sampling params on gemini-4-* and upgrades MINIMAL -> LOW on 4 / 3.8
+        raw_payload = json.dumps({
+            "contents": [{"role": "user", "parts": [{"text": "hi"}]}],
+            "generationConfig": {"temperature": 0.7, "topP": 0.9, "thinkingConfig": {"thinkingLevel": "MINIMAL"}},
+        }).encode("utf-8")
+        p4 = json.loads(eg._adapt_payload_for_model(raw_payload, "gemini-4-hydrogen").decode("utf-8"))
+        self.assertNotIn("temperature", p4["generationConfig"])
+        self.assertNotIn("topP", p4["generationConfig"])
+        self.assertEqual(p4["generationConfig"]["thinkingConfig"]["thinkingLevel"], "LOW")
+        p38 = json.loads(eg._adapt_payload_for_model(raw_payload, "gemini-3.8-flash").decode("utf-8"))
+        self.assertEqual(p38["generationConfig"]["thinkingConfig"]["thinkingLevel"], "LOW")
+
+        # Verify call_gemini_json falls back on TimeoutError and ignores thought parts
+        seen_urls = []
+        class _FakeResp:
+            def __init__(self, body: bytes):
+                self._b = body
+            def read(self):
+                return self._b
+            def __enter__(self):
+                return self
+            def __exit__(self, *a):
+                return False
+
+        def fake_urlopen(req, timeout=30):
+            seen_urls.append(req.full_url)
+            if "gemini-4-hydrogen" in req.full_url:
+                raise TimeoutError("timed out")
+            return _FakeResp(json.dumps({
+                "candidates": [{
+                    "content": {
+                        "parts": [
+                            {"thought": True, "text": "internal reasoning"},
+                            {"text": '{"paragraphs": ["ok"]}'},
+                        ]
+                    }
+                }]
+            }).encode("utf-8"))
+
+        state = [0, 0]
+        with patch("urllib.request.urlopen", side_effect=fake_urlopen):
+            res = eg.call_gemini_json(raw_payload, ["k1"], ["gemini-4-hydrogen", "gemini-3.8-flash"], state)
+        self.assertEqual(res, {"paragraphs": ["ok"]})
+        self.assertEqual(len(seen_urls), 2)
+        self.assertIn("gemini-3.8-flash", seen_urls[1])
+
 
 if __name__ == "__main__":
     unittest.main()
