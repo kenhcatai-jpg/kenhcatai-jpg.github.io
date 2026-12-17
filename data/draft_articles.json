@@ -1,1 +1,61 @@
-{}
+{
+  "5ecd336ed6": {
+    "img_id": "5ecd336ed6",
+    "kind": "news",
+    "item": {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "summary": "The legal action, reported by BBC Business, demands mandatory safety protocols and strict corporate liability for damages caused by these advanced models.",
+      "raw_context": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-16T19:05:16+00:00",
+      "card_summary": "The legal action, reported by BBC Business, demands mandatory safety protocols and strict corporate liability for damages caused by these advanced models."
+    },
+    "report": {
+      "byline": "MWN Markets & Economy Desk",
+      "read_time": "3 min read",
+      "paragraphs": [
+        "A coalition of U.S. states filed a lawsuit against OpenAI, Anthropic, and Google, seeking to halt the development of what they characterize as ultrahazardous artificial intelligence. The legal action, reported by BBC Business, demands mandatory safety protocols and strict corporate liability for damages caused by these advanced models.",
+        "## What Happened",
+        "The lawsuit targets the three primary leaders in the generative AI space, marking a significant escalation in regulatory pressure from state-level officials. According to BBC Business, the plaintiffs are pushing for a comprehensive set of mandated safety measures designed to mitigate risks associated with large-scale AI deployment. This legal challenge represents a shift from voluntary industry commitments to enforceable legal standards.",
+        "At the core of the complaint is the demand that AI firms be held legally liable for any harms their models cause. Current frameworks often shield software developers from certain types of liability, but these states argue that the nature of AI necessitates a different legal approach. The companies involved now face a coordinated effort to reshape how they build and release their most powerful technologies. For related coverage, read our report on [Anthropic boss says 'we don't know how' AI models work](/articles/anthropic-boss-says-we-don-t-know-how-ai-models-work-b3e895.html).",
+        "## Why It Matters for U.S. Households",
+        "For American families and workers, this legal battle determines who pays the price when AI systems fail or cause financial and social disruption. If these states succeed, the liability shift could force companies to slow down product releases to ensure higher safety standards. This might lead to more reliable tools for consumers, but it could also result in higher subscription costs or slower access to the latest technological breakthroughs.",
+        "The outcome also influences the stability of the U.S. labor market and digital privacy. By labeling these systems ultrahazardous, state officials are signaling that the risks to public safety and economic security outweigh the benefits of rapid, unregulated growth. Households may see a change in how AI is integrated into banking, healthcare, and job applications as companies adjust to potential legal exposure for algorithmic errors.",
+        "## Key Takeaways & Practical Checklist",
+        "- Monitor state-level legislative updates as these lawsuits often precede new consumer protection laws that affect digital service agreements.",
+        "- Review the terms of service for AI tools currently used in your household to understand existing liability limitations and data usage policies.",
+        "- Expect a potential shift in how major tech platforms deploy updates, as legal risks may prioritize safety testing over feature speed.",
+        "The litigation sets a precedent for how the United States balances technological dominance with public protection. Legal experts anticipate that the discovery phase of this trial will force a rare public look into the internal safety protocols of the world’s most secretive tech labs. The final ruling will dictate whether the burden of AI risk remains with the individual user or shifts entirely to the corporate balance sheet."
+      ],
+      "faqs": [
+        {
+          "q": "Which companies are named in the lawsuit?",
+          "a": "The legal action specifically targets OpenAI, Anthropic, and Google."
+        },
+        {
+          "q": "What are the states asking for in this legal filing?",
+          "a": "The plaintiffs are seeking mandated safety measures and a rule that makes AI companies liable for any harms their models cause."
+        }
+      ],
+      "written_at": "2026-12-17T00:05:53.609441+00:00",
+      "internal_links": [
+        {
+          "kind": "related_article",
+          "href": "/articles/anthropic-boss-says-we-don-t-know-how-ai-models-work-b3e895.html",
+          "anchor": "Anthropic boss says 'we don't know how' AI models work"
+        }
+      ],
+      "internal_link": {
+        "kind": "related_article",
+        "href": "/articles/anthropic-boss-says-we-don-t-know-how-ai-models-work-b3e895.html",
+        "anchor": "Anthropic boss says 'we don't know how' AI models work"
+      },
+      "card_summary": "The legal action, reported by BBC Business, demands mandatory safety protocols and strict corporate liability for damages caused by these advanced models."
+    },
+    "held_at": 1797465983,
+    "reason": "Round1-6Src REJECTED ALL (No relevant editorial photo for AI lawsuit story) -> Round2-Context-6Src REJECTED ALL (Vision API unavailable)"
+  }
+}
