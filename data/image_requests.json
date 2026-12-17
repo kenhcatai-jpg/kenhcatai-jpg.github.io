@@ -479,8 +479,9 @@
     ],
     "ai_prompt": "Modern editorial journalism illustration in the style of The Economist and Bloomberg, clean conceptual visual metaphor for US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI, sophisticated color palette, full-bleed edge-to-edge composition filling the entire 16:9 canvas, strictly NO borders, NO frames, NO margins, NO paper edges, dramatic lighting, high contrast, NO text, NO words, NO letters, NO watermarks, NO logos",
     "target_path": "assets/images/5ecd336ed6.webp",
-    "status": "pending",
+    "status": "done",
     "reason": "Round1-6Src REJECTED ALL (No relevant editorial photo for AI lawsuit story) -> Round2-Context-6Src REJECTED ALL (Vision API unavailable)",
-    "requested_at": 1797465983
+    "requested_at": 1797465983,
+    "fulfilled_at": 1797474895
   }
 ]
