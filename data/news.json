@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T04:05:27.269879+00:00",
-  "total": 445,
+  "updated_at": "2026-12-17T06:05:32.494585+00:00",
+  "total": 441,
   "articles": [
     {
       "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
@@ -54,11 +54,23 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-17T00:32:09+00:00",
+      "card_summary": "Review existing corporate compliance protocols to ensure full adherence to federal semiconductor export restrictions.",
       "image_credit": "Photo: ColossusCloud / Pixabay",
       "image_source_url": "https://pixabay.com/photos/server-cloud-development-business-1235959/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Review existing corporate compliance protocols to ensure full adherence to federal semiconductor export restrictions."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "The allegations focus on how intense commercial pressures and employee financial incentives may have influenced technical decisions.",
+      "raw_context": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "image": "https://mwnwire.live/assets/images/ced3bc7080.webp?v=47a9bd83",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@jupp?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Jonathan Kemper</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "The allegations focus on how intense commercial pressures and employee financial incentives may have influenced technical decisions."
     },
     {
       "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
@@ -95,6 +107,21 @@
       "published_at": "2026-12-16T17:51:25+00:00",
       "card_summary": "As these centers expand across the country, they place a significant strain on the aging American power grid.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@ismailenesayhan?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">İsmail Enes Ayhan</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "summary": "The tech giant previously insisted that these capabilities were too intertwined with its core search engine to be separated for student users.",
+      "raw_context": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "image": "https://mwnwire.live/assets/images/20aa607539.webp?v=cc8d7440",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-16T17:39:53+00:00",
+      "image_credit": "Photo: RodDIYguy / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/network-cabling-installation-7483084/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "The tech giant previously insisted that these capabilities were too intertwined with its core search engine to be separated for student users."
     },
     {
       "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
@@ -4183,6 +4210,86 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Iran War Pushed Global Coal Use to a Record High",
+      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+      "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+      "raw_context": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T06:00:06+00:00"
+    },
+    {
+      "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+      "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+      "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to…",
+      "raw_context": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T05:52:57+00:00"
+    },
+    {
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+      "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent. Four Peruvians at risk of losing their…",
+      "raw_context": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent. Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark climate litigation precedent.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-17T05:00:05+00:00"
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "raw_context": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T04:53:24+00:00"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "raw_context": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T04:43:02+00:00"
+    },
+    {
+      "title": "Congress Passes Sweeping Bill to Prevent Midair Collisions",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
+      "summary": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to…",
+      "raw_context": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T04:40:58+00:00"
+    },
+    {
+      "title": "House Rejects Defense Bill as Senate Grasps for a Deal",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
+      "summary": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance…",
+      "raw_context": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T04:37:23+00:00"
+    },
+    {
+      "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+      "summary": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
+      "raw_context": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T04:31:15+00:00"
+    },
+    {
       "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
       "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
       "summary": "The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
@@ -4190,7 +4297,27 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-17T03:58:43+00:00"
+      "published_at": "2026-12-17T04:18:39+00:00"
+    },
+    {
+      "title": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
+      "url": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+      "summary": "The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.",
+      "raw_context": "The company said that third-party testing had found no safety issues with the material, but it was heeding customer concerns.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T04:18:08+00:00"
+    },
+    {
+      "title": "Redis recovering after attackers creamed creds, boosted backups",
+      "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+      "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
+      "raw_context": "Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report , penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.”. “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.”. “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T03:56:04+00:00"
     },
     {
       "title": "House passes aviation safety bill nearly 2 years after midair crash",
@@ -4201,26 +4328,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-17T03:47:00+00:00"
-    },
-    {
-      "title": "Congress Passes Sweeping Bill to Prevent Midair Collisions",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
-      "summary": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to…",
-      "raw_context": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T03:44:10+00:00"
-    },
-    {
-      "title": "House Rejects Defense Bill as Senate Grasps for a Deal",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
-      "summary": "It was the latest setback for the annual defense policy bill, which is at risk of expiring within days. It would be the first time in six and a half…",
-      "raw_context": "It was the latest setback for the annual defense policy bill, which is at risk of expiring within days. It would be the first time in six and a half decades that the measure did not pass.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T03:40:17+00:00"
     },
     {
       "title": "National Park Service Allows Visitors to Bring Guns Into Public Facilities",
@@ -4263,6 +4370,16 @@
       "published_at": "2026-12-17T02:01:00+00:00"
     },
     {
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "raw_context": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T02:00:49+00:00"
+    },
+    {
       "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
       "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
       "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
@@ -4281,16 +4398,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-17T01:09:22+00:00"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "raw_context": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T01:00:52+00:00"
     },
     {
       "title": "Vikings star Justin Jefferson hosts fashion show at Minneapolis children’s hospital",
@@ -4361,16 +4468,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-17T00:29:16+00:00"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and…",
-      "raw_context": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-17T00:21:58+00:00"
     },
     {
       "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -4493,16 +4590,6 @@
       "published_at": "2026-12-16T22:06:52+00:00"
     },
     {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical…",
-      "raw_context": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-16T22:01:11+00:00"
-    },
-    {
       "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
@@ -4551,16 +4638,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-16T21:21:28+00:00"
-    },
-    {
-      "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
-      "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
-      "summary": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
-      "raw_context": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-16T21:19:07+00:00"
     },
     {
       "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -4613,16 +4690,6 @@
       "published_at": "2026-12-16T21:01:58+00:00"
     },
     {
-      "title": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
-      "url": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
-      "summary": "Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other…",
-      "raw_context": "Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T20:58:32+00:00"
-    },
-    {
       "title": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
       "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
       "summary": "Under the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.",
@@ -4641,16 +4708,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-16T20:56:02+00:00"
-    },
-    {
-      "title": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
-      "summary": "A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.",
-      "raw_context": "A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T20:52:12+00:00"
     },
     {
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
@@ -4873,16 +4930,6 @@
       "published_at": "2026-12-16T17:45:34+00:00"
     },
     {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "raw_context": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-16T17:39:53+00:00"
-    },
-    {
       "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
       "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
       "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift.…",
@@ -4963,16 +5010,6 @@
       "published_at": "2026-12-16T16:11:03+00:00"
     },
     {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI…",
-      "raw_context": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-16T15:54:58+00:00"
-    },
-    {
       "title": "Robotaxi charging depots proliferate across the US",
       "url": "https://www.utilitydive.com/news/robotaxi-charging-depots-proliferate-across-the-us/877368/",
       "summary": "Fleet-charging company Voltera added 400 new charging stalls in six cities this year, with more coming in the next two years, the company said.",
@@ -5043,36 +5080,6 @@
       "published_at": "2026-12-16T14:00:41+00:00"
     },
     {
-      "title": "Microsoft extends classic Outlook's life support to at least 2035",
-      "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
-      "summary": "Automatic migration shelved as Redmond insists new client enjoys 'strong adoption'",
-      "raw_context": "Microsoft is extending the support timeline for classic Outlook for Windows from 2029 to at least 2035 and adding a button to launch new Outlook without closing its classic predecessor. According to Microsoft, the move brings Classic Outlook into line with the support timeline for on-premises Exchange Server. The company added that it continues to see \"strong adoption of new Outlook, including significant growth among enterprise customers.\". For all that enthusiasm, Microsoft is giving enterprises considerably longer to stay put. Apparently, frogmarching customers onto an email client that still lacks features they rely on has lost its appeal. Microsoft recently changed its documentation for migrating to new Outlook. Previously, the opt-out plan was to make it the default, with users able to revert to classic if needed. It has now softened its stance and recommends admins make new Outlook the default from March 2027, but \"Microsoft won't automatically migrate users or change your…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-16T14:00:00+00:00"
-    },
-    {
-      "title": "Another Jensen Huang Bombshell",
-      "url": "https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html",
-      "summary": "Jensen Huang, Nvidia’s chief executive, has admitted in closed-door testimony to more affairs. The revelation could keep the pressure on him and his…",
-      "raw_context": "Jensen Huang, Nvidia’s chief executive, has admitted in closed-door testimony to more affairs. The revelation could keep the pressure on him and his allies.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-16T13:28:55+00:00"
-    },
-    {
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-      "raw_context": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-16T13:27:46+00:00"
-    },
-    {
       "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
       "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
       "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a…",
@@ -5083,16 +5090,6 @@
       "published_at": "2026-12-16T11:01:36+00:00"
     },
     {
-      "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
-      "summary": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’. A UK-based “blue…",
-      "raw_context": "Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’. A UK-based “blue tick” seafood sustainability label is under pressure from unions, migrant workers and rights groups to suspend a large tuna fishery from its certification assessment , after widespread allegations of forced labour onboard its distant water vessels. The Trans-Pacific tuna longline fishery supplies tuna to StarKist, a leading US canned tuna brand, and is being assessed against sustainability standards set by the UK’s Marine Stewardship Council. In November, StarKist announced an investigation into some of the forced labour allegations that were revealed by Global Labor Justice (GLJ), a US-based workers rights organisation.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-16T11:00:36+00:00"
-    },
-    {
       "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
       "summary": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration's aggressive immigration crackdown in Minnesota in…",
@@ -5101,16 +5098,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-16T09:09:36+00:00"
-    },
-    {
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-      "raw_context": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-16T05:41:11+00:00"
     },
     {
       "title": "Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting",
@@ -5141,16 +5128,6 @@
       "source": "NPR Science",
       "category": "Earth",
       "published_at": "2026-12-16T00:01:38+00:00"
-    },
-    {
-      "title": "When Disaster Aid Suddenly Stops",
-      "url": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
-      "summary": "The Trump administration has halted assistance to Minnesota, and more news.",
-      "raw_context": "The Trump administration has halted assistance to Minnesota, and more news.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-15T21:45:47+00:00"
     },
     {
       "title": "Dive into the most loved marine content from 2026",
@@ -5261,16 +5238,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-15T13:59:12+00:00"
-    },
-    {
-      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-      "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases. Venezuela’s interim president has announced a…",
-      "raw_context": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases. Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rodríguez had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-15T13:52:00+00:00"
     },
     {
       "title": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano",
