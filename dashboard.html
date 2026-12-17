@@ -2386,6 +2386,14 @@
         const healthTxt = `${r.cluster || "—"} · ${r.connection_id || "—"}`;
         const nextTxt = r.next_run_vn ? fmtTimestamp(r.next_run_vn) : "—";
         const lastTxt = r.last_run_at ? fmtTimestamp(r.last_run_at) : "Chưa có";
+        const extraMeta = [];
+        if (r.jitter_window) extraMeta.push(`Jitter ${r.jitter_window}`);
+        if (Array.isArray(r.gemini_build_slots_vn) && r.gemini_build_slots_vn.length) {
+          extraMeta.push(`Gemini build ${r.gemini_build_slots_vn.join(", ")} VN`);
+        }
+        const extraHtml = extraMeta.length
+          ? `<div class="mono" style="font-size:10.5px;color:var(--sky);">${esc(extraMeta.join(" · "))}</div>`
+          : "";
         return `<tr>
           <td>
             <div><strong>${esc(r.name)}</strong> <span class="mono" style="font-size:11px;color:var(--muted);">(${esc(r.channel)})</span></div>
@@ -2398,6 +2406,7 @@
           <td>
             <div>${esc(r.schedule_label_vn || "—")}</div>
             <div class="mono" style="font-size:11px;color:var(--muted);">${esc(r.schedule_label_us || "")} · Cron #${esc(r.cron_job_id || "—")}</div>
+            ${extraHtml}
           </td>
           <td class="mono">${esc(nextTxt)}</td>
           <td class="num">
@@ -2411,16 +2420,21 @@
         mCards.innerHTML = rows.map(r => {
           const nextTxt = r.next_run_vn ? fmtTimestamp(r.next_run_vn) : "—";
           const lastTxt = r.last_run_at ? fmtTimestamp(r.last_run_at) : "Chưa có";
+          const mExtra = r.jitter_window ? ` (jitter ${r.jitter_window})` : "";
+          const mBuild = (Array.isArray(r.gemini_build_slots_vn) && r.gemini_build_slots_vn.length)
+            ? `<div class="m-metric"><div class="m-metric-lbl">Gemini Build</div><div class="m-metric-val">${esc(r.gemini_build_slots_vn.join(", "))} VN</div></div>`
+            : "";
           return `<div class="m-card">
             <div class="m-card-head">
               <span style="font-weight:700;color:var(--text);">${esc(r.name)} <span class="mono" style="font-size:11px;color:var(--muted);">(${esc(r.cluster)})</span></span>
               ${stBadge(r.last_run_status)}
             </div>
             <div class="m-card-metrics cols-2">
-              <div class="m-metric"><div class="m-metric-lbl">Lịch Cron VN</div><div class="m-metric-val">${esc(r.schedule_label_vn || "—")}</div></div>
+              <div class="m-metric"><div class="m-metric-lbl">Lịch Cron VN</div><div class="m-metric-val">${esc((r.schedule_label_vn || "—") + mExtra)}</div></div>
               <div class="m-metric"><div class="m-metric-lbl">Kế tiếp</div><div class="m-metric-val">${esc(nextTxt)}</div></div>
               <div class="m-metric"><div class="m-metric-lbl">Cluster Health</div><div class="m-metric-val">${esc(r.token_health || "active")} (${esc(r.connection_id || "—")})</div></div>
               <div class="m-metric"><div class="m-metric-lbl">Gần nhất</div><div class="m-metric-val muted">${esc(lastTxt)}</div></div>
+              ${mBuild}
             </div>
           </div>`;
         }).join("");
