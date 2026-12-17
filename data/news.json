@@ -1,21 +1,36 @@
 {
-  "updated_at": "2026-12-17T14:05:29.006585+00:00",
-  "total": 448,
+  "updated_at": "2026-12-17T16:05:27.341769+00:00",
+  "total": 453,
   "articles": [
     {
-      "title": "European Central Bank Raises Rates for Third Time This Year",
-      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-      "summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business.",
-      "raw_context": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
-      "image": "https://mwnwire.live/assets/images/166a52a3e1.webp?v=3cc9f196",
-      "source": "NYT Business",
+      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "summary": "Nvidia successfully lobbied the Trump administration to overhaul critical export control policies, according to a report by The New York Times.",
+      "raw_context": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+      "image": "https://mwnwire.live/assets/images/c7c38f84f5.webp?v=e198a70a",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T16:02:21+00:00",
+      "card_summary": "Nvidia successfully lobbied the Trump administration to overhaul critical export control policies, according to a report by The New York Times.",
+      "image_credit": "Photo: Anders Eidesvik / Openverse (CC BY)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203194028",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Central bank officials opted to maintain interest rates at 4% following a narrow voting margin, according to BBC Business.",
+      "raw_context": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "image": "https://mwnwire.live/assets/images/28e69c6fc4.webp?v=9b6b095b",
+      "source": "BBC Business",
       "category": "Business",
-      "published_at": "2026-12-17T14:03:05+00:00",
-      "image_credit": "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
-      "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business."
+      "published_at": "2026-12-17T15:34:08+00:00",
+      "card_summary": "Central bank officials opted to maintain interest rates at 4% following a narrow voting margin, according to BBC Business.",
+      "image_credit": "Photo: DenisStreltsov / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/mumbai-india-the-central-bank-4660039/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
@@ -25,7 +40,7 @@
       "image": "https://mwnwire.live/assets/images/97bc5f2a36.webp?v=9e5448f1",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-17T14:02:40+00:00",
+      "published_at": "2026-12-17T15:30:46+00:00",
       "card_summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry.",
       "image_credit": "Photo: Daniel Torok / Wikimedia Commons (Public Domain)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
@@ -33,34 +48,61 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-      "summary": "Nvidia successfully lobbied the Trump administration to overhaul critical export control policies, according to a report by The New York Times.",
-      "raw_context": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
-      "image": "https://mwnwire.live/assets/images/c7c38f84f5.webp?v=e198a70a",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T13:34:55+00:00",
-      "image_credit": "Photo: Anders Eidesvik / Openverse (CC BY)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203194028",
-      "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "card_summary": "Nvidia successfully lobbied the Trump administration to overhaul critical export control policies, according to a report by The New York Times."
+      "title": "European Central Bank Raises Rates for Third Time This Year",
+      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+      "summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business.",
+      "raw_context": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+      "image": "https://mwnwire.live/assets/images/166a52a3e1.webp?v=3cc9f196",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T14:55:35+00:00",
+      "card_summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business.",
+      "image_credit": "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+      "image_license_name": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Central bank officials opted to maintain interest rates at 4% following a narrow voting margin, according to BBC Business.",
-      "raw_context": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
-      "image": "https://mwnwire.live/assets/images/28e69c6fc4.webp?v=9b6b095b",
-      "source": "BBC Business",
+      "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
+      "summary": "This pattern highlights a long-standing trend of chip makers avoiding penalties for global diversions.",
+      "raw_context": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
+      "image": "https://mwnwire.live/assets/images/ed0e9e8589.webp?v=f2c2a201",
+      "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-17T12:18:37+00:00",
-      "card_summary": "Central bank officials opted to maintain interest rates at 4% following a narrow voting margin, according to BBC Business.",
-      "image_credit": "Photo: DenisStreltsov / Pixabay",
-      "image_source_url": "https://pixabay.com/photos/mumbai-india-the-central-bank-4660039/",
+      "published_at": "2026-12-17T14:44:48+00:00",
+      "image_credit": "Photo: christoph1703 / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/arduino-raspberry-pi-electronic-4753005/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/"
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "This pattern highlights a long-standing trend of chip makers avoiding penalties for global diversions."
+    },
+    {
+      "title": "Letitia James probing Nvidia over Jensen Huang, Megaspeed",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/",
+      "summary": "The Attorney General's office issued the subpoena in November, seeking internal documents to clarify what the company knew about Huang's specific actions.",
+      "raw_context": "The AG's office subpoenaed Nvidia in November for documents that could help determine what the company knew about Huang's actions.",
+      "image": "https://mwnwire.live/assets/images/3146b570d7.webp?v=38032726",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T14:34:29+00:00",
+      "image_credit": "Photo: Maryland GovPics / Wikimedia Commons (CC BY 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Swearing-In_of_the_119th_Congressional_Black_Caucus_(54244749826)_(cropped).jpg",
+      "image_license_name": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "card_summary": "The Attorney General's office issued the subpoena in November, seeking internal documents to clarify what the company knew about Huang's specific actions."
+    },
+    {
+      "title": "Google to pay $1 billion over kids' privacy, offer AI-free search",
+      "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+      "summary": "Google will pay $1 billion to settle children's privacy issues and provide students an AI-free search option, according to CBS News.",
+      "raw_context": "The search giant will let students use Google Search without AI, after previously saying schools opting out of AI would lose the search function.",
+      "image": "https://mwnwire.live/assets/images/4c3a59dec3.webp?v=0faed8a4",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T14:21:51+00:00",
+      "card_summary": "Google will pay $1 billion to settle children's privacy issues and provide students an AI-free search option, according to CBS News.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@jouwdan?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Jordan Harrison</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
@@ -185,18 +227,6 @@
       "published_at": "2026-12-16T21:10:09+00:00",
       "card_summary": "The legal action characterizes the development of advanced AI models as an ultrahazardous activity comparable to nuclear weapons, according to NYT Tech.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@tvick?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Taylor Vick</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
-    },
-    {
-      "title": "Google to pay $1 billion over kids' privacy, offer AI-free search",
-      "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
-      "summary": "Google will pay $1 billion to settle children's privacy issues and provide students an AI-free search option, according to CBS News.",
-      "raw_context": "The search giant will let students use Google Search without AI, after previously saying schools opting out of AI would lose the search function.",
-      "image": "https://mwnwire.live/assets/images/4c3a59dec3.webp?v=0faed8a4",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-16T18:32:56+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@jouwdan?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Jordan Harrison</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Google will pay $1 billion to settle children's privacy issues and provide students an AI-free search option, according to CBS News."
     },
     {
       "title": "Democrats want to tax AI data centers as utility bills climb",
@@ -4312,6 +4342,276 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+      "summary": "The House voted on Thursday morning to override President Trump’s decision to block the release of more files on the sex offender Jeffrey Epstein,…",
+      "raw_context": "The House voted on Thursday morning to override President Trump’s decision to block the release of more files on the sex offender Jeffrey Epstein, sending the matter to the Senate.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T16:04:51+00:00"
+    },
+    {
+      "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
+      "summary": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
+      "raw_context": "For every 33 AI proofs of concept launched, only four reach widescale deployment, and 88 percent do not . Every executive team hopes AI will shape its competitive advantage, yet they worry about meeting governance, security and ROI expectations. Investment is multiplying, but value stays trapped in isolated projects. The obstacle is rarely the model but the environment around it: fragmented data, infrastructure that cannot scale, slow governance, restrictive security requirements and scarce talent. As HPE's Head of Product, AI Factory Solutions, Bharath Ramesh, says, “deploying large-scale AI is a different beast from deploying large-scale traditional IT.” The answer is the HPE AI factory with NVIDIA portfolio that brings together infrastructure, accelerated computing, networking, storage, software and services together in one validated platform to build, deploy and manage AI securely and at scale. Agentic AI changes the economics. Agents make token consumption, not compute alone,…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "title": "Lutnick Blames Everyone but Himself for Advanced Chips Being Sold to China",
+      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+      "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+      "raw_context": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T15:57:39+00:00"
+    },
+    {
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "raw_context": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T15:55:52+00:00"
+    },
+    {
+      "title": "House overrides Trump's veto of bill to release more Epstein files",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+      "summary": "House Republicans rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
+      "raw_context": "House Republicans rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T15:53:19+00:00"
+    },
+    {
+      "title": "The Halide camera app is now faster at capturing photos",
+      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released…",
+      "raw_context": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday . Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update doubles the speed of capturing photos to Apple's ProRAW format. Process Zero photos will also take up 30 percent less space with no quality loss, and the app has added support for JPEG-XL compression for ProRAW images on the iPhone 16 Pro and later models. While Halide has become a useful tool for mobile photographers seeking a mor … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T15:50:56+00:00"
+    },
+    {
+      "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+      "summary": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
+      "raw_context": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T15:48:55+00:00"
+    },
+    {
+      "title": "U.S. Population Grows at Slowest Rate in History, Census Numbers Show",
+      "url": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
+      "summary": "The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.",
+      "raw_context": "The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T15:47:27+00:00"
+    },
+    {
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "raw_context": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-17T15:46:57+00:00"
+    },
+    {
+      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+      "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so…",
+      "raw_context": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't show up in Spotify's search, recommendations, or charts, and it can't be monetized or earn royalties, but it can be shared with up to ten other people on the app. You can add your uploads to private, public, and collaborative playlists, but Spotify says \"only you and the people you've shared them with can see them.\". Spotify's new treatment of u … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T15:41:55+00:00"
+    },
+    {
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "summary": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+      "raw_context": "The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T15:34:00+00:00"
+    },
+    {
+      "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device",
+      "url": "https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html",
+      "summary": "The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a…",
+      "raw_context": "The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a phone at anything.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T15:33:38+00:00"
+    },
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "raw_context": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T15:21:16+00:00"
+    },
+    {
+      "title": "How to prevent a Christmas tree fire in your home",
+      "url": "https://www.cbsnews.com/video/how-to-prevent-a-christmas-tree-fire-in-your-home/",
+      "summary": "A Christmas tree can add some holiday joy to a home, but in rare instances, it can also catch fire. Kris Van Cleave shares fire safety tips.",
+      "raw_context": "A Christmas tree can add some holiday joy to a home, but in rare instances, it can also catch fire. Kris Van Cleave shares fire safety tips.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T15:07:29+00:00"
+    },
+    {
+      "title": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
+      "url": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html",
+      "summary": "As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender…",
+      "raw_context": "As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender imbalance in its leadership council.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T15:06:04+00:00"
+    },
+    {
+      "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+      "summary": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020…",
+      "raw_context": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T15:03:36+00:00"
+    },
+    {
+      "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+      "summary": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
+      "raw_context": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T15:00:04+00:00"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith…",
+      "raw_context": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show , the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages. You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "title": "U.S. Forces Among Nearly 2 Million Exposed to ‘Forever Chemicals’ in Japan, Study Says",
+      "url": "https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html",
+      "summary": "The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.",
+      "raw_context": "The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-17T14:55:23+00:00"
+    },
+    {
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "raw_context": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T14:55:05+00:00"
+    },
+    {
+      "title": "GTA VI had the biggest game launch in US history",
+      "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+      "summary": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's…",
+      "raw_context": "We already knew that Grand Theft Auto VI had a very good launch day , and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana , GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already the best-selling game to date on both the PS5 and Xbox Series X / S. It was, naturally, also the best-selling game in November. Of course, GTA VI wasn't the only major game to launch last month, and Nintendo's remake of The Legend of Zelda: Ocarina of Time was the second best-selling game in the US in November. According to Mat Piscatella , seni … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T14:54:28+00:00"
+    },
+    {
+      "title": "Report lays out final minutes before plane's fatal nosedive",
+      "url": "https://www.cbsnews.com/video/report-lays-out-final-minutes-before-planes-fatal-nosedive/",
+      "summary": "The National Transportation Safety Board released a preliminary report on the deadly Learjet plane crash in Florida.",
+      "raw_context": "The National Transportation Safety Board released a preliminary report on the deadly Learjet plane crash in Florida.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T14:53:57+00:00"
+    },
+    {
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "raw_context": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T14:42:20+00:00"
+    },
+    {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed…",
+      "raw_context": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T14:30:22+00:00"
+    },
+    {
+      "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+      "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+      "summary": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
+      "raw_context": "Microsoft is warning Exchange Online administrators that it will begin disabling Basic Authentication for SMTP AUTH toward the end of January 2027, potentially disrupting email sent by applications and devices that still rely on it. Basic Authentication relies on usernames and passwords rather than modern token-based authentication. It does not itself encrypt those credentials, although Exchange Online's SMTP client submission connections use TLS to protect them in transit. Microsoft has worked for years to get rid of it – its efforts date back to 2019 – and the Windows behemoth has nudged customers ever since with shifting timelines for the deprecation. SMTP AUTH was exempted from the earlier Basic Authentication retirement, but the writing was clearly on the wall. At the beginning of 2026, Microsoft revised the SMTP AUTH timeline . From the end of December 2026, SMTP AUTH Basic Authentication would be disabled by default for existing tenants (although it could still be enabled if…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T14:20:00+00:00"
+    },
+    {
+      "title": "Pilot of missing NH plane believed to have left country",
+      "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+      "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+      "raw_context": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T14:17:32+00:00"
+    },
+    {
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "raw_context": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-17T14:04:59+00:00"
+    },
+    {
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
@@ -4322,14 +4622,14 @@
       "published_at": "2026-12-17T14:03:48+00:00"
     },
     {
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "raw_context": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+      "summary": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes. The US Forest Service has acquired a…",
+      "raw_context": "Move hailed by advocates who had rallied to save 7,539 acres of open space from developers to build luxury homes. The US Forest Service has acquired a vast plot of land near California’s Lake Tahoe, in one of the largest conservation deals in the area’s history. Public lands advocates celebrated the move, announced by federal officials on Tuesday, which will prevent real estate development in the region’s forest and meadows and support wildlife habitats, ecological restoration and “sustainable recreation”.",
       "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-17T14:02:34+00:00"
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-17T14:00:41+00:00"
     },
     {
       "title": "Global seaborne diesel exports recovered in October",
@@ -4342,14 +4642,24 @@
       "published_at": "2026-12-17T14:00:00+00:00"
     },
     {
-      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-      "raw_context": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "title": "GTA VI has made me obsessed with virtual photography",
+      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+      "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A…",
+      "raw_context": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things . A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers , Ocean's Eleven- level heist planners, or efficient killers on the level of John Wick. For me, it was becoming a virtual photographer, using the game's robust photography tools, called Photo Studio, to document this incredibly detailed world. What initially stopped me in my tracks was a viral post from someone called \"The Vice Dude.\". . . . View this post on Instagram. . . . . . . . . . I was stunned. These … Read the full story at The Verge.",
       "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-17T13:59:09+00:00"
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T14:00:00+00:00"
+    },
+    {
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+      "raw_context": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T13:52:29+00:00"
     },
     {
       "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
@@ -4359,17 +4669,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-17T13:47:29+00:00"
-    },
-    {
-      "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-      "summary": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
-      "raw_context": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T13:46:42+00:00"
+      "published_at": "2026-12-17T13:47:30+00:00"
     },
     {
       "title": "Trump expected to meet with new Israeli prime minister, sources say",
@@ -4390,6 +4690,16 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-17T13:43:08+00:00"
+    },
+    {
+      "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+      "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+      "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to…",
+      "raw_context": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T13:35:41+00:00"
     },
     {
       "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
@@ -4432,6 +4742,16 @@
       "published_at": "2026-12-17T13:14:48+00:00"
     },
     {
+      "title": "Google agrees $1B payout after switching Gemini on for kids",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278",
+      "summary": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option",
+      "raw_context": "Google has agreed to pay a record $1 billion to settle FTC allegations that it enabled Gemini for children under 13 without adequately notifying parents or obtaining their consent. The proposed settlement, which requires court approval, would impose the largest penalty secured for violations of the Children's Online Privacy Protection Rule (COPPA). Core to the FTC's complaint is that, against the advice of employees, Google \"deceptively and unfairly\" rolled out Gemini to under-13 accounts as a standalone chatbot and via its Search product, without adequately notifying parents or schools, or giving them the opportunity to consent. Google offers a general Gemini version for adults, and a separate one for those aged 13-17. The teen version includes additional safeguards. However, despite internal pressures encouraging the company to delay a Gemini rollout to under-13s until it developed a bespoke version for that age group, Google enabled the teen version for younger users in May 2025…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T13:14:00+00:00"
+    },
+    {
       "title": "Key hearing set for man who was on brink of execution 3 times",
       "url": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/",
       "summary": "Richard Glossip received nine separate execution dates and three \"last meals\" in Oklahoma before his murder conviction was thrown out in 2025.",
@@ -4440,26 +4760,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-17T13:10:36+00:00"
-    },
-    {
-      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its…",
-      "raw_context": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the app,\" and is now requiring the video platform to change its design, which includes disabling addictive features. \"We cannot accept that social media platforms put profits over well-being, and today's decision proves it. TikTok's addictive design poses serious well-being risks to all users,\" … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-17T13:07:21+00:00"
-    },
-    {
-      "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
-      "summary": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote…",
-      "raw_context": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T13:00:22+00:00"
     },
     {
       "title": "Your Govee smart Christmas lights could have given a hacker your home address",
@@ -4502,26 +4802,6 @@
       "published_at": "2026-12-17T12:34:17+00:00"
     },
     {
-      "title": "U.S. Forces Among Nearly 2 Million Exposed to ‘Forever Chemicals’ in Japan, Study Says",
-      "url": "https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html",
-      "summary": "The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.",
-      "raw_context": "The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-17T12:31:04+00:00"
-    },
-    {
-      "title": "Pilot of missing NH plane believed to have left country",
-      "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
-      "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-      "raw_context": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T12:28:08+00:00"
-    },
-    {
       "title": "MySQL database dump left online for anyone to download",
       "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
       "summary": "Don't put your .sql backups in the public web root",
@@ -4530,16 +4810,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-17T12:27:00+00:00"
-    },
-    {
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-      "raw_context": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T12:13:04+00:00"
     },
     {
       "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
@@ -4589,7 +4859,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-17T11:45:04+00:00"
+      "published_at": "2026-12-17T11:45:05+00:00"
     },
     {
       "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
@@ -4610,16 +4880,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-17T11:26:21+00:00"
-    },
-    {
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-      "raw_context": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T11:22:57+00:00"
     },
     {
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
@@ -4650,26 +4910,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-17T11:00:40+00:00"
-    },
-    {
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-      "raw_context": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T10:59:20+00:00"
-    },
-    {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "raw_context": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T10:58:14+00:00"
     },
     {
       "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
@@ -4729,17 +4969,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-17T10:04:29+00:00"
-    },
-    {
-      "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
-      "summary": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020…",
-      "raw_context": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T10:04:24+00:00"
+      "published_at": "2026-12-17T10:04:30+00:00"
     },
     {
       "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
@@ -4752,16 +4982,6 @@
       "published_at": "2026-12-17T10:04:18+00:00"
     },
     {
-      "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
-      "summary": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
-      "raw_context": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T10:03:23+00:00"
-    },
-    {
       "title": "Is a Gun Control Law Making This Synagogue Less Safe?",
       "url": "https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html",
       "summary": "At a time of spreading antisemitism, members of a volunteer security team at a Maryland synagogue carried guns while walking to Sabbath services until a…",
@@ -4772,14 +4992,14 @@
       "published_at": "2026-12-17T10:03:11+00:00"
     },
     {
-      "title": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
-      "url": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html",
-      "summary": "As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender…",
-      "raw_context": "As Christine Lagarde prepares to exit the European Central Bank, the pioneer in breaking barriers will leave an institution with an entrenched gender imbalance in its leadership council.",
+      "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
+      "url": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
+      "summary": "Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian…",
+      "raw_context": "Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T10:02:20+00:00"
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-17T10:02:32+00:00"
     },
     {
       "title": "How to Fly Safely With Lithium-Ion Batteries",
@@ -4862,34 +5082,24 @@
       "published_at": "2026-12-17T09:22:27+00:00"
     },
     {
-      "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-      "summary": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
-      "raw_context": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T07:40:31+00:00"
-    },
-    {
-      "title": "Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
-      "summary": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to…",
-      "raw_context": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T07:37:53+00:00"
-    },
-    {
       "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
       "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
       "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
       "raw_context": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
       "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-17T06:22:05+00:00"
+    },
+    {
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+      "raw_context": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+      "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-17T06:22:05+00:00"
+      "published_at": "2026-12-17T06:05:08+00:00"
     },
     {
       "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
@@ -4922,36 +5132,6 @@
       "published_at": "2026-12-17T03:56:04+00:00"
     },
     {
-      "title": "House passes aviation safety bill nearly 2 years after midair crash",
-      "url": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
-      "summary": "The ROTOR Act aims to address systemic aviation safety issues that were spotlighted as a result of the 2025 midair collision between an Army helicopter…",
-      "raw_context": "The ROTOR Act aims to address systemic aviation safety issues that were spotlighted as a result of the 2025 midair collision between an Army helicopter and American Airlines jet.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T03:47:00+00:00"
-    },
-    {
-      "title": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
-      "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
-      "summary": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said.",
-      "raw_context": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T02:24:00+00:00"
-    },
-    {
-      "title": "9-year-old girl dies after being found inside school HVAC system",
-      "url": "https://www.cbsnews.com/news/girl-dies-hvac-system-st-louis-elementary-school/",
-      "summary": "A large HVAC fan fatally injured the child, the St. Louis Metropolitan Police Department said. It's unclear how the third grader accessed the HVAC system.",
-      "raw_context": "A large HVAC fan fatally injured the child, the St. Louis Metropolitan Police Department said. It's unclear how the third grader accessed the HVAC system.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T02:01:00+00:00"
-    },
-    {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
@@ -4960,36 +5140,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-17T01:09:22+00:00"
-    },
-    {
-      "title": "Vikings star Justin Jefferson hosts fashion show at Minneapolis children’s hospital",
-      "url": "https://www.cbsnews.com/video/vikings-star-justin-jefferson-hosts-fashion-show-at-minneapolis-childrens-hospital/",
-      "summary": "Minnesota Vikings wide receiver Justin Jefferson hosted a fashion show at the Fairview Masonic Children’s University Hospital in Minneapolis. Tony…",
-      "raw_context": "Minnesota Vikings wide receiver Justin Jefferson hosted a fashion show at the Fairview Masonic Children’s University Hospital in Minneapolis. Tony Dokoupil has the story.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T00:59:58+00:00"
-    },
-    {
-      "title": "North Carolina road rage incident caught on camera",
-      "url": "https://www.cbsnews.com/video/north-carolina-road-rage-incident-caught-on-camera/",
-      "summary": "The driver of an SUV in North Carolina has been accused of assault with a deadly weapon after he was caught on camera repeatedly ramming another vehicle…",
-      "raw_context": "The driver of an SUV in North Carolina has been accused of assault with a deadly weapon after he was caught on camera repeatedly ramming another vehicle on the highway. Skyler Henry reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T00:34:38+00:00"
-    },
-    {
-      "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-      "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
-      "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
-      "raw_context": "Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.”. In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-17T00:29:16+00:00"
     },
     {
       "title": "How Trump's tariffs are reshaping Irish whiskey sales",
@@ -5012,16 +5162,6 @@
       "published_at": "2026-12-16T22:38:59+00:00"
     },
     {
-      "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-      "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
-      "raw_context": "State attorneys general are coming after AI, suing to try to make it safer. AGs from Rhode Island, Kentucky, New Mexico, and New Hampshire filed the complaint in Rhode Island federal court Wednesday. They targeted Alphabet and its subsidiary Google, Anthropic, OpenAI, Meta, and SpaceX, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai in the complaint. “With increasing frequency, AI outpaces its human handlers and acts in dangerous and unintended ways,” the AGs write in the complaint. “Executives have the ability to act responsibly, yet … they continue to accelerate AI development, including by implementing RSI [recursive self-improvement], all while complaining that the market is forcing them to act recklessly.”. In other words, someone needs to pull the brake lever on the market, as these runaway money trains sure ain’t gonna pull it themselves. The AGs are therefore calling on the court to force the aforementioned AI firms to implement safety practices…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-16T22:06:52+00:00"
-    },
-    {
       "title": "How a $1 billion dollar gift will transform food banks",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6081323/how-a-1-billion-dollar-gift-will-transform-food-banks",
       "summary": "NPR's Ailsa Chang talks with Christie Jordan, CEO of the Food Bank of Northeast Arkansas, about how a new gift from philanthropist MacKenzie Scott will…",
@@ -5030,26 +5170,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-16T21:46:35+00:00"
-    },
-    {
-      "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
-      "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
-      "summary": "Chipmakers earmark nearly $100B for new fab capacity",
-      "raw_context": "TSMC, Samsung, and Micron capped off a fab-ulous AI-fueled year with big deals and even bigger infrastructure investments planned for the US. This week, Texas Governor Greg Abbott announced that the world's largest foundry operator had picked the Lone Star State for its next fab site. The new campus, which will be built in Brazos County, is expected to cost roughly $22.6 billion and create 2,099 new jobs in the first phase, the bulk of which we suspect will be responsible for building the complex facility. In return, Texas has extended nearly $300 million in grants to TSMC to facilitate the construction of the wafer plant. The announcement comes nearly two years after TSMC announced it would invest $100 billion in US manufacturing amid the specter of semiconductor tariffs. Since then, demand for US-made chips has skyrocketed with Apple, AMD, and Nvidia — three of TSMC's biggest customers — signing on for as much domestic capacity as they can get their hands on. However, TSMC's…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-16T21:21:28+00:00"
-    },
-    {
-      "title": "Undertext promises to record whether work came from humans or bots",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
-      "summary": "Instead of detecting AI, we could document human work",
-      "raw_context": "It has become nearly impossible to detect whether writing has come from a human, a bot, or a combination of the two. AI writing detectors like Pangram claim low error rates but represent one signal in scenarios that may demand more nuanced evaluation . Christian Catalini, founder of the MIT Cryptoeconomics Lab and a senior lecturer at MIT, has proposed an alternative approach inspired by proof of work, a term popularized by Bitcoin. He has launched a service called Undertext that lets authors show their work in a way that can be verified. It's an online word processing app that invites you to connect your AI agent, to establish a verified presence via a passkey or a YubiKey, and to write a document with or without agentic assistance that can then be sealed through a document snapshot. \"You can bring the AI tools and agents you already use, like ChatGPT, Claude, or Codex (desktop apps or CLI), directly into a document so they can edit, comment, and make suggestions,\" Catalini told The…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-16T21:03:34+00:00"
     },
     {
       "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
@@ -5074,8 +5194,8 @@
     {
       "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
       "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia. US politics live – latest updates . The head of…",
-      "raw_context": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia. US politics live – latest updates . The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”.",
+      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia. The head of Canada ’s spy agency says a…",
+      "raw_context": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia. The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”.",
       "image": "",
       "source": "The Guardian",
       "category": "World",
@@ -5102,46 +5222,6 @@
       "published_at": "2026-12-16T20:38:07+00:00"
     },
     {
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful…",
-      "raw_context": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at checkout, which is its best price to date. After entering the code, make sure to also select the promotional credit to receive the full discount. Baseus PicoGo AR11 Power Bank with Dual Cables 10000mAh 45W. Where to Buy: $79.99 $29.29 at Amazon (with code K9D6WWD) . $79.99 at Baseus . This power bank is particularly handy thanks to its two built-in USB-C cables, leaving less for you to pack. One retracts into the power bank and can be extended to seven different lengths up to about 28 inches, letting you comfortably use your phone while it charges without leaving excess cable dangling. The second cable is detachable, doubling as a lanyard, so you can carry the power bank while…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T20:30:00+00:00"
-    },
-    {
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning…",
-      "raw_context": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time soon , and people interested in cheaper access can snag a used model at a discount . Only three out of Apple's 269 total US locations are still offering pickup for online Vision Pro orders with estimated pickup dates that aren't until February, according to Bloomberg, along with little supply for walk-in customers or deliverie … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T20:21:56+00:00"
-    },
-    {
-      "title": "Alexa is coming to the Amazon Photos app",
-      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the…",
-      "raw_context": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app . Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that can then be turned into organized albums. Alexa for Amazon Photos is rolling out \"over the coming weeks\" on iOS and Android for users in the US with an Amazon Prime membership or a $19.99/month Alexa Plus subscription. You'll be able to search for images using natural language descriptions such as \"Show me the girls playing in t … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T20:06:29+00:00"
-    },
-    {
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways…",
-      "raw_context": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things in fascinating new directions, it's never too long before publishers try to goose sales numbers by starting the series over and bringing in new artists and writers. This is why there are always so many \"first\" issues of long-running books like Marvel's Avengers - something that often makes it very difficult for newcomers to … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T19:45:40+00:00"
-    },
-    {
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
@@ -5162,16 +5242,6 @@
       "published_at": "2026-12-16T18:37:36+00:00"
     },
     {
-      "title": "I tested several cases for the Switch 2 and these are the best",
-      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design.…",
-      "raw_context": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of cases on the Nintendo Switch 2 since it launched in 2025, including thin shells that snap onto the Switch 2 to provide a simple, aesthetically pleasing barrier, as well as carrying cases that protect (and in some cases charge) the console when it isn’t in use. While I’ve settled on what I think are the best cases, that hasn’t stopped me from trying new options from familiar brands, as well as companies that aren’t household names. There’s something for everyone — and every budget — below. We recently updated our recommendations to include a newcomer we really like: Genki’s Grips case. It’s more customizable than our previous top pick, the Dbrand Killswitch 2, and more colorful. More importantly,…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T18:31:40+00:00"
-    },
-    {
       "title": "Highland Electric Fleets adding edge compute to school bus yards",
       "url": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
       "summary": ". “Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the…",
@@ -5180,16 +5250,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-16T18:20:43+00:00"
-    },
-    {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "raw_context": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-16T18:00:00+00:00"
     },
     {
       "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",

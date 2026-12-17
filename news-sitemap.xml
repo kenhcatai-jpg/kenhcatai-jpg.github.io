@@ -1,41 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://mwnwire.live/articles/european-central-bank-raises-rates-for-third-time-this-year-166a52.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:03:05+00:00</news:publication_date>
-      <news:title>European Central Bank Raises Rates for Third Time This Year</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/166a52a3e1.webp?v=3cc9f196</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/howard-lutnick-to-testify-at-senate-hearing-on-nvidia-chip-scand-97bc5f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T14:02:40+00:00</news:publication_date>
-      <news:title>Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/97bc5f2a36.webp?v=9e5448f1</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://mwnwire.live/articles/how-nvidias-secretive-high-pressure-influence-campaign-reshaped-c7c38f.html</loc>
     <news:news>
       <news:publication>
         <news:name>Meridian World News (MWN)</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T13:34:55+00:00</news:publication_date>
+      <news:publication_date>2026-12-17T16:02:21+00:00</news:publication_date>
       <news:title>How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules</news:title>
     </news:news>
     <image:image>
@@ -49,11 +21,81 @@
         <news:name>Meridian World News (MWN)</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T12:18:37+00:00</news:publication_date>
+      <news:publication_date>2026-12-17T15:34:08+00:00</news:publication_date>
       <news:title>Interest rates held at 4% in knife-edge vote but February rise possible</news:title>
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/28e69c6fc4.webp?v=9b6b095b</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/howard-lutnick-to-testify-at-senate-hearing-on-nvidia-chip-scand-97bc5f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T15:30:46+00:00</news:publication_date>
+      <news:title>Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/97bc5f2a36.webp?v=9e5448f1</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/european-central-bank-raises-rates-for-third-time-this-year-166a52.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:55:35+00:00</news:publication_date>
+      <news:title>European Central Bank Raises Rates for Third Time This Year</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/166a52a3e1.webp?v=3cc9f196</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/chip-makers-have-dodged-accountability-for-years-will-nvidia-be-ed0e9e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:44:48+00:00</news:publication_date>
+      <news:title>Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/ed0e9e8589.webp?v=f2c2a201</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/letitia-james-probing-nvidia-over-jensen-huang-megaspeed-3146b5.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:34:29+00:00</news:publication_date>
+      <news:title>Letitia James probing Nvidia over Jensen Huang, Megaspeed</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/3146b570d7.webp?v=38032726</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/google-to-pay-1-billion-over-kids-privacy-offer-ai-free-search-4c3a59.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:21:51+00:00</news:publication_date>
+      <news:title>Google to pay $1 billion over kids&#x27; privacy, offer AI-free search</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/4c3a59dec3.webp?v=0faed8a4</image:loc>
     </image:image>
   </url>
   <url>
@@ -180,20 +222,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/4c38134184.webp?v=1def6397</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/google-to-pay-1-billion-over-kids-privacy-offer-ai-free-search-4c3a59.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T18:32:56+00:00</news:publication_date>
-      <news:title>Google to pay $1 billion over kids&#x27; privacy, offer AI-free search</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/4c3a59dec3.webp?v=0faed8a4</image:loc>
     </image:image>
   </url>
   <url>
@@ -474,20 +502,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/22b9284ec4.webp?v=2d5a7123</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/apple-delays-watch-features-that-overheard-more-than-wearers-bar-63a4b7.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:46:00+00:00</news:publication_date>
-      <news:title>Apple delays Watch features that overheard more than wearers bargained for</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/63a4b71288.webp?v=9b64e1ed</image:loc>
     </image:image>
   </url>
 </urlset>
