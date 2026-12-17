@@ -579,10 +579,6 @@ def _extract_wikimedia_tasl(meta: dict, page_title: str = "", fallback_desc_url:
     }
 
 
-def _format_wikimedia_credit(meta: dict) -> str:
-    return _extract_wikimedia_tasl(meta)["credit"]
-
-
 def _lookup_commons_file_meta(image_url: str) -> dict | None:
     try:
         path = urllib.parse.urlparse(image_url).path
@@ -616,11 +612,6 @@ def _lookup_commons_file_meta(image_url: str) -> dict | None:
     except Exception:
         pass
     return None
-
-
-def _lookup_commons_file_credit(image_url: str) -> str:
-    tasl = _lookup_commons_file_meta(image_url)
-    return tasl["credit"] if tasl else "Photo: Wikimedia Commons (CC BY-SA)"
 
 
 def _is_acceptable_editorial_photo(raw: bytes, allow_portrait: bool = False, allow_monochrome: bool = False) -> bool:
@@ -1423,66 +1414,6 @@ def step2_vision_select(
     return -1, "Vision API unavailable"
 
 
-# =====================================================================
-# STEP 3: AI Editorial Illustration + Vision QC
-# =====================================================================
-def _vision_qc_ai_image(title: str, raw: bytes) -> tuple[bool, str]:
-    b64 = _make_thumb_b64(raw, max_w=640)
-    if not b64:
-        return False, "Invalid image bytes"
-    if not GEMINI_KEYS:
-        return False, "No Vision key for AI QC"
-    sys_prompt = (
-        "You are a Photo Editor checking an AI-generated conceptual editorial illustration for a U.S. newspaper.\n"
-        "REJECT (ok=false) if the image contains garbled/gibberish text, letters, numbers, logos, watermarks, "
-        "grotesque/deformed faces/hands, or is completely off-topic for the headline.\n"
-        "ACCEPT (ok=true) ONLY if it is a clean, tasteful, text-free conceptual illustration matching the topic.\n"
-        'Return ONLY valid JSON: {"ok": true|false, "reason": "short reason"}'
-    )
-    parts = [
-        {"text": f"Article: {title}"},
-        {"inlineData": {"mimeType": "image/jpeg", "data": b64}},
-    ]
-    res = _gemini_json_call(sys_prompt, parts, max_tokens=1024, temperature=0.1)
-    if res is None:
-        time.sleep(3.5)
-        res = _gemini_json_call(sys_prompt, parts, max_tokens=1024, temperature=0.1)
-    if res is not None:
-        return bool(res.get("ok", False)), str(res.get("reason", "checked"))[:70]
-    return False, "QC skipped (Vision busy)"
-
-
-def _extract_image_bytes(data: dict) -> bytes | None:
-    b64_candidates: list[str] = []
-    out_img = data.get("output_image")
-    if isinstance(out_img, dict) and out_img.get("data"):
-        b64_candidates.append(out_img["data"])
-    for item in data.get("outputs") or []:
-        if isinstance(item, dict) and item.get("type") == "image" and item.get("data"):
-            b64_candidates.append(item["data"])
-    for step in data.get("steps") or []:
-        if isinstance(step, dict):
-            for c in step.get("content") or []:
-                if isinstance(c, dict) and c.get("type") == "image" and c.get("data"):
-                    b64_candidates.append(c["data"])
-    for cand in data.get("candidates") or []:
-        parts = ((cand.get("content") or {}).get("parts") or []) if isinstance(cand, dict) else []
-        for part in parts:
-            if not isinstance(part, dict):
-                continue
-            inl = part.get("inlineData") or part.get("inline_data") or {}
-            if isinstance(inl, dict) and inl.get("data"):
-                b64_candidates.append(inl["data"])
-    for b64 in b64_candidates:
-        try:
-            raw = base64.b64decode(b64)
-            if len(raw) >= 12_000:
-                return raw
-        except Exception:
-            continue
-    return None
-
-
 def _dedup_candidates(cands: list[dict], max_cands: int) -> list[dict]:
     dedup, seen = [], set()
     for c in cands:
@@ -1826,10 +1757,6 @@ def _gather_4source_real_candidates(
             if i < len(bucket):
                 interleaved.append(bucket[i])
     return _dedup_candidates(interleaved, max_cands)
-
-
-def _gather_tier2_pixabay_candidates(queries: list[str], used: set[str], max_cands: int = 6) -> list[dict]:
-    return _gather_4source_real_candidates(queries, used, max_cands=max_cands, allow_portrait=False)
 
 
 def _try_stock_with_vision(

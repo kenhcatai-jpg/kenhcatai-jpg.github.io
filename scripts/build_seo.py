@@ -492,11 +492,6 @@ def build_related_card(r: dict, rslug: str) -> str:
     )
 
 
-def strip_html_text(s: str) -> str:
-    txt = re.sub(r"<[^>]+>", "", s or "")
-    return html.unescape(txt).strip()
-
-
 _ALLOWED_CREDIT_LINK_RE = re.compile(
     r'<a\s+href=(?:"|\')?(https://(?:www\.)?(?:unsplash\.com|commons\.wikimedia\.org|wikimedia\.org|openverse\.org)(?:/[^\s"\'<>]*)?)(?:"|\')?'
     r'(?:\s+target=(?:"_blank"|\'_blank\'|_blank))?(?:\s+rel=(?:"noopener(?:\s+nofollow)?"|\'noopener(?:\s+nofollow)?\'|noopener))?\s*>([^<]+)</a>',
@@ -549,16 +544,6 @@ def _split_lead_paragraph(text: str, max_sentences: int = 2, max_words: int = 50
     if len(cand.split()) <= max_words or len(sentences[0].split()) < 18:
         return (cand, " ".join(sentences[max_sentences:]))
     return (sentences[0], " ".join(sentences[1:]))
-
-
-def _credit_has_license(cred_text: str, lic_name: str) -> bool:
-    cred_low = (cred_text or "").lower()
-    lic_low = (lic_name or "").strip().lower()
-    if lic_low and lic_low in cred_low:
-        return True
-    if re.search(r"\((?:cc\s*by(?:-[a-z]+)*(?:\s+\d+(?:\.\d+)?)?|cc0(?:\s+\d+(?:\.\d+)?)?|public\s+domain)\)", cred_low):
-        return True
-    return False
 
 
 def _render_table_html(rows: list[str]) -> str:
