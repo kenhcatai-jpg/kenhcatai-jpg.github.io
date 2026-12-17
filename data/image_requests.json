@@ -531,5 +531,10 @@
     "reason": "Round1-6Src REJECTED ALL (No relevant images for Google cyber model and zero-days) -> Round2-Context-6Src REJECTED ALL (Vision API unavailab",
     "requested_at": 1797487584,
     "fulfilled_at": 1797489208
+  },
+  {
+    "img_id": "5a037d6e56",
+    "status": "done",
+    "fulfilled_at": 1797532403
   }
 ]
