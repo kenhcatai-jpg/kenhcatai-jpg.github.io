@@ -1382,12 +1382,11 @@
       "1655842717605731": "fb_mwnd",
       "1509029975620907": "fb_fw",
       "1438934415976685": "fb_ss",
-      "1392553343951123": "fb_cc",
       "1452019097996971": "fb_hg",
       "1530560513468874": "fb_pc"
     };
     const ACTIVE_PAGE_IDS = new Set(Object.keys(PAGE_ID_TO_REF));
-    const ACTIVE_FB_CHANNELS = new Set(["mwn", "atw", "msp", "sd", "am", "sr", "ed", "mwnd", "fw", "ss", "cc", "hg", "pc"]);
+    const ACTIVE_FB_CHANNELS = new Set(["mwn", "atw", "msp", "sd", "am", "sr", "ed", "mwnd", "fw", "ss", "hg", "pc"]);
     const PAGE_COLORS = {
       fb_mwn: "#C8102E",
       fb_atw: "#06B6D4",
@@ -1399,7 +1398,6 @@
       fb_mwnd: "#E11D48",
       fb_fw: "#D97706",
       fb_ss: "#38BDF8",
-      fb_cc: "#F59E0B",
       fb_hg: "#2DD4BF",
       fb_pc: "#A78BFA"
     };
@@ -1622,7 +1620,7 @@
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
         const col = PAGE_COLORS[refKey] || "#38bdf8";
         const chTag = refKey ? refKey.replace(/^fb_/, "").toUpperCase() : "";
-        const grp = p.account_group || (["am", "sr", "ed", "mwnd", "fw"].includes(p.channel) ? "acc2" : (["ss", "cc", "hg", "pc"].includes(p.channel) ? "acc3" : "acc1"));
+        const grp = p.account_group || (["am", "sr", "ed", "mwnd", "fw"].includes(p.channel) ? "acc2" : (["ss", "hg", "pc"].includes(p.channel) ? "acc3" : "acc1"));
         const grpLabel = grp === "acc3" ? "Cluster 3 (acc3)" : (grp === "acc2" ? "Cụm 2" : "Cụm 1");
         const grpCol = grp === "acc3" ? "#a78bfa" : (grp === "acc2" ? "#22d3ee" : "#94a3b8");
         const lifeReachTxt = p.lifetime_reach != null ? fmt(p.lifetime_reach) : "—";
@@ -1833,7 +1831,6 @@
           fb_mwnd: "MWN Dispatch (fb_mwnd)",
           fb_fw: "Folded World (fb_fw)",
           fb_ss: "Silicon Shift (fb_ss)",
-          fb_cc: "Clear Cents Daily (fb_cc)",
           fb_hg: "Home Grid Guide (fb_hg)",
           fb_pc: "Plain Context (fb_pc)",
           telegram: "Telegram (telegram)",
@@ -1844,7 +1841,7 @@
         const ALWAYS_SHOW_UTMS = [
           "fb_mwn", "fb_atw", "fb_msp", "fb_sd",
           "fb_am", "fb_sr", "fb_ed", "fb_mwnd", "fb_fw",
-          "fb_ss", "fb_cc", "fb_hg", "fb_pc",
+          "fb_ss", "fb_hg", "fb_pc",
           "telegram", "instagram"
         ];
         const zeroUtm = () => ({ sessions: 0, engaged_sessions: 0, avg_duration_sec: 0, elesurvivor_clicks: 0, newsletter_signups: 0, pwa_install_clicks: 0, conversions: 0, custom_conversions: 0 });
@@ -1868,7 +1865,7 @@
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
             const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed" || ch === "fb_mwnd" || ch === "fb_fw";
-            const isC3 = ch === "fb_ss" || ch === "fb_cc" || ch === "fb_hg" || ch === "fb_pc";
+            const isC3 = ch === "fb_ss" || ch === "fb_hg" || ch === "fb_pc";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isC3 ? "#a78bfa" : (isC2 ? "#22d3ee" : "#94a3b8")};color:${isC3 ? "#a78bfa" : (isC2 ? "#22d3ee" : "#94a3b8")};">${isC3 ? "Cluster 3 (acc3)" : (isC2 ? "Cụm 2" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<tr>
@@ -1893,7 +1890,7 @@
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
             const isC2 = ch === "fb_am" || ch === "fb_sr" || ch === "fb_ed" || ch === "fb_mwnd" || ch === "fb_fw";
-            const isC3 = ch === "fb_ss" || ch === "fb_cc" || ch === "fb_hg" || ch === "fb_pc";
+            const isC3 = ch === "fb_ss" || ch === "fb_hg" || ch === "fb_pc";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isC3 ? "#a78bfa" : (isC2 ? "#22d3ee" : "#94a3b8")};color:${isC3 ? "#a78bfa" : (isC2 ? "#22d3ee" : "#94a3b8")};">${isC3 ? "Cluster 3 (acc3)" : (isC2 ? "Cụm 2" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<div class="m-card">

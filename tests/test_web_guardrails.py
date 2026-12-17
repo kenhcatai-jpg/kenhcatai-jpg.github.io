@@ -127,6 +127,15 @@ def parse_it(raw: str) -> dict:
         self.assertNotIn("position: sticky", rule)
         self.assertNotIn("position: fixed", rule)
 
+    def test_dashboard_excludes_removed_clear_cents_daily_page(self):
+        dash = (REPO_ROOT / "dashboard.html").read_text(encoding="utf-8")
+        self.assertNotIn("1392553343951123", dash)
+        self.assertNotIn("fb_cc", dash)
+        self.assertNotIn("Clear Cents Daily", dash)
+        m_active = re.search(r"ACTIVE_FB_CHANNELS\s*=\s*new Set\(\[(.*?)\]\)", dash)
+        self.assertIsNotNone(m_active)
+        self.assertNotIn('"cc"', m_active.group(1))
+
 
 if __name__ == "__main__":
     unittest.main()
