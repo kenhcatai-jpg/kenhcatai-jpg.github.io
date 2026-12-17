@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2025_construction_Eccles_Federal_Reserve_Building_Washington_DC_2025-12-17_13-01-38_1.jpg/1280px-2025_construction_Eccles_Federal_Reserve_Building_Washington_DC_2025-12-17_13-01-38_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "key": "thumb.wikimedia.org/wikipedia/commons/5/54/2025_construction_Eccles_Federal_Reserve_Building_Washington_DC_2025-12-17_13-01-38_1.jpg",
-    "sha256": "bf84021270810c418c6f1f139bf30764aa029782d7cfcf82e8df57c685748623",
-    "out_sha256": "dea0860f25506d1f8c270b07ef557b5c7c2f92f7d2e85eafb49c640060d3a8f2",
-    "dhash": 15472875951155726636,
-    "ts": 1796904487,
-    "article_id": "256f34bd93"
-  },
-  {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Kevin_Warsh_webtake.jpg/1280px-Kevin_Warsh_webtake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "key": "thumb.wikimedia.org/wikipedia/commons/2/2a/Kevin_Warsh_webtake.jpg",
-    "sha256": "73dcda7e2efa987805e6de22ec883a1f7534bade0d8d11bbbaf5737d5101827a",
-    "out_sha256": "f4c353c172fbd9c49d04c700e5dfff4eeb1b0de0ee15f4341051ea780821cc70",
-    "dhash": 5470654913580414132,
-    "ts": 1796911583,
-    "article_id": "ea45757be4"
-  },
-  {
     "url": "https://www.flickr.com/photos/67194633@N00/271215785",
     "key": "www.flickr.com/photos/67194633@N00/271215785",
     "sha256": "3e624fe81bea546f9f43ff1fd2e7f566492c4c777d9ed488bed980a16f8a2451",
@@ -2716,5 +2698,32 @@
     "dhash": 16341466227277886195,
     "ts": 1797509270,
     "article_id": "97bc5f2a36"
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "key": "thumb.wikimedia.org/wikipedia/commons/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+    "sha256": "296a6f60b82a96591cd4c71ee1fa7b65475649bfee39a9ee3c5af0c628bac2aa",
+    "out_sha256": "2c0e6c5d66187212ff83b9765005540a8fe04e7699368487ec59e497bae9aee6",
+    "dhash": 8825980480894418559,
+    "ts": 1797516410,
+    "article_id": "166a52a3e1"
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203194028",
+    "key": "commons.wikimedia.org/wiki/Special:Redirect/page/203194028",
+    "sha256": "393b24dc0a5b8de768544ea37012138418b8dff5e0418628bfb473be76afc05f",
+    "out_sha256": "c697e014c59de93dbb2e73e16aa7c89ef762d615b015de1aa6e70cc503f9e48b",
+    "dhash": 4330267332230780984,
+    "ts": 1797516430,
+    "article_id": "c7c38f84f5"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Jensen_huang_stanford_2026-04-30_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "key": "upload.wikimedia.org/wikipedia/commons/7/70/Jensen_huang_stanford_2026-04-30_015.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1797516430,
+    "article_id": ""
   }
 ]

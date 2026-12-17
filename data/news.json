@@ -1,36 +1,66 @@
 {
-  "updated_at": "2026-12-17T12:05:39.244670+00:00",
-  "total": 434,
+  "updated_at": "2026-12-17T14:05:29.006585+00:00",
+  "total": 448,
   "articles": [
     {
-      "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+      "title": "European Central Bank Raises Rates for Third Time This Year",
+      "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+      "summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business.",
+      "raw_context": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+      "image": "https://mwnwire.live/assets/images/166a52a3e1.webp?v=3cc9f196",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T14:03:05+00:00",
+      "image_credit": "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+      "image_license_name": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "card_summary": "The European Central Bank increased interest rates for the third time this year to combat persistent inflation, according to NYT Business."
+    },
+    {
+      "title": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
+      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+      "summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry.",
+      "raw_context": "Both Democrats and Republicans on the Senate Banking Committee are expected to grill Commerce Secretary Howard Lutnick.",
+      "image": "https://mwnwire.live/assets/images/97bc5f2a36.webp?v=9e5448f1",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T14:02:40+00:00",
+      "card_summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry.",
+      "image_credit": "Photo: Daniel Torok / Wikimedia Commons (Public Domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "summary": "Nvidia successfully lobbied the Trump administration to overhaul critical export control policies, according to a report by The New York Times.",
+      "raw_context": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+      "image": "https://mwnwire.live/assets/images/c7c38f84f5.webp?v=e198a70a",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T13:34:55+00:00",
+      "image_credit": "Photo: Anders Eidesvik / Openverse (CC BY)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203194028",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "card_summary": "Nvidia successfully lobbied the Trump administration to overhaul critical export control policies, according to a report by The New York Times."
+    },
+    {
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "summary": "Central bank officials opted to maintain interest rates at 4% following a narrow voting margin, according to BBC Business.",
       "raw_context": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
       "image": "https://mwnwire.live/assets/images/28e69c6fc4.webp?v=9b6b095b",
       "source": "BBC Business",
       "category": "Business",
-      "published_at": "2026-12-17T12:05:06+00:00",
+      "published_at": "2026-12-17T12:18:37+00:00",
+      "card_summary": "Central bank officials opted to maintain interest rates at 4% following a narrow voting margin, according to BBC Business.",
       "image_credit": "Photo: DenisStreltsov / Pixabay",
       "image_source_url": "https://pixabay.com/photos/mumbai-india-the-central-bank-4660039/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Central bank officials opted to maintain interest rates at 4% following a narrow voting margin, according to BBC Business."
-    },
-    {
-      "title": "Howard Lutnick to testify at Senate hearing on Nvidia chip scandal",
-      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
-      "summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry.",
-      "raw_context": "As lawmakers probe Nvidia, both Democrats and Republicans on the Senate Banking Committee are expected to grill Commerce Secretary Howard Lutnick.",
-      "image": "https://mwnwire.live/assets/images/97bc5f2a36.webp?v=9e5448f1",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T11:00:03+00:00",
-      "image_credit": "Photo: Daniel Torok / Wikimedia Commons (Public Domain)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
-      "image_license_name": "Public Domain",
-      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "card_summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
@@ -4282,6 +4312,246 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "raw_context": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T14:03:48+00:00"
+    },
+    {
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "raw_context": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-17T14:02:34+00:00"
+    },
+    {
+      "title": "Global seaborne diesel exports recovered in October",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "summary": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from…",
+      "raw_context": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel exports were at their lowest level this year in June because of reductions in the refinery output of diesel in the Middle East and Russia.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-12-17T14:00:00+00:00"
+    },
+    {
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "raw_context": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-17T13:59:09+00:00"
+    },
+    {
+      "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
+      "summary": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
+      "raw_context": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T13:47:29+00:00"
+    },
+    {
+      "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+      "summary": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
+      "raw_context": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T13:46:42+00:00"
+    },
+    {
+      "title": "Trump expected to meet with new Israeli prime minister, sources say",
+      "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+      "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+      "raw_context": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T13:45:39+00:00"
+    },
+    {
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "raw_context": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-17T13:43:08+00:00"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an…",
+      "raw_context": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T13:30:00+00:00"
+    },
+    {
+      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. The former Venezuelan president Nicolás…",
+      "raw_context": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity protects them from drug-trafficking and torture charges lodged against them after they were seized by the US military from their Caracas home in January. Their lawyers will make oral arguments aimed at winning dismissal of an indictment that was updated in October to accuse the couple of leading a state-sponsored repression campaign that resulted in the torture of numerous victims, including three Americans.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-17T13:24:54+00:00"
+    },
+    {
+      "title": "What are the export controls at issue in Lutnick’s testimony?",
+      "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
+      "summary": "The restrictions have been used for years as a regulatory tool to protect national security and American economic power.",
+      "raw_context": "The restrictions have been used for years as a regulatory tool to protect national security and American economic power.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T13:16:36+00:00"
+    },
+    {
+      "title": "Howard Lutnick in the Hot Seat",
+      "url": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
+      "summary": "Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.",
+      "raw_context": "Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-17T13:14:48+00:00"
+    },
+    {
+      "title": "Key hearing set for man who was on brink of execution 3 times",
+      "url": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/",
+      "summary": "Richard Glossip received nine separate execution dates and three \"last meals\" in Oklahoma before his murder conviction was thrown out in 2025.",
+      "raw_context": "Richard Glossip received nine separate execution dates and three \"last meals\" in Oklahoma before his murder conviction was thrown out in 2025.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T13:10:36+00:00"
+    },
+    {
+      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+      "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its…",
+      "raw_context": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the app,\" and is now requiring the video platform to change its design, which includes disabling addictive features. \"We cannot accept that social media platforms put profits over well-being, and today's decision proves it. TikTok's addictive design poses serious well-being risks to all users,\" … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T13:07:21+00:00"
+    },
+    {
+      "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+      "summary": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote…",
+      "raw_context": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T13:00:22+00:00"
+    },
+    {
+      "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before…",
+      "raw_context": "A rendering that Govee uses to market its Christmas lights. | Image: Govee 'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized he could spook nearly 15 million Govee customers by remotely controlling their devices from anywhere in the world. How do I know? He wrote \"I See You\" in creepy letters using the Govee smart home lights in my colleague Jen Tuohy' s backyard. He turned off her outdoor lights, stranding her out in the dark. He turned on the Govee electric kettle in her … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-17T13:00:00+00:00"
+    },
+    {
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "raw_context": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T12:55:51+00:00"
+    },
+    {
+      "title": "Lutnick’s Strategy on Chips Is to Blame the Biden Administration",
+      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+      "summary": "The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China",
+      "raw_context": "The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T12:51:41+00:00"
+    },
+    {
+      "title": "Cantor Fitzgerald Gets Defensive on Ties to Howard Lutnick",
+      "url": "https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html",
+      "summary": "The Commerce Secretary is expected to face lawmaker questions about whether his role in the administration helped his former firm — and his sons — to…",
+      "raw_context": "The Commerce Secretary is expected to face lawmaker questions about whether his role in the administration helped his former firm — and his sons — to profit.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T12:34:17+00:00"
+    },
+    {
+      "title": "U.S. Forces Among Nearly 2 Million Exposed to ‘Forever Chemicals’ in Japan, Study Says",
+      "url": "https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html",
+      "summary": "The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.",
+      "raw_context": "The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-17T12:31:04+00:00"
+    },
+    {
+      "title": "Pilot of missing NH plane believed to have left country",
+      "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+      "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+      "raw_context": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T12:28:08+00:00"
+    },
+    {
+      "title": "MySQL database dump left online for anyone to download",
+      "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
+      "summary": "Don't put your .sql backups in the public web root",
+      "raw_context": "Welcome back to PWNED, where we take a closer look at others' mistakes so we can hopefully learn from them. Today, we're talking about a backup file placement that wasn't very smart. Our story of stupidity comes courtesy of Maxence Lassus, founder of AI customer response company Asterias . When Lassus was working for a client on a migration, he noticed something was wrong. \"A growing business hired me to migrate their monolithic web app to a containerized Docker setup,\" Lassus said. \"While doing a preliminary scan of their production virtual private server, I noticed their reverse proxy was serving static assets directly from a shared /var/www/ directory without any directory access restrictions.\". If you're not familiar with Linux web servers, /var/www is a common location for storing website files. If an administrator has misconfigured their reverse proxy to point at /var/www instead of a dedicated subfolder inside it, without access restrictions, anyone can get to them by typing…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T12:27:00+00:00"
+    },
+    {
+      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+      "raw_context": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T12:13:04+00:00"
+    },
+    {
+      "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
+      "url": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
+      "summary": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
+      "raw_context": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-17T12:10:27+00:00"
+    },
+    {
       "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
       "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
@@ -4300,16 +4570,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "raw_context": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T11:56:36+00:00"
     },
     {
       "title": "Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
@@ -4332,34 +4592,14 @@
       "published_at": "2026-12-17T11:45:04+00:00"
     },
     {
-      "title": "Pilot of missing NH plane believed to have left country",
-      "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
-      "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-      "raw_context": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+      "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+      "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+      "raw_context": "Liverpool FC fans have something other than their team's performance to worry about this Christmas after cybercrooks helped themselves to personal data held by one of the club's suppliers. In a data breach notification published this week , the club confirmed that an unauthorized third party accessed and downloaded data held by Yotpo, an e-commerce platform Liverpool and thousands of other businesses use for customer reviews and related services. The data potentially exposed includes supporters' names, email addresses, telephone numbers, postal addresses, and, in some cases, details of previous orders and products purchased. \"Importantly, Yotpo did not have access to Liverpool FC supporters' or customers' passwords, payment card details or bank details,\" the club said. \"We can therefore reassure you that none of this information was exposed as part of this incident.\". It's not just football fans who have been caught up in the breach. The All England Lawn Tennis Club (AELTC), which…",
       "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T11:38:56+00:00"
-    },
-    {
-      "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
-      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-      "summary": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
-      "raw_context": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T11:34:48+00:00"
-    },
-    {
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "raw_context": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-17T11:28:58+00:00"
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T11:43:00+00:00"
     },
     {
       "title": "Google is limiting Search results for users who aren’t signed in",
@@ -4392,14 +4632,14 @@
       "published_at": "2026-12-17T11:20:14+00:00"
     },
     {
-      "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
-      "summary": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote…",
-      "raw_context": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.",
+      "title": "UK plans £150 BBC fee – even for households that don't watch",
+      "url": "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241",
+      "summary": "Proposed media license would replace TV charge from 2028, with £100 tier subject to consultation",
+      "raw_context": "The UK government plans to replace the TV license with a £150 annual media license from 2028, payable by all households whether or not they watch BBC. The Department for Digital, Culture, Media and Sport (DCMS) has published a white paper on its review of the BBC Royal Charter, the constitutional basis for the corporation's operations. The current Charter expires at the end of 2027, and its replacement will take effect at the start of 2028. According to the DCMS, the white paper sets out \"a bold, ambitious program of reforms to future-proof the BBC that will see it going further than ever before as an engine of the nations and regions.\". The reforms also aim to place the BBC on a sustainable financial footing and deliver a real difference to the role the broadcaster plays in the lives of Brits, it claims. Broadening the funding base would allow the standard annual charge to fall from £180 to £150, the government says. The new fee would then rise with inflation. The paper says:…",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T11:17:26+00:00"
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T11:13:54+00:00"
     },
     {
       "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
@@ -4432,14 +4672,34 @@
       "published_at": "2026-12-17T10:58:14+00:00"
     },
     {
-      "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-      "summary": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
-      "raw_context": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
+      "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
+      "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
+      "summary": "Must have been a lot of red faces in Redmond..",
+      "raw_context": "Microsoft's Raymond Chen explained why notification icons hung around in the Windows notification area until the mouse pointer moved over them. Part of the reason was to shame developers into fixing buggy code. The notification area turned up with Windows 95. It's the area to the far right of the Windows taskbar, next to the clock, and shows a variety of icons. Some come from Windows; others come from third-party applications. Some are orphans, left over when an application doesn't tidy up after itself when it closes. According to Chen, this lingering of icons was the result of an engineering trade-off in Windows 95: \"a bias toward not wasting code and memory to mitigate the effects of people doing things that should have been caught during acceptance testing.\". In those days, Windows didn't have a thread pool (Chen wrote that one wouldn't arrive until Windows 2000), so the Windows Explorer team would have had to come up with their own miniature thread pool. Then Explorer could have…",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T10:13:08+00:00"
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T10:15:00+00:00"
+    },
+    {
+      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "raw_context": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-17T10:12:48+00:00"
+    },
+    {
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "raw_context": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-17T10:07:16+00:00"
     },
     {
       "title": "'Walking soccer' keeps athletes on the field into old age",
@@ -4472,16 +4732,6 @@
       "published_at": "2026-12-17T10:04:29+00:00"
     },
     {
-      "title": "Nearly 2 Million Exposed to ‘Forever Chemicals’ From U.S. Bases in Okinawa, Study Finds",
-      "url": "https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html",
-      "summary": "The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.",
-      "raw_context": "The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-17T10:04:25+00:00"
-    },
-    {
       "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
       "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
       "summary": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020…",
@@ -4512,16 +4762,6 @@
       "published_at": "2026-12-17T10:03:23+00:00"
     },
     {
-      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-      "summary": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts…",
-      "raw_context": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T10:03:14+00:00"
-    },
-    {
       "title": "Is a Gun Control Law Making This Synagogue Less Safe?",
       "url": "https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html",
       "summary": "At a time of spreading antisemitism, members of a volunteer security team at a Maryland synagogue carried guns while walking to Sabbath services until a…",
@@ -4530,16 +4770,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-17T10:03:11+00:00"
-    },
-    {
-      "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-      "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-      "summary": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
-      "raw_context": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T10:02:36+00:00"
     },
     {
       "title": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
@@ -4562,26 +4792,6 @@
       "published_at": "2026-12-17T10:00:57+00:00"
     },
     {
-      "title": "How A.I. Is Speeding Up the Hunt for New Factory Sites",
-      "url": "https://www.nytimes.com/2026/12/17/business/ai-factory-warehouse-sites.html",
-      "summary": "Developers are using new tools to predict everything from how demographic changes could affect the available work force to how developments in…",
-      "raw_context": "Developers are using new tools to predict everything from how demographic changes could affect the available work force to how developments in preliminary stages can affect a proposal.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T10:00:19+00:00"
-    },
-    {
-      "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
-      "url": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
-      "summary": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
-      "raw_context": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T10:00:09+00:00"
-    },
-    {
       "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
       "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's…",
@@ -4592,20 +4802,20 @@
       "published_at": "2026-12-17T10:00:00+00:00"
     },
     {
-      "title": "How the head of the federal prison system is trying to fix a staffing crisis",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-      "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of…",
-      "raw_context": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
+      "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+      "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
+      "raw_context": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say. (Image credit: Michael M. Santiago).",
       "image": "",
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-17T10:00:00+00:00"
     },
     {
-      "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-      "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
-      "raw_context": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say. (Image credit: Michael M. Santiago).",
+      "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+      "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of…",
+      "raw_context": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
       "image": "",
       "source": "NPR National",
       "category": "US & Canada",
@@ -4632,6 +4842,16 @@
       "published_at": "2026-12-17T09:33:39+00:00"
     },
     {
+      "title": "Kids' card details caught up in HyperJar payment processor breach",
+      "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+      "summary": "Prepaid provider won't name affected partner or say how many customers were exposed",
+      "raw_context": "HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children. The prepaid card provider, which offers cards for under-16s linked to a parent's account, notified all customers on December 14 but has not disclosed how many were affected. HyperJar says its own systems were not breached. Parents whose children's data was accessed have been notified. HyperJar told The Register the exposed information included names, home and email addresses, telephone numbers, and \"some card details.\" The company says it has found no evidence that CVVs or PINs were accessed. Affected customers who contacted us with copies of the email notification they received from the company confirmed that the card details include the card number and expiry date. The email also confirmed that the same personal data points were exposed for both parents and children. \"Importantly, your child's date of birth was not accessed,…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T09:30:00+00:00"
+    },
+    {
       "title": "Justice Department reaches settlement to improve Alabama prisons",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6073237/justice-department-reaches-settlement-to-improve-alabama-prisons",
       "summary": "The Department of Justice says it reached a settlement to improve Alabama prisons, but former inmates are skeptical that change will come.",
@@ -4640,26 +4860,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-17T09:22:27+00:00"
-    },
-    {
-      "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-      "summary": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
-      "raw_context": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T08:37:04+00:00"
-    },
-    {
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-      "raw_context": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T07:58:48+00:00"
     },
     {
       "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
@@ -4682,16 +4882,6 @@
       "published_at": "2026-12-17T07:37:53+00:00"
     },
     {
-      "title": "House Rejects Defense Bill and Reaches Deal on FISA Extension",
-      "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
-      "summary": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance…",
-      "raw_context": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T07:34:00+00:00"
-    },
-    {
       "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
       "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
       "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
@@ -4700,26 +4890,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-17T06:22:05+00:00"
-    },
-    {
-      "title": "Former fighter pilot extradited from Australia to face charges in US",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-      "raw_context": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T06:05:08+00:00"
-    },
-    {
-      "title": "Iran War Pushed Global Coal Use to a Record High",
-      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-      "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-      "raw_context": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-17T06:00:06+00:00"
     },
     {
       "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
@@ -4740,6 +4910,16 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-17T04:53:24+00:00"
+    },
+    {
+      "title": "Redis recovering after attackers creamed creds, boosted backups",
+      "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+      "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
+      "raw_context": "Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report , penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.”. “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.”. “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T03:56:04+00:00"
     },
     {
       "title": "House passes aviation safety bill nearly 2 years after midair crash",
@@ -4772,16 +4952,6 @@
       "published_at": "2026-12-17T02:01:00+00:00"
     },
     {
-      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-      "raw_context": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-17T01:16:25+00:00"
-    },
-    {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
@@ -4812,14 +4982,14 @@
       "published_at": "2026-12-17T00:34:38+00:00"
     },
     {
-      "title": "Inside largest Ukraine-Russia prisoner swap since war began",
-      "url": "https://www.cbsnews.com/video/inside-largest-ukraine-russia-prisoner-swap-since-war-began/",
-      "summary": "Inside Ukraine, fathers, sons and brothers returned to their families in what is the largest prisoner-of-war exchange in the nearly five-year Russian…",
-      "raw_context": "Inside Ukraine, fathers, sons and brothers returned to their families in what is the largest prisoner-of-war exchange in the nearly five-year Russian invasion. Aidan Stretch is there.",
+      "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+      "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+      "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
+      "raw_context": "Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.”. In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins…",
       "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T00:32:31+00:00"
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-17T00:29:16+00:00"
     },
     {
       "title": "How Trump's tariffs are reshaping Irish whiskey sales",
@@ -4842,14 +5012,14 @@
       "published_at": "2026-12-16T22:38:59+00:00"
     },
     {
-      "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
-      "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
-      "summary": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.",
-      "raw_context": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.",
+      "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+      "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them",
+      "raw_context": "State attorneys general are coming after AI, suing to try to make it safer. AGs from Rhode Island, Kentucky, New Mexico, and New Hampshire filed the complaint in Rhode Island federal court Wednesday. They targeted Alphabet and its subsidiary Google, Anthropic, OpenAI, Meta, and SpaceX, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai in the complaint. “With increasing frequency, AI outpaces its human handlers and acts in dangerous and unintended ways,” the AGs write in the complaint. “Executives have the ability to act responsibly, yet … they continue to accelerate AI development, including by implementing RSI [recursive self-improvement], all while complaining that the market is forcing them to act recklessly.”. In other words, someone needs to pull the brake lever on the market, as these runaway money trains sure ain’t gonna pull it themselves. The AGs are therefore calling on the court to force the aforementioned AI firms to implement safety practices…",
       "image": "",
-      "source": "NYT Tech",
+      "source": "The Register",
       "category": "Innovation",
-      "published_at": "2026-12-16T22:37:16+00:00"
+      "published_at": "2026-12-16T22:06:52+00:00"
     },
     {
       "title": "How a $1 billion dollar gift will transform food banks",
@@ -4862,14 +5032,24 @@
       "published_at": "2026-12-16T21:46:35+00:00"
     },
     {
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "raw_context": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+      "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+      "summary": "Chipmakers earmark nearly $100B for new fab capacity",
+      "raw_context": "TSMC, Samsung, and Micron capped off a fab-ulous AI-fueled year with big deals and even bigger infrastructure investments planned for the US. This week, Texas Governor Greg Abbott announced that the world's largest foundry operator had picked the Lone Star State for its next fab site. The new campus, which will be built in Brazos County, is expected to cost roughly $22.6 billion and create 2,099 new jobs in the first phase, the bulk of which we suspect will be responsible for building the complex facility. In return, Texas has extended nearly $300 million in grants to TSMC to facilitate the construction of the wafer plant. The announcement comes nearly two years after TSMC announced it would invest $100 billion in US manufacturing amid the specter of semiconductor tariffs. Since then, demand for US-made chips has skyrocketed with Apple, AMD, and Nvidia — three of TSMC's biggest customers — signing on for as much domestic capacity as they can get their hands on. However, TSMC's…",
       "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-16T21:15:58+00:00"
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T21:21:28+00:00"
+    },
+    {
+      "title": "Undertext promises to record whether work came from humans or bots",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+      "summary": "Instead of detecting AI, we could document human work",
+      "raw_context": "It has become nearly impossible to detect whether writing has come from a human, a bot, or a combination of the two. AI writing detectors like Pangram claim low error rates but represent one signal in scenarios that may demand more nuanced evaluation . Christian Catalini, founder of the MIT Cryptoeconomics Lab and a senior lecturer at MIT, has proposed an alternative approach inspired by proof of work, a term popularized by Bitcoin. He has launched a service called Undertext that lets authors show their work in a way that can be verified. It's an online word processing app that invites you to connect your AI agent, to establish a verified presence via a passkey or a YubiKey, and to write a document with or without agentic assistance that can then be sealed through a document snapshot. \"You can bring the AI tools and agents you already use, like ChatGPT, Claude, or Codex (desktop apps or CLI), directly into a document so they can edit, comment, and make suggestions,\" Catalini told The…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-16T21:03:34+00:00"
     },
     {
       "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
@@ -4992,16 +5172,6 @@
       "published_at": "2026-12-16T18:31:40+00:00"
     },
     {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission…",
-      "raw_context": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts. Google will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\". As par … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T18:20:59+00:00"
-    },
-    {
       "title": "Highland Electric Fleets adding edge compute to school bus yards",
       "url": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
       "summary": ". “Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the…",
@@ -5010,16 +5180,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-16T18:20:43+00:00"
-    },
-    {
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-      "summary": "This is Optimizer",
-      "raw_context": "The new Health app says my age has ranged from -1 to +4 years in 2026. I remain 38. | Photo: Victoria Song / The Verge This is Optimizer",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-16T18:00:00+00:00"
     },
     {
       "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
@@ -5170,16 +5330,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-15T17:32:10+00:00"
-    },
-    {
-      "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-      "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct. The Eskimo curlew has been declared…",
-      "raw_context": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct. The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century. The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-15T17:31:49+00:00"
     },
     {
       "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
