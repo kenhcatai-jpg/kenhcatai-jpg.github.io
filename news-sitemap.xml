@@ -7,7 +7,7 @@
         <news:name>Meridian World News (MWN)</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T09:47:36+00:00</news:publication_date>
+      <news:publication_date>2026-12-18T10:44:25+00:00</news:publication_date>
       <news:title>Trump says he has &#x27;nothing to hide&#x27; after Congress overrides Epstein files veto</news:title>
     </news:news>
     <image:image>
@@ -82,6 +82,20 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/97bc5f2a36.webp?v=9e5448f1</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/amazon-versus-walmart-the-race-for-faster-delivery-41ef0d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T00:02:50+00:00</news:publication_date>
+      <news:title>Amazon versus Walmart – the race for faster delivery</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/41ef0d2f75.webp?v=961c85d0</image:loc>
     </image:image>
   </url>
   <url>
@@ -446,20 +460,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/8a06617f51.webp?v=67018624</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/stolen-nvidia-chips-worth-200-million-are-recovered-in-californi-056fdd.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T11:35:24+00:00</news:publication_date>
-      <news:title>Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/056fdd319b.webp?v=7eca7ebc</image:loc>
     </image:image>
   </url>
 </urlset>
