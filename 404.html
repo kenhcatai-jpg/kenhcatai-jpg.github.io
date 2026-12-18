@@ -140,20 +140,31 @@
       }
 
       var m = pathname.match(/^\/articles\/.*-([a-f0-9]{6})\.html$/i);
-      if (!m) {
+      if (!m && !/^\/readiness\/[^/]+$/i.test(pathname)) {
         showFallback();
         return;
       }
 
-      var shortHash = m[1].toLowerCase();
+      var shortHash = m ? m[1].toLowerCase() : "";
+      var readinessKey = "https://mwnwire.live" + pathname.replace(/\/+$/, "");
       fetch("/data/slugs.json", { cache: "no-store" })
         .then(function (res) {
           if (!res.ok) throw new Error("slugs fetch failed");
           return res.json();
         })
         .then(function (slugMap) {
+          var mapObj = slugMap || {};
+          if (!shortHash) {
+            var mapped = mapObj[readinessKey] || mapObj[readinessKey + "/"];
+            if (mapped) {
+              window.location.replace("/" + String(mapped).replace(/^\/+/, "") + search + hash);
+              return;
+            }
+            window.location.replace("/readiness.html" + search + hash);
+            return;
+          }
           var suffix = "-" + shortHash + ".html";
-          var values = Object.values(slugMap || {});
+          var values = Object.values(mapObj);
           for (var i = 0; i < values.length; i++) {
             var rel = String(values[i] || "");
             if (rel.toLowerCase().endsWith(suffix)) {

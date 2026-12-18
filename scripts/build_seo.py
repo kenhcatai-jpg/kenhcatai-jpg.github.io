@@ -1113,8 +1113,8 @@ def build_readiness_hub_html(
     canonical = f"{BASE_URL}/readiness.html"
     page_title = "U.S. Household Readiness & Blackout Preparedness Hub — MWN"
     page_desc = (
-        "Complete U.S. household emergency readiness hub: power outage checklists, winter freeze survival, "
-        "emergency water filtration, solar charging math, and evacuation go-bag guides."
+        "U.S. emergency readiness hub: blackout checklists, winter freeze survival, "
+        "water filtration, solar charging math, and evacuation go-bag guides."
     )
 
     latest_readiness_iso = max(

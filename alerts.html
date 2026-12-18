@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <title>MWN Alerts &amp; 72-Hour Blackout Tool — Live U.S. Weather &amp; Offline Checklist</title>
+  <title>MWN Alerts &amp; 72-Hour Blackout Tool — Live Weather</title>
   <meta name="description" content="Free U.S. severe weather alerts by state, offline 72-hour blackout water/power/food calculator, preparedness checklist, and MWN readiness briefings." />
   <link rel="canonical" href="https://mwnwire.live/alerts.html" />
   <link rel="manifest" href="/manifest.webmanifest" />
@@ -23,6 +23,7 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://mwnwire.live/assets/og-mwn-clean.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"MWN Alerts & 72-Hour Blackout Tool","url":"https://mwnwire.live/alerts.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","description":"Free U.S. severe weather alerts by state, offline 72-hour blackout water, power, and food calculator, and preparedness checklist.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Meridian World News (MWN)","url":"https://mwnwire.live/"}}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -848,13 +849,21 @@
           return;
         }
         const items = gearData.scenarios[calcState.scenario] || [];
+        const GEAR_DIMS = {
+          "/assets/gear/portable-power-station-1024wh-1800w-home-rv-backup.webp": [800, 600],
+          "/assets/gear/auvely-emergency-power-bank.webp": [598, 640],
+          "/assets/gear/avero-stormstove.webp": [640, 640],
+          "/assets/gear/voltsafe-4-in-1-jump-starter.webp": [640, 640],
+          "/assets/gear/highcountry-cook-system.webp": [800, 600]
+        };
         grid.innerHTML = items.map(function (g, i) {
           const fitNote = buildGearRationale(g);
+          const dims = GEAR_DIMS[g.img] || [800, 600];
           const topBadge = i === 0 ? '<span style="display:inline-block;margin-left:6px;padding:1px 6px;border-radius:3px;background:#b80000;color:#fff;font-size:10px;font-weight:700;vertical-align:middle;">TOP MATCH</span>' : "";
           const ctaHref = buildGearUrl(g.url);
           return (
             '<article class="gear-card">' +
-              '<img src="' + esc(g.img) + '" alt="' + esc(g.title) + '" loading="lazy" />' +
+              '<img src="' + esc(g.img) + '" alt="' + esc(g.title) + '" width="' + dims[0] + '" height="' + dims[1] + '" loading="lazy" decoding="async" />' +
               '<div class="gear-body">' +
                 '<div class="gear-tag">' + esc(g.tag) + topBadge + "</div>" +
                 "<h3>" + esc(g.title) + "</h3>" +
@@ -1122,7 +1131,7 @@
           const summary = a.card_summary || a.summary || "";
           const imgSrc = a.image ? String(a.image).replace(/^https?:\/\/mwnwire\.live\//i, "/") : "";
           const img = imgSrc
-            ? '<div class="card-img-wrap"><a href="' + esc(href) + '"><img src="' + esc(imgSrc) + '" alt="' + esc(a.title) + '" loading="lazy" onerror="this.parentNode.parentNode.style.display=\'none\'" /></a></div>'
+            ? '<div class="card-img-wrap"><a href="' + esc(href) + '"><img src="' + esc(imgSrc) + '" alt="' + esc(a.title) + '" width="800" height="450" loading="lazy" decoding="async" onerror="this.parentNode.parentNode.style.display=\'none\'" /></a></div>'
             : "";
           return (
             '<article class="news-feed-card">' +

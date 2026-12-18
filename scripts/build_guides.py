@@ -185,6 +185,26 @@ GUIDES = [
 ]
 
 
+def _gear_img_dims(img_path: str) -> tuple[int, int]:
+    """Read real pixel dimensions from local WebP gear assets to prevent CLS."""
+    rel = str(img_path or "").lstrip("/")
+    p = Path(rel)
+    if not p.exists():
+        p = Path(__file__).resolve().parents[1] / rel
+    if p.exists():
+        b = p.read_bytes()
+        if len(b) >= 30 and b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+            chunk = b[12:16]
+            if chunk == b"VP8X":
+                return (1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little"))
+            if chunk == b"VP8 ":
+                return (int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF)
+            if chunk == b"VP8L":
+                bits = int.from_bytes(b[21:25], "little")
+                return ((bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1)
+    return (800, 600)
+
+
 def esc(s: str) -> str:
     return html.escape(str(s or ""), quote=True)
 
@@ -222,10 +242,11 @@ def build_guide_html(g: dict, now_iso: str) -> str:
     cards_html = []
     for idx, p in enumerate(prods):
         href = with_guide_utm(p["base_url"], slug, f"card_{idx + 1}")
+        pw, ph = _gear_img_dims(p["img"])
         top_badge = '<span style="display:inline-block;margin-left:6px;padding:1px 6px;border-radius:3px;background:#b80000;color:#fff;font-size:10px;font-weight:700;">EDITOR PICK</span>' if idx == 0 else ""
         cards_html.append(
             f'<article class="gear-card">'
-            f'<img src="{esc(p["img"])}" alt="{esc(p["title"])}" loading="lazy" />'
+            f'<img src="{esc(p["img"])}" alt="{esc(p["title"])}" width="{pw}" height="{ph}" loading="lazy" decoding="async" />'
             f'<div class="gear-body">'
             f'<div class="gear-tag">{esc(p["tag"])}{top_badge}</div>'
             f'<h3>{esc(p["title"])}</h3>'

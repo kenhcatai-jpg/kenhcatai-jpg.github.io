@@ -174,20 +174,45 @@ def with_state_utm(raw_url: str, state_code: str) -> str:
     return urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, new_query, parsed.fragment))
 
 
+def _gear_img_dims(img_path: str) -> tuple[int, int]:
+    """Read real pixel dimensions from local WebP gear assets to prevent CLS."""
+    rel = str(img_path or "").lstrip("/")
+    p = Path(rel)
+    if not p.exists():
+        p = Path(__file__).resolve().parents[1] / rel
+    if p.exists():
+        b = p.read_bytes()
+        if len(b) >= 30 and b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+            chunk = b[12:16]
+            if chunk == b"VP8X":
+                return (1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little"))
+            if chunk == b"VP8 ":
+                return (int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF)
+            if chunk == b"VP8L":
+                bits = int.from_bytes(b[21:25], "little")
+                return ((bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1)
+    return (800, 600)
+
+
 def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
     code, name, slug, grid_op, scenario, hazards, prep_tip, neighbors = row
     canonical = f"{BASE_URL}/alerts/{slug}.html"
-    title = f"{name} ({code}) Live Severe Weather Alerts & 72-Hour Blackout Checklist — MWN"
-    desc = f"Check live National Weather Service (NWS) alerts for {name} ({code}), {grid_op} power outage readiness tips, and a free offline 72-hour blackout calculator."
+    title = f"{name} ({code}) Weather Alerts & Blackout Guide — MWN"
+    if len(title) > 65:
+        title = f"{name} ({code}) Weather Alerts & Outage Guide"
+    desc = f"Live NWS weather alerts for {name} ({code}), regional grid tips ({grid_op}), and a free offline 72-hour blackout checklist."
+    if len(desc) > 160:
+        desc = f"Live NWS weather alerts for {name} ({code}), power outage readiness tips, and a free offline 72-hour blackout checklist."
 
     gear_items = (gear_catalog.get("scenarios") or {}).get(scenario) or (gear_catalog.get("scenarios") or {}).get("grid_outage") or []
     gear_cards_html = []
     for idx, g in enumerate(gear_items[:3]):
         g_url = with_state_utm(g["url"], code)
+        gw, gh = _gear_img_dims(g["img"])
         top_badge = '<span style="display:inline-block;margin-left:6px;padding:1px 6px;border-radius:3px;background:#b80000;color:#fff;font-size:10px;font-weight:700;">TOP PICK</span>' if idx == 0 else ""
         gear_cards_html.append(
             f'<article class="gear-card">'
-            f'<img src="{esc(g["img"])}" alt="{esc(g["title"])}" loading="lazy" />'
+            f'<img src="{esc(g["img"])}" alt="{esc(g["title"])}" width="{gw}" height="{gh}" loading="lazy" decoding="async" />'
             f'<div class="gear-body">'
             f'<div class="gear-tag">{esc(g["tag"])}{top_badge}</div>'
             f'<h3>{esc(g["title"])}</h3>'
