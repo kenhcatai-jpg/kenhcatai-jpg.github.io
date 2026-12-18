@@ -342,6 +342,24 @@ def parse_it(raw: str) -> dict:
         self.assertEqual(len(seen_urls), 2)
         self.assertIn("gemini-3.8-flash", seen_urls[1])
 
+    def test_media_engine_imports_without_pillow(self):
+        code = (
+            "import sys; "
+            "sys.modules['PIL'] = None; "
+            f"sys.path.insert(0, {str(SCRIPTS_DIR)!r}); "
+            "import media_engine as me, write_articles as wa, write_evergreen_seo as wes; "
+            "assert me.Image is None; "
+            "assert me.GEMINI_MODELS == ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite']; "
+            "assert wa.MODEL == 'gemini-4-hydrogen' and wes.MODEL == 'gemini-4-hydrogen'"
+        )
+        proc = subprocess.run(
+            [sys.executable, "-c", code],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(proc.returncode, 0, msg=proc.stderr or proc.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()

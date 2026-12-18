@@ -10,6 +10,8 @@ Gemini Vision-Driven 2-Tier DMCA-Free Editorial Media Engine for mwnwire.live (v
 - Hold-Until-Image: If no clean real photo passes Vision QC, enqueue in data/image_requests.json (pending)
   so the 6x/day Antigravity schedule fulfills it via scripts/fulfill_image_request.py and promotes the draft.
 """
+from __future__ import annotations
+
 import base64
 import concurrent.futures
 import hashlib
@@ -25,7 +27,11 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps, ImageStat
+
+try:
+    from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps, ImageStat
+except ImportError:  # Allow stdlib-only imports (e.g., CI Guard unit tests without Pillow)
+    Image = ImageDraw = ImageEnhance = ImageFilter = ImageOps = ImageStat = None
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 SITE_BASE = "https://mwnwire.live"
