@@ -10417,5 +10417,51 @@
     "image_source_url": "https://pixabay.com/photos/us-capitol-government-washington-dc-477987/",
     "image_license_name": "Pixabay Content License",
     "image_license_url": "https://pixabay.com/service/license-summary/"
+  },
+  "https://mwnwire.live/articles/pjm-rolling-blackout-warning-household-readiness-6ed793.html": {
+    "byline": "MWN U.S. Readiness Desk",
+    "read_time": "4 min read",
+    "paragraphs": [
+      "PJM Interconnection, the largest power grid operator in the United States, is requesting emergency authority to throttle electricity demand from new data centers while warning households of possible rolling blackouts as early as summer 2027, according to The Register. For residents across 13 states and Washington, D.C., the warning signals that peak-load grid margins are tightening faster than new generation can be connected.",
+      "## What PJM's Summer 2027 Blackout Warning Means",
+      "The PJM transmission footprint covers all or parts of 13 states stretching from [New Jersey emergency alerts](/alerts/new-jersey.html) to [Illinois weather and grid alerts](/alerts/illinois.html), along with Washington, D.C. That corridor includes Northern Virginia, widely recognized as the largest concentration of commercial data centers in the world. As artificial intelligence workloads and cloud server campuses expand, constant round-the-clock power draw has collided with retiring fossil-fuel plants and slower transmission buildouts.",
+      "In a December 16 company blog post cited by The Register, PJM senior vice president of operations Mike Bryson stated that the operator has reached a \"reliability crossroads.\" Bryson noted that since 2023, PJM has warned that the supply-and-demand balance keeping electricity flowing is growing increasingly tight, threatening the reliability residential and commercial customers expect during extreme weather.",
+      "Wholesale electricity prices across the PJM market already jumped 75.5 percent year over year in the first quarter of 2026, reflecting fierce competition for generation capacity. By asking regulators for authority to curtail power delivered to newly connected data centers during grid emergencies, PJM aims to insulate residential neighborhoods from forced load shedding—though the operator's own timeline shows rotating outages remain on the table by summer 2027 if demand outpaces supply. Adding new high-voltage substations and natural gas or renewable generation takes years of permitting and transformer procurement, leaving utilities with thin reserve margins whenever extreme temperatures lock in across multiple states simultaneously.",
+      "## Regional Household Impact Across Mid-Atlantic and Midwest States",
+      "Rolling blackouts differ from storm-triggered outages caused by snapped utility lines or flooded substations. During a capacity shortfall, grid operators direct local utilities to execute controlled, rotating shutoffs—typically lasting one to several hours per circuit—to prevent voltage collapse across the entire regional interconnection. While planned rotations are designed to protect transformers, they frequently arrive during peak afternoon heat waves when air conditioning demand spikes.",
+      "Households monitoring [live Virginia weather and grid alerts](/alerts/virginia.html) sit closest to the Northern Virginia data center hub, where local substation queues and transmission bottlenecks are most acute. Neighboring corridors tracked through [Pennsylvania outage alerts](/alerts/pennsylvania.html), [Ohio readiness alerts](/alerts/ohio.html), and [Maryland emergency updates](/alerts/maryland.html) share the same wholesale capacity market, meaning tighter reserve margins in one part of PJM directly raise summer reliability risks and utility rates across the entire footprint. Even states farther west, including [West Virginia grid and storm alerts](/alerts/west-virginia.html), feel the pricing ripple when regional transmission lines run near maximum thermal limits during multi-day heat domes. See also our related readiness guide: [Lawmakers Target AI Data Center Power Costs: U.S. Grid Strain and Outage Readiness](/articles/ai-data-center-grid-strain-power-readiness-9df407.html).",
+      "Summer heat poses specific health and infrastructure hazards when rotating blackouts hit densely populated suburbs. Indoor temperatures climb rapidly inside apartments and upper-floor bedrooms once HVAC units lose power, placing older adults, infants, and residents relying on powered medical equipment at immediate risk. Even brief grid interruptions can knock out municipal water booster pumps in hilly neighborhoods, disable residential Wi-Fi routers needed for emergency alerts, and force refrigerated food or temperature-sensitive medications into unsafe temperature zones. Families with electric garage doors, sump pumps during summer thunderstorms, or home oxygen concentrators should test manual release cords and secondary batteries before peak summer load alerts begin.",
+      "## Practical 72-Hour Blackout Preparation Checklist",
+      "Preparing a household before summer 2027 does not require expensive whole-home remodeling. Building a baseline plan now using our [best 72-hour blackout power outage kit](/guides/best-72-hour-blackout-power-outage-kit.html) and [solar power bank emergency charging guide](/guides/solar-power-bank-emergency-charging-guide.html) helps families ride out rotating utility shutoffs safely without scrambling at hardware stores when a grid alert drops. See also our related readiness guide: [New York Orders Utilities to Fortify Grid Against AI Cyberattacks: Household…](/articles/new-york-grid-cyberattack-blackout-readiness-62aa20.html).",
+      "- Map your utility's outage circuit and sign up for SMS load-shedding advisories so your household knows in advance if your block is scheduled for rotating shutoffs.",
+      "- Keep high-capacity portable battery banks charged above 80 percent during heat advisories, dedicating separate power reserves for cell phones, NOAA weather radios, and essential medical devices such as CPAP machines.",
+      "- Freeze several one-gallon jugs of water in advance to fill empty freezer space; solid ice blocks hold refrigerator compartments below 40 degrees Fahrenheit far longer during four-hour to eight-hour rotating outages.",
+      "- Stage battery-powered box fans, blackout curtains on west-facing windows, and at least one gallon of drinking water per person per day for three days to manage indoor heat safely if air conditioning cycles off.",
+      "- Install surge protectors on sensitive appliances, routers, and home office equipment, and unplug major compressors before power returns to guard against voltage spikes during grid restoration.",
+      "Utility regulators and federal energy officials must still decide whether PJM receives legal authority to throttle new data center connections during peak summer hours. Until that regulatory ruling is finalized and new baseload generation clears interconnection queues, households across the 13-state PJM region face both higher seasonal electricity bills and a narrowing safety margin when temperatures climb."
+    ],
+    "schema_type": "NewsArticle",
+    "written_at": "2026-12-18T02:35:00.878964+00:00",
+    "image": "https://mwnwire.live/assets/images/79269e6cdc.webp?v=d974976e",
+    "image_credit": "Photo: Chris Hunkeler / Openverse (CC BY-SA)",
+    "niche_source_url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+    "niche_seo": {
+      "primary_keyword": "pjm rolling blackout readiness",
+      "secondary_keywords": [
+        "pjm grid datacenter demand",
+        "summer 2027 rolling blackouts",
+        "northern virginia power grid strain",
+        "13 state power outage preparedness"
+      ],
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_slug": "pjm-rolling-blackout-warning-household-readiness",
+      "seo_title": "PJM Blackout Warning: Household Grid Readiness"
+    },
+    "seo_title": "PJM Blackout Warning: Household Grid Readiness",
+    "image_source_url": "https://www.flickr.com/photos/14913305@N00/8550788014",
+    "image_license_name": "CC BY-SA",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "card_summary": "PJM Interconnection warns of summer 2027 rolling blackouts as data center demand strains 13 states. Learn practical steps to protect your home."
   }
 }

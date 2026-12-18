@@ -1,14 +1,5 @@
 [
   {
-    "url": "https://www.flickr.com/photos/50169152@N06/16094322104",
-    "key": "www.flickr.com/photos/50169152@N06/16094322104",
-    "sha256": "6ec82fb7a490cd6f7e25a811190d27588cdf9cf2fd8fca3053540478d92a26da",
-    "out_sha256": "",
-    "dhash": 16558367924921000288,
-    "ts": 1796956370,
-    "article_id": "958f7d5153"
-  },
-  {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Anthony_Fauci_in_2023_%283x4_cropped%29.jpg/1280px-Anthony_Fauci_in_2023_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "key": "thumb.wikimedia.org/wikipedia/commons/a/af/Anthony_Fauci_in_2023_%283x4_cropped%29.jpg",
     "sha256": "72a6dd6f69634beaec98aa108c3354bc533c8f82bd79026e34d1beb41b20f18a",
@@ -2383,5 +2374,14 @@
     "dhash": null,
     "ts": 1797559792,
     "article_id": ""
+  },
+  {
+    "url": "https://www.flickr.com/photos/14913305@N00/8550788014",
+    "key": "www.flickr.com/photos/14913305@N00/8550788014",
+    "sha256": "e731b538f0f6c1a2b4cfc2521311241394fa868c29ac3d55af8fb39265cd0679",
+    "out_sha256": "41558ef0917c4a0bd93d233a1aa7a34fd4d3e4eabecab9a8925229cda7096e67",
+    "dhash": 17649024121075203320,
+    "ts": 1797561300,
+    "article_id": "79269e6cdc"
   }
 ]
