@@ -926,7 +926,7 @@
       </div>
 
       <nav class="top-tabs" aria-label="Chuyển mục báo cáo">
-        <button class="pill active" id="tab-btn-fb" data-tab="fb">2 Flagship Fanpage</button>
+        <button class="pill active" id="tab-btn-fb" data-tab="fb">4 Flagship Fanpage</button>
         <button class="pill" id="tab-btn-web" data-tab="web">Website MWN</button>
         <button class="pill" id="tab-btn-yt" data-tab="yt">YouTube</button>
       </nav>
@@ -947,7 +947,7 @@
     <section id="tab-fb">
       <div class="header-row">
         <div class="header-copy">
-          <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (2 Flagship Fanpage)</h1>
+          <h1 id="fb-title">Báo cáo tăng trưởng nhóm Báo Mỹ (4 Flagship Fanpage)</h1>
           <p id="meta-line" class="sub">Đang tải dữ liệu trực tiếp…</p>
         </div>
         <div class="controls-wrap">
@@ -986,7 +986,7 @@
         <div class="kpi">
           <div class="kpi-label">Tổng Follower</div>
           <div id="k-fol" class="kpi-val">0</div>
-          <div id="k-fol-sub" class="kpi-sub">2 Flagship Fanpage</div>
+          <div id="k-fol-sub" class="kpi-sub">4 Flagship Fanpage</div>
         </div>
       </div>
 
@@ -1017,7 +1017,7 @@
       </div>
 
       <div class="panel">
-        <h2 id="fb-table-title">Chi tiết 3 Flagship Fanpage trong kỳ</h2>
+        <h2 id="fb-table-title">Chi tiết 4 Flagship Fanpage trong kỳ</h2>
         <div class="table-wrap desktop-table">
           <table>
             <thead>
@@ -1405,14 +1405,16 @@
     const PAGE_ID_TO_REF = {
       "1655842717605731": "fb_mwnd",
       "1509029975620907": "fb_fw",
-      "1590059920848200": "fb_sigd"
+      "1590059920848200": "fb_sigd",
+      "1579920025201191": "fb_geogrid"
     };
     const ACTIVE_PAGE_IDS = new Set(Object.keys(PAGE_ID_TO_REF));
-    const ACTIVE_FB_CHANNELS = new Set(["mwnd", "fw", "sigd"]);
+    const ACTIVE_FB_CHANNELS = new Set(["mwnd", "fw", "sigd", "geogrid"]);
     const PAGE_COLORS = {
       fb_mwnd: "#E11D48",
       fb_fw: "#D97706",
-      fb_sigd: "#EF4444"
+      fb_sigd: "#EF4444",
+      fb_geogrid: "#10B981"
     };
 
     function mergeReferrers(refs) {
@@ -1494,9 +1496,9 @@
       );
       const pageCount = activePages.length;
       if (pageCount > 0) {
-        document.getElementById("tab-btn-fb").textContent = pageCount <= 3 ? `${pageCount} Flagship Fanpage` : `${pageCount} Fanpage`;
+        document.getElementById("tab-btn-fb").textContent = pageCount <= 4 ? `${pageCount} Flagship Fanpage` : `${pageCount} Fanpage`;
         const fbTitle = document.getElementById("fb-title");
-        if (fbTitle) fbTitle.textContent = pageCount <= 3 ? `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Flagship Fanpage)` : `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Fanpage)`;
+        if (fbTitle) fbTitle.textContent = pageCount <= 4 ? `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Flagship Fanpage)` : `Báo cáo tăng trưởng nhóm Báo Mỹ (${pageCount} Fanpage)`;
         const folSub = document.getElementById("k-fol-sub");
         if (folSub) folSub.textContent = `${pageCount} Flagship đang theo dõi`;
         const tblTitle = document.getElementById("fb-table-title");
@@ -1634,7 +1636,7 @@
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
         const col = PAGE_COLORS[refKey] || "#38bdf8";
         const chTag = refKey ? refKey.replace(/^fb_/, "").toUpperCase() : "";
-        const grp = p.account_group || (["mwnd", "fw"].includes(p.channel) ? "acc2" : (p.channel === "sigd" ? "acc3" : "acc1"));
+        const grp = p.account_group || (["mwnd", "fw"].includes(p.channel) ? "acc2" : (["sigd", "geogrid"].includes(p.channel) ? "acc3" : "acc1"));
         const grpLabel = grp === "acc2" ? "Flagship (acc2)" : (grp === "acc3" ? "Cluster 3 (acc3)" : "Cụm 1");
         const grpCol = grp === "acc2" ? "#22d3ee" : (grp === "acc3" ? "#f59e0b" : "#94a3b8");
         const lifeReachTxt = p.lifetime_reach != null ? fmt(p.lifetime_reach) : "—";
@@ -1838,6 +1840,7 @@
           fb_mwnd: "MWN Dispatch (fb_mwnd)",
           fb_fw: "Folded World (fb_fw)",
           fb_sigd: "Signal Desk (fb_sigd)",
+          fb_geogrid: "GeoGrid (fb_geogrid)",
           telegram: "Telegram (telegram)",
           instagram: "Instagram (instagram)",
           bsky: "Bluesky (bsky)",
@@ -1845,7 +1848,7 @@
           yt_fw: "YouTube @FoldedWorldv1 (yt_fw)"
         };
         const ALWAYS_SHOW_UTMS = [
-          "fb_mwnd", "fb_fw", "fb_sigd",
+          "fb_mwnd", "fb_fw", "fb_sigd", "fb_geogrid",
           "youtube", "yt_fw",
           "instagram", "bsky", "telegram"
         ];
@@ -1870,7 +1873,7 @@
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
             const isFlagship = ch === "fb_mwnd" || ch === "fb_fw";
-            const isAcc3 = ch === "fb_sigd";
+            const isAcc3 = ch === "fb_sigd" || ch === "fb_geogrid";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};color:${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};">${isFlagship ? "Flagship (acc2)" : (isAcc3 ? "Cluster 3 (acc3)" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<tr>
@@ -1895,7 +1898,7 @@
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
             const isFlagship = ch === "fb_mwnd" || ch === "fb_fw";
-            const isAcc3 = ch === "fb_sigd";
+            const isAcc3 = ch === "fb_sigd" || ch === "fb_geogrid";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};color:${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};">${isFlagship ? "Flagship (acc2)" : (isAcc3 ? "Cluster 3 (acc3)" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
             return `<div class="m-card">

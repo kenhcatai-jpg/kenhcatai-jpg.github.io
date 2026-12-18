@@ -162,9 +162,11 @@ def parse_it(raw: str) -> dict:
         m_active = re.search(r"ACTIVE_FB_CHANNELS\s*=\s*new Set\(\[(.*?)\]\)", dash)
         self.assertIsNotNone(m_active)
         active_set = {x.strip().strip('"').strip("'") for x in m_active.group(1).split(",") if x.strip()}
-        self.assertEqual(active_set, {"mwnd", "fw", "sigd"})
+        self.assertEqual(active_set, {"mwnd", "fw", "sigd", "geogrid"})
         self.assertIn("1590059920848200", dash)
         self.assertIn("fb_sigd", dash)
+        self.assertIn("1579920025201191", dash)
+        self.assertIn("fb_geogrid", dash)
         self.assertIn("daily-schedule-panel", dash)
         self.assertIn("RETIRED_OPS_KEYS", dash)
         self.assertIn("fb_reels_acc2", dash)
