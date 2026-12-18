@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-18T12:05:30.864466+00:00",
-  "total": 471,
+  "updated_at": "2026-12-18T16:05:31.549291+00:00",
+  "total": 477,
   "articles": [
+    {
+      "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
+      "url": "https://www.cbsnews.com/news/federal-minimum-wage-25-dollars-democrats-7-25/",
+      "summary": "The federal minimum wage has remained frozen at $7.25 per hour for seventeen years, creating a prolonged stretch without a federal adjustment.",
+      "raw_context": "Democratic lawmakers argue that a higher minimum wage is necessary to keep up with the rising cost of living across the U.S.",
+      "image": "https://mwnwire.live/assets/images/4d25ad856a.webp?v=c0d928c7",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:34:24+00:00",
+      "image_credit": "Photo: Fibonacci Blue / Wikimedia Commons (CC BY 2.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Dinkytown_minimum_wage_march-protest_march.jpg",
+      "image_license_name": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "card_summary": "The federal minimum wage has remained frozen at $7.25 per hour for seventeen years, creating a prolonged stretch without a federal adjustment."
+    },
+    {
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "summary": "Meanwhile, severe blizzards in China's Gansu province compounded challenges for earthquake survivors.",
+      "raw_context": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people. A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado (one measuring 0 on the Enhanced Fujita scale) touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 25cm (10in) of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday.",
+      "image": "https://mwnwire.live/assets/images/1191706bd9.webp?v=b7941b92",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-18T11:17:06+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@chriswebdog?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Chris Gallagher</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Meanwhile, severe blizzards in China's Gansu province compounded challenges for earthquake survivors."
+    },
     {
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
@@ -99,11 +126,11 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-18T00:02:50+00:00",
+      "card_summary": "The multi-billion-dollar investments are reshaping supply chains and raising operational stakes across the retail sector.",
       "image_credit": "Photo: Tedder / Wikimedia Commons (CC BY-SA 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Amazon_fulfillment_center_-_Troutdale_Oregon.jpg",
       "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "The multi-billion-dollar investments are reshaping supply chains and raising operational stakes across the retail sector."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -226,8 +253,8 @@
       "summary": "Nvidia successfully lobbied the Trump administration to overhaul critical export control policies, according to a report by The New York Times.",
       "raw_context": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
       "image": "https://mwnwire.live/assets/images/c7c38f84f5.webp?v=e198a70a",
-      "source": "The New York Times",
-      "category": "US & Canada",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-17T16:02:21+00:00",
       "card_summary": "Nvidia successfully lobbied the Trump administration to overhaul critical export control policies, according to a report by The New York Times.",
       "image_credit": "Photo: Anders Eidesvik / Openverse (CC BY)",
@@ -4523,6 +4550,356 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "The feature is powered by a new model called GPT-Live-1.2",
+      "raw_context": "The feature is powered by a new model called GPT-Live-1.2",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+      "raw_context": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. (Image credit: Finn Gomez).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:53:15+00:00"
+    },
+    {
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+      "raw_context": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector. (Image credit: Susan Montoya Bryan).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:52:14+00:00"
+    },
+    {
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "raw_context": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T15:51:58+00:00"
+    },
+    {
+      "title": "Senate passes first new farm bill since 2018, sending it to Trump",
+      "url": "https://www.cbsnews.com/news/senate-farm-bill-vote-trump/",
+      "summary": "The Senate approved the House-passed farm bill in a bipartisan vote, marking the first time since 2018 that both chambers have signed off on a…",
+      "raw_context": "The Senate approved the House-passed farm bill in a bipartisan vote, marking the first time since 2018 that both chambers have signed off on a comprehensive new version.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:46:58+00:00"
+    },
+    {
+      "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+      "summary": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
+      "raw_context": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:46:01+00:00"
+    },
+    {
+      "title": "The Biggest Trump Moves That Have Slowed U.S. Population Growth",
+      "url": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
+      "summary": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
+      "raw_context": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:42:00+00:00"
+    },
+    {
+      "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
+      "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
+      "summary": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
+      "raw_context": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T15:40:39+00:00"
+    },
+    {
+      "title": "Five Stunning Prices Approved by Medical Arbitrators",
+      "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
+      "summary": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
+      "raw_context": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:38:29+00:00"
+    },
+    {
+      "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+      "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory…",
+      "raw_context": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T15:35:06+00:00"
+    },
+    {
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now…",
+      "raw_context": "Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS , which beats its Black Friday low by $2. The same code drops it to $24.49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at Amazon for $24.99 ($35 off). Amazon Fire TV Stick 4K Plus. Where to Buy: $69.99 $24.49 at Woot (with code JINGLEBELLS for new customers) . $69.99 $27.99 at Woot (with code JINGLEBELLS for returning customers) . With so little separating the two in price, your choice largely depends on your priorities, especially since the newer model isn’t an upgrade in every respect. If you care most about picture and sound quality, the Plus…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T15:21:38+00:00"
+    },
+    {
+      "title": "AI solved an Epstein files mystery, and maybe killed a privacy tool",
+      "url": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/",
+      "summary": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.",
+      "raw_context": "The latest ChatGPT model was able to transform some 109 pages of shredded Epstein files into 182 reconstructed panels.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:20:35+00:00"
+    },
+    {
+      "title": "007 First Light is getting a sequel",
+      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available…",
+      "raw_context": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light , and that development is currently underway. While we don't know anything about the story or gameplay of the new game, the developer notes that it plans to \"expand on everything players loved about Bond's first adventure.\". The news comes at what could be a transformative time for the 007 franchise. While First Light rejuvenated the video game aspect of James Bond, a new era of the films is also underway. Dune director Denis … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T15:18:04+00:00"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "raw_context": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T15:16:26+00:00"
+    },
+    {
+      "title": "Anthropic's Daniela Amodei now richest self-made woman in U.S.",
+      "url": "https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/",
+      "summary": "The president and co-founder of the AI company behind Claude is now worth more than $33 billion, according to Bloomberg's Billionaires Index.",
+      "raw_context": "The president and co-founder of the AI company behind Claude is now worth more than $33 billion, according to Bloomberg's Billionaires Index.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:16:06+00:00"
+    },
+    {
+      "title": "The Surprising Prices of Medical Procedures",
+      "url": "https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medical-procedures.html",
+      "summary": "A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high…",
+      "raw_context": "A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high payments. Our health reporter Sarah Kliff explains her and her colleague Margot Sanger-Katz’s new investigation.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:12:57+00:00"
+    },
+    {
+      "title": "Dangerous storms snarl holiday travel rush",
+      "url": "https://www.cbsnews.com/video/dangerous-storms-snarl-holiday-travel-rush/",
+      "summary": "Severe weather is disrupting travel for some making their way home for the holidays. Kris Van Cleave and Rob Marciano have more on this.",
+      "raw_context": "Severe weather is disrupting travel for some making their way home for the holidays. Kris Van Cleave and Rob Marciano have more on this.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T14:51:31+00:00"
+    },
+    {
+      "title": "The Snap Specs are a disaster",
+      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these…",
+      "raw_context": "This is what the AR future looks like. People will have questions. | Photo: Jared Soares / The Verge In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. A moment later, a glowing virtual dartboard appeared in my view, hovering in the middle of my living room. The Lens prompted me to place the dartboard on a wall. I looked around, still able to see my actual environment through the Specs' AR lenses, found an empty wall, and pinched my thumb and index finger to place the board. It stuck, a digital object … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T14:39:32+00:00"
+    },
+    {
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+      "raw_context": "1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month , published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T14:27:00+00:00"
+    },
+    {
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this…",
+      "raw_context": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie . The company says that the stream \"will feature footage from the film, giving a first look at the world of The Legend of Zelda brought to life in a live-action film.\" Whether that's in the form of a trailer or a clip from the movie is unclear, but the Direct will air on December 22nd at 9AM ET. The news comes soon after a big moment for the franchise, with Nintendo launching a remake of The Legend of Zelda: Ocarina of Time … . Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T14:21:39+00:00"
+    },
+    {
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a…",
+      "raw_context": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority . The most notable upgrade is that the 11A will use the Tensor G6 chipset first introduced with the Google Pixel 11 series earlier this year , and will skip the Tensor G5 that debuted over a year ago. The Pixel 10A debuted last February with the same Tensor G4 chipset found in its predecessor and overall the phone didn't feel like much of an upgrade over … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T14:18:28+00:00"
+    },
+    {
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The…",
+      "raw_context": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today. (Image credit: Anna Moneymaker).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T14:15:36+00:00"
+    },
+    {
+      "title": "The Deadline to Spend Your F.S.A. Money May Be Looming",
+      "url": "https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html",
+      "summary": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
+      "raw_context": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T14:00:04+00:00"
+    },
+    {
+      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+      "summary": "U.S. nuclear power plant operators plan to add about 1,049 megawatts of nuclear capacity additions through planned uprates by 2034, according to reports…",
+      "raw_context": "U.S. nuclear power plant operators plan to add about 1,049 megawatts of nuclear capacity additions through planned uprates by 2034, according to reports filed to us in our latest Preliminary Monthly Electric Generator Inventory (EIA-860M). The electrical output of the nuclear power plant fleet can increase from either new plants or uprates to operating plants. Uprates generally involve physically modifying the plant to increase its generating capacity.",
+      "image": "",
+      "source": "EIA Today in Energy",
+      "category": "Earth",
+      "published_at": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "Silksong’s first expansion feels like a grand pirate adventure",
+      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry…",
+      "raw_context": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong , developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green swamp. Team Cherry had its work cut out for it in adding a new area that stood up to everything in the rest of the game. But Sea of Sorrow adds a new nautical-themed zone and sends Hornet on a thrilling quest filled with mysterious locales to explore and ferocious pirates trying to cut you down. Sea of Sorrow be … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
+      "url": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/",
+      "summary": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
+      "raw_context": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T13:55:44+00:00"
+    },
+    {
+      "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
+      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+      "summary": "Not much Christmas cheer for staff at chipmaker's datacenter business",
+      "raw_context": "Qualcomm is delivering some decidedly un-festive news to staff in its datacenter business, confirming job cuts exactly a year after completing its $2.4 billion acquisition of Alphawave Semi. In a filing with the London Stock Exchange (LSE) on Friday , the US chipmaker said it expects around 5 percent of former Alphawave employees who now work in its datacenter unit to lose their jobs as part of a company-wide headcount reduction. The announcement was issued by Qualcomm and its acquisition subsidiary, Aqua Acquisition Sub LLC. \"These further headcount reductions do not impact Qualcomm's and Bidco's fundamental rationale for the Acquisition,\" the filing states. The cuts mark a change of tune for Qualcomm, which previously said it did not anticipate material reductions in Alphawave's headcount beyond some potential trimming of corporate and administrative functions associated with the company's delisting from the LSE. Qualcomm hasn't said how many jobs are at risk globally, or how many…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T13:29:00+00:00"
+    },
+    {
+      "title": "The Costs of Lutnick’s Blame-Game Defense",
+      "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
+      "summary": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
+      "raw_context": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T13:04:53+00:00"
+    },
+    {
+      "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+      "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+      "summary": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
+      "raw_context": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T13:03:06+00:00"
+    },
+    {
+      "title": "Warby Parker’s Next Big Bet: Smart Glasses",
+      "url": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+      "summary": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
+      "raw_context": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T13:01:59+00:00"
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to…",
+      "raw_context": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T13:00:03+00:00"
+    },
+    {
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "raw_context": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T12:49:23+00:00"
+    },
+    {
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "raw_context": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T12:34:50+00:00"
+    },
+    {
+      "title": "'Techflation' will swallow much of next year's IT budget increases",
+      "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
+      "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
+      "raw_context": "Companies are planning bigger technology budgets for 2027, but higher prices will absorb a substantial share of the increase before they buy any additional capability, according to IDC. The analyst's Future Enterprise Resiliency and Spending Outlook survey found that 59 percent of enterprises plan significantly higher budgets. Among those organizations, about 40 percent of the extra spending is attributable to higher hardware, software, and cloud prices. Across all enterprises surveyed, the average planned increase over expected 2026 spending was 20 percent. IDC calls this pressure \"techflation.\". Reg readers will be all too aware that prices for various IT essentials have been on a steep escalator over the past year or so as the AI infrastructure boom fuels demand for high-performance compute and squeezes component supplies. Average server selling prices rose 51 percent in the third quarter of 2026, compared with a year ago, for example. IDC reported in early December that average…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T12:29:00+00:00"
+    },
+    {
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "raw_context": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-18T12:20:42+00:00"
+    },
+    {
       "title": "In 2026, we asked what TVs were really doing with our data",
       "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
       "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in…",
@@ -4543,13 +4920,23 @@
       "published_at": "2026-12-18T12:00:00+00:00"
     },
     {
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+      "raw_context": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T11:57:00+00:00"
+    },
+    {
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "raw_context": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
+      "source": "BBC Business",
+      "category": "Business",
       "published_at": "2026-12-18T11:56:13+00:00"
     },
     {
@@ -4568,39 +4955,19 @@
       "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering…",
       "raw_context": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-18T11:54:01+00:00"
     },
     {
-      "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
-      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-      "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory…",
-      "raw_context": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
+      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+      "raw_context": "Three neighboring Cambridgeshire councils have spent more than a week with disrupted online services after taking systems offline in response to what they describe as a Microsoft cybersecurity incident. Huntingdonshire, South Cambridgeshire, and Cambridge City councils began reporting problems on December 10, and while al three say no personal data was breached, benefits, council tax, planning and housing services were affected. Only South Cambridgeshire District Council has restored all systems, per a Thursday update , although it warned there may still be delays in council representatives responding to queries, owing to a week-long backlog caused by the downtime. Cambridge City Council is still working to restore services including housing repairs, tenancies, leaseholds, and land charges. Huntingdonshire District Council said work is ongoing to restore services related to benefits, business rates systems, and council tax. The disruption has also affected council meetings, which…",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T11:52:58+00:00"
-    },
-    {
-      "title": "So Many Protested Liang Death, Even Asian American Activists Are Stunned",
-      "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-      "summary": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
-      "raw_context": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T11:48:17+00:00"
-    },
-    {
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people. A big storm system swept across the…",
-      "raw_context": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people. A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado (one measuring 0 on the Enhanced Fujita scale) touched down in Port Orange, causing minor damage to several homes. Heavy rainfall also triggered flood warnings along several rivers, with some areas north of Tampa receiving up to 25cm (10in) of rain. Vehicles were left stranded in flood water along US Route 19 in Holiday.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-18T11:17:06+00:00"
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T11:45:00+00:00"
     },
     {
       "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
@@ -4633,17 +5000,7 @@
       "published_at": "2026-12-18T11:00:00+00:00"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-      "raw_context": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-18T10:55:10+00:00"
-    },
-    {
-      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
       "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
       "raw_context": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
@@ -4663,16 +5020,6 @@
       "published_at": "2026-12-18T10:15:00+00:00"
     },
     {
-      "title": "How Trump’s Immigration Policies Slowed U.S. Population Growth",
-      "url": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
-      "summary": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
-      "raw_context": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T10:03:15+00:00"
-    },
-    {
       "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
       "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
       "summary": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
@@ -4680,7 +5027,7 @@
       "image": "",
       "source": "NYT Climate",
       "category": "Earth",
-      "published_at": "2026-12-18T10:03:12+00:00"
+      "published_at": "2026-12-18T10:03:13+00:00"
     },
     {
       "title": "Jim McDermott, Unbending Progressive of the House, Has Died",
@@ -4713,26 +5060,6 @@
       "published_at": "2026-12-18T10:02:12+00:00"
     },
     {
-      "title": "Five Stunning Prices Approved by Medical Arbitrators",
-      "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-      "summary": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
-      "raw_context": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T10:02:12+00:00"
-    },
-    {
-      "title": "The Surprising Prices of Medical Procedures",
-      "url": "https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medical-procedures.html",
-      "summary": "A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high…",
-      "raw_context": "A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high payments. Our health reporter Sarah Kliff explains her and her colleague Margot Sanger-Katz’s new investigation.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T10:01:43+00:00"
-    },
-    {
       "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
       "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
       "summary": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances…",
@@ -4753,24 +5080,14 @@
       "published_at": "2026-12-18T10:00:50+00:00"
     },
     {
-      "title": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-      "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the…",
-      "raw_context": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
+      "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in…",
+      "raw_context": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no. (Image credit: Paul Blake).",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T10:00:16+00:00"
-    },
-    {
-      "title": "Michael Jordan Started a TV Arms Race. The Stockpiles Are Shrinking.",
-      "url": "https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html",
-      "summary": "The demand for sports documentaries has slowed since streaming services were first enticed by the success of “The Last Dance,” about the Chicago Bulls…",
-      "raw_context": "The demand for sports documentaries has slowed since streaming services were first enticed by the success of “The Last Dance,” about the Chicago Bulls dynasty.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T10:00:07+00:00"
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T10:00:00+00:00"
     },
     {
       "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
@@ -4783,17 +5100,7 @@
       "published_at": "2026-12-18T10:00:00+00:00"
     },
     {
-      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-      "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in…",
-      "raw_context": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no. (Image credit: Paul Blake).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T10:00:00+00:00"
-    },
-    {
-      "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
+      "title": "Sadness and fear weigh heavy as family and community gather to mourn Jacky Liang",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
       "summary": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway…",
       "raw_context": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness. (Image credit: Janice Chung for NPR).",
@@ -4821,6 +5128,16 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-18T09:16:40+00:00"
+    },
+    {
+      "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+      "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
+      "raw_context": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild. (Image credit: Faiz Qreqa).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T09:11:00+00:00"
     },
     {
       "title": "California state regulators vote to ban engineered stone",
@@ -4873,16 +5190,6 @@
       "published_at": "2026-12-18T07:48:21+00:00"
     },
     {
-      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "raw_context": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-18T07:06:04+00:00"
-    },
-    {
       "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
       "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
       "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
@@ -4900,7 +5207,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-18T06:38:20+00:00"
+      "published_at": "2026-12-18T06:38:00+00:00"
     },
     {
       "title": "Three critical VMware vulns allow attackers to execute code on the host",
@@ -4943,16 +5250,6 @@
       "published_at": "2026-12-18T05:24:13+00:00"
     },
     {
-      "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
-      "summary": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over…",
-      "raw_context": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T04:44:29+00:00"
-    },
-    {
       "title": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
       "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
       "summary": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began…",
@@ -4973,6 +5270,16 @@
       "published_at": "2026-12-18T03:40:07+00:00"
     },
     {
+      "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+      "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+      "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
+      "raw_context": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-18T03:32:43+00:00"
+    },
+    {
       "title": "California Church Leader Spent $2 Million in Donations on Himself, U.S. Says",
       "url": "https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html",
       "summary": "Federal prosecutors said a Southern California preacher who called himself the New Age Moses paid for Teslas, Las Vegas hotels and luxury rentals while…",
@@ -4981,16 +5288,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-18T03:20:49+00:00"
-    },
-    {
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "raw_context": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-18T03:13:59+00:00"
     },
     {
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
@@ -5003,46 +5300,6 @@
       "published_at": "2026-12-18T02:13:28+00:00"
     },
     {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "raw_context": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-18T02:02:10+00:00"
-    },
-    {
-      "title": "OC pastor charged with wire fraud for allegedly stealing millions of donations",
-      "url": "https://www.cbsnews.com/news/orange-county-pastor-federal-charges-wire-fraud-donations/",
-      "summary": "Matthew Luis Wirgler, 55, allegedly solicited more than $3.3 million from congregants and other donors for church ministries but ended up using most of…",
-      "raw_context": "Matthew Luis Wirgler, 55, allegedly solicited more than $3.3 million from congregants and other donors for church ministries but ended up using most of it on personal expenses, including rent, luxury vehicles and Las Vegas hotel rooms.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T01:52:00+00:00"
-    },
-    {
-      "title": "Breaking down Lutnick's claims from testimony on chip scandal",
-      "url": "https://www.cbsnews.com/news/breaking-down-lutnicks-claims-during-his-congressional-testimony-on-nvidia-chip-scandal/",
-      "summary": "There were fiery exchanges and competing claims over what happened inside Commerce Secretary Howard Lutnick's enforcement agency.",
-      "raw_context": "There were fiery exchanges and competing claims over what happened inside Commerce Secretary Howard Lutnick's enforcement agency.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T01:40:44+00:00"
-    },
-    {
-      "title": "House and Senate override Trump's veto of bill to release more Epstein files",
-      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
-      "summary": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on…",
-      "raw_context": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T01:38:41+00:00"
-    },
-    {
       "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
@@ -5053,24 +5310,14 @@
       "published_at": "2026-12-18T01:32:25+00:00"
     },
     {
-      "title": "Snowplow driver helps save baby girl's life by plowing ahead of her ambulance",
-      "url": "https://www.cbsnews.com/video/snowplow-driver-helps-save-baby-girls-life-plowing-ahead-ambulance/",
-      "summary": "A snowplow driver for the state of Idaho cleared a 50-mile stretch to help an ambulance carrying a baby girl from one hospital to another for specialized…",
-      "raw_context": "A snowplow driver for the state of Idaho cleared a 50-mile stretch to help an ambulance carrying a baby girl from one hospital to another for specialized care. Tony Dokoupil has the story about the man who doesn't consider himself a hero.",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "raw_context": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
       "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T01:32:03+00:00"
-    },
-    {
-      "title": "Glimmer of hope after thieves stole toys from kids in Atlanta homeless shelters",
-      "url": "https://www.cbsnews.com/video/glimmer-hope-after-thieves-stole-toys-kids-atlanta-homeless-shelters/",
-      "summary": "A group in Atlanta has collected toys for kids in the city's homeless shelters. But this year, just before the gifts were given, thieves broke in and…",
-      "raw_context": "A group in Atlanta has collected toys for kids in the city's homeless shelters. But this year, just before the gifts were given, thieves broke in and took everything. Mark Strassmann has the story as well as a glimmer of hope.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T01:22:58+00:00"
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T01:30:09+00:00"
     },
     {
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -5083,26 +5330,6 @@
       "published_at": "2026-12-18T01:02:00+00:00"
     },
     {
-      "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
-      "summary": "SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation…",
-      "raw_context": "\"AI factory\" is now the buzzword in every IT meeting about AI. Infrastructure designed to run AI projects and pipelines from end to end, and built for this uniquely demanding kind of workload, promises to take a load off the IT team's mind. NVIDIA's Vera Rubin NVL72 has begun shipping, and NVIDIA pitches it as the engine of the AI factory. But all that computing muscle demands power and liquid cooling that most datacenters were not built for. ASUS has built three generations of NVL72 racks: the ESC NM2N721-E1 GB200-based NVL72; the XA GB721-E2 on GB300 NVL72 ; and now the Vera Rubin NVL72-base d XA VR721-E3, unveiled at NVIDIA GTC this March. The Vera Rubin rack packs in so much compute that ASUS builds it 100 percent liquid-cooled. While some datacenters support power-intensive racks, the Uptime Institute's 2025 survey found that typical racks still run between 10 and 30 kilowatts. Yet these latest Vera Rubin-based units draw between 187 and 227 kilowatts. Getting to production is…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T01:00:00+00:00"
-    },
-    {
-      "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
-      "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
-      "summary": "SPONSORED EXPLAINER: Closing the dual exposure window",
-      "raw_context": "AI is accelerating the speed, scale and sophistication of cyberthreats, making it impossible for traditional patching to keep pace. Frontier Virtual Patching offers a new approach to vulnerability protection, bridging the gap between emerging threats and traditional remediation. According to the UK's National Cyber Security Centre ( NCSC ), the window between vulnerability disclosure and exploitation has already shrunk to days, with AI set to shorten it further by 2027. This will put patching cycles under ever-increasing strain. Traditional virtual patching has reached its limits. The challenge is no longer how quickly enterprises can patch vulnerabilities – but how effectively they can prevent exploitation before patches become available. While traditional virtual patching protects against known vulnerabilities, Frontier Virtual Patching goes a step further, leveraging advanced AI and early vulnerability intelligence to proactively identify and protect against previously unknown…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T01:00:00+00:00"
-    },
-    {
       "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
       "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
       "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
@@ -5111,26 +5338,6 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-18T00:42:47+00:00"
-    },
-    {
-      "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
-      "url": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566",
-      "summary": "Also helpfully close to ‘world’s busiest’ re-entry range",
-      "raw_context": "Australian authorities have approved the construction of a new spaceport. Work on the Whalers Way Orbital Launch Complex will commence next year on the Eyre Peninsula in the state of South Australia. It’s an agricultural region renowned for its rugged beaches and the chance to SCUBA dive among great white sharks (in shark-proof cages, natch). Like many launch locations, the Peninsula offers the chance to take off over water – in this case, the Great Australian Bight, a remote area with no islands, no people, and indeed no land at all between Australia and Antarctica. Southern Launch, the company that will operate the site, says Whaler’s Way is “the best site globally capable of supporting launches directly into polar and sun-synchronous orbits, which are increasingly sought after for in space manufacturing, Earth observation, climate and environmental monitoring and other satellite missions.”. The company would say that because another of its ventures is the Koonibba Test Range, a…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T00:34:06+00:00"
-    },
-    {
-      "title": "Bing Wallpaper caught interfering with Chrome default search dialog",
-      "url": "https://www.theregister.com/personal-tech/2026/12/18/bing-wallpaper-caught-interfering-with-chrome-default-search-dialog/5317556",
-      "summary": "Microsoft appears to have issued a hasty server-side fix to situation that evokes past attempts to alter user preferences",
-      "raw_context": "A Google staffer claims to have seen Microsoft's Bing Wallpaper app interfering with Chrome's search-setting dialog box via the Windows UI Automation (UIA) framework, to the detriment of available memory and performance. The Windows UI Automation (UIA) framework provides programmatic access to user interface elements to help make assistive technology products, such as screen readers, available to users who need them. But the capabilities available through accessibility APIs have become a common target for abuse because they allow operations that would otherwise require permissions to use. Android earlier this year limited the use of its AccessibilityService API because malware authors commonly use it to steal data. Apple also recently tightened the requirements for using its accessibility API in response to concerns that AI agents have been granted excessively broad latitude to access data on Apple devices. Microsoft, too, has had to deal with abuse of Windows UIA by threat actors ,…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T00:30:30+00:00"
     },
     {
       "title": "Crack in California cliffside amid record tides prompts emergency repair work",
@@ -5153,46 +5360,6 @@
       "published_at": "2026-12-18T00:01:55+00:00"
     },
     {
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate…",
-      "raw_context": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels , website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani , who's expected to sign it into law, as well as labor groups like the Teamsters. It will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party c … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-17T23:52:44+00:00"
-    },
-    {
-      "title": "Ahead of Jacky Liang's funeral, sadness and unease weigh on his Brooklyn community",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6081488/ahead-of-jacky-liangs-funeral-sadness-and-unease-weigh-on-his-brooklyn-community",
-      "summary": "The funeral for Liang Jie Cai, whose death sparked widespread outrage, is Friday in Brooklyn. The Chinese immigrant and chef was killed after being…",
-      "raw_context": "The funeral for Liang Jie Cai, whose death sparked widespread outrage, is Friday in Brooklyn. The Chinese immigrant and chef was killed after being brutally beaten in a subway station by teenagers.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T23:20:37+00:00"
-    },
-    {
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES…",
-      "raw_context": "Dreame’s booth at the IFA tech trade show in Berlin, Germany. The company will not appear at the CES tech show in Las Vegas this year. | Photo by Jennifer Pattison Tuohy / The Verge At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations , confirmed it has pulled out of the show, despite publicizing its attendance as recently as last week. The Chinese company's absence has apparently triggered a scramble to reorganize the show floor at the Las Vegas Convention Center's Central Hall, where Dreame had planned to occupy a massive booth. \"Based on our annual product and marketing plans, we have adjusted our participation plans for CES … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-17T23:05:35+00:00"
-    },
-    {
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast…",
-      "raw_context": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on all subscription tiers. Netflix will host \"full live coverage of the tournaments, including pre-match, halftime and post-game shows, along with original programming celebrating the players, teams, stories and cultures that make the FIFA World Cup a global phenomenon.\" Netflix will also offer free in-person watch parties to make the events \"widely avail … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-17T23:04:20+00:00"
-    },
-    {
       "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
       "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
       "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action.…",
@@ -5213,34 +5380,14 @@
       "published_at": "2026-12-17T22:16:36+00:00"
     },
     {
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "raw_context": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory. Donald Trump’s Board of Peace and a…",
+      "raw_context": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory. Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.",
       "image": "",
-      "source": "BBC World",
+      "source": "The Guardian",
       "category": "World",
-      "published_at": "2026-12-17T22:13:02+00:00"
-    },
-    {
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather…",
-      "raw_context": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab offers an alternative to that, with several much-needed features, including support for hardware GPU acceleration, Files app integration, clipboard integration for text and images, drag-and-drop between Android and Linux apps, webcam support up to 1080p, audio and microphone support, screen sharing, printing, and browser link han … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-17T22:00:03+00:00"
-    },
-    {
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three…",
-      "raw_context": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy . But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang , who admitted to an affair with Alice Huang (no relation), a woman suspect … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-17T21:56:23+00:00"
+      "published_at": "2026-12-17T21:58:47+00:00"
     },
     {
       "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
@@ -5271,16 +5418,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-17T21:06:51+00:00"
-    },
-    {
-      "title": "I’ve tested many Switch 2 controllers, and these are the best",
-      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2…",
-      "raw_context": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller , for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling rumble and a slick design. It’s not perfect, but it’s otherwise the total package in terms of features. But it’d be a disservice to you to call it a day there. There are several third-party models that are cheaper, yet don’t make many compromises in terms of features. I’ve spent time testing a handful of these gamepads, and there’s a small batch of models that I think will satisfy most people, with a range of styles, prices, and features. Almost every controller I’ve included in this guide is compatible with both the Switch 2 and the original Switch (all of them can remotely wake the Switch 2), as well as PC. Each offering also includes better, longer-lasting joystick…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-17T21:00:00+00:00"
     },
     {
       "title": "Mercor acknowledges customers paused projects after security incident",
@@ -5353,6 +5490,16 @@
       "published_at": "2026-12-17T19:24:22+00:00"
     },
     {
+      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+      "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+      "summary": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+      "raw_context": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T19:21:57+00:00"
+    },
+    {
       "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
       "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
       "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro. The international criminal court…",
@@ -5381,16 +5528,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-17T18:09:35+00:00"
-    },
-    {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "raw_context": "The same model powering Muse's voice interactions is now available to developers.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-17T18:00:31+00:00"
     },
     {
       "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
@@ -5431,26 +5568,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-17T16:38:44+00:00"
-    },
-    {
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-      "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing…",
-      "raw_context": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II. (Image credit: Mark Kennedy).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T16:34:58+00:00"
-    },
-    {
-      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-      "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access. .",
-      "raw_context": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access. . (Image credit: Soumyabrata Roy).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T16:00:00+00:00"
     },
     {
       "title": "This could be the most consequential part of BAAJA",
@@ -5511,16 +5628,6 @@
       "source": "The Guardian",
       "category": "World",
       "published_at": "2026-12-17T11:00:40+00:00"
-    },
-    {
-      "title": "'Walking soccer' keeps athletes on the field into old age",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-      "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing…",
-      "raw_context": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury. (Image credit: Megan Farmer).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T10:06:00+00:00"
     },
     {
       "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
@@ -5603,16 +5710,6 @@
       "published_at": "2026-12-16T15:34:00+00:00"
     },
     {
-      "title": "How Hackers Are Stealing Your Deepest Secrets",
-      "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
-      "summary": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
-      "raw_context": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-16T14:15:31+00:00"
-    },
-    {
       "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
       "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
       "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a…",
@@ -5631,16 +5728,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-16T01:19:58+00:00"
-    },
-    {
-      "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-      "summary": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
-      "raw_context": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-16T00:12:24+00:00"
     },
     {
       "title": "Science has debunked the so-called 'curse of the drummer'",
@@ -5793,16 +5880,6 @@
       "published_at": "2026-12-14T21:38:06+00:00"
     },
     {
-      "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
-      "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-      "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
-      "raw_context": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-14T15:49:50+00:00"
-    },
-    {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
       "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
@@ -5941,16 +6018,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-11-25T18:38:29+00:00"
-    },
-    {
-      "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-      "summary": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users,…",
-      "raw_context": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy into electricity, mostly due to lost heat from burning coal and natural gas. The remaining 5% was lost in the course of delivering electricity across grid infrastructure to homes and businesses.",
-      "image": "",
-      "source": "EIA Today in Energy",
-      "category": "Earth",
-      "published_at": "2026-11-25T14:00:00+00:00"
     },
     {
       "title": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel",
