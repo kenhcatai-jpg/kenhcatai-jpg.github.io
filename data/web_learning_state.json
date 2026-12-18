@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18T18:17:26.912731+00:00",
+  "updated_at": "2026-12-18T22:15:10.723983+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-19T00:11:46+07:00",
+  "ga4_updated_at": "2026-12-19T04:11:42+07:00",
   "topic_weights_updated_at": "2026-12-18T23:21:10+07:00",
-  "total_sessions_7d": 151,
+  "total_sessions_7d": 156,
   "threshold_sessions": 200,
   "mode": "ramp_up",
   "mode_label": "Chạy đà (<200 sessions)",
@@ -52,7 +52,7 @@
   "last_run_summary": {
     "wrote": 2,
     "held": 0,
-    "internal_links_inserted": 3,
-    "candidates": 31
+    "internal_links_inserted": 2,
+    "candidates": 29
   }
 }
