@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-18T06:05:34.067071+00:00",
-  "total": 468,
+  "updated_at": "2026-12-18T08:05:33.645185+00:00",
+  "total": 469,
   "articles": [
+    {
+      "title": "Japan Declares Its Deflationary Days Over",
+      "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+      "summary": "Central bankers in Tokyo moved forward with a rate hike after observing steady upward price pressures across the domestic economy.",
+      "raw_context": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
+      "image": "https://mwnwire.live/assets/images/add29567b5.webp?v=482169c2",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T07:50:01+00:00",
+      "image_credit": "Photo: Haydn Blackey / Openverse (CC BY-SA)",
+      "image_source_url": "https://www.flickr.com/photos/54549113@N00/54039731094",
+      "image_license_name": "CC BY-SA",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "card_summary": "Central bankers in Tokyo moved forward with a rate hike after observing steady upward price pressures across the domestic economy."
+    },
     {
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
@@ -11,11 +26,11 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-18T05:44:39+00:00",
+      "card_summary": "Despite those stated objections, congressional majorities gathered the necessary votes to override the decision.",
       "image_credit": "Photo: The White House / Wikimedia Commons (Public Domain)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_signing_executive_orders_(02).jpg",
       "image_license_name": "Public Domain",
-      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "card_summary": "Despite those stated objections, congressional majorities gathered the necessary votes to override the decision."
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
       "title": "PJM Warns of Summer 2027 Rolling Blackouts: Household Readiness Across 13 States",
@@ -34,6 +49,21 @@
       "card_summary": "PJM Interconnection warns of summer 2027 rolling blackouts as data center demand strains 13 states. Learn practical steps to protect your home."
     },
     {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "The regulatory vote marks one of the first major tests for energy-hungry technology infrastructure under newly enacted federal oversight rules.",
+      "raw_context": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … . Read the full story at The Verge.",
+      "image": "https://mwnwire.live/assets/images/9a38f7538f.webp?v=7622f179",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T02:01:55+00:00",
+      "image_credit": "Photo: haymarketrebel / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/26557483@N08/6940768248",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "card_summary": "The regulatory vote marks one of the first major tests for energy-hungry technology infrastructure under newly enacted federal oversight rules."
+    },
+    {
       "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
       "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
       "summary": "The hearing marks a significant escalation in congressional oversight of the domestic tech industry.",
@@ -49,13 +79,13 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "summary": "Tensions flared on Capitol Hill as lawmakers questioned federal oversight regarding high-tech export controls.",
       "raw_context": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "image": "https://mwnwire.live/assets/images/ab69f1ba43.webp?v=beba9745",
-      "source": "BBC World",
-      "category": "World",
+      "source": "BBC Business",
+      "category": "Business",
       "published_at": "2026-12-17T23:22:33+00:00",
       "card_summary": "Tensions flared on Capitol Hill as lawmakers questioned federal oversight regarding high-tech export controls.",
       "image_credit": "Photo: Jackelberry / Pixabay",
@@ -142,11 +172,11 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-17T18:00:00+00:00",
+      "card_summary": "The regulatory dispute centers on how the grid operator manages regional transmission planning and stakeholder rules.",
       "image_credit": "Photo: Oran Viriyincy / Openverse (CC BY-SA)",
       "image_source_url": "https://www.flickr.com/photos/95482862@N00/7004881064",
       "image_license_name": "CC BY-SA",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "card_summary": "The regulatory dispute centers on how the grid operator manages regional transmission planning and stakeholder rules."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
     },
     {
       "title": "Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run",
@@ -4458,14 +4488,84 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "raw_context": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T07:06:04+00:00"
+    },
+    {
+      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "raw_context": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T07:05:36+00:00"
+    },
+    {
+      "title": "Officials to reboot investigation into deadly campsite shooting",
+      "url": "https://www.cbsnews.com/news/florida-campsite-shooting-investigation-rebooted-carey-vinson/",
+      "summary": "State authorities indicated they would reboot their investigation into a shooting last month at a campsite in the Florida Panhandle that killed a…",
+      "raw_context": "State authorities indicated they would reboot their investigation into a shooting last month at a campsite in the Florida Panhandle that killed a 19-year-old college student.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T06:38:20+00:00"
+    },
+    {
+      "title": "Three critical VMware vulns allow attackers to execute code on the host",
+      "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+      "summary": "One’s a VM escape made possibly by a virtual SVGA device",
+      "raw_context": "VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T06:11:16+00:00"
+    },
+    {
+      "title": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
+      "summary": "House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”",
+      "raw_context": "House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T06:03:57+00:00"
+    },
+    {
       "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
       "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
-      "summary": "Advocates say state took ‘quite extreme steps’ to amend heritage agreement for space project expected to seriously affect Eyre peninsula southern…",
-      "raw_context": "Advocates say state took ‘quite extreme steps’ to amend heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird.",
+      "summary": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern…",
+      "raw_context": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird.",
       "image": "",
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-18T05:48:48+00:00"
+    },
+    {
+      "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+      "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+      "summary": "No wonder revenue grew 366 percent and margins were vast",
+      "raw_context": "Memory-maker Micron has good news and bad news, depending on who you are. If you’re an investor, the news is mostly good – more on that later – because the company just posted $63.6 billion in revenue for Q1 FY27, a 366 percent leap from last year’s $13.6 billion. Gross margin was up 611 percent to a whopping $55.15 billion and net income came in at $47.2 billion, a 758 percent jump. If you’re a memory buyer, the news is not so nice. CEO Sanjay Mehrotra said the supply of DRAM will be even tighter in 2027 than it was in 2026. NAND will continue to be as hard to come by as it was this year. If you want to buy high-bandwidth memory from Micron next year and haven’t already done a deal, fuhgeddaboudit. The company has already found buyers for all the chips it will make at “significantly higher” prices than it charged last year. Micron signs Strategic Customer Agreements (SCAs) with its biggest buyers, and those agreements and other contracts account for 80 percent of its output.…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T05:24:13+00:00"
+    },
+    {
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "raw_context": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T05:18:13+00:00"
     },
     {
       "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
@@ -4528,14 +4628,14 @@
       "published_at": "2026-12-18T03:20:49+00:00"
     },
     {
-      "title": "Japan Declares Its Deflationary Days Over",
-      "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
-      "summary": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
-      "raw_context": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "raw_context": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T03:04:31+00:00"
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T03:13:59+00:00"
     },
     {
       "title": "Missing New Hampshire Pilot Has Left the U.S., Police Say",
@@ -4568,16 +4668,6 @@
       "published_at": "2026-12-18T02:41:20+00:00"
     },
     {
-      "title": "Officials to reboot investigation into deadly campsite shooting",
-      "url": "https://www.cbsnews.com/news/florida-campsite-shooting-investigation-rebooted-carey-vinson/",
-      "summary": "State authorities indicated they would reboot their investigation into a shooting last month at a campsite in the Florida Panhandle that killed a…",
-      "raw_context": "State authorities indicated they would reboot their investigation into a shooting last month at a campsite in the Florida Panhandle that killed a 19-year-old college student.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T02:26:56+00:00"
-    },
-    {
       "title": "California Adopts Ban on Quartz Countertop Production",
       "url": "https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html",
       "summary": "The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.",
@@ -4606,16 +4696,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-18T02:02:10+00:00"
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example…",
-      "raw_context": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … . Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T02:01:55+00:00"
     },
     {
       "title": "OC pastor charged with wire fraud for allegedly stealing millions of donations",
@@ -4666,6 +4746,16 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-18T01:32:03+00:00"
+    },
+    {
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "raw_context": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T01:30:09+00:00"
     },
     {
       "title": "Glimmer of hope after thieves stole toys from kids in Atlanta homeless shelters",
@@ -4728,7 +4818,7 @@
       "published_at": "2026-12-18T00:34:06+00:00"
     },
     {
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "raw_context": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
@@ -4796,16 +4886,6 @@
       "source": "The Verge",
       "category": "Innovation",
       "published_at": "2026-12-17T23:52:44+00:00"
-    },
-    {
-      "title": "James Taylor Says Fire at Massachusetts Home Was Most Likely Electrical",
-      "url": "https://www.nytimes.com/2026/12/17/us/james-taylor-massachusetts-house-electrical-fire.html",
-      "summary": "A blaze destroyed the Berkshires home of the Grammy-winning singer last week. He said he and his family were helping host a holiday party in Boston at…",
-      "raw_context": "A blaze destroyed the Berkshires home of the Grammy-winning singer last week. He said he and his family were helping host a holiday party in Boston at the time.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-17T23:49:28+00:00"
     },
     {
       "title": "Trump Faces a Festivus of Republican Grievances",
@@ -4998,26 +5078,6 @@
       "published_at": "2026-12-17T21:06:51+00:00"
     },
     {
-      "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
-      "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
-      "summary": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
-      "raw_context": "OpenAI's GPT-6.3 Astra can infer some four-digit iPhone passcodes from videos showing thumb movements but not the screen, according to a small test by benchmarking platform Intelligence. The team tested five videos and reported that the model identified the correct passcode within ten guesses in four cases. In three of the five videos, the correct passcode appeared within GPT-6.3 Astra's first four guesses. These were guesses generated by the model, not attempts entered on an iPhone, where repeated incorrect entries trigger escalating delays. Intelligence said Gemini 4 Neon identified the correct passcode within ten guesses in one of the five videos. Claude Opus 5.5 initially refused all five tasks and subsequently failed to identify any of the codes. John Fish, a member of Intelligence's technical staff, said the videos fed to the models were taken using a MacBook webcam, and that it would be feasible to record the same type of clip in public or on a video call \"without being…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-17T21:06:00+00:00"
-    },
-    {
-      "title": "Pirated book search index Anna's Archive sunk after 'enforcement action'",
-      "url": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
-      "summary": "Internet pirates lose access to servers and most donations - but leave a treasure map for their successors, matey",
-      "raw_context": "Anna’s Archive, an infamous search engine for downloading copyrighted books without paying for them, has gone offline, possibly for good. But a replacement may rise to take its place. Instead of returning a search interface for books, scientific papers, and other documents, one of the latest Anna’s Archive URLs now returns a message indicating that, while the anonymous team of volunteers who operate the archive say they’re fine, the archive itself is likely done for. “Due to what appears to be an enforcement action, we are locked out of our servers,” the team said. They also noted that they’re locked out of most of their donations, so they can’t issue refunds. “This will likely be the end of Anna's Archive.”. Anna’s Archive was spun up in 2022 after police busted Z-Library , another online “shadow library” that made copyrighted material available for free. As an aggregator for other shadow libraries, Anna’s Archive has become increasingly notorious in recent years for its role in…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-17T21:04:24+00:00"
-    },
-    {
       "title": "I’ve tested many Switch 2 controllers, and these are the best",
       "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
       "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2…",
@@ -5053,8 +5113,8 @@
       "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
       "raw_context": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
+      "source": "BBC Science",
+      "category": "Earth",
       "published_at": "2026-12-17T20:51:07+00:00"
     },
     {
@@ -5248,16 +5308,6 @@
       "published_at": "2026-12-17T16:38:44+00:00"
     },
     {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "raw_context": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T16:38:34+00:00"
-    },
-    {
       "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
       "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing…",
@@ -5288,14 +5338,14 @@
       "published_at": "2026-12-17T16:00:00+00:00"
     },
     {
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-      "raw_context": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "raw_context": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
       "image": "",
       "source": "BBC World",
       "category": "World",
-      "published_at": "2026-12-17T15:54:00+00:00"
+      "published_at": "2026-12-17T15:55:52+00:00"
     },
     {
       "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
@@ -5316,16 +5366,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-17T14:55:23+00:00"
-    },
-    {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "raw_context": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T14:55:05+00:00"
     },
     {
       "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -5366,26 +5406,6 @@
       "source": "EIA Today in Energy",
       "category": "Earth",
       "published_at": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "raw_context": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-17T13:43:08+00:00"
-    },
-    {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "raw_context": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-17T11:20:14+00:00"
     },
     {
       "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
