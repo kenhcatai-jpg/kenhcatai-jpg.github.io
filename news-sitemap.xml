@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/pjm-rolling-blackout-warning-household-readiness-6ed793.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T02:35:00.878964+00:00</news:publication_date>
+      <news:title>PJM Warns of Summer 2027 Rolling Blackouts: Household Readiness Across 13 States</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/79269e6cdc.webp?v=d974976e</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/howard-lutnick-to-testify-at-senate-hearing-on-nvidia-chip-scand-97bc5f.html</loc>
     <news:news>
       <news:publication>
@@ -26,20 +40,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/ab69f1ba43.webp?v=beba9745</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/pjm-rolling-blackout-warning-household-readiness-6ed793.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:35:00.878964+00:00</news:publication_date>
-      <news:title>PJM Warns of Summer 2027 Rolling Blackouts: Household Readiness Across 13 States</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/79269e6cdc.webp?v=d974976e</image:loc>
     </image:image>
   </url>
   <url>
@@ -432,20 +432,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/009305671a.webp?v=41a7811f</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/the-nvidia-scandal-and-a-i-are-disrupting-trumps-detente-with-ch-c467ae.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T03:09:35+00:00</news:publication_date>
-      <news:title>The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/c467ae0403.webp?v=d932139e</image:loc>
     </image:image>
   </url>
 </urlset>
