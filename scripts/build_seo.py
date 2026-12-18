@@ -736,7 +736,12 @@ def build_article_html(
     tw_img = f'<meta name="twitter:image" content="{esc(img_abs)}" />'
     orig_badge = '<span class="orig-tag">MWN REPORT</span>' if rep else ""
 
-    meta_desc = eg.fit_meta_description(a.get("summary", ""), paragraphs, a.get("title", ""), min_len=140, max_len=155)
+    raw_meta_pref = str(
+        (rep or {}).get("meta_description")
+        or a.get("meta_description")
+        or a.get("summary", "")
+    ).strip()
+    meta_desc = eg.fit_meta_description(raw_meta_pref, paragraphs, a.get("title", ""), min_len=140, max_len=155)
     date_published = a["published_at"]
     raw_modified = (rep or {}).get("written_at") or date_published
     pub_dt = _parse_iso_utc(date_published)
@@ -941,15 +946,15 @@ def build_article_html(
     )
 
     raw_seo_title = str(
-        a.get("seo_title")
-        or (rep or {}).get("seo_title")
+        (rep or {}).get("seo_title")
+        or a.get("seo_title")
         or ((rep or {}).get("evergreen_seo") or {}).get("seo_title")
         or ((rep or {}).get("niche_seo") or {}).get("seo_title")
         or ""
     ).strip()
-    seo_title = fit_seo_title(raw_seo_title, max_len=60) if raw_seo_title else ""
+    seo_title = fit_seo_title(raw_seo_title, max_len=62) if raw_seo_title else ""
     if seo_title:
-        doc_title = f"{seo_title} — MWN" if len(seo_title) <= 54 else seo_title
+        doc_title = f"{seo_title} — MWN" if len(seo_title) <= 55 else seo_title
         social_title = seo_title
     else:
         fitted_title = fit_seo_title(a["title"], max_len=60)
@@ -1498,6 +1503,67 @@ def select_related_articles(
     return [selected[i] for i in chosen_idxs[:count]]
 
 
+def _sync_noindex_html_seo(txt: str, rep: dict) -> str:
+    """Ensure noindex HTML files keep robots=noindex and reflect updated seo_title/meta_description."""
+    new_txt = re.sub(
+        r'<meta\s+name="robots"\s+content="[^"]*"\s*/?>',
+        '<meta name="robots" content="noindex, follow" />',
+        txt,
+        count=1,
+        flags=re.IGNORECASE,
+    )
+    raw_seo_title = str(rep.get("seo_title") or "").strip()
+    if raw_seo_title:
+        seo_title = fit_seo_title(raw_seo_title, max_len=62)
+        doc_title = f"{seo_title} — MWN" if len(seo_title) <= 55 else seo_title
+        new_txt = re.sub(
+            r"<title>.*?</title>",
+            lambda _: f"<title>{esc(doc_title)}</title>",
+            new_txt,
+            count=1,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+        new_txt = re.sub(
+            r'<meta\s+property="og:title"\s+content="[^"]*"\s*/?>',
+            lambda _: f'<meta property="og:title" content="{esc(seo_title)}" />',
+            new_txt,
+            count=1,
+            flags=re.IGNORECASE,
+        )
+        new_txt = re.sub(
+            r'<meta\s+name="twitter:title"\s+content="[^"]*"\s*/?>',
+            lambda _: f'<meta name="twitter:title" content="{esc(seo_title)}" />',
+            new_txt,
+            count=1,
+            flags=re.IGNORECASE,
+        )
+    raw_meta = str(rep.get("meta_description") or "").strip()
+    if raw_meta:
+        meta_desc = eg.fit_meta_description(raw_meta, rep.get("paragraphs") or [], raw_seo_title or "", min_len=140, max_len=155)
+        new_txt = re.sub(
+            r'<meta\s+name="description"\s+content="[^"]*"\s*/?>',
+            lambda _: f'<meta name="description" content="{esc(meta_desc)}" />',
+            new_txt,
+            count=1,
+            flags=re.IGNORECASE,
+        )
+        new_txt = re.sub(
+            r'<meta\s+property="og:description"\s+content="[^"]*"\s*/?>',
+            lambda _: f'<meta property="og:description" content="{esc(meta_desc)}" />',
+            new_txt,
+            count=1,
+            flags=re.IGNORECASE,
+        )
+        new_txt = re.sub(
+            r'<meta\s+name="twitter:description"\s+content="[^"]*"\s*/?>',
+            lambda _: f'<meta name="twitter:description" content="{esc(meta_desc)}" />',
+            new_txt,
+            count=1,
+            flags=re.IGNORECASE,
+        )
+    return new_txt
+
+
 def main():
     news = json.loads(Path("data/news.json").read_text(encoding="utf-8"))
     art_path = Path("data/articles.json")
@@ -1509,11 +1575,20 @@ def main():
             a["image"] = version_local_image(a["image"])
         rep = reports.get(a.get("url", ""))
         if isinstance(rep, dict):
-            cs = eg.make_meta_description(a.get("summary", ""), rep.get("paragraphs") or [], a.get("title", ""), max_len=155)
+            if rep.get("seo_title"):
+                a["seo_title"] = str(rep["seo_title"]).strip()
+            preferred_desc = str(
+                rep.get("meta_description")
+                or a.get("meta_description")
+                or a.get("summary", "")
+            ).strip()
+            cs = eg.make_meta_description(preferred_desc, rep.get("paragraphs") or [], a.get("title", ""), max_len=155)
             if cs:
                 a["card_summary"] = cs
                 a["summary"] = cs
                 rep["card_summary"] = cs
+            if rep.get("meta_description"):
+                a["meta_description"] = str(rep["meta_description"]).strip()
     for r in reports.values():
         if isinstance(r, dict) and r.get("image"):
             r["image"] = version_local_image(r["image"])
@@ -1589,13 +1664,7 @@ def main():
                 html_path = Path(rel)
                 if html_path.exists():
                     txt = html_path.read_text(encoding="utf-8")
-                    new_txt = re.sub(
-                        r'<meta\s+name="robots"\s+content="[^"]*"\s*/?>',
-                        '<meta name="robots" content="noindex, follow" />',
-                        txt,
-                        count=1,
-                        flags=re.IGNORECASE,
-                    )
+                    new_txt = _sync_noindex_html_seo(txt, rep)
                     if new_txt != txt:
                         html_path.write_text(new_txt, encoding="utf-8")
 
