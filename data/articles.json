@@ -11322,5 +11322,53 @@
     "image_license_name": "Public Domain (U.S. DoD)",
     "image_license_url": "https://www.dvidshub.net/about/copyright",
     "card_summary": "Up to 10 inches of rain and 11 tornado warnings hit Florida, stranding cars on US Route 19."
+  },
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": {
+    "byline": "MWN Tech & Silicon Valley Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Digital rights advocates are pressing Google to grant every user a permanent toggle to disable artificial intelligence features in search results, according to TechCrunch AI. To demonstrate this demand, the Electronic Frontier Foundation launched a free browser extension that strips AI summaries from Google and Bing.",
+      "## What Happened",
+      "The Electronic Frontier Foundation stepped into the ongoing debate over generative search tools by releasing a practical software utility for desktop web browsers. This open-source extension actively intercepts search engine result pages to clear out machine-written overviews that currently dominate the top of queries.",
+      "Major search providers like Google and Microsoft have steadily integrated conversational summaries into everyday web searches despite privacy concerns, accuracy issues, and user preference for traditional blue links. The digital rights organization argues that people deserve a straightforward choice to bypass automated answers without resorting to third-party hacks or obscure settings. For related coverage, read our report on [Google launches Titanium, its first dedicated frontier cyber model](/articles/google-launches-titanium-its-first-dedicated-frontier-cyber-mode-a607d9.html).",
+      "## Why It Matters for U.S. Households",
+      "For American internet users, search engines dictate how families find health information, local services, and breaking news. When automated systems synthesize answers directly at the top of a page, readers lose immediate visibility into original reporting, independent blogs, and verified primary sources that built the web.",
+      "Beyond information quality, reliance on resource-intensive generative models shifts heavy computational loads onto data centers across the country. Citizens navigating daily digital tasks face interfaces that prioritize corporate algorithmic summaries over user intent, creating a friction-filled web experience that limits personal control.",
+      "## Key Takeaways & Practical Checklist",
+      "- Install the Electronic Frontier Foundation browser extension on desktop browsers to automatically strip AI summaries from Google and Bing search results.",
+      "- Review individual browser settings and extension permissions carefully to protect personal browsing data from unnecessary third-party tracking.",
+      "- Support independent publishers and direct web sources by checking secondary links rather than relying solely on top-page conversational answers.",
+      "- Share feedback directly with search platforms regarding the need for permanent native settings that turn off automated search features.",
+      "Public pressure from advocacy groups will test whether major technology firms eventually build native controls into their core search products, or if users must continue relying on independent browser extensions to reclaim a traditional web browsing experience."
+    ],
+    "faqs": [
+      {
+        "q": "What did the Electronic Frontier Foundation do regarding AI in search?",
+        "a": "The digital rights group called on Google to let everyone turn off AI in search and launched a free browser extension that removes AI-generated summaries from Google and Bing."
+      },
+      {
+        "q": "How does the new browser extension work?",
+        "a": "The free tool automatically removes AI-generated summaries from search engine result pages on major platforms like Google and Bing."
+      }
+    ],
+    "written_at": "2026-12-19T04:11:39.065180+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/google-launches-titanium-its-first-dedicated-frontier-cyber-mode-a607d9.html",
+        "anchor": "Google launches Titanium, its first dedicated frontier cyber model"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/google-launches-titanium-its-first-dedicated-frontier-cyber-mode-a607d9.html",
+      "anchor": "Google launches Titanium, its first dedicated frontier cyber model"
+    },
+    "card_summary": "To demonstrate this demand, the Electronic Frontier Foundation launched a free browser extension that strips AI summaries from Google and Bing.",
+    "image": "https://mwnwire.live/assets/images/d4585979f4.webp?v=5e38c7c5",
+    "image_credit": "Photo: Firmbee / Pixabay",
+    "image_source_url": "https://pixabay.com/photos/office-freelancer-computer-business-625893/",
+    "image_license_name": "Pixabay Content License",
+    "image_license_url": "https://pixabay.com/service/license-summary/"
   }
 }

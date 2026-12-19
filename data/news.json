@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-19T02:05:27.545194+00:00",
-  "total": 476,
+  "updated_at": "2026-12-19T04:05:32.868707+00:00",
+  "total": 478,
   "articles": [
+    {
+      "title": "Florida Record Rainfall and 11 Tornado Warnings: Household Flood and Outage Readiness",
+      "summary": "Up to 10 inches of rain and 11 tornado warnings hit Florida, stranding cars on US Route 19.",
+      "url": "https://mwnwire.live/articles/florida-flash-flood-storm-readiness-b445fa.html",
+      "source": "Guardian US Environment",
+      "category": "Readiness",
+      "published_at": "2026-12-19T02:35:20.782410+00:00",
+      "image": "https://mwnwire.live/assets/images/1dac4425ee.webp?v=e4194988",
+      "image_credit": "Photo: Brigida Sanchez / U.S. DoD / DVIDS",
+      "seo_slug": "florida-flash-flood-storm-readiness",
+      "seo_title": "Florida Flash Flood & Storm Readiness Checklist",
+      "image_source_url": "https://www.dvidshub.net/image/9373821/flood-response-lake-county",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright",
+      "card_summary": "Up to 10 inches of rain and 11 tornado warnings hit Florida, stranding cars on US Route 19."
+    },
     {
       "title": "Airports prepare for holiday travel surge as severe weather threatens disruptions",
       "url": "https://www.cbsnews.com/video/airports-prepare-for-holiday-travel-surge-as-severe-weather-threatens-disruptions/",
@@ -11,11 +27,11 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-19T01:13:39+00:00",
+      "card_summary": "Major U.S. airports are bracing for a massive holiday travel rush as severe weather threatens widespread flight disruptions, according to CBS News.",
       "image_credit": "Photo: Nanashinodensyaku / Wikimedia Commons (CC BY-SA 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:The_crowded_departure_lobby_of_Tokyo-Narita_Airport_Terminal_2.JPG",
       "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "Major U.S. airports are bracing for a massive holiday travel rush as severe weather threatens widespread flight disruptions, according to CBS News."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
@@ -41,27 +57,11 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-18T23:41:05+00:00",
+      "card_summary": "The Nvidia leader mounted a sustained campaign opposing federal restrictions that sought to limit high-end chip shipments overseas.",
       "image_credit": "Photo: PO2 Abreen Padeken / U.S. DoD / DVIDS",
       "image_source_url": "https://www.dvidshub.net/image/9838643/nps-launches-first-nvidia-dgx-gb300-ai-supercomputer-us-military-advance-leadership-through-education-and-research",
       "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright",
-      "card_summary": "The Nvidia leader mounted a sustained campaign opposing federal restrictions that sought to limit high-end chip shipments overseas."
-    },
-    {
-      "title": "Florida Record Rainfall and 11 Tornado Warnings: Household Flood and Outage Readiness",
-      "summary": "Up to 10 inches of rain and 11 tornado warnings hit Florida, stranding cars on US Route 19.",
-      "url": "https://mwnwire.live/articles/florida-flash-flood-storm-readiness-b445fa.html",
-      "source": "Guardian US Environment",
-      "category": "Readiness",
-      "published_at": "2026-12-19T02:35:20.782410+00:00",
-      "image": "https://mwnwire.live/assets/images/1dac4425ee.webp?v=e4194988",
-      "image_credit": "Photo: Brigida Sanchez / U.S. DoD / DVIDS",
-      "seo_slug": "florida-flash-flood-storm-readiness",
-      "seo_title": "Florida Flash Flood & Storm Readiness Checklist",
-      "image_source_url": "https://www.dvidshub.net/image/9373821/flood-response-lake-county",
-      "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright",
-      "card_summary": "Up to 10 inches of rain and 11 tornado warnings hit Florida, stranding cars on US Route 19."
+      "image_license_url": "https://www.dvidshub.net/about/copyright"
     },
     {
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -77,6 +77,21 @@
       "image_source_url": "https://www.flickr.com/photos/46765782@N06/4493243025",
       "image_license_name": "CC BY-SA",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "To demonstrate this demand, the Electronic Frontier Foundation launched a free browser extension that strips AI summaries from Google and Bing.",
+      "raw_context": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "image": "https://mwnwire.live/assets/images/d4585979f4.webp?v=5e38c7c5",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "image_credit": "Photo: Firmbee / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/office-freelancer-computer-business-625893/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "To demonstrate this demand, the Electronic Frontier Foundation launched a free browser extension that strips AI summaries from Google and Bing."
     },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -4683,6 +4698,76 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Rubio says Somalis without permanent residence can be deported",
+      "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+      "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status…",
+      "raw_context": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-19T03:51:56+00:00"
+    },
+    {
+      "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+      "summary": "More than 4,400 Somalis without green cards could be forced to leave the country.",
+      "raw_context": "More than 4,400 Somalis without green cards could be forced to leave the country.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-19T03:50:38+00:00"
+    },
+    {
+      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "summary": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the…",
+      "raw_context": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-19T03:21:01+00:00"
+    },
+    {
+      "title": "San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes",
+      "url": "https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html",
+      "summary": "The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of…",
+      "raw_context": "The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-19T02:54:23+00:00"
+    },
+    {
+      "title": "E.P.A. Weakens Limits on Pollution From Trucks",
+      "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+      "summary": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
+      "raw_context": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-19T02:17:18+00:00"
+    },
+    {
+      "title": "3 inmates on work detail rescue family from burning home",
+      "url": "https://www.cbsnews.com/news/kentucky-inmates-rescue-family-burning-home/",
+      "summary": "Three inmates were headed to a work detail in Russellville, Kentucky, when they saw heavy flames and smoke coming from a nearby home and jumped into…",
+      "raw_context": "Three inmates were headed to a work detail in Russellville, Kentucky, when they saw heavy flames and smoke coming from a nearby home and jumped into action.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-19T02:14:32+00:00"
+    },
+    {
+      "title": "VA Mishandled Care of Man Who Later Killed 8 Children in Shreveport Shooting, Agency Finds",
+      "url": "https://www.nytimes.com/2026/12/18/us/va-shreveport-louisiana-shooting.html",
+      "summary": "A 31-year-old Louisiana man had been suffering severe mental health problems, his family said. A new report sheds light on the care he had received…",
+      "raw_context": "A 31-year-old Louisiana man had been suffering severe mental health problems, his family said. A new report sheds light on the care he had received through a Veterans Affairs hospital.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-19T02:04:01+00:00"
+    },
+    {
       "title": "Why a kindergarten class sent a gingerbread man around the world",
       "url": "https://www.cbsnews.com/news/jerry-gingerbread-man-missouri-kindergarten-adventure-pilot-grove/",
       "summary": "When Jerry the gingerbread man \"escaped\" from the play oven of a Missouri kindergarten class, the teacher made sure he got a trip around the world.",
@@ -4823,7 +4908,7 @@
       "published_at": "2026-12-18T23:47:42+00:00"
     },
     {
-      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
       "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
       "raw_context": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. (Image credit: Kevin Dietsch).",
@@ -4903,26 +4988,6 @@
       "published_at": "2026-12-18T22:38:28+00:00"
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "raw_context": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-18T22:19:44+00:00"
-    },
-    {
-      "title": "Hinojosa Vows to Cooperate on Extradition of Agent in Pretti Killing",
-      "url": "https://www.nytimes.com/2026/12/18/us/hinojosa-ice-agent-extradition-alex-pretti.html",
-      "summary": "Governor-elect Gina Hinojosa of Texas, a Democrat, said she would work with Minnesota if the federal agent charged with murdering Alex Pretti is arrested…",
-      "raw_context": "Governor-elect Gina Hinojosa of Texas, a Democrat, said she would work with Minnesota if the federal agent charged with murdering Alex Pretti is arrested in her state.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T22:12:14+00:00"
-    },
-    {
       "title": "A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6079886/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise",
       "summary": "Orphines are a class of drug roughly ten times as potent as fentanyl. NPR's Scott Detrow talks with freelance reporter Jonathan Moens about his new…",
@@ -4933,16 +4998,6 @@
       "published_at": "2026-12-18T22:03:54+00:00"
     },
     {
-      "title": "12/18: The Takeout with Major Garrett",
-      "url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
-      "summary": "Luigi Mangione sentenced to 35 years and five months in federal case over Brian Thompson killing; President Trump says he wants South Korea to pay to…",
-      "raw_context": "Luigi Mangione sentenced to 35 years and five months in federal case over Brian Thompson killing; President Trump says he wants South Korea to pay to have U.S. troops in its territory.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T22:00:00+00:00"
-    },
-    {
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
@@ -4951,16 +5006,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-18T21:45:15+00:00"
-    },
-    {
-      "title": "Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls",
-      "url": "https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html",
-      "summary": "The Indiana Court of Appeals ordered a new trial for Richard Allen, who was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.",
-      "raw_context": "The Indiana Court of Appeals ordered a new trial for Richard Allen, who was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T21:34:45+00:00"
     },
     {
       "title": "Perplexity's new agent collaborates with a medley of models",
@@ -4981,16 +5026,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-18T21:18:24+00:00"
-    },
-    {
-      "title": "Missing this year-end retirement deadline can cost you thousands",
-      "url": "https://www.cbsnews.com/news/rmd-deadline-retirees-irs-penalty-vanguard/",
-      "summary": "Americans 73 and older have until Dec. 31 to complete a mandatory withdrawal from their 401(k) accounts or risk getting stuck with a hefty fine.",
-      "raw_context": "Americans 73 and older have until Dec. 31 to complete a mandatory withdrawal from their 401(k) accounts or risk getting stuck with a hefty fine.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T20:56:13+00:00"
     },
     {
       "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
@@ -5063,16 +5098,6 @@
       "published_at": "2026-12-18T19:55:02+00:00"
     },
     {
-      "title": "E.P.A. Weakens Limits on Pollution From Trucks",
-      "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
-      "summary": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
-      "raw_context": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-18T19:30:42+00:00"
-    },
-    {
       "title": "Warby Parker’s Next Big Bet: Smart Glasses",
       "url": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
       "summary": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
@@ -5121,16 +5146,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-18T19:00:15+00:00"
-    },
-    {
-      "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
-      "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
-      "summary": "Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.",
-      "raw_context": "Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T18:57:06+00:00"
     },
     {
       "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
