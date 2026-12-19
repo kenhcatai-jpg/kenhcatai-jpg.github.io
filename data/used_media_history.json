@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://images.unsplash.com/photo-1769731431903-de98105592e9",
-    "key": "images.unsplash.com/photo-1769731431903-de98105592e9",
-    "sha256": "5daca8455c91d140bbf113ade2f38090c5ce9a03c83b2e2b465dcae24a0d1f3f",
-    "out_sha256": "d0ada51ae0f9ea1fe33890a8f3abef499eb990f5158f8a643e0bf060576e87e3",
-    "dhash": 12388975144048271360,
-    "ts": 1797100546,
-    "article_id": "9950af1e3e"
-  },
-  {
-    "url": "https://www.flickr.com/photos/16894864@N05/6239564720",
-    "key": "www.flickr.com/photos/16894864@N05/6239564720",
-    "sha256": "ec1301c3f68705de609cfd96ffe6e2e1d0ec98285cd8191e92b863558f45867d",
-    "out_sha256": "65d8c128a3afe009319fa37aadb679d31ca74d443a25f13b3ea025cbfdd178ae",
-    "dhash": 16701349805664521340,
-    "ts": 1797105972,
-    "article_id": "b1f9e257df"
-  },
-  {
-    "url": "https://live.staticflickr.com/6045/6239564720_7a282a86fa_b.jpg",
-    "key": "live.staticflickr.com/6045/6239564720_7a282a86fa_b.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1797105972,
-    "article_id": ""
-  },
-  {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jensen_huang_stanford_2026-04-30_036.jpg/1280px-Jensen_huang_stanford_2026-04-30_036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "key": "thumb.wikimedia.org/wikipedia/commons/a/aa/Jensen_huang_stanford_2026-04-30_036.jpg",
-    "sha256": "9c7f3b0479660eb87d02e21bde464b210804dc41ec3b5cc2ebd13c78de74e76a",
-    "out_sha256": "b2731c050fc1e9fa2ae6c310344536344b0d20a928051a4c92333e84d28ed719",
-    "dhash": 1410483872124891955,
-    "ts": 1797105998,
-    "article_id": "89e4e2a4bf"
-  },
-  {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Federal_Energy_Regulatory_Commission_%28FERC%29_%2855267116765%29.jpg/1280px-Federal_Energy_Regulatory_Commission_%28FERC%29_%2855267116765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "key": "thumb.wikimedia.org/wikipedia/commons/d/d9/Federal_Energy_Regulatory_Commission_%28FERC%29_%2855267116765%29.jpg",
     "sha256": "7f0a79cf43280952ba627957cb2d97451bafbd1167c14a0eea3c4c8ce079406e",
@@ -1897,5 +1861,41 @@
     "dhash": 16487038187878337662,
     "ts": 1797703868,
     "article_id": "886aeb965e"
+  },
+  {
+    "url": "https://pixabay.com/photos/industry-environmental-pollution-1761801/",
+    "key": "pixabay.com/photos/industry-environmental-pollution-1761801",
+    "sha256": "52310010c46b5a4c8f4b7c78e7f6dc8ab73064d694aa0bcaa41d8ba31ef4658a",
+    "out_sha256": "c12b3747d77e08610293b060905293b27534877b86206dc5b7f5b38f2b25418b",
+    "dhash": 1176002560088276992,
+    "ts": 1797711552,
+    "article_id": "aad669568f"
+  },
+  {
+    "url": "https://pixabay.com/get/gdc1a578c5c8bd0617c17961caebe3dd2b892a849c76e84147a464ba1cf1a021d675f2aae8e49f9264af2d49c2083afbe0274037ee2fa7be0b0e7c40c82fbf09e_1280.jpg",
+    "key": "pixabay.com/get/gdc1a578c5c8bd0617c17961caebe3dd2b892a849c76e84147a464ba1cf1a021d675f2aae8e49f9264af2d49c2083afbe0274037ee2fa7be0b0e7c40c82fbf09e_1280.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1797711552,
+    "article_id": ""
+  },
+  {
+    "url": "https://pixabay.com/photos/seal-animal-nature-australia-634591/",
+    "key": "pixabay.com/photos/seal-animal-nature-australia-634591",
+    "sha256": "37695d6fd4f008b9aa1266b2046f068254e3d0ddbaf93b10d73257ceea12ce58",
+    "out_sha256": "b3cb6d13c370ca681afd790bbb071f0db3b5067b777163e489d177d41279d49f",
+    "dhash": 5498205877109132815,
+    "ts": 1797711952,
+    "article_id": "1a03646655"
+  },
+  {
+    "url": "https://pixabay.com/get/g52fe540a19c18d647905b4d56703246af3e56f8aa1c13fd32bcd6b3f0946c233fd1f2887220ebdae2bee61b4dfd098e686d808eebfc75884125e6629bbc59fcb_1280.jpg",
+    "key": "pixabay.com/get/g52fe540a19c18d647905b4d56703246af3e56f8aa1c13fd32bcd6b3f0946c233fd1f2887220ebdae2bee61b4dfd098e686d808eebfc75884125e6629bbc59fcb_1280.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1797711952,
+    "article_id": ""
   }
 ]
