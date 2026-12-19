@@ -140,9 +140,14 @@ def parse_it(raw: str) -> dict:
         self.assertIsNotNone(m_active)
         self.assertNotIn('"cc"', m_active.group(1))
 
-    def test_dashboard_focuses_exclusively_on_flagships_mwnd_and_fw(self):
+    def test_dashboard_focuses_exclusively_on_active_channels_without_mwnd(self):
         dash = (REPO_ROOT / "dashboard.html").read_text(encoding="utf-8")
+        build_guides_src = (REPO_ROOT / "scripts" / "build_guides.py").read_text(encoding="utf-8")
+        guide_files = sorted((REPO_ROOT / "guides").glob("*.html"))
+        self.assertGreaterEqual(len(guide_files), 5)
+
         for retired_pid in (
+            "1655842717605731",
             "1523656500824745",
             "1515558098297111",
             "1514664931722380",
@@ -152,6 +157,7 @@ def parse_it(raw: str) -> dict:
         ):
             self.assertNotIn(retired_pid, dash)
         for retired_name in (
+            "MWN Dispatch",
             "Atlas Macro",
             "Stormline Ready",
             "Everyday Dollar",
@@ -160,18 +166,29 @@ def parse_it(raw: str) -> dict:
             "Plain Context",
         ):
             self.assertNotIn(retired_name, dash)
+        self.assertNotIn("fb_mwnd", dash.replace("delete utmRaw.fb_mwnd;", ""))
+        self.assertNotIn("https://www.facebook.com/MWNDispatch/", dash)
+
+        for retired_token in ("1655842717605731", "fb_mwnd", "MWN Dispatch", "https://www.facebook.com/MWNDispatch/"):
+            self.assertNotIn(retired_token, build_guides_src)
+            for gf in guide_files:
+                self.assertNotIn(retired_token, gf.read_text(encoding="utf-8"), f"{retired_token} found in {gf.name}")
+
         m_active = re.search(r"ACTIVE_FB_CHANNELS\s*=\s*new Set\(\[(.*?)\]\)", dash)
         self.assertIsNotNone(m_active)
         active_set = {x.strip().strip('"').strip("'") for x in m_active.group(1).split(",") if x.strip()}
-        self.assertEqual(active_set, {"mwnd", "fw", "sigd", "geogrid"})
+        self.assertEqual(active_set, {"fw", "sigd", "geogrid"})
         self.assertIn("1590059920848200", dash)
         self.assertIn("fb_sigd", dash)
         self.assertIn("1579920025201191", dash)
         self.assertIn("fb_geogrid", dash)
         self.assertIn("daily-schedule-panel", dash)
-        self.assertIn("RETIRED_OPS_KEYS", dash)
-        self.assertIn("fb_reels_acc2", dash)
-        self.assertIn("fb_reels_acc3", dash)
+        m_retired = re.search(r"RETIRED_OPS_KEYS\s*=\s*new Set\(\[(.*?)\]\)", dash)
+        self.assertIsNotNone(m_retired)
+        retired_set = {x.strip().strip('"').strip("'") for x in m_retired.group(1).split(",") if x.strip()}
+        self.assertIn("mwn_dispatch", retired_set)
+        self.assertIn("fb_reels_acc2", retired_set)
+        self.assertIn("fb_reels_acc3", retired_set)
 
     def test_select_related_articles_eliminates_orphans(self):
         selected = [

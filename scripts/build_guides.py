@@ -366,7 +366,6 @@ def build_guide_html(g: dict, now_iso: str, deep_content: dict | None = None) ->
             "url": f"{BASE_URL}/about.html#daniel-mercer",
             "worksFor": {"@type": "NewsMediaOrganization", "name": "Meridian World News (MWN)", "url": BASE_URL},
             "sameAs": [
-                "https://www.facebook.com/MWNDispatch/",
                 "https://www.youtube.com/@mwnwire",
                 "https://bsky.app/profile/mwnwire.live",
                 "https://t.me/mwnwire",

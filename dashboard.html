@@ -1403,15 +1403,13 @@
     const fmt = n => Number(n || 0).toLocaleString("vi-VN");
     const pctStr = (v, tot) => tot > 0 ? `${Math.round((v / tot) * 100)}%` : "0%";
     const PAGE_ID_TO_REF = {
-      "1655842717605731": "fb_mwnd",
       "1509029975620907": "fb_fw",
       "1590059920848200": "fb_sigd",
       "1579920025201191": "fb_geogrid"
     };
     const ACTIVE_PAGE_IDS = new Set(Object.keys(PAGE_ID_TO_REF));
-    const ACTIVE_FB_CHANNELS = new Set(["mwnd", "fw", "sigd", "geogrid"]);
+    const ACTIVE_FB_CHANNELS = new Set(["fw", "sigd", "geogrid"]);
     const PAGE_COLORS = {
-      fb_mwnd: "#E11D48",
       fb_fw: "#D97706",
       fb_sigd: "#EF4444",
       fb_geogrid: "#10B981"
@@ -1456,7 +1454,7 @@
     function renderOpsBar() {
       const bar = document.getElementById("ops-status-bar");
       if (!bar || !opsData || !Array.isArray(opsData.pipelines)) return;
-      const RETIRED_OPS_KEYS = new Set(["pinterest", "fb_reels_acc2", "fb_reels_acc3"]);
+      const RETIRED_OPS_KEYS = new Set(["pinterest", "fb_reels_acc2", "fb_reels_acc3", "mwn_dispatch"]);
       const pipelines = opsData.pipelines.filter(p => !RETIRED_OPS_KEYS.has(p.key || ""));
       const activePipelines = pipelines.filter(p => (p.status || "") !== "paused");
       const pausedCount = pipelines.length - activePipelines.length;
@@ -1636,7 +1634,7 @@
         const webClicks = refKey ? (refVisitsBySource[refKey] || 0) : 0;
         const col = PAGE_COLORS[refKey] || "#38bdf8";
         const chTag = refKey ? refKey.replace(/^fb_/, "").toUpperCase() : "";
-        const grp = p.account_group || (["mwnd", "fw"].includes(p.channel) ? "acc2" : (["sigd", "geogrid"].includes(p.channel) ? "acc3" : "acc1"));
+        const grp = p.account_group || (p.channel === "fw" ? "acc2" : (["sigd", "geogrid"].includes(p.channel) ? "acc3" : "acc1"));
         const grpLabel = grp === "acc2" ? "Flagship (acc2)" : (grp === "acc3" ? "Cluster 3 (acc3)" : "Cụm 1");
         const grpCol = grp === "acc2" ? "#22d3ee" : (grp === "acc3" ? "#f59e0b" : "#94a3b8");
         const lifeReachTxt = p.lifetime_reach != null ? fmt(p.lifetime_reach) : "—";
@@ -1837,7 +1835,6 @@
           });
         }
         const utmLabels = {
-          fb_mwnd: "MWN Dispatch (fb_mwnd)",
           fb_fw: "Folded World (fb_fw)",
           fb_sigd: "Signal Desk (fb_sigd)",
           fb_geogrid: "GeoGrid (fb_geogrid)",
@@ -1848,13 +1845,14 @@
           yt_fw: "YouTube @FoldedWorldv1 (yt_fw)"
         };
         const ALWAYS_SHOW_UTMS = [
-          "fb_mwnd", "fb_fw", "fb_sigd", "fb_geogrid",
+          "fb_fw", "fb_sigd", "fb_geogrid",
           "youtube", "yt_fw",
           "instagram", "bsky", "telegram"
         ];
         const zeroUtm = () => ({ sessions: 0, engaged_sessions: 0, avg_duration_sec: 0, elesurvivor_clicks: 0, newsletter_signups: 0, pwa_install_clicks: 0, conversions: 0, custom_conversions: 0 });
         const utmRaw = { ...(ga4.utm_channels || {}) };
         delete utmRaw.pinterest;
+        delete utmRaw.fb_mwnd;
         ALWAYS_SHOW_UTMS.forEach(ch => { if (!utmRaw[ch]) utmRaw[ch] = zeroUtm(); });
         const extraUtmEntries = Object.entries(utmRaw)
           .filter(([ch, v]) => !ch.startsWith("fb_") && !ALWAYS_SHOW_UTMS.includes(ch) && ((v.sessions || 0) > 0 || (v.engaged_sessions || 0) > 0 || (v.custom_conversions || 0) > 0));
@@ -1872,7 +1870,7 @@
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
-            const isFlagship = ch === "fb_mwnd" || ch === "fb_fw";
+            const isFlagship = ch === "fb_fw";
             const isAcc3 = ch === "fb_sigd" || ch === "fb_geogrid";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};color:${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};">${isFlagship ? "Flagship (acc2)" : (isAcc3 ? "Cluster 3 (acc3)" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
@@ -1897,7 +1895,7 @@
             const per1k = chReach > 0 ? `${((convTotal / chReach) * 1000).toFixed(2)}/1k` : "—";
             const chLabel = utmLabels[ch] || ch;
             const isFb = ch.startsWith("fb_");
-            const isFlagship = ch === "fb_mwnd" || ch === "fb_fw";
+            const isFlagship = ch === "fb_fw";
             const isAcc3 = ch === "fb_sigd" || ch === "fb_geogrid";
             const grpTag = isFb ? ` <span class="mono" style="font-size:10px;padding:1px 5px;border-radius:4px;border:1px solid ${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};color:${isFlagship ? "#22d3ee" : (isAcc3 ? "#f59e0b" : "#94a3b8")};">${isFlagship ? "Flagship (acc2)" : (isAcc3 ? "Cluster 3 (acc3)" : "Cụm 1")}</span>` : "";
             const noTrafficTag = ((v.sessions || 0) === 0 && (v.engaged_sessions || 0) === 0 && convTotal === 0) ? ` <span class="muted" style="font-size:11px;">(chưa có traffic)</span>` : "";
