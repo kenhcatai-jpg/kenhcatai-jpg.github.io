@@ -5,7 +5,7 @@ Weekly GSC CTR Refresh for mwnwire.live.
 Reads GSC metrics (local `data/gsc_metrics.json`, sibling
 `../mwn-reels-studio/data/gsc_metrics.json`, or remote raw GitHub),
 selects up to 3-5 qualifying near-page-1 low-CTR articles
-(position 3.0..15.0, impressions >= 40, ctr < 1.5%, not refreshed
+(position 3.0..15.0, impressions >= 15, ctr < 1.5%, not refreshed
 within the last 21 days via `data/ctr_refresh_log.json`),
 generates cleaner search-intent `seo_title` (<= 60 chars) and
 `meta_description` (<= 155 chars) aligned to top GSC queries without
@@ -42,7 +42,7 @@ CTR_LOG_PATH = Path("data/ctr_refresh_log.json")
 
 MIN_POSITION = 3.0
 MAX_POSITION = 15.0
-MIN_IMPRESSIONS = 40
+MIN_IMPRESSIONS = 15
 MAX_CTR_PCT = 1.5
 COOLDOWN_DAYS = 21
 DEFAULT_MAX_PER_RUN = 5
@@ -213,6 +213,7 @@ def select_ctr_candidates(
     news_by_url: dict[str, dict],
     recently_refreshed: set[str],
     limit: int = DEFAULT_MAX_PER_RUN,
+    min_impressions: int = MIN_IMPRESSIONS,
 ) -> list[dict]:
     """Select up to `limit` qualifying near-page-1 low-CTR articles eligible for refresh."""
     if not isinstance(gsc_data, dict) or not gsc_data.get("has_data"):
@@ -248,7 +249,7 @@ def select_ctr_candidates(
 
         if not (MIN_POSITION <= pos <= MAX_POSITION):
             continue
-        if impr < MIN_IMPRESSIONS:
+        if impr < min_impressions:
             continue
         if ctr >= MAX_CTR_PCT:
             continue
@@ -405,6 +406,117 @@ def generate_ctr_metadata(
     )
 
 
+def _collect_used_metadata(news_list: list[dict], articles_map: dict[str, dict]) -> tuple[set[str], set[str]]:
+    used_titles: set[str] = set()
+    used_descs: set[str] = set()
+    for a in news_list:
+        if isinstance(a, dict):
+            for tk in ("seo_title", "title"):
+                val = str(a.get(tk) or "").strip().lower()
+                if val:
+                    used_titles.add(val)
+            for dk in ("meta_description", "card_summary", "summary"):
+                val = str(a.get(dk) or "").strip().lower()
+                if val:
+                    used_descs.add(val)
+    for rep in articles_map.values():
+        if isinstance(rep, dict):
+            val = str(rep.get("seo_title") or "").strip().lower()
+            if val:
+                used_titles.add(val)
+            for dk in ("meta_description", "card_summary"):
+                val = str(rep.get(dk) or "").strip().lower()
+                if val:
+                    used_descs.add(val)
+    return used_titles, used_descs
+
+
+def _parse_overrides_payload(raw_overrides: Any) -> dict[str, dict[str, str]]:
+    """Normalize local Anti CTR overrides from dict{slug: {...}} or list[{slug, ...}]."""
+    out: dict[str, dict[str, str]] = {}
+    if isinstance(raw_overrides, dict):
+        items = raw_overrides.get("overrides") if isinstance(raw_overrides.get("overrides"), (dict, list)) else raw_overrides
+        if isinstance(items, dict):
+            for slug, val in items.items():
+                if isinstance(val, dict):
+                    out[str(slug).strip()] = {
+                        "seo_title": str(val.get("seo_title") or "").strip(),
+                        "meta_description": str(val.get("meta_description") or "").strip(),
+                    }
+            return out
+        raw_overrides = items
+    if isinstance(raw_overrides, list):
+        for row in raw_overrides:
+            if not isinstance(row, dict):
+                continue
+            slug = str(row.get("slug") or "").strip()
+            if slug:
+                out[slug] = {
+                    "seo_title": str(row.get("seo_title") or "").strip(),
+                    "meta_description": str(row.get("meta_description") or "").strip(),
+                }
+    return out
+
+
+def list_ctr_candidates(
+    articles_path: Path = ARTICLES_PATH,
+    news_path: Path = NEWS_PATH,
+    slugs_path: Path = SLUGS_PATH,
+    log_path: Path = CTR_LOG_PATH,
+    gsc_path: Path | None = None,
+    limit: int = DEFAULT_MAX_PER_RUN,
+    cooldown_days: int = COOLDOWN_DAYS,
+    min_impressions: int = MIN_IMPRESSIONS,
+    fetch_remote: bool = True,
+    now_dt: datetime | None = None,
+) -> dict[str, Any]:
+    """Return qualifying CTR refresh candidates with article excerpts for local Anti review."""
+    now = now_dt or datetime.now(timezone.utc)
+    gsc_data = load_gsc_metrics(gsc_path=gsc_path, fetch_remote=fetch_remote)
+    if not gsc_data or not gsc_data.get("has_data"):
+        return {"status": "skipped_no_gsc_data", "candidate_count": 0, "candidates": []}
+
+    articles_map = _read_json_safe(articles_path, {})
+    news_obj = _read_json_safe(news_path, {})
+    slugs_map = _read_json_safe(slugs_path, {})
+    if not isinstance(articles_map, dict) or not isinstance(news_obj, dict) or not isinstance(slugs_map, dict):
+        return {"status": "skipped_invalid_data", "candidate_count": 0, "candidates": []}
+
+    news_list = news_obj.get("articles") or []
+    news_by_url = {str(a.get("url") or ""): a for a in news_list if isinstance(a, dict) and a.get("url")}
+    recent_slugs = load_recent_refreshed_slugs(log_path=log_path, now_dt=now, cooldown_days=cooldown_days)
+    candidates = select_ctr_candidates(
+        gsc_data=gsc_data,
+        slugs_map=slugs_map,
+        articles_map=articles_map,
+        news_by_url=news_by_url,
+        recently_refreshed=recent_slugs,
+        limit=limit,
+        min_impressions=min_impressions,
+    )
+    enriched: list[dict[str, Any]] = []
+    for cand in candidates:
+        url = cand["url"]
+        rep = articles_map[url]
+        news_item = news_by_url[url]
+        orig_title = str(news_item.get("title") or "").strip()
+        old_seo_title = str(rep.get("seo_title") or news_item.get("seo_title") or orig_title).strip()
+        old_meta = str(rep.get("meta_description") or rep.get("card_summary") or news_item.get("summary") or "").strip()
+        enriched.append({
+            **cand,
+            "headline": orig_title,
+            "current_seo_title": old_seo_title,
+            "current_meta_description": old_meta,
+            "paragraphs_excerpt": [str(p) for p in (rep.get("paragraphs") or [])[:4]],
+        })
+    return {
+        "status": "candidates_ready" if enriched else "idle_no_candidates",
+        "min_impressions": min_impressions,
+        "candidate_count": len(enriched),
+        "candidates": enriched,
+    }
+
+
 def run_ctr_refresh(
     articles_path: Path = ARTICLES_PATH,
     news_path: Path = NEWS_PATH,
@@ -413,12 +525,14 @@ def run_ctr_refresh(
     gsc_path: Path | None = None,
     limit: int = DEFAULT_MAX_PER_RUN,
     cooldown_days: int = COOLDOWN_DAYS,
+    min_impressions: int = MIN_IMPRESSIONS,
     dry_run: bool = False,
     skip_build: bool = False,
     fetch_remote: bool = True,
     now_dt: datetime | None = None,
     api_keys: list[str] | None = None,
     gemini_caller: Callable[..., dict | None] | None = None,
+    overrides: Any = None,
 ) -> dict[str, Any]:
     """Run one idempotent GSC CTR refresh pass and return a structured summary."""
     now = now_dt or datetime.now(timezone.utc)
@@ -447,33 +561,14 @@ def run_ctr_refresh(
         news_by_url=news_by_url,
         recently_refreshed=recent_slugs,
         limit=limit,
+        min_impressions=min_impressions,
     )
     if not candidates:
         print("[CTR REFRESH] No qualifying near-page-1 low-CTR articles outside 21-day cooldown.")
         return {"status": "idle_no_candidates", "updated_count": 0, "updated": []}
 
-    used_titles: set[str] = set()
-    used_descs: set[str] = set()
-    for a in news_list:
-        if isinstance(a, dict):
-            for tk in ("seo_title", "title"):
-                val = str(a.get(tk) or "").strip().lower()
-                if val:
-                    used_titles.add(val)
-            for dk in ("meta_description", "card_summary", "summary"):
-                val = str(a.get(dk) or "").strip().lower()
-                if val:
-                    used_descs.add(val)
-    for rep in articles_map.values():
-        if isinstance(rep, dict):
-            for tk in ("seo_title",):
-                val = str(rep.get(tk) or "").strip().lower()
-                if val:
-                    used_titles.add(val)
-            for dk in ("meta_description", "card_summary"):
-                val = str(rep.get(dk) or "").strip().lower()
-                if val:
-                    used_descs.add(val)
+    used_titles, used_descs = _collect_used_metadata(news_list, articles_map)
+    parsed_overrides = _parse_overrides_payload(overrides) if overrides is not None else {}
 
     updated_entries: list[dict[str, Any]] = []
     for cand in candidates:
@@ -484,16 +579,36 @@ def run_ctr_refresh(
         old_seo_title = str(rep.get("seo_title") or news_item.get("seo_title") or orig_title).strip()
         old_meta = str(rep.get("meta_description") or rep.get("card_summary") or news_item.get("summary") or "").strip()
 
-        new_seo_title, new_meta = generate_ctr_metadata(
-            article_title=orig_title,
-            existing_meta=old_meta,
-            paragraphs=rep.get("paragraphs") or [],
-            matched_queries=cand["matched_queries"],
-            used_titles=used_titles,
-            used_descs=used_descs,
-            api_keys=api_keys,
-            gemini_caller=gemini_caller,
-        )
+        override = parsed_overrides.get(cand["slug"])
+        source_tag = "weekly_gsc_ctr_refresh"
+        if override:
+            cand_title = _clean_candidate_title(override.get("seo_title", ""), max_len=MAX_SEO_TITLE_LEN)
+            cand_meta = eg.fit_meta_description(
+                override.get("meta_description", ""),
+                rep.get("paragraphs") or [],
+                cand_title or orig_title,
+                min_len=140,
+                max_len=MAX_META_DESC_LEN,
+            )
+            if not (18 <= len(cand_title) <= MAX_SEO_TITLE_LEN) or cand_title.lower() in used_titles:
+                raise ValueError(f"Invalid or duplicate override seo_title for {cand['slug']}: {cand_title!r}")
+            if not (100 <= len(cand_meta) <= MAX_META_DESC_LEN) or cand_meta.endswith(("...", "…")) or cand_meta.lower() in used_descs:
+                raise ValueError(f"Invalid or duplicate override meta_description for {cand['slug']}: {cand_meta!r}")
+            new_seo_title, new_meta = cand_title, cand_meta
+            source_tag = "local_anti_gsc_ctr_refresh"
+        else:
+            if overrides is not None:
+                continue
+            new_seo_title, new_meta = generate_ctr_metadata(
+                article_title=orig_title,
+                existing_meta=old_meta,
+                paragraphs=rep.get("paragraphs") or [],
+                matched_queries=cand["matched_queries"],
+                used_titles=used_titles,
+                used_descs=used_descs,
+                api_keys=api_keys,
+                gemini_caller=gemini_caller,
+            )
         used_titles.add(new_seo_title.lower())
         used_descs.add(new_meta.lower())
 
@@ -502,7 +617,7 @@ def run_ctr_refresh(
             "path": cand["path"],
             "url": url,
             "refreshed_at": now_iso,
-            "source": "weekly_gsc_ctr_refresh",
+            "source": source_tag,
             "gsc_position": cand["position"],
             "gsc_impressions": cand["impressions"],
             "gsc_ctr": cand["ctr"],
@@ -523,6 +638,10 @@ def run_ctr_refresh(
             news_item["meta_description"] = new_meta
             news_item["card_summary"] = new_meta
             news_item["summary"] = new_meta
+
+    if not updated_entries:
+        print("[CTR REFRESH] No matching overrides applied.")
+        return {"status": "idle_no_updates", "updated_count": 0, "updated": []}
 
     if dry_run:
         return {"status": "dry_run_ok", "updated_count": len(updated_entries), "updated": updated_entries}
@@ -552,18 +671,38 @@ def run_ctr_refresh(
 def main() -> int:
     ap = argparse.ArgumentParser(description="Weekly GSC CTR refresh for mwnwire.live articles")
     ap.add_argument("--dry-run", action="store_true", help="Preview selected pages and metadata without saving")
+    ap.add_argument("--candidates", action="store_true", help="Print qualifying candidates + excerpts for local Anti review")
+    ap.add_argument("--apply-json", type=str, default="", help="Apply local Anti reviewed seo_title/meta_description JSON")
     ap.add_argument("--limit", type=int, default=DEFAULT_MAX_PER_RUN, help="Max qualifying articles per run (1-5)")
+    ap.add_argument("--min-impressions", type=int, default=MIN_IMPRESSIONS, help="Minimum 28d impressions (default 15)")
     ap.add_argument("--cooldown-days", type=int, default=COOLDOWN_DAYS, help="Cooldown window in days (default 21)")
     ap.add_argument("--gsc-path", type=str, default="", help="Optional path to gsc_metrics.json")
     ap.add_argument("--skip-build", action="store_true", help="Skip build_seo.main() rebuild")
     args = ap.parse_args()
 
+    gsc_path = Path(args.gsc_path) if args.gsc_path else None
+    if args.candidates:
+        res = list_ctr_candidates(
+            gsc_path=gsc_path,
+            limit=args.limit,
+            cooldown_days=args.cooldown_days,
+            min_impressions=args.min_impressions,
+        )
+        print(json.dumps(res, indent=2, ensure_ascii=False))
+        return 0
+
+    overrides = None
+    if args.apply_json:
+        overrides = json.loads(Path(args.apply_json).read_text(encoding="utf-8-sig"))
+
     res = run_ctr_refresh(
-        gsc_path=Path(args.gsc_path) if args.gsc_path else None,
+        gsc_path=gsc_path,
         limit=args.limit,
         cooldown_days=args.cooldown_days,
+        min_impressions=args.min_impressions,
         dry_run=args.dry_run,
         skip_build=args.skip_build,
+        overrides=overrides,
     )
     print(json.dumps(res, indent=2, ensure_ascii=False))
     return 0

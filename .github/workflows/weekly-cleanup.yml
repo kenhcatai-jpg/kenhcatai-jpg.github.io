@@ -34,27 +34,17 @@ jobs:
           else
             python3 scripts/cleanup_storage.py
           fi
-      - name: Run weekly GSC CTR refresh & rebuild static SEO
-        env:
-          INPUT_DRY_RUN: ${{ inputs.dry_run }}
-          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEY_6 }},${{ secrets.GEMINI_API_KEY_7 }},${{ secrets.GEMINI_API_KEY_8 }},${{ secrets.GEMINI_API_KEYS }},${{ secrets.GEMINI_API_KEY_4 }},${{ secrets.GEMINI_API_KEY_5 }},${{ secrets.GEMINI_API_KEY }}
-        run: |
-          if [ "$INPUT_DRY_RUN" = "true" ]; then
-            python3 scripts/refresh_ctr_from_gsc.py --dry-run
-          else
-            python3 scripts/refresh_ctr_from_gsc.py
-          fi
-      - name: Commit pruned log files & weekly CTR refresh
+      - name: Commit pruned log files
         if: success() && inputs.dry_run != true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          STAGE_PATHS="data/used_media_history.json data/used_media_urls.json data/image_requests.json data/niche_seo_log.json data/articles.json data/news.json data/ctr_refresh_log.json data/home_feed.json data/slugs.json data/sitemap_lastmod.json articles sitemap.xml news-sitemap.xml feed.xml index.html llms.txt readiness.html"
+          STAGE_PATHS="data/used_media_history.json data/used_media_urls.json data/image_requests.json data/niche_seo_log.json"
           for p in $STAGE_PATHS; do
             if [ -e "$p" ]; then git add "$p"; fi
           done
           if ! git diff --cached --quiet; then
-            git commit -m "chore(seo): weekly log prune & GSC CTR refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git commit -m "chore(cleanup): weekly 90-day log prune $(date -u +'%Y-%m-%d %H:%M UTC')"
             for i in 1 2 3 4 5; do
               if git pull --rebase --autostash origin main && git push origin main; then
                 break

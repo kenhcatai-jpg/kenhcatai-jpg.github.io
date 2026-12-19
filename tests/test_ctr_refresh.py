@@ -47,7 +47,7 @@ class TestCtrRefresh(unittest.TestCase):
                         {
                             "path": "/articles/low-impr-page-222222.html",
                             "clicks": 0,
-                            "impressions": 25,
+                            "impressions": 10,
                             "ctr": 0.0,
                             "position": 6.0,
                         },
@@ -252,6 +252,96 @@ class TestCtrRefresh(unittest.TestCase):
         self.assertIn('<meta name="robots" content="noindex, follow" />', synced)
         self.assertIn("<title>Why an NFL Game Trip Now Costs Families $2,000 a Weekend</title>", synced)
         self.assertIn(rep["meta_description"], synced)
+
+    def test_min_impressions_15_threshold_and_local_anti_overrides(self):
+        self.assertEqual(rcg.MIN_IMPRESSIONS, 15)
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            now, urls, gsc_path, arts_path, news_path, slugs_path, log_path = self._write_fixture(tmp)
+            gsc_data = json.loads(gsc_path.read_text(encoding="utf-8"))
+            gsc_data["windows"]["28d"]["top_pages"].extend([
+                {
+                    "path": "/articles/impr-15-qualifies-444444.html",
+                    "clicks": 0,
+                    "impressions": 15,
+                    "ctr": 0.0,
+                    "position": 7.4,
+                },
+                {
+                    "path": "/articles/impr-14-excluded-555555.html",
+                    "clicks": 0,
+                    "impressions": 14,
+                    "ctr": 0.0,
+                    "position": 5.5,
+                },
+            ])
+            gsc_path.write_text(json.dumps(gsc_data), encoding="utf-8")
+
+            slugs_map = json.loads(slugs_path.read_text(encoding="utf-8"))
+            slugs_map["https://example.com/impr-15"] = "articles/impr-15-qualifies-444444.html"
+            slugs_map["https://example.com/impr-14"] = "articles/impr-14-excluded-555555.html"
+            slugs_path.write_text(json.dumps(slugs_map), encoding="utf-8")
+
+            arts_map = json.loads(arts_path.read_text(encoding="utf-8"))
+            arts_map["https://example.com/impr-15"] = {
+                "paragraphs": ["Utilities in Texas face summer transformer shortages across regional grids."],
+                "card_summary": "Old summary 15.",
+            }
+            arts_map["https://example.com/impr-14"] = {
+                "paragraphs": ["Fourteen impressions article body."],
+                "card_summary": "Old summary 14.",
+            }
+            arts_path.write_text(json.dumps(arts_map), encoding="utf-8")
+
+            news_obj = json.loads(news_path.read_text(encoding="utf-8"))
+            news_obj["articles"].extend([
+                {"url": "https://example.com/impr-15", "title": "Texas Grid Faces Transformer Crunch", "summary": "Old summary 15.", "category": "Readiness", "published_at": "2026-12-09T10:00:00+00:00"},
+                {"url": "https://example.com/impr-14", "title": "Fourteen Impressions Story", "summary": "Old summary 14.", "category": "Business", "published_at": "2026-12-09T10:00:00+00:00"},
+            ])
+            news_path.write_text(json.dumps(news_obj), encoding="utf-8")
+
+            cands = rcg.list_ctr_candidates(
+                articles_path=arts_path,
+                news_path=news_path,
+                slugs_path=slugs_path,
+                log_path=log_path,
+                gsc_path=gsc_path,
+                limit=5,
+                fetch_remote=False,
+                now_dt=now,
+            )
+            cand_slugs = [c["slug"] for c in cands["candidates"]]
+            self.assertIn("impr-15-qualifies-444444", cand_slugs)
+            self.assertNotIn("impr-14-excluded-555555", cand_slugs)
+
+            res = rcg.run_ctr_refresh(
+                articles_path=arts_path,
+                news_path=news_path,
+                slugs_path=slugs_path,
+                log_path=log_path,
+                gsc_path=gsc_path,
+                limit=5,
+                dry_run=False,
+                skip_build=True,
+                fetch_remote=False,
+                now_dt=now,
+                overrides={
+                    "impr-15-qualifies-444444": {
+                        "seo_title": "Texas Power Grid Transformer Shortage: Household Prep",
+                        "meta_description": "Texas utilities face multi-week transformer delays ahead of peak demand, leaving households to prepare backup power and outage checklists early.",
+                    }
+                },
+            )
+            self.assertEqual(res["updated_count"], 1)
+            self.assertEqual(res["updated"][0]["source"], "local_anti_gsc_ctr_refresh")
+            self.assertEqual(res["updated"][0]["slug"], "impr-15-qualifies-444444")
+
+    def test_github_workflows_do_not_run_ai_evergreen_or_ctr_refresh(self):
+        workflows_dir = REPO_ROOT / ".github" / "workflows"
+        for wf in workflows_dir.glob("*.yml"):
+            txt = wf.read_text(encoding="utf-8")
+            self.assertNotIn("write_evergreen_seo.py", txt, msg=f"{wf.name} must not run write_evergreen_seo.py on GH Actions")
+            self.assertNotIn("refresh_ctr_from_gsc.py", txt, msg=f"{wf.name} must not run refresh_ctr_from_gsc.py on GH Actions")
 
 
 if __name__ == "__main__":
