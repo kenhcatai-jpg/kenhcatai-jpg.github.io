@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:15:31.420155+00:00",
+  "updated_at": "2026-12-19T11:15:47.415009+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
@@ -7,9 +7,10 @@
     "ga4_metrics_error": null
   },
   "ga4_updated_at": "2026-12-19T16:11:42+07:00",
-  "topic_weights_updated_at": "2026-12-19T15:20:35+07:00",
+  "topic_weights_updated_at": "2026-12-19T18:15:47+07:00",
   "total_sessions_7d": 156,
   "threshold_sessions": 200,
+  "excluded_noindex_pages": 4,
   "mode": "ramp_up",
   "mode_label": "Chạy đà (<200 sessions)",
   "policy": {
@@ -22,32 +23,23 @@
     ]
   },
   "applied_category_weights": {
-    "Readiness": 0.96,
-    "Earth": 0.98,
-    "Personal Finance": 0.9,
-    "Economy": 0.9,
+    "Readiness": 1.2,
+    "Earth": 1.2,
+    "Personal Finance": 1.2,
+    "Economy": 1.0,
     "Markets": 0.9,
-    "Business": 0.98,
-    "US & Canada": 1.02,
-    "Innovation": 0.97,
-    "World": 1.2,
-    "Culture": 0.9,
-    "Sport": 0.9
+    "Business": 1.2,
+    "US & Canada": 1.2,
+    "Innovation": 1.08,
+    "World": 1.16,
+    "Culture": 0.8,
+    "Sport": 0.8
   },
   "top_categories": [
-    "World",
-    "US & Canada"
+    "Readiness",
+    "Earth"
   ],
-  "top_duration_samples": [
-    {
-      "page_path": "/articles/after-5-000-operations-a-surgeon-faces-a-new-challenge-retiremen-9263ba.html",
-      "title": "After 5 000 Operations A Surgeon Faces A New Challenge Retiremen",
-      "lead": "After a career spanning 5,000 surgical procedures, Dr. Peter McCann is entering a retirement phase that highlights the broader professional transition currently",
-      "avg_duration_sec": 64.4,
-      "sessions": 29,
-      "engaged_sessions": 19
-    }
-  ],
+  "top_duration_samples": [],
   "avoid_bounce_samples": [],
   "last_run_summary": {
     "wrote": 2,

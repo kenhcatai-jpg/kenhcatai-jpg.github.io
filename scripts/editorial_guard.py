@@ -1252,3 +1252,97 @@ def score_article_priority(item: dict, now_ts: float | None = None) -> dict:
         "pillars": matched_pillars,
         "demotions": demote_tags,
     }
+
+
+def is_core_pillar_article(article: dict | None, rep: dict | None = None) -> bool:
+    """Return True if an article belongs to MWN's 4 core U.S. editorial pillars."""
+    art = article if isinstance(article, dict) else {}
+    rep_obj = rep if isinstance(rep, dict) else {}
+    if rep_obj.get("evergreen_seo") or rep_obj.get("niche_seo"):
+        return True
+    cat = str(art.get("category") or rep_obj.get("category") or "").strip()
+    if cat in {"Readiness", "Personal Finance"}:
+        return True
+    title = str(art.get("title") or rep_obj.get("seo_title") or "")
+    summary = str(art.get("summary") or rep_obj.get("meta_description") or "")
+    paras = rep_obj.get("paragraphs") or []
+    body_sample = " ".join(str(p or "") for p in paras[:3])
+    combined = f"{title} {summary} {body_sample}".strip()
+    if is_universal_offtopic_junk({"category": cat, "title": title, "summary": summary}):
+        # Allow household-budget / grid stories even if a secondary keyword appears.
+        household_hits = _count_pattern_hits(
+            combined,
+            PILLAR_US_ECONOMY_HOUSEHOLD_PATTERNS + PILLAR_POWER_GRID_INFRA_PATTERNS,
+        )
+        if household_hits == 0:
+            return False
+    pillar_patterns = (
+        PILLAR_US_WEATHER_EMERGENCY_PATTERNS
+        + PILLAR_POWER_GRID_INFRA_PATTERNS
+        + PILLAR_US_ECONOMY_HOUSEHOLD_PATTERNS
+        + PILLAR_US_TECH_AI_CYBER_PATTERNS
+    )
+    return _count_pattern_hits(combined, pillar_patterns) > 0
+
+
+def _lookup_gsc_page_row(
+    path_or_url: str,
+    gsc_pages_map: dict[str, dict] | None,
+) -> dict | None:
+    if not gsc_pages_map or not path_or_url:
+        return None
+    raw = str(path_or_url).strip()
+    candidates = [raw]
+    if raw.startswith("https://") or raw.startswith("http://"):
+        parsed_path = "/" + raw.split("://", 1)[1].split("/", 1)[-1] if "/" in raw.split("://", 1)[1] else "/"
+        candidates.append(parsed_path)
+    else:
+        norm = "/" + raw.lstrip("/")
+        candidates.append(norm)
+        candidates.append(f"https://mwnwire.live{norm}")
+    for key in candidates:
+        row = gsc_pages_map.get(key)
+        if isinstance(row, dict):
+            return row
+    return None
+
+
+def should_protect_from_noindex(
+    path_or_url: str,
+    article: dict | None,
+    rep: dict | None,
+    gsc_pages_map: dict[str, dict] | None,
+) -> tuple[bool, str]:
+    """Block automatic noindex pruning when a core-pillar page has active GSC performance."""
+    if not is_core_pillar_article(article, rep):
+        return False, ""
+    row = _lookup_gsc_page_row(path_or_url, gsc_pages_map)
+    if not row:
+        return False, ""
+    clicks = int(row.get("clicks") or 0)
+    impressions = int(row.get("impressions") or 0)
+    position = float(row.get("position") or 999.0)
+    if clicks >= 1 or (impressions >= 10 and position <= 15.0):
+        return True, "core_pillar_gsc_active"
+    return False, ""
+
+
+def mark_article_noindex(
+    articles_map: dict,
+    url: str,
+    reason: str,
+    *,
+    article_meta: dict | None = None,
+    path: str = "",
+    gsc_pages_map: dict[str, dict] | None = None,
+) -> bool:
+    """Set noindex=True on an article record unless protected by core-pillar GSC guardrail."""
+    rep = articles_map.get(url)
+    if not isinstance(rep, dict):
+        return False
+    protected, _ = should_protect_from_noindex(path or url, article_meta, rep, gsc_pages_map)
+    if protected:
+        return False
+    rep["noindex"] = True
+    rep["noindex_reason"] = str(reason or "pruned")
+    return True

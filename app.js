@@ -190,7 +190,7 @@ function renderHome() {
           <img class="lead-img" src="${esc(lead.a.image)}" alt="${esc(lead.a.title)}" width="1200" height="675" />
         </a>
         ${hasFullReport(lead.a) ? `<span class="orig-tag">MWN REPORT</span>` : ""}
-        <h1><a ${storyAttr(lead.a, lead.i)}>${esc(lead.a.title)}</a></h1>
+        <h2 class="lead-headline"><a ${storyAttr(lead.a, lead.i)}>${esc(lead.a.title)}</a></h2>
         <p class="lead-desc">${esc(cardSummary(lead.a))}</p>
         <div class="meta-row">
           <span>${timeAgo(lead.a.published_at)}</span>

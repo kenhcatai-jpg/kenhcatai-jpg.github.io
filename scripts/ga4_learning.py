@@ -13,6 +13,19 @@ GA4_METRICS_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-stu
 FULL_OPTIMIZATION_SESSIONS_THRESHOLD = 200
 LEARNING_STATE_PATH = Path("data/web_learning_state.json")
 HIGH_RETENTION_CATEGORIES = {"Readiness", "Earth", "US & Canada"}
+BUSINESS_VALUE_MULTIPLIERS: dict[str, float] = {
+    "Readiness": 1.25,
+    "Personal Finance": 1.25,
+    "Earth": 1.08,
+    "Business": 1.05,
+    "Economy": 1.05,
+    "US & Canada": 1.00,
+    "Markets": 1.00,
+    "Innovation": 0.98,
+    "World": 0.85,
+    "Culture": 0.80,
+    "Sport": 0.80,
+}
 
 _UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
@@ -156,6 +169,7 @@ def _build_article_lookup(
             "title": title,
             "lead": lead,
             "category": str(item.get("category") or ""),
+            "noindex": bool(rep.get("noindex")) if isinstance(rep, dict) else False,
         }
     return by_path
 
@@ -184,6 +198,8 @@ def _extract_page_samples(
             continue
 
         meta = article_lookup.get(page_path) or {}
+        if meta.get("noindex"):
+            continue
         title = (meta.get("title") or _humanize_slug(page_path)).strip()
         if not title or eg.is_stub_title(title):
             continue
@@ -248,6 +264,17 @@ def load_ga4_learning_context(
             clean_raw_weights[cat] = float(val)
         except (TypeError, ValueError):
             continue
+    if tw_ok or ga_ok:
+        clean_raw_weights.setdefault("Readiness", 1.0)
+        clean_raw_weights.setdefault("Personal Finance", 1.0)
+
+    lookup = _build_article_lookup(news_articles, articles_map, slugs_map)
+    noindex_paths = {p for p, m in lookup.items() if m.get("noindex")}
+    ga_pages = (ga4_metrics_data or {}).get("pages") or []
+    excluded_noindex_pages = sum(
+        1 for row in ga_pages
+        if isinstance(row, dict) and str(row.get("page_path") or "").strip() in noindex_paths
+    )
 
     if not tw_ok and not ga_ok:
         mode = "fallback"
@@ -259,7 +286,7 @@ def load_ga4_learning_context(
         mode = "ramp_up"
         mode_label = f"Chạy đà (<{FULL_OPTIMIZATION_SESSIONS_THRESHOLD} sessions)"
         applied_weights = {
-            cat: round(max(0.80, min(1.20, w)), 2)
+            cat: round(max(0.80, min(1.20, w * BUSINESS_VALUE_MULTIPLIERS.get(cat, 1.0))), 2)
             for cat, w in clean_raw_weights.items()
         }
         policy = {"exploit_ratio": 0.70, "explore_ratio": 0.30, "min_diversity_ratio": 0.30, "weight_bounds": [0.80, 1.20]}
@@ -270,7 +297,7 @@ def load_ga4_learning_context(
         mode = "full_70_30"
         mode_label = "Tối ưu đầy đủ (70/30)"
         applied_weights = {
-            cat: round(max(0.60, min(1.80, w)), 2)
+            cat: round(max(0.60, min(1.80, w * BUSINESS_VALUE_MULTIPLIERS.get(cat, 1.0))), 2)
             for cat, w in clean_raw_weights.items()
         }
         policy = {"exploit_ratio": 0.70, "explore_ratio": 0.30, "min_diversity_ratio": 0.30, "weight_bounds": [0.60, 1.80]}
@@ -279,16 +306,18 @@ def load_ga4_learning_context(
             str(r.get("category"))
             for r in sorted(
                 [b for b in breakdown if isinstance(b, dict) and b.get("category")],
-                key=lambda b: (float(b.get("score") or 0.0), float(b.get("weight") or 1.0)),
+                key=lambda b: (
+                    float(b.get("score") or 0.0) * BUSINESS_VALUE_MULTIPLIERS.get(str(b.get("category")), 1.0),
+                    applied_weights.get(str(b.get("category")), 1.0),
+                ),
                 reverse=True,
             )
-            if float(r.get("weight") or 1.0) > 1.0 or float(r.get("score") or 0.0) > 0
+            if applied_weights.get(str(r.get("category")), 1.0) > 1.0 or float(r.get("score") or 0.0) > 0
         ]
         if not ranked_cats:
             ranked_cats = [c for c, _ in sorted(applied_weights.items(), key=lambda kv: kv[1], reverse=True)]
         top_categories = ranked_cats[:3]
 
-    lookup = _build_article_lookup(news_articles, articles_map, slugs_map)
     top_duration_samples, avoid_bounce_samples = _extract_page_samples(ga4_metrics_data, lookup)
 
     return {
@@ -302,6 +331,7 @@ def load_ga4_learning_context(
         "topic_weights_updated_at": str((topic_weights_data or {}).get("updated_at") or ""),
         "total_sessions_7d": total_sessions_7d,
         "threshold_sessions": FULL_OPTIMIZATION_SESSIONS_THRESHOLD,
+        "excluded_noindex_pages": excluded_noindex_pages,
         "mode": mode,
         "mode_label": mode_label,
         "policy": policy,
@@ -470,6 +500,7 @@ def write_learning_state(
         "topic_weights_updated_at": ctx.get("topic_weights_updated_at") or "",
         "total_sessions_7d": int(ctx.get("total_sessions_7d") or 0),
         "threshold_sessions": int(ctx.get("threshold_sessions") or FULL_OPTIMIZATION_SESSIONS_THRESHOLD),
+        "excluded_noindex_pages": int(ctx.get("excluded_noindex_pages") or 0),
         "mode": ctx.get("mode") or "fallback",
         "mode_label": ctx.get("mode_label") or "Fallback",
         "policy": ctx.get("policy") or {},

@@ -39,7 +39,8 @@ def _load_newsletter_cfg() -> dict:
 
 
 _NL_CFG = _load_newsletter_cfg()
-GROW_SCRIPT = '<script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>'
+# Disabled until site reaches 10,000 monthly sessions to optimize mobile speed and reduce banner fatigue.
+GROW_SCRIPT = ""
 DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk", "Readiness": "readiness-desk"}
 NAV_CATEGORIES = ["US & Canada", "World", "Business", "Innovation", "Earth", "Readiness"]
 HOME_STRIP_CATEGORIES = ("US & Canada", "World", "Business", "Innovation", "Earth", "Readiness")
@@ -243,12 +244,53 @@ def infer_readiness_cluster(title: str, summary: str = "", rep: dict | None = No
     return "blackout_72h"
 
 
+_TITLE_STOPWORDS = frozenset({
+    "a", "an", "and", "as", "at", "by", "for", "from", "in", "into",
+    "of", "on", "or", "the", "to", "with", "without",
+})
+
+
 def fit_seo_title(raw_title: str, max_len: int = 60) -> str:
-    txt = re.sub(r"\s+", " ", (raw_title or "").strip())
+    txt = html.unescape(raw_title or "")
+    txt = re.sub(r"\s+", " ", txt).strip()
     if not txt or len(txt) <= max_len:
         return txt
-    cut = txt[: max_len - 1].rsplit(" ", 1)[0].rstrip(",;:-|—–")
+    cut = txt[: max_len + 1].rsplit(" ", 1)[0].rstrip(",;:-|—–")
+    while cut and " " in cut:
+        last_word = cut.rsplit(" ", 1)[-1].lower().strip(".,;:-|—–'\"")
+        if last_word in _TITLE_STOPWORDS and len(cut.rsplit(" ", 1)[0]) >= 18:
+            cut = cut.rsplit(" ", 1)[0].rstrip(",;:-|—–")
+        else:
+            break
     return cut if len(cut) >= 18 else txt[:max_len].rstrip()
+
+
+_ELESURVIVOR_EARTH_RE = re.compile(
+    r"\b(?:power\s+outage|blackout|rolling\s+blackout|power\s+grid|"
+    r"grid\s+(?:strain|alert|reliability|supply|outage)|ercot|pjm|"
+    r"severe\s+weather|hurricane|tornado|flash\s+flood|wildfire|blizzard|"
+    r"ice\s+storm|freeze\s+warning|winter\s+storm|evacuat|boil\s+water|"
+    r"backup\s+power|emergency\s+preparedness|72-hour)\b",
+    re.I,
+)
+
+
+def is_elesurvivor_eligible_article(a: dict, rep: dict | None = None) -> bool:
+    """Allow EleSurvivor CTAs only on Readiness, Evergreen/Niche prep, or severe-weather/grid Earth stories."""
+    rep_obj = rep if isinstance(rep, dict) else {}
+    cat = str(a.get("category") or "").strip().lower()
+    if cat == "readiness":
+        return True
+    if rep_obj.get("evergreen_seo") or rep_obj.get("niche_seo"):
+        return True
+    if cat == "earth":
+        combined = " ".join([
+            str(a.get("title") or ""),
+            str(a.get("summary") or ""),
+            " ".join(str(p or "") for p in (rep_obj.get("paragraphs") or [])[:2]),
+        ])
+        return bool(_ELESURVIVOR_EARTH_RE.search(combined))
+    return False
 
 
 def inject_readiness_cluster_links(
@@ -371,7 +413,10 @@ def build_home_feed(
 def slugify(text: str, url: str) -> str:
     norm = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii")
     s = re.sub(r"[^a-z0-9]+", "-", norm.lower()).strip("-")
-    s = re.sub(r"-+", "-", s)[:64].strip("-")
+    s = re.sub(r"-+", "-", s).strip("-")
+    if len(s) > 55:
+        cut = s[:56].rsplit("-", 1)[0].strip("-")
+        s = cut if len(cut) >= 12 else s[:55].strip("-")
     h = hashlib.md5((url or text).encode("utf-8")).hexdigest()[:6]
     return f"{s or 'story'}-{h}"
 
@@ -812,7 +857,12 @@ def build_article_html(
 
     faq_ld_tag = ""
     faq_section_html = ""
-    if faq_pairs:
+    allow_faq = (
+        bool((rep or {}).get("evergreen_seo"))
+        or bool((rep or {}).get("niche_seo"))
+        or str((rep or {}).get("schema_type") or "").strip() == "Article"
+    )
+    if allow_faq and faq_pairs:
         faq_ld_json = json.dumps({
             "@context": "https://schema.org",
             "@type": "FAQPage",
@@ -957,9 +1007,24 @@ def build_article_html(
         doc_title = f"{seo_title} — MWN" if len(seo_title) <= 55 else seo_title
         social_title = seo_title
     else:
-        fitted_title = fit_seo_title(a["title"], max_len=60)
+        fitted_title = fit_seo_title(a["title"], max_len=54)
         doc_title = f"{fitted_title} — MWN" if len(fitted_title) <= 54 else fitted_title
-        social_title = a["title"]
+        social_title = html.unescape(a["title"])
+
+    es_campaign = esc(a["category"].lower().replace(" ", "_").replace("&", "and"))
+    es_eligible = is_elesurvivor_eligible_article(a, rep)
+    es_nav_html = (
+        f'\n        <a class="nav-link" href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=article_nav&amp;utm_campaign={es_campaign}" '
+        f'target="_blank" rel="sponsored noopener noreferrer" style="color:#b80000;">Survival Gear ↗</a>'
+        if es_eligible
+        else ""
+    )
+    es_footer_html = (
+        f'<a href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=article_footer&amp;utm_campaign={es_campaign}" '
+        f'target="_blank" rel="sponsored noopener noreferrer">Survival Gear</a>'
+        if es_eligible
+        else ""
+    )
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -1008,8 +1073,7 @@ def build_article_html(
       <div class="container nav-scroll">
         <a class="nav-link nav-link-home" href="../">Home</a>
         {nav_cat_html}
-        <a class="nav-link nav-link-alerts" href="../alerts.html" style="color:#b80000;font-weight:800;">Alerts &amp; Tool</a>
-        <a class="nav-link" href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=article_nav&amp;utm_campaign={esc(a['category'].lower().replace(' ', '_').replace('&', 'and'))}" target="_blank" rel="sponsored noopener noreferrer" style="color:#b80000;">Survival Gear ↗</a>
+        <a class="nav-link nav-link-alerts" href="../alerts.html" style="color:#b80000;font-weight:800;">Alerts &amp; Tool</a>{es_nav_html}
       </div>
     </nav>
   </header>
@@ -1062,7 +1126,7 @@ def build_article_html(
     <div class="container">
       <div class="footer-brand-row">
         <a href="../" class="monogram monogram-sm"><span>M</span><span>W</span><span>N</span></a>
-        <div class="footer-nav"><a href="../">Home</a><a href="../alerts.html">Alerts &amp; Tool</a><a href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Telegram (@mwnwire)</a><a href="../about.html">About MWN</a><a href="../editorial-policy.html">Editorial Policy</a><a href="../dmca.html">DMCA / Copyright</a><a href="../privacy.html">Privacy</a><a href="../feed.xml">RSS Feed</a><a href="../sitemap.xml">Sitemap</a><a href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=article_footer&amp;utm_campaign={esc(a['category'].lower().replace(' ', '_').replace('&', 'and'))}" target="_blank" rel="sponsored noopener noreferrer">Survival Gear</a></div>
+        <div class="footer-nav"><a href="../">Home</a><a href="../alerts.html">Alerts &amp; Tool</a><a href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Telegram (@mwnwire)</a><a href="../about.html">About MWN</a><a href="../editorial-policy.html">Editorial Policy</a><a href="../dmca.html">DMCA / Copyright</a><a href="../privacy.html">Privacy</a><a href="../feed.xml">RSS Feed</a><a href="../sitemap.xml">Sitemap</a>{es_footer_html}</div>
       </div>
       <p class="footer-legal"><strong>Meridian World News (MWN)</strong> — Original newsroom briefings and curated global news with direct publisher attribution.</p>
     </div>
@@ -1219,6 +1283,21 @@ def build_readiness_hub_html(
         f'<a class="{"nav-link active" if c == "Readiness" else "nav-link"}" '
         f'href="{"/readiness.html" if c == "Readiness" else "/?cat=" + quote(c)}">{esc(c)}</a>'
         for c in NAV_CATEGORIES
+    )
+
+    es_campaign = esc(a["category"].lower().replace(" ", "_").replace("&", "and"))
+    es_eligible = is_elesurvivor_eligible_article(a, rep)
+    es_nav_html = (
+        f'\n        <a class="nav-link" href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=article_nav&amp;utm_campaign={es_campaign}" '
+        f'target="_blank" rel="sponsored noopener noreferrer" style="color:#b80000;">Survival Gear ↗</a>'
+        if es_eligible
+        else ""
+    )
+    es_footer_html = (
+        f'<a href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=article_footer&amp;utm_campaign={es_campaign}" '
+        f'target="_blank" rel="sponsored noopener noreferrer">Survival Gear</a>'
+        if es_eligible
+        else ""
     )
 
     return f"""<!DOCTYPE html>
@@ -1844,7 +1923,7 @@ def inject_index_ssr(selected: list[tuple[dict, str]], reports: dict) -> int:
         lead_html = (
             f'<a href="{lhref}"><img class="lead-img" src="{esc(la["image"])}" alt="{esc(make_image_alt(la, reports.get(la["url"])))}" width="1200" height="675" /></a>'
             f'<span class="orig-tag">MWN REPORT</span>'
-            f'<h1><a href="{lhref}">{esc(la["title"])}</a></h1>'
+            f'<h2 class="lead-headline"><a href="{lhref}">{esc(la["title"])}</a></h2>'
             f'<p class="lead-desc">{esc(la.get("summary") or "")}</p>'
             f'<ul class="related-bullets">'
             + "".join(f'<li><a href="articles/{esc(bs)}.html">{esc(ba["title"])}</a></li>' for ba, bs in bullets)

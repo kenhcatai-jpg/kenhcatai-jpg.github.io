@@ -19,7 +19,8 @@ from pathlib import Path
 BASE_URL = "https://mwnwire.live"
 BEEHIIV_FORM_ID = "55e73051-3a73-4e9a-9d8b-5d00992606bf"
 BEEHIIV_ATTR_SRC = "https://subscribe-forms.beehiiv.com/attribution.js"
-GROW_SCRIPT = '<script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>'
+# Disabled until site reaches 10,000 monthly sessions to optimize mobile speed and reduce banner fatigue.
+GROW_SCRIPT = ""
 
 # Verified 100% EleSurvivor product catalog (matches data/gear.json)
 PRODUCTS = {

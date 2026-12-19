@@ -406,6 +406,136 @@ def parse_it(raw: str) -> dict:
                 res = subprocess.run(["node", "--check", str(REPO_ROOT / js_name)], capture_output=True, text=True, check=False)
                 self.assertEqual(res.returncode, 0, msg=f"node --check failed on {js_name}: {res.stderr}")
 
+    def test_sprint1_noindex_guardrail_and_core_pillar_protection(self):
+        gsc_map = {
+            "/articles/grid-test.html": {"clicks": 0, "impressions": 14, "position": 8.0},
+            "/articles/budget-test.html": {"clicks": 2, "impressions": 20, "position": 18.0},
+            "/articles/lifestyle-test.html": {"clicks": 26, "impressions": 394, "position": 4.9},
+        }
+        # Core pillar + active GSC -> protected
+        prot1, r1 = eg.should_protect_from_noindex(
+            "/articles/grid-test.html",
+            {"title": "Power grid supply alert raises blackout risk", "category": "Earth"},
+            {},
+            gsc_map,
+        )
+        self.assertTrue(prot1, r1)
+        prot2, _ = eg.should_protect_from_noindex(
+            "/articles/budget-test.html",
+            {"title": "U.S. household budget and utility cost squeeze", "category": "Business"},
+            {},
+            gsc_map,
+        )
+        self.assertTrue(prot2)
+        # Off-niche lifestyle -> NOT protected even with clicks
+        prot3, _ = eg.should_protect_from_noindex(
+            "/articles/lifestyle-test.html",
+            {"title": "After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement", "category": "World"},
+            {},
+            gsc_map,
+        )
+        self.assertFalse(prot3)
+
+        articles_map = {
+            "https://example.com/grid": {"paragraphs": ["Grid alert"]},
+            "https://example.com/lifestyle": {"paragraphs": ["Surgeon retired"]},
+        }
+        self.assertFalse(
+            eg.mark_article_noindex(
+                articles_map,
+                "https://example.com/grid",
+                "thin_legacy_lt250w",
+                article_meta={"title": "Power grid supply alert", "category": "Earth"},
+                path="/articles/grid-test.html",
+                gsc_pages_map=gsc_map,
+            )
+        )
+        self.assertNotIn("noindex", articles_map["https://example.com/grid"])
+        self.assertTrue(
+            eg.mark_article_noindex(
+                articles_map,
+                "https://example.com/lifestyle",
+                "off_niche",
+                article_meta={"title": "Surgeon retirement story", "category": "World"},
+                path="/articles/lifestyle-test.html",
+                gsc_pages_map=gsc_map,
+            )
+        )
+        self.assertTrue(articles_map["https://example.com/lifestyle"]["noindex"])
+
+    def test_sprint1_elesurvivor_isolation_and_onpage_invariants(self):
+        self.assertFalse(bs.is_elesurvivor_eligible_article({"category": "Business", "title": "Fed vote on bank rules"}))
+        self.assertFalse(bs.is_elesurvivor_eligible_article({"category": "World", "title": "Diplomatic summit"}))
+        self.assertTrue(bs.is_elesurvivor_eligible_article({"category": "Readiness", "title": "Winter Blackout Prep"}))
+        self.assertTrue(bs.is_elesurvivor_eligible_article({"category": "Earth", "title": "Power grid alert warns of blackouts"}))
+
+        # Trust & home static pages must have 0 elesurvivor.com anchor links and 0 grow.me
+        for rel in ("index.html", "about.html", "editorial-policy.html", "dmca.html", "privacy.html"):
+            txt = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            self.assertNotIn("faves.grow.me", txt, f"grow.me still present in {rel}")
+            self.assertEqual(
+                re.findall(r'<a\b[^>]*elesurvivor\.com', txt, re.I),
+                [],
+                f"Commercial EleSurvivor anchor found on {rel}",
+            )
+
+        # Homepage must have fixed brand H1 and lead H2 (SSR + app.js)
+        idx_txt = (REPO_ROOT / "index.html").read_text(encoding="utf-8")
+        h1s = re.findall(r"<h1\b[^>]*>(.*?)</h1>", idx_txt, re.S | re.I)
+        self.assertEqual(len(h1s), 1)
+        self.assertIn("Meridian World News", h1s[0])
+        self.assertIn('class="lead-headline"', idx_txt)
+        app_js = (REPO_ROOT / "app.js").read_text(encoding="utf-8")
+        self.assertNotIn("<h1>", app_js)
+        self.assertIn('<h2 class="lead-headline">', app_js)
+
+        # Readiness hub, alerts, and guides retain sponsored EleSurvivor links
+        for rel in ("readiness.html", "alerts.html", "alerts/texas.html", "guides/best-72-hour-blackout-power-outage-kit.html"):
+            txt = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("elesurvivor.com", txt, f"Missing EleSurvivor link on {rel}")
+            self.assertNotIn("faves.grow.me", txt, f"grow.me still present in {rel}")
+
+        # slugify word-boundary trim <= 55 chars + 6-char hash; fit_seo_title avoids hanging stopwords
+        slug = bs.slugify("Airports prepare for holiday travel surge as severe weather threatens disruptions", "https://example.com/1")
+        slug_base = re.sub(r"-[0-9a-f]{6}$", "", slug)
+        self.assertLessEqual(len(slug_base), 55)
+        self.assertFalse(slug_base.endswith("thre"))
+
+        fitted = bs.fit_seo_title("How to Heat Home During Winter Power Outage Safely Without Electricity", max_len=54)
+        self.assertLessEqual(len(fitted), 54)
+        self.assertNotIn(fitted.split()[-1].lower(), {"without", "for", "to", "of", "the", "and"})
+
+    def test_sprint1_ga4_learning_excludes_noindex_and_prioritizes_core_pillars(self):
+        import ga4_learning as gl
+
+        news_items = [
+            {"url": "https://ex.com/w", "title": "World Surgeon Story", "category": "World"},
+            {"url": "https://ex.com/r", "title": "Texas Blackout Prep Guide for U.S. Homes", "category": "Readiness"},
+        ]
+        articles_map = {
+            "https://ex.com/w": {"noindex": True, "paragraphs": ["World surgeon retired."]},
+            "https://ex.com/r": {"paragraphs": ["Texas blackout checklist."]},
+        }
+        slugs_map = {
+            "https://ex.com/w": "articles/world-surgeon-111111.html",
+            "https://ex.com/r": "articles/texas-blackout-222222.html",
+        }
+        tw = {"updated_at": "2026-12-19", "category_weights": {"World": 1.2, "Readiness": 1.0, "Personal Finance": 1.0}}
+        ga4 = {
+            "updated_at": "2026-12-19",
+            "summary": {"total_sessions": 150},
+            "pages": [
+                {"page_path": "/articles/world-surgeon-111111.html", "sessions": 30, "engaged_sessions": 20, "average_session_duration": 70.0},
+                {"page_path": "/articles/texas-blackout-222222.html", "sessions": 20, "engaged_sessions": 15, "average_session_duration": 55.0},
+            ],
+        }
+        ctx = gl.load_ga4_learning_context(news_items, articles_map, slugs_map, topic_weights_data=tw, ga4_metrics_data=ga4)
+        self.assertEqual(ctx["excluded_noindex_pages"], 1)
+        self.assertEqual(len(ctx["top_duration_samples"]), 1)
+        self.assertEqual(ctx["top_duration_samples"][0]["page_path"], "/articles/texas-blackout-222222.html")
+        self.assertGreater(ctx["applied_category_weights"]["Readiness"], ctx["applied_category_weights"]["World"])
+        self.assertGreater(ctx["applied_category_weights"]["Personal Finance"], ctx["applied_category_weights"]["World"])
+
 
 if __name__ == "__main__":
     unittest.main()
