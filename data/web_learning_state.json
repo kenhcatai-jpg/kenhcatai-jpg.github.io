@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T00:11:51.505104+00:00",
+  "updated_at": "2026-12-19T02:12:41.432248+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-19T06:11:39+07:00",
-  "topic_weights_updated_at": "2026-12-18T23:21:10+07:00",
+  "ga4_updated_at": "2026-12-19T08:11:49+07:00",
+  "topic_weights_updated_at": "2026-12-19T07:20:49+07:00",
   "total_sessions_7d": 156,
   "threshold_sessions": 200,
   "mode": "ramp_up",
@@ -22,21 +22,21 @@
     ]
   },
   "applied_category_weights": {
-    "Readiness": 1.06,
-    "Earth": 1.08,
+    "Readiness": 0.96,
+    "Earth": 0.98,
     "Personal Finance": 0.9,
     "Economy": 0.9,
     "Markets": 0.9,
-    "Business": 1.1,
-    "US & Canada": 1.09,
-    "Innovation": 1.06,
+    "Business": 0.98,
+    "US & Canada": 1.02,
+    "Innovation": 0.97,
     "World": 1.2,
     "Culture": 0.9,
     "Sport": 0.9
   },
   "top_categories": [
     "World",
-    "Business"
+    "US & Canada"
   ],
   "top_duration_samples": [
     {
@@ -52,7 +52,7 @@
   "last_run_summary": {
     "wrote": 2,
     "held": 0,
-    "internal_links_inserted": 2,
-    "candidates": 28
+    "internal_links_inserted": 3,
+    "candidates": 25
   }
 }
