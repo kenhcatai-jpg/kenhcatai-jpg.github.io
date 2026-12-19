@@ -20,7 +20,7 @@ STUB_TITLE_RE = re.compile(
     r"live\s+updates?:?|"
     r"what\s+to\s+know\.?|"
     r"(?:morning|evening)\s+briefing\.?|"
-    r"\d{1,2}/\d{1,2}\s*:\s*(?:cbs\s+evening\s+news|face\s+the\s+nation|nbc\s+nightly\s+news|abc\s+world\s+news|60\s+minutes|pbs\s+newshour|sunday\s+morning).*|"
+    r"\d{1,2}/\d{1,2}\s*:\s*(?:cbs\s+evening\s+news|face\s+the\s+nation|nbc\s+nightly\s+news|abc\s+world\s+news|60\s+minutes|pbs\s+newshour|sunday\s+morning|meet\s+the\s+press).*|"
     r"(?:watch|listen|video|audio|podcast|photos?|in\s+pictures|gallery)\s*:.*|"
     r"\[(?:watch|listen|video|audio|podcast|photos?|gallery)\]\s*.*"
     r")$",
@@ -43,16 +43,14 @@ FEEDS = [
     {"category": "US & Canada", "source": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"},
     {"category": "US & Canada", "source": "CBS News", "url": "https://www.cbsnews.com/latest/rss/us"},
     {"category": "US & Canada", "source": "NPR National", "url": "https://feeds.npr.org/1003/rss.xml"},
-    {"category": "World", "source": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-    {"category": "World", "source": "The Guardian", "url": "https://www.theguardian.com/world/rss"},
-    {"category": "Business", "source": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
+    {"category": "Personal Finance", "source": "CFPB Newsroom", "url": "https://www.consumerfinance.gov/about-us/newsroom/feed/"},
+    {"category": "Personal Finance", "source": "NPR Your Money", "url": "https://feeds.npr.org/1018/rss.xml"},
+    {"category": "Personal Finance", "source": "NPR Economy", "url": "https://feeds.npr.org/1017/rss.xml"},
     {"category": "Business", "source": "NYT Business", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"},
-    {"category": "Innovation", "source": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
+    {"category": "Business", "source": "NYT Economy", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml"},
     {"category": "Innovation", "source": "NYT Tech", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"},
     {"category": "Innovation", "source": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/technology-lab"},
     {"category": "Innovation", "source": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
-    {"category": "Innovation", "source": "The Register", "url": "https://www.theregister.com/headlines.atom"},
-    {"category": "Earth", "source": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
     {"category": "Earth", "source": "NPR Science", "url": "https://feeds.npr.org/1007/rss.xml"},
     {"category": "Earth", "source": "Utility Dive", "url": "https://www.utilitydive.com/feeds/news/"},
     {"category": "Earth", "source": "EIA Today in Energy", "url": "https://www.eia.gov/rss/todayinenergy.xml"},

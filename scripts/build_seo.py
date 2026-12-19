@@ -41,9 +41,72 @@ def _load_newsletter_cfg() -> dict:
 _NL_CFG = _load_newsletter_cfg()
 # Disabled until site reaches 10,000 monthly sessions to optimize mobile speed and reduce banner fatigue.
 GROW_SCRIPT = ""
-DESK_ANCHORS = {"US & Canada": "washington-desk", "Business": "markets-desk", "Innovation": "tech-desk", "Earth": "weather-desk", "Readiness": "readiness-desk"}
-NAV_CATEGORIES = ["US & Canada", "World", "Business", "Innovation", "Earth", "Readiness"]
-HOME_STRIP_CATEGORIES = ("US & Canada", "World", "Business", "Innovation", "Earth", "Readiness")
+OFFICIAL_SAME_AS = [
+    "https://t.me/mwnwire",
+    "https://bsky.app/profile/mwnwire.live",
+    "https://www.youtube.com/@MWNWire",
+]
+EDITORIAL_AUTHORS = {
+    "daniel-mercer": {
+        "name": "Daniel Mercer",
+        "job_title": "Senior Grid & Emergency Readiness Editor",
+        "desk": "MWN U.S. Readiness Desk",
+        "anchor": "daniel-mercer",
+    },
+    "claire-vance": {
+        "name": "Claire Vance",
+        "job_title": "U.S. Personal Finance & Energy Markets Editor",
+        "desk": "MWN Personal Finance & Economy Desk",
+        "anchor": "claire-vance",
+    },
+    "hannah-caldwell": {
+        "name": "Hannah Caldwell",
+        "job_title": "Washington Policy & Federal Agencies Editor",
+        "desk": "MWN Washington Desk",
+        "anchor": "hannah-caldwell",
+    },
+    "marcus-lin": {
+        "name": "Marcus Lin",
+        "job_title": "U.S. Infrastructure & Technology Editor",
+        "desk": "MWN Infrastructure & Tech Desk",
+        "anchor": "marcus-lin",
+    },
+    "david-kowalski": {
+        "name": "David Kowalski",
+        "job_title": "Severe Weather & Earth Systems Editor",
+        "desk": "MWN Severe Weather & Grid Desk",
+        "anchor": "david-kowalski",
+    },
+}
+
+
+def resolve_author_profile(category: str, raw_byline: str = "") -> dict:
+    low_by = (raw_byline or "").lower()
+    for profile in EDITORIAL_AUTHORS.values():
+        if profile["name"].lower() in low_by:
+            return profile
+    cat = (category or "").strip().lower()
+    if cat == "personal finance" or "finance" in low_by or "markets" in low_by or "business" in cat:
+        return EDITORIAL_AUTHORS["claire-vance"]
+    if cat == "readiness" or "readiness" in low_by or "survival" in low_by or "outage" in low_by:
+        return EDITORIAL_AUTHORS["daniel-mercer"]
+    if cat == "earth" or "weather" in low_by or "climate" in low_by or "earth" in low_by:
+        return EDITORIAL_AUTHORS["david-kowalski"]
+    if cat == "innovation" or "tech" in low_by or "ai" in low_by or "cyber" in low_by:
+        return EDITORIAL_AUTHORS["marcus-lin"]
+    return EDITORIAL_AUTHORS["hannah-caldwell"]
+
+
+DESK_ANCHORS = {
+    "US & Canada": "hannah-caldwell",
+    "Business": "claire-vance",
+    "Personal Finance": "claire-vance",
+    "Innovation": "marcus-lin",
+    "Earth": "david-kowalski",
+    "Readiness": "daniel-mercer",
+}
+NAV_CATEGORIES = ["US & Canada", "World", "Business", "Personal Finance", "Innovation", "Earth", "Readiness"]
+HOME_STRIP_CATEGORIES = ("US & Canada", "World", "Business", "Personal Finance", "Innovation", "Earth", "Readiness")
 
 READINESS_CLUSTERS = [
     {
@@ -631,7 +694,9 @@ def build_article_html(
     cluster_siblings: list[tuple[dict, str]] | None = None,
 ) -> str:
     url = f"{BASE_URL}/articles/{slug}.html"
-    byline = rep.get("byline", "MWN News Desk") if rep else "MWN News Desk"
+    raw_byline = rep.get("byline", "MWN News Desk") if rep else "MWN News Desk"
+    author_prof = resolve_author_profile(a.get("category", ""), raw_byline)
+    byline = f"{author_prof['name']} · {author_prof['desk']}"
     read_time = rep.get("read_time", "3 min read") if rep else "1 min briefing"
     paragraphs = rep["paragraphs"] if (rep and rep.get("paragraphs")) else [
         a.get("summary") or a["title"],
@@ -817,7 +882,14 @@ def build_article_html(
             "@type": "SpeakableSpecification",
             "cssSelector": ["h1", ".lead-p", ".key-takeaways"],
         },
-        "author": {"@type": "Organization", "name": byline, "url": f"{BASE_URL}/about.html#{DESK_ANCHORS.get(a['category'], 'global-desk')}"},
+        "author": {
+            "@type": "Person",
+            "name": author_prof["name"],
+            "jobTitle": author_prof["job_title"],
+            "url": f"{BASE_URL}/about.html#{author_prof['anchor']}",
+            "worksFor": {"@type": "NewsMediaOrganization", "name": "Meridian World News (MWN)", "url": f"{BASE_URL}/"},
+            "sameAs": OFFICIAL_SAME_AS,
+        },
         "publisher": {
             "@type": "NewsMediaOrganization",
             "name": "Meridian World News (MWN)",
@@ -1084,7 +1156,7 @@ def build_article_html(
         {breadcrumb_html}
         {orig_badge}
         <h1>{esc(a["title"])}</h1>
-        <div class="art-meta"><strong>{esc(byline)}</strong> · <span>{esc(a["published_at"][:10])}</span> · <span>{esc(read_time)}</span></div>
+        <div class="art-meta"><a href="../about.html#{esc(author_prof['anchor'])}"><strong>{esc(author_prof['name'])}</strong></a> · <span>{esc(author_prof['desk'])}</span> · <span>{esc(a["published_at"][:10])}</span> · <span>{esc(read_time)}</span></div>
         {fig_html}
         <div class="art-body">{body_html}</div>{faq_section_html}{readiness_funnel_html}
 

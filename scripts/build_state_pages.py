@@ -14,7 +14,9 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -136,7 +138,6 @@ def build_us_svg_map(active_code: str, active_name: str) -> str:
         if st_code == active_code:
             parts.append(
                 f'<a class="us-tile is-active" href="{href}" aria-label="{label}" title="{label}" aria-current="page">'
-                f'<title>{label}</title>'
                 f'<rect x="{x}" y="{y}" width="26" height="26" rx="4" fill="#B80000" stroke="#7F1D1D" stroke-width="1.2"/>'
                 f'<text x="{cx}" y="{cy}" class="active">{st_code}</text>'
                 f'</a>'
@@ -144,7 +145,6 @@ def build_us_svg_map(active_code: str, active_name: str) -> str:
         else:
             parts.append(
                 f'<a class="us-tile" href="{href}" aria-label="{label}" title="{label}">'
-                f'<title>{label}</title>'
                 f'<rect x="{x}" y="{y}" width="26" height="26" rx="4" fill="#E5E7EB"/>'
                 f'<text x="{cx}" y="{cy}">{st_code}</text>'
                 f'</a>'
@@ -195,35 +195,177 @@ def _gear_img_dims(img_path: str) -> tuple[int, int]:
     return (800, 600)
 
 
-def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
+def _load_state_profiles() -> dict:
+    p = Path("data/state_profiles.json")
+    if not p.exists():
+        p = Path(__file__).resolve().parents[1] / "data/state_profiles.json"
+    if p.exists():
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+            if isinstance(d, dict):
+                return d
+        except Exception:
+            pass
+    return {}
+
+
+def _load_state_news_index() -> list[tuple[str, str, str, str]]:
+    """Return [(title, summary, rel_href, published_at), ...] from data/news.json + data/slugs.json."""
+    news_p = Path("data/news.json")
+    slugs_p = Path("data/slugs.json")
+    if not news_p.exists() or not slugs_p.exists():
+        return []
+    try:
+        news_items = json.loads(news_p.read_text(encoding="utf-8")).get("articles") or []
+        slugs_map = json.loads(slugs_p.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out: list[tuple[str, str, str, str]] = []
+    for a in news_items:
+        u = str(a.get("url") or "")
+        rel = slugs_map.get(u, "")
+        if not rel or not rel.startswith("articles/"):
+            continue
+        out.append((
+            str(a.get("title") or ""),
+            str(a.get("summary") or ""),
+            "/" + rel.lstrip("/"),
+            str(a.get("published_at") or "")[:10],
+        ))
+    return out
+
+
+def _match_state_articles(name: str, grid_op: str, news_idx: list[tuple[str, str, str, str]], limit: int = 3) -> list[tuple[str, str, str]]:
+    st_pat = re.compile(r"\b" + re.escape(name) + r"\b", re.I)
+    grid_tokens = [t for t in re.findall(r"[A-Za-z]{3,}", grid_op) if t.upper() in {"ERCOT", "PJM", "CAISO", "MISO", "NYISO", "SPP", "SERC", "TVA", "FRCC", "WECC"}]
+    grid_pat = re.compile(r"\b(?:" + "|".join(map(re.escape, grid_tokens)) + r")\b", re.I) if grid_tokens else None
+    matched: list[tuple[str, str, str]] = []
+    seen_href: set[str] = set()
+    for title, summary, href, pub in news_idx:
+        if href in seen_href:
+            continue
+        if st_pat.search(f"{title} {summary}"):
+            matched.append((title, href, pub))
+            seen_href.add(href)
+        if len(matched) >= limit:
+            return matched
+    if grid_pat:
+        for title, summary, href, pub in news_idx:
+            if href in seen_href:
+                continue
+            if grid_pat.search(f"{title} {summary}"):
+                matched.append((title, href, pub))
+                seen_href.add(href)
+            if len(matched) >= limit:
+                break
+    return matched
+
+
+def _fetch_nws_snapshot(code: str, offline: bool = False) -> list[dict]:
+    if offline:
+        return []
+    try:
+        req = urllib.request.Request(
+            f"https://api.weather.gov/alerts/active?area={urllib.parse.quote(code)}",
+            headers={"Accept": "application/geo+json", "User-Agent": "MWN-State-Builder/1.0 (contact@mwnwire.live)"},
+        )
+        with urllib.request.urlopen(req, timeout=2.5) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        feats = data.get("features") if isinstance(data, dict) else None
+        return feats[:3] if isinstance(feats, list) else []
+    except Exception:
+        return []
+
+
+def build_state_html(
+    row: tuple,
+    gear_catalog: dict,
+    now_iso: str,
+    profile: dict | None = None,
+    state_articles: list[tuple[str, str, str]] | None = None,
+    nws_snapshot: list[dict] | None = None,
+) -> str:
     code, name, slug, grid_op, scenario, hazards, prep_tip, neighbors = row
+    prof = profile if isinstance(profile, dict) else {}
+    utilities = prof.get("utilities") or []
+    em_agency = prof.get("em_agency") or {}
+    nws_offices = str(prof.get("nws_offices") or f"NWS {name} Forecast Offices")
+    key_counties = str(prof.get("key_counties") or f"Major {name} metros")
+    peak_seasons = str(prof.get("peak_seasons") or hazards)
+    local_brief = str(prof.get("local_brief") or prep_tip)
+    primary_util = utilities[0]["name"] if utilities else grid_op
+
     canonical = f"{BASE_URL}/alerts/{slug}.html"
-    title = f"{name} ({code}) Weather Alerts & Blackout Guide — MWN"
-    if len(title) > 65:
+    short_grid = grid_op.split("(")[0].split("/")[0].strip()
+    title = f"{name} ({code}) Alerts & {short_grid} Outage Guide"
+    if len(title) <= 58:
+        title = f"{title} — MWN"
+    elif len(title) > 65:
         title = f"{name} ({code}) Weather Alerts & Outage Guide"
-    desc = f"Live NWS weather alerts for {name} ({code}), regional grid tips ({grid_op}), and a free offline 72-hour blackout checklist."
+    desc = f"Live NWS alerts for {name} ({code}), {primary_util} outage contacts, {short_grid} seasonal risks, and a 72-hour readiness checklist."
     if len(desc) > 160:
-        desc = f"Live NWS weather alerts for {name} ({code}), power outage readiness tips, and a free offline 72-hour blackout checklist."
+        desc = f"Live NWS alerts for {name} ({code}), {primary_util} outage numbers, and a free offline 72-hour blackout checklist."
 
     gear_items = (gear_catalog.get("scenarios") or {}).get(scenario) or (gear_catalog.get("scenarios") or {}).get("grid_outage") or []
     gear_cards_html = []
-    for idx, g in enumerate(gear_items[:3]):
+    for idx, g in enumerate(gear_items[:1]):
         g_url = with_state_utm(g["url"], code)
-        gw, gh = _gear_img_dims(g["img"])
-        top_badge = '<span style="display:inline-block;margin-left:6px;padding:1px 6px;border-radius:3px;background:#b80000;color:#fff;font-size:10px;font-weight:700;">TOP PICK</span>' if idx == 0 else ""
         gear_cards_html.append(
-            f'<article class="gear-card">'
-            f'<img src="{esc(g["img"])}" alt="{esc(g["title"])}" width="{gw}" height="{gh}" loading="lazy" decoding="async" />'
-            f'<div class="gear-body">'
-            f'<div class="gear-tag">{esc(g["tag"])}{top_badge}</div>'
-            f'<h3>{esc(g["title"])}</h3>'
-            f'<p>{esc(g["why"])}</p>'
-            f'<div class="gear-foot">'
-            f'<span class="gear-price">{esc(g["price"])}</span>'
-            f'<a class="gear-cta" href="{esc(g_url)}" target="_blank" rel="sponsored noopener noreferrer">View Gear ↗</a>'
+            f'<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border:1px solid #e5e7eb;border-radius:6px;background:#fff;">'
+            f'<div><strong style="font-size:14.5px;color:#0f172a;">{esc(g["title"])}</strong> '
+            f'<span style="font-size:13px;color:#475569;">({esc(g["price"])})</span></div>'
+            f'<a class="gear-cta" href="{esc(g_url)}" target="_blank" rel="sponsored noopener noreferrer">View {esc(code)} Kit ↗</a>'
             f'</div>'
-            f'</div>'
-            f'</article>'
+        )
+
+    util_rows_html = "".join(
+        f"<tr>"
+        f"<td style='padding:8px;border-bottom:1px solid #e5e7eb;'><strong>{esc(u['name'])}</strong></td>"
+        f"<td style='padding:8px;border-bottom:1px solid #e5e7eb;'>{esc(u['coverage'])}</td>"
+        f"<td style='padding:8px;border-bottom:1px solid #e5e7eb;font-weight:600;'>{esc(u['phone'])}</td>"
+        f"<td style='padding:8px;border-bottom:1px solid #e5e7eb;'><a href='{esc(u['url'])}' target='_blank' rel='nofollow noopener' style='color:#b80000;font-weight:600;'>Outage Map ↗</a></td>"
+        f"</tr>"
+        for u in utilities
+    )
+    county_list = [c.strip() for c in key_counties.split(",") if c.strip()]
+    em_line_html = (
+        f'<p style="margin:10px 0 0;font-size:13.5px;color:#334155;"><strong>{esc(name)} Emergency Agency:</strong> '
+        f'<a href="{esc(em_agency.get("url", "#"))}" target="_blank" rel="nofollow noopener" style="color:#0f172a;text-decoration:underline;">{esc(em_agency.get("name", f"{name} Emergency Management"))}</a> · '
+        f'<strong>NWS:</strong> {esc(nws_offices)} · '
+        f'<strong>Key Metros/Counties:</strong> {esc(", ".join(county_list))}.</p>'
+    )
+
+    state_news_html = ""
+    if state_articles:
+        items_li = "".join(
+            f'<li><a href="{esc(href)}" style="color:#0f172a;font-weight:600;">{esc(atitle)}</a> <span style="font-size:12px;color:#6b7280;">({esc(pub)})</span></li>'
+            for atitle, href, pub in state_articles
+        )
+        state_news_html = (
+            f'<section class="tool-section">'
+            f'<h2>Recent {esc(name)} &amp; {esc(short_grid)} Reports</h2>'
+            f'<ul style="margin:8px 0 0;padding-left:20px;line-height:1.75;font-size:14px;">{items_li}</ul>'
+            f'</section>'
+        )
+
+    nws_ssr_html = ""
+    if nws_snapshot:
+        snap_cards = []
+        for feat in nws_snapshot[:3]:
+            props = feat.get("properties") or {}
+            snap_cards.append(
+                f'<article class="alert-item">'
+                f'<div class="alert-top"><span class="sev-badge">{esc(props.get("severity") or "Alert")}</span></div>'
+                f'<h3>{esc(props.get("event") or "Weather Alert")}</h3>'
+                f'<div class="alert-meta"><strong>Areas:</strong> {esc(str(props.get("areaDesc") or code)[:160])}</div>'
+                f'<p class="alert-desc">{esc(str(props.get("headline") or props.get("description") or "")[:220])}</p>'
+                f'</article>'
+            )
+        nws_ssr_html = "".join(snap_cards)
+    else:
+        nws_ssr_html = (
+            f'<div class="alert-empty">NWS monitoring active for <strong>{esc(name)} ({esc(code)})</strong> '
+            f'via {esc(nws_offices)} covering {esc(key_counties)}.</div>'
         )
 
     neighbor_links = []
@@ -231,12 +373,14 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
         nb_row = STATE_BY_CODE.get(nb)
         if nb_row:
             neighbor_links.append(
-                f'<a class="tool-btn tool-btn-ghost" href="/alerts/{esc(nb_row[2])}.html">{esc(nb_row[1])} ({esc(nb_row[0])}) Alerts →</a>'
+                f'<a class="tool-btn tool-btn-ghost" href="/alerts/{esc(nb_row[2])}.html">{esc(nb_row[1])} ({esc(nb_row[0])}) →</a>'
             )
 
-    guides_html = "".join(
-        f'<li><a href="{esc(u)}">{esc(t)}</a></li>' for t, u in GUIDES_LINKS
-    )
+    scenario_guide = {
+        "hurricane": ("Hurricane & Storm Evacuation Go-Bag Checklist", "/guides/hurricane-severe-storm-evacuation-go-bag-checklist.html"),
+        "winter_freeze": ("Winter Freeze & Ice Storm Home Survival Kit", "/guides/winter-freeze-ice-storm-home-survival-kit.html"),
+    }.get(scenario, ("Best 72-Hour Blackout & Power Outage Kit", "/guides/best-72-hour-blackout-power-outage-kit.html"))
+    guides_html = f'<li><a href="{esc(scenario_guide[1])}">{esc(name)} Guide: {esc(scenario_guide[0])}</a></li>'
 
     ld_webpage = {
         "@context": "https://schema.org",
@@ -253,26 +397,26 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": f"How do I check active National Weather Service alerts in {name}?",
+                "name": f"Who is the electric utility and outage contact in {name}?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": f"This page queries the official NWS API (api.weather.gov) live for {name} ({code}). You can also open the MWN Alerts & 72-Hour Blackout Tool to look up your exact 5-digit ZIP code and save up to 3 locations offline."
+                    "text": f"Major {name} electric utilities include {', '.join(u['name'] + ' (' + u['phone'] + ')' for u in utilities) or grid_op}, operating under {grid_op}."
                 }
             },
             {
                 "@type": "Question",
-                "name": f"What are the biggest weather and power outage risks in {name}?",
+                "name": f"When is peak power outage season in {name}?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": f"Key hazards in {name} ({grid_op}) include: {hazards}. {prep_tip}"
+                    "text": f"Peak outage drivers in {name} ({key_counties}) occur during {peak_seasons}. {prep_tip}"
                 }
             },
             {
                 "@type": "Question",
-                "name": f"How much water and backup power should a {name} household store for 72 hours?",
+                "name": f"Which NWS offices issue warnings for {name} ({code})?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "FEMA recommends at least 1 gallon of water per person per day (3 gallons per person for 72 hours, more in extreme heat), plus portable battery reserves for phones, NOAA weather radios, and essential lighting."
+                    "text": f"Local warnings for {name} are issued by {nws_offices} and tracked live on this page alongside {em_agency.get('name', name + ' Emergency Management')}."
                 }
             }
         ]
@@ -335,30 +479,18 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
       <a href="/" style="color:inherit;">Home</a> › <a href="/alerts.html" style="color:inherit;">U.S. Alerts</a> › <strong>{esc(name)} ({esc(code)})</strong>
     </nav>
 
-    <section class="state-hero-nyt" aria-label="{esc(name)} Live Weather Tracker Overview">
+    <section class="state-hero-nyt" style="grid-template-columns:1fr;" aria-label="{esc(name)} Live Weather Tracker Overview">
       <div class="state-hero-copy">
-        <div class="live-kicker"><span class="live-dot" aria-hidden="true"></span>LIVE NWS TRACKER · {esc(code)}</div>
-        <h1>{esc(name)} ({esc(code)}) Severe Weather Alerts &amp; Power Outage Readiness</h1>
-        <p>Live National Weather Service alerts for {esc(name)}, regional grid profile ({esc(grid_op)}), and offline 72-hour emergency preparation.</p>
+        <div class="live-kicker"><span class="live-dot" aria-hidden="true"></span>LIVE NWS · {esc(code)}</div>
+        <h1>{esc(name)} ({esc(code)}) Weather Alerts &amp; {esc(short_grid)} Outages</h1>
+        <p>{esc(name)} NWS warnings, {esc(primary_util)} contacts, and {esc(short_grid)} readiness.</p>
         <div class="state-hero-actions">
-          <a class="mwn-pwa-btn" href="/alerts.html?state={esc(code)}&amp;scenario={esc(scenario)}" style="text-decoration:none;white-space:nowrap;">Open Interactive 72h Tool →</a>
-          <button type="button" class="tool-btn" data-pwa-install-btn data-pwa-category="Alerts &amp; Tool">Save Tool to Phone</button>
-          <a class="mwn-tg-btn" href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Follow MWN on Telegram (@mwnwire)</a>
-          <span class="state-grid-pill">Grid: {esc(grid_op)}</span>
+          <a class="mwn-pwa-btn" href="/alerts.html?state={esc(code)}&amp;scenario={esc(scenario)}" style="text-decoration:none;white-space:nowrap;">{esc(code)} 72h Tool →</a>
+          <button type="button" class="tool-btn" data-pwa-install-btn data-pwa-category="Alerts &amp; Tool">Save {esc(code)} App</button>
+          <span class="state-grid-pill">{esc(grid_op)}</span>
         </div>
         <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
       </div>
-      <aside class="state-map-panel" aria-label="{esc(name)} U.S. location map">
-        <div class="state-map-head">
-          <span>U.S. Alert Tracker</span>
-          <span class="state-map-badge">{esc(code)}</span>
-        </div>
-        {build_us_svg_map(code, name)}
-        <div class="state-map-cap">
-          <span><strong>{esc(name)}</strong> highlighted</span>
-          <span>Click any state</span>
-        </div>
-      </aside>
     </section>
 
     <section class="tool-section" id="state-live-alerts">
@@ -366,65 +498,80 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
         <h2>Live NWS Weather Alerts — {esc(name)} ({esc(code)})</h2>
         <button type="button" id="state-refresh-btn" class="tool-btn">Refresh Live Feed</button>
       </div>
-      <div id="state-alerts-status" class="alert-meta">Checking live National Weather Service feed for {esc(name)}…</div>
-      <div id="state-alerts-list" class="alert-list"></div>
+      <div id="state-alerts-status" class="alert-meta">Checking live NWS feed for {esc(name)} ({esc(code)})…</div>
+      <div id="state-alerts-list" class="alert-list">{nws_ssr_html}</div>
     </section>
 
     <section class="tool-section">
-      <h2>{esc(name)} Regional Grid &amp; Hazard Profile</h2>
-      <div class="calc-metrics" style="margin-top:12px;">
+      <h2>{esc(name)} Grid Profile, Seasonal Risks &amp; Local Utilities</h2>
+      <p style="font-size:14.5px;line-height:1.65;color:#1f2937;margin:8px 0 12px;">{esc(local_brief)} <strong>{esc(name)} Priority:</strong> {esc(prep_tip)}</p>
+      <div class="calc-metrics" style="margin-top:10px;">
         <div class="metric-box">
-          <div class="metric-label">Grid / Power Region</div>
-          <div class="metric-val" style="font-size:18px;">{esc(grid_op)}</div>
-          <div class="metric-sub">Regional transmission &amp; utility footprint</div>
+          <div class="metric-label">Balancing Authority</div>
+          <div class="metric-val" style="font-size:17px;">{esc(grid_op)}</div>
+          <div class="metric-sub">{esc(key_counties)}</div>
         </div>
         <div class="metric-box">
-          <div class="metric-label">Primary Hazards</div>
-          <div class="metric-val" style="font-size:16px;line-height:1.3;">{esc(hazards)}</div>
-          <div class="metric-sub">Top weather &amp; blackout drivers</div>
-        </div>
-        <div class="metric-box">
-          <div class="metric-label">72-Hour Baseline</div>
-          <div class="metric-val" style="font-size:18px;">3 gal / person</div>
-          <div class="metric-sub">Plus backup USB power &amp; NOAA alerts</div>
+          <div class="metric-label">Peak Outage Seasons</div>
+          <div class="metric-val" style="font-size:14.5px;line-height:1.35;">{esc(peak_seasons)}</div>
+          <div class="metric-sub">{esc(hazards)}</div>
         </div>
       </div>
-      <p style="margin-top:14px;font-size:14.5px;line-height:1.6;"><strong>{esc(name)} Readiness Priority:</strong> {esc(prep_tip)} Use our <a href="/alerts.html?state={esc(code)}&amp;scenario={esc(scenario)}" style="color:#b80000;font-weight:600;">offline 72-hour calculator &amp; ZIP lookup tool</a> to size water, backup battery watt-hours, and food for your exact household.</p>
+      <div style="overflow-x:auto;margin-top:14px;">
+        <table style="width:100%;border-collapse:collapse;font-size:13.5px;">
+          <thead>
+            <tr style="border-bottom:2px solid #cbd5e1;text-align:left;color:#475569;">
+              <th style="padding:8px;">{esc(name)} Electric Utility</th>
+              <th style="padding:8px;">Service Territory</th>
+              <th style="padding:8px;">Outage Phone</th>
+              <th style="padding:8px;">Live Map</th>
+            </tr>
+          </thead>
+          <tbody>{util_rows_html}</tbody>
+        </table>
+      </div>
+      {em_line_html}
     </section>
+
+    {state_news_html}
 
     <section class="tool-section">
       <div class="strip-head" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-        <h2 style="margin:0;">Recommended Emergency Gear for {esc(name)}</h2>
+        <h2 style="margin:0;">{esc(name)} Emergency Kit Pick</h2>
         <span style="font-size:11px;font-weight:700;color:#6b7280;letter-spacing:0.04em;">PARTNER · ELESURVIVOR</span>
       </div>
-      <p class="alert-meta" style="margin:6px 0 12px;font-size:12px;">Partner disclosure: Gear links below go to our commercial partner EleSurvivor; MWN may earn a partner share at no extra cost to you.</p>
-      <div class="gear-grid">
+      <div class="gear-grid" style="margin-top:10px;">
         {"".join(gear_cards_html)}
       </div>
     </section>
 
-    <section class="tool-section" id="mwn-newsletter-box" data-nl-placement="state_alert" data-nl-category="Readiness" aria-label="Daily U.S. Storm &amp; Grid Briefing Signup">
-      <h2>Get Free Daily U.S. Storm &amp; Blackout Briefings</h2>
-      <p class="alert-meta" style="margin-bottom:12px;">7:00 AM U.S. Eastern briefing covering severe weather watches, power grid stress, and readiness checklists — 100% free.</p>
+    <section class="tool-section" id="mwn-newsletter-box" data-nl-placement="state_alert" data-nl-category="Readiness" aria-label="{esc(name)} Briefing Signup">
+      <h2>{esc(name)} Storm &amp; Grid Alerts by Email</h2>
       <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="{BEEHIIV_FORM_ID}"></script>
       <script async src="{BEEHIIV_ATTR_SRC}"></script>
     </section>
 
     <section class="tool-section">
-      <h2>Evergreen Preparedness Gear Guides</h2>
-      <ul style="margin:10px 0 0;padding-left:20px;line-height:1.9;font-size:14.5px;">
+      <h2>{esc(name)} Checklist &amp; Nearby States</h2>
+      <ul style="margin:6px 0 12px;padding-left:20px;line-height:1.7;font-size:14.5px;">
         {guides_html}
       </ul>
-    </section>
-
-    <section class="tool-section">
-      <h2>Nearby &amp; Related State Alert Pages</h2>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
         {"".join(neighbor_links)}
-        <a class="tool-btn" href="/alerts.html?state={esc(code)}">All 50 States + ZIP Lookup →</a>
+        <a class="tool-btn" href="/alerts.html?state={esc(code)}">All 51 Jurisdictions →</a>
       </div>
     </section>
   </main>
+
+  <aside class="container" style="margin:0 auto 24px;max-width:960px;" aria-label="Interactive U.S. State Alert Map">
+    <div class="state-map-panel" style="max-width:420px;margin:0 auto;">
+      <div class="state-map-head">
+        <span>U.S. 51-Jurisdiction Alert Map</span>
+        <span class="state-map-badge">{esc(code)}</span>
+      </div>
+      {build_us_svg_map(code, name)}
+    </div>
+  </aside>
 
   <footer class="bbc-footer">
     <div class="container">
@@ -507,18 +654,32 @@ def build_state_html(row: tuple, gear_catalog: dict, now_iso: str) -> str:
 
 
 def main():
+    import sys
+    offline = "--offline" in sys.argv[1:]
     gear_path = Path("data/gear.json")
     gear_catalog = json.loads(gear_path.read_text(encoding="utf-8")) if gear_path.exists() else {}
+    profiles = _load_state_profiles()
+    news_idx = _load_state_news_index()
     out_dir = Path("alerts")
     out_dir.mkdir(parents=True, exist_ok=True)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00")
 
     for row in STATES_DATA:
-        slug = row[2]
-        html_out = build_state_html(row, gear_catalog, now_iso)
+        code, name, slug, grid_op = row[0], row[1], row[2], row[3]
+        prof = profiles.get(code)
+        st_articles = _match_state_articles(name, grid_op, news_idx, limit=3)
+        nws_snap = _fetch_nws_snapshot(code, offline=offline)
+        html_out = build_state_html(
+            row,
+            gear_catalog,
+            now_iso,
+            profile=prof,
+            state_articles=st_articles,
+            nws_snapshot=nws_snap,
+        )
         (out_dir / f"{slug}.html").write_text(html_out, encoding="utf-8")
 
-    print(f"Built {len(STATES_DATA)} static state alert pages in {out_dir}/ (with Grow.me, Beehiiv & EleSurvivor).")
+    print(f"Built {len(STATES_DATA)} enriched static state alert pages in {out_dir}/ (profiles={len(profiles)}, offline={offline}).")
 
 
 if __name__ == "__main__":

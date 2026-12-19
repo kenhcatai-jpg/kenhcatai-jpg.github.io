@@ -62,7 +62,9 @@ _INFORMATIONAL_RE = re.compile(
     r"checklist|tips|guide|plan|rules?|steps?|prepare|prep|survive|"
     r"without\s+power|power\s+outage|blackout|boil\s+water|evacuation|"
     r"winter\s+storm|ice\s+storm|freeze|hurricane|flood|wildfire|tornado|"
-    r"safety|emergency|rolling\s+blackout|grid\s+outage|outage"
+    r"safety|emergency|rolling\s+blackout|grid\s+outage|outage|"
+    r"electric\s+bill|utility\s+bill|homeowners\s+insurance|home\s+insurance|"
+    r"flood\s+insurance|deductible|liheap|emergency\s+savings|cash\s+reserves|financial\s+checklist"
     r")\b",
     re.I,
 )
@@ -144,6 +146,23 @@ CLUSTERS: dict[str, dict] = {
             "ercot rolling blackout tips",
         ],
     },
+    "personal_finance": {
+        "category": "Personal Finance",
+        "pillar_guide": "/readiness.html",
+        "default_states": ["florida", "texas"],
+        "photo_query": "american household utility bill finance desk",
+        "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
+        "seeds": [
+            "how to lower winter electric bill during cold snap",
+            "how much emergency savings for storm insurance deductible",
+            "does homeowners insurance cover power outage food spoilage",
+            "does homeowners insurance cover frozen burst pipes during blackout",
+            "how to appeal rising home insurance premiums in hurricane states",
+            "liheap utility bill assistance eligibility by state",
+            "financial checklist before hurricane or winter storm season",
+            "how to plan emergency cash reserves for a 72 hour outage",
+        ],
+    },
 }
 
 
@@ -206,6 +225,8 @@ def infer_cluster(text: str, explicit_cluster: str = "", pillar: str = "", fallb
         "grid_safety": "blackout_72h",
         "urban_prep": "blackout_72h",
         "blackout_72h": "blackout_72h",
+        "personal_finance": "personal_finance",
+        "household_finance": "personal_finance",
     }
     if pil in pillar_map:
         return pillar_map[pil]
@@ -214,6 +235,8 @@ def infer_cluster(text: str, explicit_cluster: str = "", pillar: str = "", fallb
 
 def _match_cluster(text: str, fallback: str = "blackout_72h") -> str:
     low = (text or "").lower()
+    if any(k in low for k in ("insurance", "electric bill", "utility bill", "liheap", "deductible", "savings", "cash reserve", "financial", "premium", "spoilage")):
+        return "personal_finance"
     if any(k in low for k in ("pipe", "freeze", "frozen", "winter", "blizzard", "snow", "heat a house", "heat home", "ice storm")):
         return "winter_freeze"
     if any(k in low for k in ("hurricane", "evacuat", "wildfire", "flood", "go bag", "go-bag", "tornado")):

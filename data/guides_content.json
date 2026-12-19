@@ -1,0 +1,721 @@
+{
+  "best-72-hour-blackout-power-outage-kit": {
+    "methodology": "Evaluated against FEMA 72-hour household readiness baselines, USDA 4-hour refrigerator safety thresholds, CDC carbon monoxide 20-foot clearance rules, and EIA residential outage restoration windows across ERCOT, PJM, and CAISO service territories.",
+    "sizing_title": "72-Hour Household Load & Watt-Hour Sizing Matrix",
+    "sizing_intro": "Before buying batteries or stoves, map the exact watt-hours (Wh) your household consumes over 72 hours. Inverter conversion losses typically consume 15% to 20% of rated LiFePO4 capacity, so multiply your essential daily draw by 3.6 rather than 3.0 to build a realistic three-day buffer.",
+    "sizing_headers": [
+      "Essential Load",
+      "Draw (Watts)",
+      "Daily Use",
+      "72-Hour Wh Need",
+      "Notes & Failure Prevention"
+    ],
+    "sizing_rows": [
+      [
+        "Two Smartphones (Low Power Mode)",
+        "10–15 W",
+        "1 recharge/day each",
+        "90–120 Wh",
+        "Poor cellular signal triples radio battery drain; cache offline NWS alerts."
+      ],
+      [
+        "NOAA Weather Radio + LED Lanterns",
+        "5–10 W",
+        "4 hrs/night",
+        "60–90 Wh",
+        "Use hand-crank or USB-C rechargeable units rather than single-use alkaline cells."
+      ],
+      [
+        "Wi-Fi Router + Fiber ONT Modem",
+        "18–25 W",
+        "6 hrs/day",
+        "330–450 Wh",
+        "Power only during scheduled check-ins to triple battery runtime."
+      ],
+      [
+        "CPAP Machine (Heated Humidifier OFF)",
+        "30–45 W",
+        "7 hrs/night",
+        "630–945 Wh",
+        "Turning off the heated humidifier and heated hose cuts nightly draw by roughly 60%."
+      ],
+      [
+        "Standard Refrigerator (Duty Cycle)",
+        "120–180 W avg",
+        "40% compressor cycle",
+        "2,400–3,600 Wh",
+        "Keep doors closed; USDA states an unopened fridge holds safe temp ~4 hours, full freezer ~48 hours."
+      ]
+    ],
+    "benchmarks_title": "Multi-Brand U.S. Benchmark Comparison (1,000Wh & Compact Reserve Tier)",
+    "benchmarks_intro": "To meet objective U.S. product review standards, we compare our partner option against leading retail benchmarks sold at major U.S. hardware and outdoor retailers. Choose based on whether you need continuous AC appliance output or lightweight USB/vehicle redundancy.",
+    "benchmarks_headers": [
+      "Model / Brand",
+      "Battery / Output Class",
+      "Key Strength",
+      "Trade-Off to Weigh",
+      "Best Household Fit"
+    ],
+    "benchmarks_rows": [
+      [
+        "EleSurvivor Portable Power Station 1024Wh",
+        "1024Wh LiFePO4 · 1800W AC",
+        "High 1800W continuous AC surge covers fridges, CPAPs, and induction kettles at $429.",
+        "Heavier 25+ lb footprint; not a pocket carry item.",
+        "Primary home 72h outage hub (#recommended-picks)."
+      ],
+      [
+        "Jackery Explorer 1000 v2",
+        "1070Wh LiFePO4 · 1500W AC",
+        "Fast 1-hour wall recharge and wide retail availability across U.S. stores.",
+        "1500W AC ceiling leaves less headroom for heavy compressor startups.",
+        "Suburban homes wanting fast pre-storm top-offs."
+      ],
+      [
+        "EcoFlow DELTA 2",
+        "1024Wh LiFePO4 · 1800W AC",
+        "Expandable battery port and rapid X-Stream AC charging.",
+        "Fan noise under high load; higher street price than budget LFP units.",
+        "Households planning future capacity expansion."
+      ],
+      [
+        "Anker SOLIX C1000",
+        "1056Wh LiFePO4 · 1800W AC",
+        "Compact chassis, 5-year warranty track record, and surge-pad support.",
+        "Expansion battery sold separately; heavier brick-style geometry.",
+        "Homes prioritizing compact closet storage."
+      ],
+      [
+        "NOCO Boost Plus GB40 / Anker 737",
+        "Compact jump / 86Wh USB-C",
+        "Ultralight trunk jump-starter or airline-safe high-speed USB-C PD bank.",
+        "Zero AC wall outlets; cannot run refrigerators or full-size medical pumps.",
+        "Apartments or glovebox vehicle redundancy."
+      ]
+    ],
+    "sections": [
+      [
+        "1. Hour 0 to Hour 24: Stabilize Communications, Refrigeration, and Lighting",
+        "Most U.S. residential blackouts resolve within 6 to 18 hours, which lures families into treating extended storm outages casually until cell towers lose backup generator fuel. During the first two hours of an outage, switch every household smartphone to Low Power Mode, dim screens below 30%, and open your cached offline readiness checklist before cellular congestion slows local towers to a crawl. Assign one dedicated emergency power bank strictly to communications and NOAA weather radio updates so children's tablets or entertainment never drain your alert reserve.",
+        "At the same time, leave refrigerator and freezer doors shut. Per USDA Food Safety and Inspection Service rules, an unopened refrigerator preserves safe food temperatures below 40°F for roughly four hours, while a full, unopened freezer holds safe temperature for up to 48 hours (24 hours if half-full). If you own a 1,024Wh LiFePO4 power station, resist plugging the refrigerator in continuously during hour one; wait until hour three, run the compressor for 60 to 90 minutes to drop internal temps back to 35°F, and then unplug to conserve watt-hours across a multi-day event."
+      ],
+      [
+        "2. Hour 24 to Hour 72: Water Boiling, Sanitation, and Safe Off-Grid Meals",
+        "By the second day of a wide-area outage—especially after hurricanes, ice storms, or flood-driven main breaks—municipal water treatment plants frequently lose line pressure and issue mandatory boil-water advisories. Homes equipped with electric coil or induction ranges are suddenly unable to boil drinking water or heat shelf-stable meals. A compact outdoor storm stove or family camp cooking system closes this gap immediately, letting households maintain CDC-compliant 1-minute rolling boils regardless of utility status.",
+        "Never improvise indoor heat or cooking with charcoal grills, propane camp stoves, or portable generators inside garages, basements, or enclosed porches. The CDC warns that carbon monoxide (CO) is odorless and reaches lethal concentrations within minutes in partially enclosed spaces. Position any fuel-burning stove outdoors on a non-flammable surface at least 20 feet away from open windows, doors, and air intakes, and keep battery-powered CO detectors with fresh backup cells on every sleeping floor."
+      ],
+      [
+        "3. Vehicle Mobility and Garage Exit Planning",
+        "Power failures routinely trap vehicles behind electric garage doors and disable neighborhood gas station pumps. Practice locating and pulling the red manual emergency release cord on your garage door opener during daylight hours so you can exit safely even if the backup battery inside the opener motor is dead. Keep every family vehicle above half a tank whenever NWS issues a Hurricane Watch, Ice Storm Warning, or Red Flag wind advisory.",
+        "Sub-zero freezes and prolonged sitting also drain 12-volt starter batteries right when you need to evacuate or reach a warming center. Pairing a 4-in-1 vehicle jump starter with a tire inflator eliminates reliance on stranded roadside assistance during regional disasters, while doubling as an ~80 Wh emergency USB reserve and high-lumen work floodlight."
+      ],
+      [
+        "4. Apartment vs. Single-Family House Kit Adjustments",
+        "Single-family homeowners often default to gas generators, yet nearly 40 million U.S. households live in apartments, condos, or HOA-restricted townhomes where fuel storage and outdoor generator exhaust are prohibited or unsafe on narrow balconies. For apartment residents, a quiet, zero-emission 1024Wh LiFePO4 power station paired with compact 100Wh USB power banks is the only compliant indoor-safe solution capable of running medical CPAP equipment, Wi-Fi routers, and small fans.",
+        "Apartment dwellers should also verify building water pressure dependencies: buildings above four stories rely on electric booster pumps, meaning water stops flowing from taps almost immediately when building power drops. Store sealed 1-gallon jugs in closet floors and keep a 5-gallon collapsible container ready to fill before storms arrive."
+      ],
+      [
+        "5. Medical, Infant, and Cold-Chain Readiness",
+        "Households managing sleep apnea (CPAP), refrigerated insulin, or infant formula face narrower margins than general households. Before an outage hits, disable the heated humidifier and heated tubing on CPAP machines to cut nightly power consumption by more than half, stretching a 1024Wh station from two nights to five or six nights. Keep insulated cooler packs pre-frozen in the freezer so temperature-sensitive medications can transfer smoothly without opening the main fridge repeatedly."
+      ],
+      [
+        "6. Quarterly 15-Minute Maintenance Schedule",
+        "The most common failure in a 72-hour blackout kit is a battery stored at 0% for two years. Set a recurring calendar reminder on the first weekend of March, June, September, and December to inspect every item: top up LiFePO4 stations to 80–90%, recharge compact power banks and jump starters, rotate sealed bottled water older than 12 months, and verify that flashlights and battery-operated CO alarms pass a 5-second test."
+      ]
+    ],
+    "faqs": [
+      [
+        "How much backup power do I need for a 72-hour blackout?",
+        "For phones, NOAA weather radios, LED lights, and intermittent router check-ins, a 2-adult household typically needs 450–650 Wh over 72 hours. If you run a CPAP machine or cycle a refrigerator, step up to a 1024Wh LiFePO4 power station."
+      ],
+      [
+        "Can I run a portable power station indoors safely?",
+        "Yes. Lithium iron phosphate (LiFePO4) and lithium-ion battery power stations produce zero exhaust and zero carbon monoxide, making them safe for apartments and bedrooms—unlike gas generators, which must stay outdoors at least 20 feet from windows and doors."
+      ],
+      [
+        "Can I use a camp or storm stove indoors during a blackout?",
+        "No. Always operate fuel-burning stoves outdoors in an open, well-ventilated area to prevent lethal carbon monoxide buildup and fire hazards."
+      ],
+      [
+        "How long does food stay safe in a closed refrigerator?",
+        "According to FEMA and USDA guidance, an unopened refrigerator keeps food safe for about 4 hours, a half-full freezer holds for 24 hours, and a full unopened freezer holds temperature for up to 48 hours."
+      ],
+      [
+        "Why do LiFePO4 power stations outperform older lithium-ion units for emergency kits?",
+        "LiFePO4 (LFP) chemistry delivers 3,000+ charge cycles versus ~500–800 for older NMC cells, resists thermal runaway far better, and retains capacity over years of standby storage."
+      ]
+    ]
+  },
+  "emergency-water-filtration-storage-guide": {
+    "methodology": "Built strictly on FEMA 1-gallon-per-person-per-day hydration and sanitation minimums, CDC 1-minute (3-minute above 6,500 ft) rolling boil protocols, and EPA/CDC emergency household bleach disinfection ratios.",
+    "sizing_title": "FEMA & CDC Household Water Volume Calculator Table",
+    "sizing_intro": "FEMA's baseline of 1 gallon per person per day splits roughly into 0.5 gallons for drinking and 0.5 gallons for basic hygiene and cooking. In summer heat domes (95°F+), nursing households, or high-altitude dry climates, double drinking allocations to 1.5–2 gallons per person daily.",
+    "sizing_headers": [
+      "Household Profile",
+      "3-Day (72h) Minimum",
+      "7-Day Buffer",
+      "14-Day Resilient Target",
+      "Storage Split Strategy"
+    ],
+    "sizing_rows": [
+      [
+        "1 Adult",
+        "3 gallons",
+        "7 gallons",
+        "14 gallons",
+        "Store 6x 1-gal sealed jugs + 2x 4-gal stackable containers."
+      ],
+      [
+        "2 Adults",
+        "6 gallons",
+        "14 gallons",
+        "28 gallons",
+        "Keep 12 gal drinking jugs in pantry + bathtub liner for sanitation."
+      ],
+      [
+        "Family of 4",
+        "12 gallons",
+        "28 gallons",
+        "56 gallons",
+        "Combine 15 gal bottled water + 2x 5-gal BPA-free jugs + 50-gal tub liner."
+      ],
+      [
+        "Family of 4 + 1 Large Dog",
+        "14–15 gallons",
+        "32 gallons",
+        "64 gallons",
+        "Budget 0.25–0.5 gal/day per pet; keep separate bowl reserve."
+      ],
+      [
+        "Household with Infant (Formula)",
+        "15+ gallons",
+        "35+ gallons",
+        "70+ gallons",
+        "Use only boiled-and-cooled or sealed sterile bottled water for formula."
+      ]
+    ],
+    "benchmarks_title": "Multi-Brand U.S. Water Purification & Boiling Comparison",
+    "benchmarks_intro": "No single filter solves every contamination scenario. Hollow-fiber membrane filters remove 99.9999% of bacteria and protozoa but cannot remove viruses or heavy chemicals—whereas rolling boiling neutralizes bacteria, protozoa, AND viruses simultaneously.",
+    "benchmarks_headers": [
+      "System / Brand",
+      "Method & Pathogen Coverage",
+      "Key Advantage",
+      "Limitation to Know",
+      "Best Use Case"
+    ],
+    "benchmarks_rows": [
+      [
+        "Avero StormStove (EleSurvivor)",
+        "Heat / Rolling Boil (Bacteria, Protozoa, Viruses)",
+        "Zero grid dependency; boils contaminated water and heats emergency meals at $59.99.",
+        "Must be operated strictly outdoors; requires dry fuel/airflow.",
+        "72h boil-water notices during blackouts (#recommended-picks)."
+      ],
+      [
+        "HIGHCOUNTRY COOK SYSTEM (EleSurvivor)",
+        "High-Volume Family Boiling & Cooking",
+        "Built for 2–6 person households needing rapid water boiling + hot meals.",
+        "Larger pack footprint than solo pocket stoves.",
+        "Multi-day hurricane or freeze family basecamp (#recommended-picks)."
+      ],
+      [
+        "Sawyer Squeeze",
+        "0.1-Micron Hollow Fiber Filter",
+        "Lightweight, long 100,000-gallon rated lifespan, screws onto standard bottles.",
+        "Does NOT filter viruses or dissolved chemicals; ruined if allowed to freeze wet.",
+        "Backpacking, go-bags, and clear-water sediment removal."
+      ],
+      [
+        "LifeStraw Peak Series",
+        "0.2-Micron Membrane Microfilter",
+        "Simple inline or gravity-bag operation with no moving parts.",
+        "Lower flow rate once silt clogs membrane; no virus neutralization.",
+        "Vehicle emergency kits and quick individual hydration."
+      ],
+      [
+        "Grayl GeoPress",
+        "Mechanical Purifier (Bacteria, Protozoa, Viruses)",
+        "Filters viruses and heavy metals in 8 seconds via press action.",
+        "Cartridge lifespan (~65 gallons) is shorter and replacement cost is higher.",
+        "International travel or floodwater virus risk when boiling is impossible."
+      ]
+    ],
+    "sections": [
+      [
+        "1. Why Water Fails Faster Than Power in Most U.S. Disasters",
+        "Most families focus emergency budgets on flashlights and generators while keeping only a half-case of small water bottles in the garage. Yet municipal water utilities depend on continuous electric lift pumps to maintain positive pipe pressure. During wide-area blackouts, earthquakes, or hurricane storm surges, pressure drops allow groundwater and sewage backflow to infiltrate distribution mains, triggering instant boil-water advisories across entire counties.",
+        "Even if your tap still drips, low-pressure water may carry E. coli, Giardia, or viral pathogens. Without stored water or an off-grid method to achieve a full rolling boil, a household with an electric kitchen range is forced to drink unsafe water or evacuate through congested roads just to buy bottled cases."
+      ],
+      [
+        "2. CDC Rolling Boil Standards vs. Chemical Disinfection",
+        "When tap water is cloudy, filter it first through a clean coffee filter, paper towel, or folded cotton cloth until clear, then bring it to a full rolling boil for 1 full minute (or 3 full minutes at elevations above 6,500 feet such as Colorado mountain towns). Allow boiled water to cool naturally in a covered, sanitized pitcher before drinking; pouring between two clean containers restores dissolved oxygen and removes the flat taste.",
+        "If boiling is temporarily impossible during an indoor shelter-in-place, CDC guidelines permit disinfecting clear water using unscented household liquid chlorine bleach (5% to 6% sodium hypochlorite, zero fragrances or color-safe additives): add 8 drops (about 1/8 teaspoon) per gallon of clear water, stir thoroughly, and let stand for 30 minutes. Water should carry a faint chlorine odor; if not, repeat once and wait another 15 minutes."
+      ],
+      [
+        "3. Smart Storage: Rotation, Containers, and Bathtub Liners",
+        "Store commercial factory-sealed water jugs in cool, dark interior closets away from concrete garage floors and gasoline cans, as chemical vapors can permeate thin HDPE plastic over months. Rotate store-bought water every 12 months, and sanitize reusable food-grade 5-gallon jugs every 6 months using a mild bleach rinse before refilling with municipal tap water.",
+        "Before a forecasted hurricane or winter freeze hits, line a clean bathtub with a food-grade emergency water bladder (holding 50 to 100 gallons) and fill it 12 hours ahead of landfall. Reserve stored bottled water strictly for drinking, cooking, and infant formula, while using bathtub or rain-barrel reserves for toilet flushing and basic handwashing."
+      ],
+      [
+        "4. Protecting Water Heaters & Emergency Drain Valves",
+        "Your home's hot-water tank holds 40 to 80 gallons of clean, potable reserve water—provided you shut off the cold-water inlet valve before contaminated floodwater enters municipal lines, and turn off the electric breaker or gas pilot first so heating elements do not burn out dry. Attach a short clean garden hose to the bottom drain valve, open a hot faucet upstairs to break vacuum, and draw clear water from the tank.",
+        "Always attach a dedicated food-grade hose rather than an outdoor lawn hose—standard vinyl garden hoses can leach phthalates and lead brass fittings into drinking water. Label your water heater breaker and cold-water shutoff valve with bright painter's tape during normal weather so any adult in the household can locate and isolate the tank in under two minutes during a flood advisory."
+      ],
+      [
+        "5. Infant Formula, Pets, and Cold-Weather Pipe Failures",
+        "Never use untreated tap water or unboiled filtered stream water to mix infant formula during a boil-water notice; infants face severe dehydration risks from trace pathogens. Boil water for 1 full minute, cool to body temperature in a covered bottle, and mix immediately. Meanwhile, keep 24 hours of water inside insulated living spaces during winter freezes so outdoor supply interruptions or frozen kitchen pipes do not cut off hydration.",
+        "For households managing dialysis, immunocompromised family members, or chronic kidney conditions, consult a physician before relying on chemical bleach disinfection alone; sealed commercial distilled or purified water remains the safest baseline reserve. Keep at least two small dropper bottles and a laminated CDC dosing card inside your pantry water bin so measurements never rely on guesswork under stress."
+      ],
+      [
+        "6. Building a Zero-Failure 3-Layer Water Kit",
+        "A resilient U.S. household water kit combines three redundant layers: (1) sealed drinking water jugs for immediate Hours 0–72, (2) a mechanical microfilter for sediment and backcountry clarity, and (3) an outdoor storm stove or family cook system capable of boiling questionable water safely without grid electricity.",
+        "Track expiration dates on sealed jugs with a thick permanent marker on the cap facing outward. When rotating 12-month water reserves, repurpose older jugs for houseplants, garden beds, or vehicle radiator top-offs so zero clean water goes to waste. Pair your water reserve with fragrance-free hand sanitizer, heavy-duty contractor trash bags, and a five-gallon bucket with a snap-on toilet seat lid in case municipal sewer lift stations lose power alongside water mains."
+      ]
+    ],
+    "faqs": [
+      [
+        "How long can I store commercially bottled water?",
+        "Factory-sealed, unopened store-bought water should be rotated every 12 months and stored in a cool, dark closet away from sunlight, garage chemicals, and fuel vapors."
+      ],
+      [
+        "How long should I boil water during a boil-water advisory?",
+        "CDC guidelines require a full rolling boil for 1 full minute (or 3 full minutes at elevations above 6,500 feet), followed by natural cooling in a clean covered container."
+      ],
+      [
+        "Can a Sawyer or LifeStraw filter replace boiling during floodwater advisories?",
+        "Standard 0.1–0.2 micron hollow-fiber filters remove bacteria and protozoa, but they do NOT remove viruses or chemical runoff. Boiling or using a virus-rated purifier is essential after floods or sewage backups."
+      ],
+      [
+        "How much unscented bleach disinfects 1 gallon of emergency water?",
+        "Per CDC emergency guidance, add 8 drops (about 1/8 teaspoon) of unscented 5–6% sodium hypochlorite household bleach to 1 gallon of clear water, stir, and wait 30 minutes."
+      ],
+      [
+        "Do pets need separate emergency water?",
+        "Yes—budget 0.25 to 0.5 gallons per pet per day depending on body weight and indoor temperatures."
+      ]
+    ]
+  },
+  "solar-power-bank-emergency-charging-guide": {
+    "methodology": "Tested against real DC-to-DC conversion efficiency (75–82%), AC inverter parasitic draw (10–15W idle), and NREL U.S. regional winter vs. summer peak sun-hour tables.",
+    "sizing_title": "Portable Charging & Solar Derating Sizing Table",
+    "sizing_intro": "Marketing labels quote raw battery cell capacity (mAh or Wh) before voltage step-up losses. A 100 Wh power bank delivers roughly 75–82 Wh to your phone USB port; similarly, a 100W solar panel rarely outputs more than 55–75W in real midday sun and drops to 15–25W under winter cloud cover.",
+    "sizing_headers": [
+      "Device / Scenario",
+      "Typical Battery / Draw",
+      "Usable Wh Needed (w/ 20% Loss)",
+      "100 Wh Power Bank Runtime",
+      "Recommended Reserve Layer"
+    ],
+    "sizing_rows": [
+      [
+        "Modern Smartphone (4,500 mAh)",
+        "~17 Wh per full charge",
+        "~21 Wh per charge",
+        "4 to 5 full charges",
+        "1x 100 Wh emergency bank per adult."
+      ],
+      [
+        "NOAA Weather Radio (2,000 mAh)",
+        "~7.4 Wh per charge",
+        "~9.5 Wh per charge",
+        "8 to 10 full charges",
+        "Keep radio topped off daily; rely on crank only as last resort."
+      ],
+      [
+        "USB-C Rechargeable Headlamp/Lantern",
+        "~10 Wh per charge",
+        "~12.5 Wh per charge",
+        "6 to 8 full charges",
+        "Use low/medium lumen mode (50–100 lm) to triple runtime."
+      ],
+      [
+        "4-in-1 Vehicle Jump Starter (~80 Wh)",
+        "12V crank + 5V/18W USB",
+        "Covers 10–15 engine cranks + 3 phone charges",
+        "N/A (dedicated trunk reserve)",
+        "Keep in trunk/hallway; inspect charge every 90 days."
+      ],
+      [
+        "Winter Overcast Solar Recharge (100W Panel)",
+        "1.5–2.0 Peak Sun Hours",
+        "Generates ~80–120 Wh/day in Dec",
+        "Takes 1 full winter day per 100 Wh",
+        "Never rely solely on solar in winter storms; pre-charge from wall AC."
+      ]
+    ],
+    "benchmarks_title": "Multi-Brand U.S. Emergency Power Bank & Jump-Starter Comparison",
+    "benchmarks_intro": "We compare compact everyday emergency chargers and vehicle jump packs side by side so you can pair pocket-sized phone reserves with heavy-duty automotive recovery.",
+    "benchmarks_headers": [
+      "Model / Brand",
+      "Capacity & Output",
+      "Key Strength",
+      "Trade-Off to Weigh",
+      "Best Role in Kit"
+    ],
+    "benchmarks_rows": [
+      [
+        "Auvely® Emergency Power Bank (EleSurvivor)",
+        "~100 Wh class · Multi-port USB",
+        "Airline-legal capacity, ruggedized emergency housing, reliable $49.99 value.",
+        "No 120V AC wall outlet; designed for DC electronics.",
+        "Every adult's 72h go-bag & bedside comms (#recommended-picks)."
+      ],
+      [
+        "VoltSafe 4-in-1 Jump Starter (EleSurvivor)",
+        "~80 Wh USB + 12V Jump + Air Compressor",
+        "Combines dead-battery jump, tire inflator, floodlight, and USB backup at $99.99.",
+        "Bulkier than a pocket phone bank; belongs in trunk or mudroom.",
+        "Vehicle evacuation & winter freeze recovery (#recommended-picks)."
+      ],
+      [
+        "Anker 737 PowerCore 24K",
+        "86.4 Wh · 140W USB-C PD",
+        "Blazing 140W USB-C output can charge laptops and display live wattage.",
+        "Higher price (~$110–$150); glossy screen can scratch in toolkits.",
+        "Remote workers needing laptop top-ups."
+      ],
+      [
+        "NOCO Boost Plus GB40",
+        "1000A Jump · ~24 Wh internal",
+        "Ultra-compact, spark-proof clamps, widely stocked at U.S. auto stores.",
+        "Small internal USB capacity and no built-in tire air compressor.",
+        "Pure glovebox jump-starting for compact sedans."
+      ],
+      [
+        "Goal Zero Sherpa 100PD",
+        "94.7 Wh · Qi + 100W USB-C",
+        "Durable aluminum frame and wireless charging pad.",
+        "Substantially more expensive per watt-hour (~$200).",
+        "Frequent travelers prioritizing rugged metal build."
+      ]
+    ],
+    "sections": [
+      [
+        "1. The Layered Charging Architecture: Wall-Charged First, Solar Second",
+        "Many new preparedness buyers make the mistake of buying a small 10W folding solar phone charger and assuming they are set for a week-long winter blackout. In reality, December and January storms bring dense cloud cover and short daylight hours across the Midwest, Northeast, and Pacific Northwest, cutting real-world solar harvest by 70% to 85%. Treat wall-charged lithium reserves—topped up to 90–100% 24 hours before storm landfall—as your primary 72-hour power supply, and treat solar panels strictly as a Day 4+ extender when skies clear.",
+        "A two-layer portable system costs far less than a whole-home generator while covering 95% of real emergencies: Layer 1 is a dedicated ~100 Wh power bank per adult inside the home, and Layer 2 is a 4-in-1 vehicle jump starter that doubles as a high-output USB battery and tire inflator."
+      ],
+      [
+        "2. Understanding DC vs. AC Conversion Losses",
+        "Every time you plug a USB phone brick into a 120V AC wall outlet on a large power station, the station's inverter burns 10 to 15 watts just staying awake, wasting up to 35% of your stored energy as heat. Always charge phones, radios, tablets, and headlamps directly from USB-A or USB-C DC ports on your power bank or power station. Reserve 120V AC outlets strictly for appliances that cannot run on DC, such as refrigerator compressors or AC-only medical gear.",
+        "Understanding pass-through charging limitations is equally critical. Many budget compact power banks disable output ports while recharging from a solar panel, or throttle USB-C speeds down to 5W when internal cell temperatures rise on a sunny patio. Keep your solar panel angled toward the southern sky in direct sunlight while shading the power bank itself underneath the panel kickstand or inside an insulated sleeve to prevent thermal throttling."
+      ],
+      [
+        "3. Cutting Phone Battery Drain by 60% During Blackouts",
+        "When neighborhood cell towers switch to congested backup power or go dark, your smartphone automatically boosts cellular transmitter wattage to hunt for distant towers, draining a full battery in four hours even while sitting idle in your pocket. Immediately enable Airplane Mode with Wi-Fi off when you are not actively checking alerts, drop brightness to 20%, disable background app refresh, and keep offline tools like MWN Alerts cached on your home screen. Check messages once every two hours on a schedule rather than streaming video.",
+        "If your household relies on a dual-SIM phone or two-way family FRS/GMRS radios for neighborhood check-ins, dedicate one bright orange USB-C cable and one micro-USB cable per kit inside a waterproof freezer bag. Cheap, damaged charging cables cause more field charging failures than dead batteries—especially high-resistance cords that drop voltage and double recharge times."
+      ],
+      [
+        "4. Protecting Lithium Batteries From Sub-Zero Cold & Summer Dashboards",
+        "Both lithium-ion and LiFePO4 cells suffer sharp temporary voltage drops below 32°F—and charging a frozen lithium battery below freezing can permanently damage internal anodes. Never leave primary phone power banks sitting on a freezing garage shelf or a 145°F summer car dashboard. Keep personal emergency banks inside a climate-controlled hallway closet or coat pocket, and inspect trunk jump starters every 90 days."
+      ],
+      [
+        "5. Off-Grid Boiling Frees Up Battery Watt-Hours",
+        "Trying to boil water or heat soup with an electric kettle plugged into a portable battery drains 150–200 Wh per liter—burning through an entire compact power bank in minutes. Offloading all cooking and water boiling to a dedicated outdoor storm stove preserves 100% of your electrical watt-hours for communications, lighting, and medical devices."
+      ],
+      [
+        "6. 90-Day Seasonal Inspection Checklist",
+        "Every quarter, discharge portable power banks down to ~50% once a year and recharge to 85–95%, verify that USB-C and Lightning/Micro-USB cables are undamaged and tucked inside a zip pouch alongside each bank, and test your vehicle jump starter's built-in air compressor and floodlight.",
+        "When sizing a backup charging kit for multi-person households, avoid pooling all family phones onto one single power bank. Children's devices, medical sensors, and work phones inevitably create charging bottlenecks at night. Assigning one labeled 100 Wh bank per adult—plus a shared vehicle jump-starter reserve in the mudroom—guarantees everyone keeps independent communication power and emergency lighting for at least 72 hours."
+      ]
+    ],
+    "faqs": [
+      [
+        "How many phone charges does a 100 Wh emergency power bank provide?",
+        "After DC voltage conversion losses (~75–82% efficiency), a 100 Wh power bank delivers roughly 4 to 5 full smartphone recharges."
+      ],
+      [
+        "Can I bring a 100 Wh emergency power bank on a U.S. commercial flight?",
+        "Yes. FAA and TSA rules allow lithium-ion power banks up to 100 Wh in carry-on luggage without special airline approval (never pack spare lithium batteries in checked baggage)."
+      ],
+      [
+        "How many watts of solar panel do I need to recharge a power bank in winter?",
+        "Under winter sun angles and partial clouds, a 100W folding panel may produce only 15–35W. Pair pre-charged battery reserves with at least a 60W–100W portable panel for multi-day cloudy outages."
+      ],
+      [
+        "Should I keep an emergency power bank in my car year-round?",
+        "Extreme summer heat (140°F+) degrades lithium cells rapidly. Keep primary phone banks indoors and store dedicated 4-in-1 vehicle jump starters in an insulated trunk bag, checking charge quarterly."
+      ],
+      [
+        "What drains a smartphone fastest during a power outage?",
+        "Searching for weak cellular signal consumes more battery than almost any app. Switch to Airplane Mode between scheduled 10-minute check-in windows."
+      ]
+    ]
+  },
+  "hurricane-severe-storm-evacuation-go-bag-checklist": {
+    "methodology": "Aligned with FEMA Ready.gov 72-hour evacuation kit checklists, NWS Turn Around Don't Drown flood depth limits (6 inches knocks over adults; 12 inches floats small cars), and Atlantic/Gulf coastal evacuation logistics.",
+    "sizing_title": "15-Minute Evacuation Staging & Weight Allocation Matrix",
+    "sizing_intro": "An evacuation go-bag fails if it weighs 65 pounds and takes two hours to pack after a Mandatory Evacuation order is issued. Keep each adult's grab-and-go pack under 20–25 pounds so you can carry it on foot past flooded roads or stalled traffic, while heavy water and cooking systems ride in the vehicle trunk.",
+    "sizing_headers": [
+      "Kit Zone",
+      "Target Pack Time",
+      "Weight / Space Limit",
+      "Non-Negotiable Contents",
+      "Critical Failure to Avoid"
+    ],
+    "sizing_rows": [
+      [
+        "Personal Backpack (Per Adult)",
+        "< 2 minutes",
+        "18–25 lbs max",
+        "100 Wh power bank + cables, headlamp, N95 masks, 3-day meds, rain shell, 1L water.",
+        "Overpacking heavy canned goods that make walking 1 mile impossible."
+      ],
+      [
+        "Waterproof Document & Cash Vault",
+        "< 1 minute",
+        "1 quart-sized dry pouch",
+        "IDs, home/auto insurance policies, Rx list, $200–$300 small bills ($5/$10/$20).",
+        "Assuming cloud apps or ATMs will work when cell towers and power fail."
+      ],
+      [
+        "Vehicle Trunk Recovery Module",
+        "Pre-staged year-round",
+        "1 trunk tote",
+        "4-in-1 jump starter + tire inflator, tow strap, 2 gal water, first-aid kit, paper state map.",
+        "Leaving fuel below 1/2 tank during June–November hurricane season."
+      ],
+      [
+        "Family Post-Storm Shelter Tote",
+        "< 5 minutes",
+        "1 weatherproof bin",
+        "Family cook system / storm stove, 3 days no-cook/boil rations, pet food/leash, hygiene wipes.",
+        "Forgetting manual can opener or outdoor-only cooking fuel."
+      ]
+    ],
+    "benchmarks_title": "Multi-Brand U.S. Hurricane Evacuation Gear Comparison",
+    "benchmarks_intro": "We evaluate essential evacuation power, vehicle recovery, and post-storm boiling gear against popular U.S. retail alternatives so coastal and Tornado Alley families can build a reliable trunk-and-bag kit.",
+    "benchmarks_headers": [
+      "Model / Brand",
+      "Role in Evacuation",
+      "Key Advantage",
+      "Trade-Off to Weigh",
+      "Recommended Placement"
+    ],
+    "benchmarks_rows": [
+      [
+        "Auvely® Emergency Power Bank (EleSurvivor)",
+        "Comms & GPS Backup",
+        "Compact ~100 Wh reserve keeps phones and NWS alerts alive for days ($49.99).",
+        "Requires pre-charging before storm watches.",
+        "Inside personal waterproof go-bag (#recommended-picks)."
+      ],
+      [
+        "VoltSafe 4-in-1 Jump Starter (EleSurvivor)",
+        "Vehicle Recovery & USB",
+        "Jumps dead batteries, inflates tires after debris punctures, plus floodlight ($99.99).",
+        "Must be checked quarterly so trunk heat doesn't drain cells.",
+        "Vehicle trunk emergency tote (#recommended-picks)."
+      ],
+      [
+        "HIGHCOUNTRY COOK SYSTEM (EleSurvivor)",
+        "Family Post-Storm Meals",
+        "All-in-one family boiling and cooking kit when utilities stay down 3–7 days ($199.00).",
+        "Sized for vehicle evacuation rather than ultralight foot carry.",
+        "Family evacuation bin (#recommended-picks)."
+      ],
+      [
+        "Avero StormStove (EleSurvivor)",
+        "Compact Water Boiling",
+        "Lightweight backup stove for CDC 1-minute boil-water advisories ($59.99).",
+        "Outdoor use only; single-pot capacity.",
+        "Secondary go-bag or apartment kit (#recommended-picks)."
+      ],
+      [
+        "Coleman Classic 2-Burner / Sawyer Squeeze",
+        "Propane Camp Stove / Filter",
+        "Widely available at U.S. big-box stores; Sawyer filters clear sediment well.",
+        "1-lb green propane cylinders sell out early; Sawyer doesn't kill flood viruses.",
+        "Good supplemental gear if purchased well before storm season."
+      ]
+    ],
+    "sections": [
+      [
+        "1. The 48-Hour Countdown: Why Waiting for Mandatory Orders Traps Drivers",
+        "During major Gulf and Atlantic hurricanes, interstate contraflow lanes quickly saturate 18 to 24 hours before tropical-storm-force winds arrive. Families who wait until a Mandatory Evacuation order is announced often spend 8 to 14 hours idling on congested highways while fuel stations along the route run dry. Stage your core go-bag by June 1 and initiate a 48-hour prep check—topping off gas tanks, withdrawing small bills, and charging every power bank—the moment NHC issues a Tropical Storm or Hurricane Watch.",
+        "Always save offline state maps on your phone and pack one laminated paper highway map in your glovebox. When cell networks collapse or GPS reroutes drivers onto flooded county roads, a paper map prevents catastrophic detours."
+      ],
+      [
+        "2. Floodwater Physics & Vehicle Safety (NWS Rules)",
+        "More than half of U.S. flood fatalities occur inside vehicles. Per National Weather Service safety baselines, just 6 inches of fast-moving water can knock an adult off their feet, 12 inches of water can float most passenger sedans, and 18 to 24 inches will sweep away large SUVs and pickup trucks. Never drive around barricades or through standing water hiding washed-out asphalt or downed energized power lines.",
+        "Pay special attention to bridge closures and coastal causeway wind limits. State highway patrols routinely close high-span bridges once sustained tropical-storm winds reach 39–45 mph—often hours before the hurricane eye approaches landfall. Leaving at the first Hurricane Watch window rather than waiting for the final evening forecast track keeps your family ahead of bridge lockdowns and flooded low-lying interstates."
+      ],
+      [
+        "3. Insurance, Medical Prescriptions, and Pet Evacuation Readiness",
+        "Returning home after a hurricane or wildfire requires proof of residency for police checkpoints and fast policy numbers for FEMA or private insurance claims. Photograph the exterior and every room of your home before evacuating and store digital copies on an encrypted USB drive plus paper copies inside a sealed dry pouch. Pack at least a 7-day supply of prescription medications (many states activate emergency 30-day refill overrides once a governor declares a disaster), spare eyeglasses, and pet vaccination records required by emergency shelters."
+      ],
+      [
+        "4. Shelter-in-Place vs. Evacuation: Adjusting Your 72-Hour Kit",
+        "If local emergency managers clear your elevation zone to shelter in place, shift your priority from lightweight portability to multi-day water storage and post-storm sanitation. Fill bathtub liners, secure outdoor patio furniture that turns into windborne projectiles at 75+ mph, and stage your outdoor cooking stove in a dry garage corner for safe outdoor use once winds subside.",
+        "When sheltering in place with older adults or infants, stage a battery-powered fan alongside your 100 Wh power banks. Post-hurricane heat index values across Florida, Louisiana, and coastal Texas regularly climb above 100°F once cloud cover clears and air conditioning remains offline for days. Moving air, damp cooling towels, and steady electrolyte hydration prevent heat exhaustion inside humid homes."
+      ],
+      [
+        "5. Post-Storm Boil-Water Advisories & Generator Carbon Monoxide",
+        "Historically, a large share of hurricane deaths occur *after* the storm passes—driven by carbon monoxide poisoning from improperly placed generators, chainsaw injuries, and contaminated floodwater. Wait until local utilities confirm water safety before drinking tap water, boil questionable water for 1 full minute outdoors, and never touch downed lines or standing water near transformers.",
+        "If you must run a portable generator outdoors after a storm, place it on level ground at least 20 feet from every door, window, and garage vent—pointing the exhaust away from the house—and never plug it directly into a wall dryer outlet ('backfeeding'), which can electrocute utility lineworkers restoring your neighborhood."
+      ],
+      [
+        "6. Seasonal Audit: June 1 & November 30 Checkpoints",
+        "Inspect evacuation kits twice annually: June 1 at the start of Atlantic hurricane season and November 30 at season close. Replace expired snacks and medications, test tire pressure on spare tires, top off jump-starter packs, and verify local county evacuation zone maps (Zones A–E) because flood boundaries update regularly."
+      ]
+    ],
+    "faqs": [
+      [
+        "When should I finalize my hurricane go-bag?",
+        "Stage your core bag by June 1 at the start of Atlantic hurricane season and top off water, fuel, and battery banks as soon as a Tropical Storm or Hurricane Watch is issued."
+      ],
+      [
+        "How much cash should I pack in a hurricane go-bag?",
+        "Pack $100–$300 in small bills ($1s, $5s, $10s, $20s) because card readers, cellular POS terminals, and ATMs routinely go offline for days after landfall."
+      ],
+      [
+        "How deep is too deep to drive through floodwater?",
+        "Per NWS Turn Around Don't Drown rules, 12 inches of rushing water can float a small car and 18–24 inches can carry away an SUV. Never drive into flooded roadways."
+      ],
+      [
+        "What documents belong in a waterproof evacuation pouch?",
+        "Driver's licenses, passports, homeowners/renters & flood insurance declarations, prescription lists, property deed/lease, and pet vaccination certificates."
+      ],
+      [
+        "How do I track live hurricane warnings if cell data drops?",
+        "Open /alerts.html on your phone before the storm hits to cache your state's latest NWS alerts and run the 72-hour checklist offline."
+      ]
+    ]
+  },
+  "winter-freeze-ice-storm-home-survival-kit": {
+    "methodology": "Grounded in Red Cross and FEMA cold-weather shelter guidelines, battery cold-soak chemistry data (-20°F to 32°F), plumbing freeze thresholds (20°F sustained), and CDC indoor carbon monoxide prevention rules.",
+    "sizing_title": "Cold-Weather Battery Drop & Indoor Freeze Timeline",
+    "sizing_intro": "Sub-zero blackouts degrade both human shelter warmth and battery chemistry simultaneously. Plan around how rapidly indoor temperatures fall and how much cold reduces available cranking and phone battery capacity.",
+    "sizing_headers": [
+      "Ambient Temp",
+      "Battery Capacity Impact",
+      "Home Plumbing & Heat Risk",
+      "Critical Mitigation Action"
+    ],
+    "sizing_rows": [
+      [
+        "32°F (0°C) — Freezing Rain",
+        "~10–15% Li-ion loss",
+        "Ice accumulation snaps tree limbs & overhead power lines.",
+        "Charge all stations & phones to 100%; disconnect outdoor hoses."
+      ],
+      [
+        "20°F (-7°C) — Pipe Danger Zone",
+        "~20–25% capacity loss",
+        "Uninsulated exterior-wall pipes can freeze within 6–12 hours without heat.",
+        "Open under-sink cabinets; drip cold & hot faucets at slow trickle."
+      ],
+      [
+        "0°F (-18°C) — Severe Cold",
+        "~35–40% lead-acid crank loss",
+        "Unheated homes drop toward 45°F in 12–18 hours.",
+        "Close off unused rooms; establish 1 insulated interior warm room."
+      ],
+      [
+        "-20°F (-29°C) — Polar Vortex",
+        "Up to 50% crank loss; LiFePO4 won't charge cold",
+        "Frozen pipes risk bursting during subsequent thaw.",
+        "Keep phone banks inside coat pockets; stage 4-in-1 jump starter indoors."
+      ]
+    ],
+    "benchmarks_title": "Multi-Brand U.S. Winter Blackout Gear Comparison",
+    "benchmarks_intro": "Winter outages demand cold-tolerant vehicle starters, safe outdoor boiling gear for warm liquids, and indoor-safe battery reserves. Here is how our partner kit compares against common U.S. hardware options.",
+    "benchmarks_headers": [
+      "Model / Brand",
+      "Winter Blackout Role",
+      "Key Advantage",
+      "Cold-Weather Trade-Off",
+      "Recommended Placement"
+    ],
+    "benchmarks_rows": [
+      [
+        "Auvely® Emergency Power Bank (EleSurvivor)",
+        "Personal Phone & Alert Power",
+        "Compact ~100 Wh reserve fits inside a warm coat pocket ($49.99).",
+        "Must stay above 32°F during recharging.",
+        "Inside warm-room sleeping bag or pocket (#recommended-picks)."
+      ],
+      [
+        "VoltSafe 4-in-1 Jump Starter (EleSurvivor)",
+        "Sub-Zero Vehicle Recovery",
+        "Cranks sluggish frozen car batteries + inflates low winter tires ($99.99).",
+        "Store inside hallway closet overnight during polar vortexes for peak crank amps.",
+        "Indoor mudroom or trunk (#recommended-picks)."
+      ],
+      [
+        "Avero StormStove (EleSurvivor)",
+        "Hot Liquids & Water Boiling",
+        "Boils water for tea, soup, and boil-water notices outdoors at $59.99.",
+        "Strictly outdoor use—never bring inside.",
+        "Covered outdoor patio or porch (#recommended-picks)."
+      ],
+      [
+        "HIGHCOUNTRY COOK SYSTEM (EleSurvivor)",
+        "Multi-Day Family Hot Meals",
+        "High-volume boiling & warm meal prep for 2–6 people ($199.00).",
+        "Requires sheltered outdoor cooking area away from snowdrifts.",
+        "Garage staging tote for outdoor use (#recommended-picks)."
+      ],
+      [
+        "Jetboil Flash / NOCO Boost GB40",
+        "Fast Solo Boil / Compact Jump",
+        "Jetboil boils 0.5L fast in calm air; NOCO GB40 is ultra-compact.",
+        "Isobutane canisters lose pressure below 20°F; GB40 lacks tire air pump.",
+        "Good solo backpack supplement above 20°F."
+      ]
+    ],
+    "sections": [
+      [
+        "1. Building the Single Insulated Warm Room",
+        "Trying to keep an entire 2,000-square-foot home warm without furnace power is impossible. Instead, pick one small interior room—preferably on the sunny south side with minimal exterior windows—and close all doors to unused bedrooms and hallways. Hang heavy wool blankets or quilts over windows and drafty door frames, lay rugs or extra comforters over bare floors, and pitch a small indoor camping tent over a mattress if temperatures plunge below freezing; trapping body heat inside a tent raises micro-climate warmth by 10°F to 15°F safely with zero fuel.",
+        "Dress in three dry breathable layers (moisture-wicking base, fleece/wool mid-layer, windproof outer shell), wear knit hats even while sleeping, and change out of damp socks immediately to prevent rapid heat loss."
+      ],
+      [
+        "2. Preventing Burst Pipes When Furnace Power Fails",
+        "Once indoor temperatures drop toward 32°F, burst water pipes cause more long-term financial damage than the blackout itself. Before power fails or immediately as heat drops, disconnect all exterior garden hoses, open kitchen and bathroom vanity cabinet doors so warmer room air circulates around plumbing, and set faucets along exterior walls to a slow, steady pencil-lead drip (both hot and cold lines).",
+        "Locate your home's main water shutoff valve with a flashlight *before* a freeze hits and keep an adjustable wrench nearby. If indoor temps approach 32°F and restoration is days away, shut off the main valve and open the lowest faucet in the basement or ground floor to drain standing line pressure.",
+        "Do not overlook exterior crawlspace vents, garage water softeners, and attic tankless water heaters—all three freeze hours before interior kitchen pipes. Foam pipe sleeves ($2 per six-foot stick at hardware stores) and insulated outdoor faucet covers installed in November prevent thousands of dollars in burst-copper or PEX repairs when grid heat drops during a multi-day ice storm."
+      ],
+      [
+        "3. Zero-Tolerance Carbon Monoxide Rules During Ice Storms",
+        "Every major U.S. winter freeze triggers tragic hospitalizations from families bringing charcoal grills, propane patio heaters, or gas camp stoves into living rooms, kitchens, or attached garages for warmth. Combustion equipment emits lethal carbon monoxide even with a window cracked an inch. Keep all fuel-burning stoves and generators strictly outdoors at least 20 feet from windows, doors, and soffit vents, and verify battery-powered CO alarms on every floor.",
+        "Verify that your home's carbon monoxide alarms use replaceable 9V or AA backup batteries—or sealed 10-year lithium cells—rather than hardwired 120V AC-only power. Test every unit monthly, and immediately evacuate to fresh outdoor air and call 911 if any alarm sounds or family members experience sudden headaches, dizziness, or nausea during a winter outage."
+      ],
+      [
+        "4. Hot Liquids and Safe Outdoor Winter Boiling",
+        "Warm water, broth, coffee, and hot meals keep core body temperature and family morale steady during multi-day freezes. Stage your outdoor storm stove or family cook system on a clear, snow-free patio table shielded from direct wind gusts, use insulated thermoses to bring boiling water indoors for tea and dehydrated meals, and never run fuel stoves inside tents or garages."
+      ],
+      [
+        "5. Cold-Soak Battery Management & Vehicle Recovery",
+        "At 0°F, a standard car battery loses roughly 35% to 40% of its cold-cranking power while thick engine oil demands far more torque to turn over. Bring your 4-in-1 vehicle jump starter indoors into the warm room so its lithium cells stay at 60°F+ until you walk out to start the car, and keep personal smartphone power banks inside an inner coat pocket.",
+        "Similarly, avoid trying to jump-start a frozen car using thin, corroded booster cables from a stranger's vehicle in icy traffic. A dedicated 4-in-1 jump starter delivers instant peak amperage safely with reverse-polarity protection, inflates tires that lose 1 PSI for every 10°F temperature drop, and illuminates dark icy driveways with an integrated LED floodlight."
+      ],
+      [
+        "6. Post-Thaw Safety Inspection",
+        "As temperatures climb back above 32°F and utility power returns, turn off space heaters and high-draw appliances temporarily so simultaneous circuit surges do not trip breakers. Listen carefully near exterior walls for hissing water lines as frozen sections thaw, and inspect refrigerators/freezers with a food thermometer—discarding perishables held above 40°F for more than two hours."
+      ]
+    ],
+    "faqs": [
+      [
+        "How do I prevent pipes from freezing during a winter blackout?",
+        "Disconnect outdoor hoses, open under-sink cabinet doors, wrap exposed garage/crawlspace pipes, and let faucets on exterior walls drip slowly."
+      ],
+      [
+        "Why do phones and car batteries die faster in freezing weather?",
+        "Cold slows electrochemical reactions inside lithium-ion and lead-acid batteries, reducing available voltage and cranking capacity by 30–50% until warmed."
+      ],
+      [
+        "Is it safe to run a camp stove or charcoal grill inside for heat?",
+        "Never. Indoor combustion produces lethal, odorless carbon monoxide. Always cook outdoors in open air and use layered insulation and a warm room indoors."
+      ],
+      [
+        "How do I keep a warm room comfortable without electricity?",
+        "Close off unused rooms, drape blankets over windows, sleep in layered wool/synthetic bedding, and consider pitching an indoor pop-up tent to trap body heat."
+      ],
+      [
+        "When should I shut off my home's main water valve during a freeze outage?",
+        "If indoor temperatures fall near 32°F and utility restoration is expected to take more than 24 hours, shut off the main valve and drain pipes from the lowest faucet."
+      ]
+    ]
+  }
+}

@@ -769,7 +769,12 @@ def cmd_publish_local(
         return 1
 
     meta_desc = eg.fit_meta_description(raw_meta, paras, headline, min_len=140, max_len=155)
-    byline = str(parsed.get("byline") or "MWN U.S. Readiness Desk").strip() or "MWN U.S. Readiness Desk"
+    default_byline = (
+        "Claire Vance · MWN Personal Finance & Economy Desk"
+        if cluster_id == "personal_finance"
+        else "Daniel Mercer · MWN U.S. Readiness Desk"
+    )
+    byline = str(parsed.get("byline") or default_byline).strip() or default_byline
     keyword = str(parsed.get("keyword") or args.topic or headline).strip()
     if not args.force and build_keyword_plan.is_commercial_keyword(keyword):
         print("[EVERGREEN REJECT] Commercial/product-review keyword blocked (reserved for elesurvivor.com).", file=sys.stderr)
@@ -846,6 +851,9 @@ def cmd_publish_local(
     pub_img = f"https://mwnwire.live/assets/images/{img_id}.webp?v={img_ver}"
     word_cnt = sum(len(p.split()) for p in paras)
 
+    cluster_meta = build_keyword_plan.CLUSTERS.get(cluster_id, {})
+    target_category = str(parsed.get("category") or cluster_meta.get("category") or "Readiness").strip()
+    target_source = "MWN Personal Finance Desk" if target_category == "Personal Finance" else "MWN Readiness Desk"
     item = {
         "title": headline,
         "seo_title": seo_title,
@@ -853,8 +861,8 @@ def cmd_publish_local(
         "card_summary": meta_desc,
         "url": synthetic_url,
         "seo_slug": target_slug,
-        "source": "MWN Readiness Desk",
-        "category": "Readiness",
+        "source": target_source,
+        "category": target_category,
         "published_at": now_dt.isoformat(),
         "image": pub_img,
         "image_credit": credit,

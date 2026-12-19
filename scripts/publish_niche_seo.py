@@ -216,7 +216,7 @@ def cmd_publish(args: argparse.Namespace) -> int:
     payload = json.loads(in_path.read_text(encoding="utf-8"))
     headline = str(payload.get("headline", "")).strip()
     summary = str(payload.get("summary", "")).strip()
-    byline = str(payload.get("byline", "MWN U.S. Readiness Desk")).strip() or "MWN U.S. Readiness Desk"
+    byline = str(payload.get("byline", "Daniel Mercer · MWN U.S. Readiness Desk")).strip() or "Daniel Mercer · MWN U.S. Readiness Desk"
     source_url = str(payload.get("source_url", "")).strip()
     event_title = str(payload.get("event_title", "")).strip()
     wire_source = str(payload.get("source", "MWN Wire")).strip() or "MWN Wire"

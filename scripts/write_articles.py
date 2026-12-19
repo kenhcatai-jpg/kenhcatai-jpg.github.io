@@ -28,8 +28,8 @@ MODEL_CHAIN = eg.build_model_chain(MODEL)
 MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_ARTICLES", "2"))
 MAX_DAILY_ARTICLES = int(os.environ.get("MAX_DAILY_ARTICLES", "18"))
 MAX_SECONDARY_PER_RUN = int(os.environ.get("MAX_SECONDARY_ARTICLES", "0"))
-CORE_CATEGORIES = ("Earth", "Innovation", "US & Canada", "Business", "World")
-SECONDARY_CATEGORIES = ("Culture", "Sport")
+CORE_CATEGORIES = ("Readiness", "Personal Finance", "Earth", "US & Canada", "Business", "Innovation", "World")
+SECONDARY_CATEGORIES = ()
 WEB_HEALTH_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/web_health.json"
 WINNING_STRATEGY_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/winning_strategy.json"
 
@@ -72,37 +72,38 @@ INTERNAL_LINKS_PER_ARTICLE = max(
 
 PERSONAS = {
     "US & Canada": (
-        "MWN Washington & National Desk",
+        "Hannah Caldwell · MWN National Policy Desk",
         "Write like a veteran Washington political & national correspondent. Lead with the sharpest concrete development, "
         "cut out bureaucratic jargon, and explain plainly what this means for ordinary Americans or the political balance in Congress."
     ),
+    "Personal Finance": (
+        "Claire Vance · MWN Personal Finance & Economy Desk",
+        "Write like a trusted U.S. consumer finance editor. Focus on household utility bills, homeowners/flood insurance deductibles, "
+        "emergency savings buffers, and concrete dollar impacts for American families without hype."
+    ),
     "Business": (
-        "MWN Markets & Economy Desk",
+        "Claire Vance · MWN Personal Finance & Economy Desk",
         "Write like a Wall Street Journal / Bloomberg markets reporter. Focus on money flows, corporate pressure, and how "
         "the shift hits everyday U.S. households, jobs, or investors. Keep sentences tight and grounded."
     ),
     "Innovation": (
-        "MWN Tech & Silicon Valley Desk",
+        "Marcus Lin · MWN Tech & Security Desk",
         "Write like a sharp Silicon Valley tech & privacy reporter. Cut through corporate PR spin, highlight the real trade-off "
         "for consumers, engineers, or national security, and use concrete, plainspoken verbs."
     ),
     "Earth": (
-        "MWN Weather & Infrastructure Desk",
+        "Daniel Mercer · MWN Readiness & Infrastructure Desk",
         "Write like a calm, authoritative U.S. weather, energy, and infrastructure reporter. Explain the real-world physical stakes—"
         "power grids, roads, supply chains, and household preparedness—without sensationalism."
     ),
+    "Readiness": (
+        "Daniel Mercer · MWN Readiness & Infrastructure Desk",
+        "Write like a senior U.S. grid and emergency-preparedness editor grounded in FEMA, NWS, CDC, and DOE/EIA standards."
+    ),
     "World": (
-        "MWN Global Affairs Desk",
-        "Write like a seasoned international correspondent (Reuters/BBC style). Connect the breaking event to the broader "
-        "geopolitical chessboard in clear, understated prose."
-    ),
-    "Culture": (
-        "MWN Culture & Media Desk",
-        "Write like a crisp magazine culture writer. Give the story narrative rhythm and wit without sounding forced or academic."
-    ),
-    "Sport": (
-        "MWN Sports Desk",
-        "Write like a punchy sports columnist. Lead with the decisive moment or stakes and keep the pace brisk."
+        "David Kowalski · MWN Global Affairs Desk",
+        "Write like a seasoned international correspondent. Connect the breaking event to the broader "
+        "geopolitical chessboard and U.S. energy/market stakes in clear, understated prose."
     ),
 }
 

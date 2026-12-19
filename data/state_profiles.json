@@ -1,0 +1,558 @@
+{
+  "AL": {
+    "utilities": [
+      {"name": "Alabama Power (Southern Co.)", "phone": "1-800-888-2726", "url": "https://outagemap.alabamapower.com/", "coverage": "Central & Southern Alabama (Birmingham, Mobile, Montgomery)"},
+      {"name": "Huntsville Utilities / TVA Local", "phone": "256-535-4448", "url": "https://www.hsvutil.org/outage-center/", "coverage": "Tennessee Valley & Madison County"}
+    ],
+    "em_agency": {"name": "Alabama Emergency Management Agency (AEMA)", "url": "https://ema.alabama.gov/"},
+    "nws_offices": "NWS Birmingham, Huntsville, Mobile/Pensacola",
+    "key_counties": "Jefferson, Mobile, Madison, Montgomery, Baldwin, Tuscaloosa",
+    "peak_seasons": "March–May & Nov–Dec Dixie Alley nocturnal tornadoes; June–Nov Gulf hurricanes",
+    "local_brief": "Alabama sits at the core of Dixie Alley, where fast-moving spring and late-autumn supercells frequently strike after midnight across Jefferson, Tuscaloosa, and Madison counties. Coastal Baldwin and Mobile counties also face Gulf tropical storm surge and multi-day feeder outages along pine-lined corridors. Because nocturnal tornado warnings leave minimal reaction time, households should keep NOAA weather radios charged inside interior hallways, stage sturdy shoes and helmets in storm closets, and maintain 72-hour potable water when heavy rain saturates clay soil."
+  },
+  "AK": {
+    "utilities": [
+      {"name": "Chugach Electric Association", "phone": "907-762-7888", "url": "https://www.chugachelectric.com/outage-center", "coverage": "Anchorage Bowl, Mat-Su & Turnagain Arm"},
+      {"name": "Golden Valley Electric (GVEA)", "phone": "1-800-770-4832", "url": "https://www.gvea.com/outages/", "coverage": "Fairbanks, Interior & Denali Borough"},
+      {"name": "Alaska Electric Light & Power", "phone": "907-586-2222", "url": "https://www.aelp.com/", "coverage": "Juneau & Southeast Coast"}
+    ],
+    "em_agency": {"name": "Alaska Division of Homeland Security & Emergency Management", "url": "https://ready.alaska.gov/"},
+    "nws_offices": "NWS Anchorage, Fairbanks, Juneau",
+    "key_counties": "Anchorage Municipality, Fairbanks North Star, Matanuska-Susitna, Kenai Peninsula, Juneau",
+    "peak_seasons": "Oct–April sub-zero Arctic blizzards & Chinook windstorms; year-round seismic events",
+    "local_brief": "Alaska operates on isolated regional grids—principally the Railbelt corridor between Fairbanks and Homer—with zero interstate high-voltage tie lines to the Lower 48. Extreme -30°F interior cold snaps, coastal hurricane-force windstorms along Cook Inlet, and active Cook Inlet seismic faults can sever rural feeders for days. Keep lithium power banks inside warm interior rooms (sub-zero cold halts charging), stage a 4-in-1 vehicle jump starter indoors overnight, and maintain 72+ hours of off-grid boiling and thermal shelter gear."
+  },
+  "AZ": {
+    "utilities": [
+      {"name": "Arizona Public Service (APS)", "phone": "602-371-7171", "url": "https://outagemap.aps.com/", "coverage": "Phoenix Metro, Flagstaff, Yuma & Rural Counties"},
+      {"name": "Salt River Project (SRP)", "phone": "602-236-8811", "url": "https://myaccount.srpnet.com/power/outages", "coverage": "Central Valley (Mesa, Tempe, Scottsdale, Chandler)"},
+      {"name": "Tucson Electric Power (TEP)", "phone": "520-623-7711", "url": "https://www.tep.com/outages/", "coverage": "Pima County & Tucson Metro"}
+    ],
+    "em_agency": {"name": "Arizona Department of Emergency & Military Affairs (DEMA)", "url": "https://dema.az.gov/"},
+    "nws_offices": "NWS Phoenix, Tucson, Flagstaff",
+    "key_counties": "Maricopa, Pima, Pinal, Yavapai, Coconino, Yuma",
+    "peak_seasons": "June–Sept 115°F+ desert heat domes & July–Sept monsoon microbursts; Dec–Feb high-country snow",
+    "local_brief": "Arizona power risks center on extreme Maricopa and Pima county heatwaves paired with violent summer monsoon microbursts that snap transmission poles and kick up blinding haboob dust walls. Losing air conditioning when afternoon highs top 112°F creates rapid indoor heat-illness danger, especially for older adults. Double FEMA's baseline to two gallons of drinking water per person daily, freeze solid ice blocks in spare freezer space ahead of monsoon watches, and verify cooling-center locations in Phoenix or Tucson before peak-load advisories."
+  },
+  "AR": {
+    "utilities": [
+      {"name": "Entergy Arkansas", "phone": "1-800-968-8243", "url": "https://www.etrviewoutage.com/map?state=AR", "coverage": "Little Rock, Pine Bluff, Jonesboro & Eastern Delta"},
+      {"name": "OG&E / SWEPCO Arkansas", "phone": "1-888-216-3523", "url": "https://www.swepco.com/outages/", "coverage": "Northwest Arkansas, Fort Smith & Texarkana"}
+    ],
+    "em_agency": {"name": "Arkansas Division of Emergency Management (ADEM)", "url": "https://www.dps.arkansas.gov/emergency-management/"},
+    "nws_offices": "NWS Little Rock, Tulsa, Shreveport, Memphis",
+    "key_counties": "Pulaski, Benton, Washington, Sebastian, Craighead, Faulkner",
+    "peak_seasons": "March–June severe tornadoes & river flooding; Jan–Feb freezing rain ice glaze",
+    "local_brief": "Arkansas faces dual grid threats: spring supercell tornadoes sweeping from Northwest Arkansas across the Little Rock metro, and winter freezing-rain events that coat Ozark hillslopes and rural distribution lines in heavy ice. Rural electric cooperatives across wooded valleys can require 48 to 96 hours for crew access after ice storms. Keep 72-hour potable water ready for boil-water advisories, charge USB alert banks ahead of severe watches, and store waterproof insurance copies in storm shelters."
+  },
+  "CA": {
+    "utilities": [
+      {"name": "Pacific Gas & Electric (PG&E)", "phone": "1-800-743-5002", "url": "https://pgealerts.alerts.pge.com/outage-tools/outage-map/", "coverage": "Northern & Central California (Bay Area, Sacramento, Sierra)"},
+      {"name": "Southern California Edison (SCE)", "phone": "1-800-611-1911", "url": "https://www.sce.com/outage-center/check-outage-status", "coverage": "Greater Los Angeles, Inland Empire & Central Coast"},
+      {"name": "San Diego Gas & Electric (SDG&E)", "phone": "1-800-411-7343", "url": "https://www.sdge.com/residential/customer-service/outage-center/outage-map", "coverage": "San Diego & Southern Orange Counties"}
+    ],
+    "em_agency": {"name": "California Governor's Office of Emergency Services (Cal OES)", "url": "https://www.caloes.ca.gov/"},
+    "nws_offices": "NWS San Francisco/Monterey, Los Angeles/Oxnard, San Diego, Sacramento",
+    "key_counties": "Los Angeles, San Diego, Orange, Riverside, Santa Clara, Alameda, Sacramento",
+    "peak_seasons": "Aug–Nov Diablo/Santa Ana PSPS wildfire shutoffs; Dec–March atmospheric river floods; year-round earthquakes",
+    "local_brief": "California residents face proactive Public Safety Power Shutoffs (PSPS) whenever Diablo or Santa Ana winds dry out foothill brush, cutting electricity for 24 to 72 hours across PG&E, SCE, and SDG&E circuits to prevent wildfire ignitions. Winter atmospheric rivers also trigger mudslides and coastal line damage, while seismic faults threaten gas and water mains year-round. Keep N95 smoke masks, at least 100 Wh of battery reserve per adult, and vehicle fuel above half-tank during Red Flag warnings."
+  },
+  "CO": {
+    "utilities": [
+      {"name": "Xcel Energy Colorado", "phone": "1-800-895-1999", "url": "https://www.outagemap-xcelenergy.com/", "coverage": "Denver Metro, Boulder, Front Range & Mountain Valleys"},
+      {"name": "Colorado Springs Utilities", "phone": "719-448-4800", "url": "https://www.csu.org/Pages/OutageMap.aspx", "coverage": "El Paso County & Pikes Peak Region"}
+    ],
+    "em_agency": {"name": "Colorado Division of Homeland Security & Emergency Management", "url": "https://dhsem.colorado.gov/"},
+    "nws_offices": "NWS Denver/Boulder, Pueblo, Grand Junction",
+    "key_counties": "Denver, El Paso, Arapahoe, Jefferson, Adams, Larimer, Boulder",
+    "peak_seasons": "Oct–May Front Range blizzards & high-wind PSPS; June–Oct mountain wildfires & hailstorms",
+    "local_brief": "Colorado's Front Range experiences abrupt spring upslope blizzards and Chinook windstorms exceeding 80 mph that snap power lines from Fort Collins to Colorado Springs, alongside high-wind wildfire shutoffs along the foothills. Above 6,500 feet elevation, CDC guidance requires boiling emergency water for three full minutes rather than one minute due to lower boiling temperatures. Keep cold-weather vehicle jump-starters indoors during arctic fronts and maintain interior pipe-freeze protection."
+  },
+  "CT": {
+    "utilities": [
+      {"name": "Eversource Connecticut", "phone": "1-800-286-2000", "url": "https://outagemap.eversource.com/", "coverage": "Hartford, Fairfield, New Haven & Eastern CT"},
+      {"name": "United Illuminating (UI)", "phone": "1-800-722-5584", "url": "https://www.uinet.com/outages", "coverage": "New Haven & Bridgeport Metro Corridor"}
+    ],
+    "em_agency": {"name": "CT Division of Emergency Management & Homeland Security", "url": "https://portal.ct.gov/DEMHS"},
+    "nws_offices": "NWS Boston/Norton, New York/Upton, Albany",
+    "key_counties": "Fairfield, Hartford, New Haven, New London, Litchfield",
+    "peak_seasons": "Nov–March Nor'easters & ice storms; Aug–Oct coastal tropical storm wind damage",
+    "local_brief": "Connecticut's dense hardwood tree canopy makes overhead distribution feeders especially vulnerable to heavy wet snow, freezing rain, and autumn tropical remnants along Long Island Sound. Rural towns in Litchfield and Windham counties frequently rely on private electric well pumps—meaning a grid outage instantly cuts household running water. Stage 72-hour bottled water reserves, protect basement pipes from freezing, and charge USB battery banks ahead of ISO-NE winter storm watches."
+  },
+  "DE": {
+    "utilities": [
+      {"name": "Delmarva Power", "phone": "1-800-898-8042", "url": "https://www.delmarva.com/Outages/CheckOutageStatus/", "coverage": "New Castle, Kent & Sussex Counties"},
+      {"name": "Delaware Electric Cooperative", "phone": "1-855-332-9090", "url": "https://www.delaware.coop/outage-center", "coverage": "Central & Southern Rural Sussex/Kent"}
+    ],
+    "em_agency": {"name": "Delaware Emergency Management Agency (DEMA)", "url": "https://dema.delaware.gov/"},
+    "nws_offices": "NWS Philadelphia/Mount Holly",
+    "key_counties": "New Castle, Sussex, Kent",
+    "peak_seasons": "Aug–Nov coastal hurricanes & tidal Nor'easters; Jan–Feb winter ice/wind events",
+    "local_brief": "Delaware's low-lying Delmarva Peninsula geography exposes Sussex and Kent coastal communities to tidal flooding along Route 1 and bayshore roads during Nor'easters and tropical systems, while northern New Castle County experiences summer PJM heat peaks and winter ice. Pack waterproof insurance pouches, keep vehicle fuel topped off before coastal flood advisories, and never drive across salt-water tidal inundation."
+  },
+  "DC": {
+    "utilities": [
+      {"name": "Pepco (Potomac Electric Power Co.)", "phone": "1-877-737-2662", "url": "https://www.pepco.com/Outages/CheckOutageStatus/", "coverage": "All 8 Wards of the District of Columbia"}
+    ],
+    "em_agency": {"name": "DC Homeland Security and Emergency Management Agency (HSEMA)", "url": "https://hsema.dc.gov/"},
+    "nws_offices": "NWS Baltimore/Washington (Sterling, VA)",
+    "key_counties": "District of Columbia (Wards 1–8)",
+    "peak_seasons": "June–Aug PJM heat-wave peaks & derechos; Jan–Feb ice & sleet storms",
+    "local_brief": "Washington, D.C. households primarily live in apartments, rowhouses, and condos where fuel-burning generators are unsafe and prohibited. While downtown underground networks stay resilient, outer wards with overhead lines face summer derecho wind damage and winter ice outages; additionally, high-rise apartments above four floors lose tap water pressure if building booster pumps lose power. Keep compact LiFePO4/USB battery backups, sealed 1-gallon water jugs, and no-cook 72-hour rations indoors."
+  },
+  "FL": {
+    "utilities": [
+      {"name": "Florida Power & Light (FPL)", "phone": "1-800-468-8243", "url": "https://www.fplmaps.com/", "coverage": "East Coast, South Florida, Southwest & Panhandle"},
+      {"name": "Duke Energy Florida", "phone": "1-800-228-8485", "url": "https://outagemap.duke-energy.com/#/current-outages/fl", "coverage": "Central Florida, Orlando Metro & Pinellas/Gulf Coast"},
+      {"name": "Tampa Electric (TECO)", "phone": "1-877-588-1010", "url": "https://outage.tecoenergy.com/", "coverage": "Hillsborough & Tampa Bay Metro"}
+    ],
+    "em_agency": {"name": "Florida Division of Emergency Management (FDEM)", "url": "https://www.floridadisaster.org/"},
+    "nws_offices": "NWS Miami, Tampa Bay, Jacksonville, Tallahassee, Melbourne, Key West",
+    "key_counties": "Miami-Dade, Broward, Palm Beach, Hillsborough, Orange, Pinellas, Lee, Duval",
+    "peak_seasons": "June 1–Nov 30 Atlantic & Gulf hurricane season; May–Sept daily lightning & flash floods",
+    "local_brief": "Florida carries the nation's highest hurricane landfall risk across both the Gulf and Atlantic coastlines, often triggering multi-day blackouts in 95°F+ post-storm humidity. Because floodwater frequently knocks out municipal lift stations and triggers boil-water orders across coastal counties, store 3 to 5 days of sealed drinking water, fill fuel tanks before Hurricane Watches trigger highway shortages, and keep $200 in small bills plus waterproof insurance documents ready for Zone A–C evacuations."
+  },
+  "GA": {
+    "utilities": [
+      {"name": "Georgia Power (Southern Co.)", "phone": "1-888-891-0938", "url": "https://outagemap.georgiapower.com/", "coverage": "Atlanta Metro, Macon, Augusta, Savannah & Statewide"},
+      {"name": "Georgia EMC (Jackson, Cobb, Walton)", "phone": "Local EMC Dispatch", "url": "https://georgiaemc.com/page/outages", "coverage": "Suburban & Rural Electric Cooperatives"}
+    ],
+    "em_agency": {"name": "Georgia Emergency Management & Homeland Security (GEMA)", "url": "https://gema.georgia.gov/"},
+    "nws_offices": "NWS Peachtree City/Atlanta, Jacksonville, Charleston, Tallahassee",
+    "key_counties": "Fulton, Gwinnett, Cobb, DeKalb, Chatham, Clayton, Richmond",
+    "peak_seasons": "March–May severe thunderstorms & tornadoes; Aug–Oct inland tropical winds; Jan–Feb ice glazing",
+    "local_brief": "Georgia's dense pine forests across metro Atlanta and central counties topple into overhead lines during both inland hurricane remnants and winter freezing-rain events. Savannah and Chatham County coastal zones also face hurricane evacuation orders along I-16. Maintain charged USB power banks for overnight tornado warnings, pack an evacuation go-bag if near the coast, and keep outdoor boiling gear ready for post-storm utility restoration."
+  },
+  "HI": {
+    "utilities": [
+      {"name": "Hawaiian Electric (HECO / MECO / HELCO)", "phone": "1-855-304-1212", "url": "https://www.hawaiianelectric.com/safety-and-outages/power-outages", "coverage": "Oahu, Maui, Hawaii Island, Lanai & Molokai"},
+      {"name": "Kaua'i Island Utility Cooperative (KIUC)", "phone": "808-246-4300", "url": "https://website.kiuc.coop/outage-center", "coverage": "Kauai"}
+    ],
+    "em_agency": {"name": "Hawaii Emergency Management Agency (HI-EMA)", "url": "https://dod.hawaii.gov/hiema/"},
+    "nws_offices": "NWS Honolulu (Central Pacific Hurricane Center)",
+    "key_counties": "Honolulu, Hawaii County, Maui, Kauai",
+    "peak_seasons": "June–Nov Central Pacific hurricane season; year-round Kona winds, wildfires & tsunami alerts",
+    "local_brief": "Every island in Hawaii runs on an isolated microgrid with zero mainland interconnect—meaning maritime shipping delays can extend supply shortages far longer than continental storms. FEMA and HI-EMA recommend island residents maintain 14 days of food and water rather than just 72 hours, alongside N95 masks for wildfire smoke and portable battery banks kept topped off throughout hurricane and Kona-wind advisories."
+  },
+  "ID": {
+    "utilities": [
+      {"name": "Idaho Power", "phone": "1-800-488-6151", "url": "https://www.idahopower.com/outages-safety/outages/map/", "coverage": "Treasure Valley (Boise), Twin Falls, Pocatello"},
+      {"name": "Avista / Rocky Mountain Power", "phone": "1-800-227-9187", "url": "https://www.myavista.com/outages", "coverage": "Northern Panhandle & Eastern Idaho"}
+    ],
+    "em_agency": {"name": "Idaho Office of Emergency Management (IOEM)", "url": "https://ioem.idaho.gov/"},
+    "nws_offices": "NWS Boise, Pocatello, Spokane, Missoula",
+    "key_counties": "Ada, Canyon, Kootenai, Bonneville, Bannock, Twin Falls",
+    "peak_seasons": "Nov–March mountain blizzards & arctic inversions; July–Sept wildfires & high-wind outages",
+    "local_brief": "Idaho combines mountain winter blizzards across the Panhandle and Eastern Snake River Plain with late-summer wildfire smoke and windstorms across Ada and Canyon counties. Rural mountain roads close rapidly during winter storms, isolating homes for 48+ hours. Keep cold-weather jump starters inside your home or mudroom, store 72-hour potable water away from unheated garages, and pack N95 masks for wildfire air-quality events."
+  },
+  "IL": {
+    "utilities": [
+      {"name": "ComEd (Commonwealth Edison)", "phone": "1-800-334-7661", "url": "https://www.comed.com/Outages/CheckOutageStatus/", "coverage": "Chicago Metro & Northern Illinois"},
+      {"name": "Ameren Illinois", "phone": "1-800-755-5000", "url": "https://outagemap.ameren.com/", "coverage": "Central & Southern Illinois (Peoria, Springfield, Champaign)"}
+    ],
+    "em_agency": {"name": "Illinois Emergency Management Agency (IEMA-OHS)", "url": "https://iemaohs.illinois.gov/"},
+    "nws_offices": "NWS Chicago, Lincoln, St. Louis, Quad Cities, Paducah",
+    "key_counties": "Cook, DuPage, Lake, Will, Kane, Peoria, Sangamon",
+    "peak_seasons": "Dec–Feb polar vortex freezes & lake-effect snow; April–July derechos & tornadoes",
+    "local_brief": "Illinois straddles PJM in the Chicago ComEd territory and MISO downstate, exposing households to both severe summer derecho windstorms and sub-zero polar vortex cold snaps where indoor temperatures fall rapidly without furnace power. High-rise apartments in Cook County should maintain indoor battery-only backup for medical gear and phones, while single-family homes downstate need pipe-drip and sump-pump backup plans during spring floods."
+  },
+  "IN": {
+    "utilities": [
+      {"name": "AES Indiana", "phone": "317-261-8111", "url": "https://www.aesindiana.com/outage-map", "coverage": "Indianapolis & Marion County"},
+      {"name": "Duke Energy Indiana / I&M", "phone": "1-800-343-3525", "url": "https://outagemap.duke-energy.com/#/current-outages/in", "coverage": "Central, Southern & Northern Indiana (Fort Wayne, Bloomington)"}
+    ],
+    "em_agency": {"name": "Indiana Department of Homeland Security (IDHS)", "url": "https://www.in.gov/dhs/"},
+    "nws_offices": "NWS Indianapolis, Northern Indiana, Louisville, Chicago",
+    "key_counties": "Marion, Lake, Allen, Hamilton, St. Joseph, Vanderburgh",
+    "peak_seasons": "March–July tornadoes & severe windstorms; Dec–Feb ice storms & lake-effect blizzards",
+    "local_brief": "Indiana experiences fast-moving spring tornado outbreaks across central plains alongside heavy northern lake-effect snow and central ice storms that glaze rural lines. Keep basement storm-shelter kits stocked with charged USB power banks, sturdy shoes, and NOAA alert access overnight, and verify sump-pump battery backups before spring thunderstorm flooding."
+  },
+  "IA": {
+    "utilities": [
+      {"name": "MidAmerican Energy", "phone": "1-800-799-4443", "url": "https://www.midamericanenergy.com/OutageWatch/dsk.html", "coverage": "Des Moines, Davenport, Sioux City & Waterloo"},
+      {"name": "Alliant Energy Iowa", "phone": "1-800-255-4268", "url": "https://myaccount.alliantenergy.com/Portal/Outer/OutageMap.aspx", "coverage": "Cedar Rapids, Dubuque & Eastern/Central Iowa"}
+    ],
+    "em_agency": {"name": "Iowa Department of Homeland Security & Emergency Management", "url": "https://homelandsecurity.iowa.gov/"},
+    "nws_offices": "NWS Des Moines, Davenport/Quad Cities, Sioux Falls, Omaha",
+    "key_counties": "Polk, Linn, Scott, Johnson, Black Hawk, Woodbury",
+    "peak_seasons": "May–Aug derechos & severe tornadoes; Nov–March blizzards & -20°F windchills",
+    "local_brief": "Iowa's flat agricultural corridors experience intense summer derechos—widespread straight-line windstorms exceeding 80–100 mph that can flatten transmission towers across Linn and Polk counties—as well as brutal winter blizzards. Keep 72-hour potable water, cold-weather vehicle jump-starters, and single warm-room insulation ready for multi-day rural restoration windows."
+  },
+  "KS": {
+    "utilities": [
+      {"name": "Evergy (Kansas Central & Metro)", "phone": "1-800-544-4857", "url": "https://outagemap.evergy.com/", "coverage": "Wichita, Topeka, Kansas City Metro & Lawrence"}
+    ],
+    "em_agency": {"name": "Kansas Division of Emergency Management (KDEM)", "url": "https://www.kansastag.gov/KDEM.asp"},
+    "nws_offices": "NWS Wichita, Topeka, Dodge City, Goodland, Kansas City",
+    "key_counties": "Johnson, Sedgwick, Shawnee, Wyandotte, Douglas, Riley",
+    "peak_seasons": "April–June Tornado Alley supercells & giant hail; Dec–Feb plains ice & blizzard winds",
+    "local_brief": "Kansas sits squarely in Tornado Alley and the Southwest Power Pool (SPP) wind corridor, where violent spring supercells, tennis-ball hail, and winter ice storms routinely sever overhead feeders across Sedgwick and Shawnee counties. Keep a dedicated storm-shelter kit inside your basement or safe room containing charged USB banks, helmets, flashlights, and 72-hour bottled water."
+  },
+  "KY": {
+    "utilities": [
+      {"name": "LG&E and KU Energy", "phone": "1-800-331-7370", "url": "https://stormcenter.lge-ku.com/", "coverage": "Louisville, Lexington & Central/Western Kentucky"},
+      {"name": "Kentucky Power (AEP) / TVA Co-ops", "phone": "1-800-572-1113", "url": "https://outagemap.kentuckypower.com/", "coverage": "Eastern Appalachian Counties & South-Central KY"}
+    ],
+    "em_agency": {"name": "Kentucky Emergency Management (KYEM)", "url": "https://kyem.ky.gov/"},
+    "nws_offices": "NWS Louisville, Jackson, Paducah, Wilmington OH",
+    "key_counties": "Jefferson, Fayette, Kenton, Boone, Warren, Pike",
+    "peak_seasons": "March–May tornadoes & valley flash floods; Jan–Feb Appalachian ice storms",
+    "local_brief": "Kentucky faces severe valley flash flooding in eastern Appalachian hollows alongside damaging winter ice storms and spring tornadoes across Louisville and Western Kentucky. Flooded rural water systems frequently issue extended boil-water advisories; pair 72-hour sealed drinking water with outdoor boiling capability and never drive into flooded low-water crossings."
+  },
+  "LA": {
+    "utilities": [
+      {"name": "Entergy Louisiana & New Orleans", "phone": "1-800-968-8243", "url": "https://www.etrviewoutage.com/map?state=LA", "coverage": "New Orleans, Baton Rouge, Lake Charles & Statewide"},
+      {"name": "CLECO / SWEPCO Louisiana", "phone": "1-800-622-6537", "url": "https://www.cleco.com/outages", "coverage": "Alexandria, Shreveport & Central/NW Louisiana"}
+    ],
+    "em_agency": {"name": "Governor's Office of Homeland Security & Emergency Prep (GOHSEP)", "url": "https://gohsep.la.gov/"},
+    "nws_offices": "NWS New Orleans/Baton Rouge, Lake Charles, Shreveport",
+    "key_counties": "East Baton Rouge, Jefferson, Orleans, St. Tammany, Lafayette, Calcasieu",
+    "peak_seasons": "June–Nov Gulf hurricanes & storm surge; spring river flooding & severe storms",
+    "local_brief": "Louisiana's low-lying parishes face severe Gulf hurricane storm surge and prolonged multi-day blackouts in oppressive summer heat and humidity. When power fails across Orleans, Jefferson, or Calcasieu parishes, municipal drainage pumps and water treatment pressure can falter quickly. Stock 5+ days of drinking water, keep evacuation fuel above half-tank, and stage battery fans plus waterproof documents."
+  },
+  "ME": {
+    "utilities": [
+      {"name": "Central Maine Power (CMP)", "phone": "1-800-696-1000", "url": "https://outagemap.cmpco.com/", "coverage": "Portland, Augusta, Lewiston & Southern/Central Maine"},
+      {"name": "Versant Power", "phone": "1-855-363-7211", "url": "https://www.versantpower.com/outages/", "coverage": "Bangor, Aroostook & Northern/Eastern Maine"}
+    ],
+    "em_agency": {"name": "Maine Emergency Management Agency (MEMA)", "url": "https://www.maine.gov/mema/"},
+    "nws_offices": "NWS Gray/Portland, Caribou",
+    "key_counties": "Cumberland, York, Penobscot, Kennebec, Androscoggin, Aroostook",
+    "peak_seasons": "Nov–March heavy wet snow, ice storms & coastal wind Nor'easters",
+    "local_brief": "Maine leads New England in forest coverage per square mile, making rural and coastal distribution lines especially prone to multi-day outages during wet Nor'easters and ice storms. Many Maine homes rely on electric well pumps and oil/pellet boilers that stop running without 120V AC ignition power. Maintain extended cold-weather power reserves, safe outdoor water-boiling gear, and pipe-freeze drainage tools."
+  },
+  "MD": {
+    "utilities": [
+      {"name": "BGE (Baltimore Gas & Electric)", "phone": "1-877-778-2222", "url": "https://www.bge.com/Outages/CheckOutageStatus/", "coverage": "Baltimore Metro & Central Maryland"},
+      {"name": "Pepco / Potomac Edison", "phone": "1-877-737-2662", "url": "https://www.pepco.com/Outages/CheckOutageStatus/", "coverage": "Montgomery, Prince George's & Western Maryland"}
+    ],
+    "em_agency": {"name": "Maryland Department of Emergency Management (MDEM)", "url": "https://mdem.maryland.gov/"},
+    "nws_offices": "NWS Baltimore/Washington, Philadelphia/Mt. Holly, Wakefield",
+    "key_counties": "Montgomery, Prince George's, Baltimore County, Baltimore City, Anne Arundel, Howard",
+    "peak_seasons": "June–Aug PJM summer derechos; Aug–Oct Chesapeake tropical surge; Jan–Feb ice storms",
+    "local_brief": "Maryland's Chesapeake Bay corridor and densely wooded suburban counties inside PJM face summer heat-grid strain, fast-moving derecho windstorms, and coastal tidal surge. Keep 72-hour potable water, surge-protected medical/router battery backups, and waterproof emergency documents ready ahead of tropical or winter storm watches."
+  },
+  "MA": {
+    "utilities": [
+      {"name": "Eversource Massachusetts", "phone": "1-800-592-2000", "url": "https://outagemap.eversource.com/", "coverage": "Greater Boston, MetroWest, Cape Cod & Western MA"},
+      {"name": "National Grid Massachusetts", "phone": "1-800-465-1212", "url": "https://outagemap.ma.nationalgridus.com/", "coverage": "Worcester, North Shore, South Coast & Merrimack Valley"}
+    ],
+    "em_agency": {"name": "Massachusetts Emergency Management Agency (MEMA)", "url": "https://www.mass.gov/orgs/massachusetts-emergency-management-agency"},
+    "nws_offices": "NWS Boston/Norton, Albany",
+    "key_counties": "Middlesex, Worcester, Suffolk, Essex, Norfolk, Plymouth, Barnstable",
+    "peak_seasons": "Nov–March coastal Nor'easters, blizzards & ISO-NE winter gas-grid peaks",
+    "local_brief": "Massachusetts faces fierce coastal Nor'easters that lash Cape Cod, Plymouth, and the North Shore with 60+ mph winds and heavy wet snow, alongside ISO New England winter natural-gas pipeline constraints. Older New England homes lose indoor heat rapidly when power fails; prepare a single insulated warm room, drip exterior-wall faucets, and charge backup power banks early."
+  },
+  "MI": {
+    "utilities": [
+      {"name": "DTE Energy", "phone": "1-800-477-4747", "url": "https://outage.dteenergy.com/", "coverage": "Detroit Metro, Ann Arbor & Southeastern Michigan"},
+      {"name": "Consumers Energy", "phone": "1-800-477-5050", "url": "https://www.consumersenergy.com/outagemap", "coverage": "Grand Rapids, Lansing, Flint & Lower Peninsula"}
+    ],
+    "em_agency": {"name": "Michigan State Police Emergency Management (MSP/EMHSD)", "url": "https://www.michigan.gov/msp/divisions/emhsd"},
+    "nws_offices": "NWS Detroit/Pontiac, Grand Rapids, Gaylord, Marquette",
+    "key_counties": "Wayne, Oakland, Macomb, Kent, Genesee, Washtenaw",
+    "peak_seasons": "Dec–March ice storms & Great Lakes snow; June–Aug severe thunderstorm windstorms",
+    "local_brief": "Michigan frequently ranks among the top states for weather-driven multi-day distribution outages, driven by heavy freezing-rain ice glaze across Wayne, Oakland, and Kent counties and summer convective windstorms. Sub-zero winter outages quickly threaten unheated basement pipes and dead car batteries; store jump starters indoors, keep 72-hour water inside heated living space, and never run fuel stoves indoors."
+  },
+  "MN": {
+    "utilities": [
+      {"name": "Xcel Energy Minnesota", "phone": "1-800-895-1999", "url": "https://www.outagemap-xcelenergy.com/", "coverage": "Twin Cities Metro, St. Cloud & Southern MN"},
+      {"name": "Minnesota Power", "phone": "1-800-307-6937", "url": "https://www.mnpower.com/OutageCenter/", "coverage": "Duluth, Iron Range & Northeastern MN"}
+    ],
+    "em_agency": {"name": "MN Homeland Security & Emergency Management (HSEM)", "url": "https://dps.mn.gov/divisions/hsem/"},
+    "nws_offices": "NWS Twin Cities/Chanhassen, Duluth, Grand Forks, Sioux Falls",
+    "key_counties": "Hennepin, Ramsey, Dakota, Anoka, St. Louis, Olmsted",
+    "peak_seasons": "Nov–March polar vortex freezes & blizzards; May–Aug severe straight-line winds & tornadoes",
+    "local_brief": "Minnesota endures some of the coldest winter blackouts in the contiguous U.S., with polar vortex air masses pushing windchills below -35°F across Hennepin and St. Louis counties. Cold cuts car battery cranking power by up to 50% and drops unheated home temperatures fast. Establish an interior warm room with layered wool bedding, drip exterior faucets, and store portable batteries inside warm pockets."
+  },
+  "MS": {
+    "utilities": [
+      {"name": "Entergy Mississippi", "phone": "1-800-968-8243", "url": "https://www.etrviewoutage.com/map?state=MS", "coverage": "Jackson Metro, Vicksburg, Delta & Western MS"},
+      {"name": "Mississippi Power / TVA Co-ops", "phone": "1-800-487-3275", "url": "https://outagemap.mississippipower.com/", "coverage": "Gulf Coast (Biloxi, Gulfport) & Northern Counties"}
+    ],
+    "em_agency": {"name": "Mississippi Emergency Management Agency (MEMA)", "url": "https://www.msema.org/"},
+    "nws_offices": "NWS Jackson, Memphis, Mobile, New Orleans",
+    "key_counties": "Hinds, Harrison, DeSoto, Rankin, Madison, Jackson",
+    "peak_seasons": "March–May & Nov–Dec violent tornadoes; June–Nov Gulf Coast hurricanes",
+    "local_brief": "Mississippi faces dual catastrophic hazards: long-track Dixie Alley tornadoes across central and Delta counties and Gulf Coast hurricane surge in Harrison and Jackson counties. Rural electric cooperatives can face multi-day restoration after widespread timber blowdowns. Keep NOAA weather radios active overnight, stock 72+ hours of potable water, and keep vehicle evacuation kits ready."
+  },
+  "MO": {
+    "utilities": [
+      {"name": "Ameren Missouri", "phone": "1-800-552-7583", "url": "https://outagemap.ameren.com/", "coverage": "St. Louis Metro, Columbia & Central/Eastern MO"},
+      {"name": "Evergy Missouri", "phone": "1-888-544-4852", "url": "https://outagemap.evergy.com/", "coverage": "Kansas City Metro & Western Missouri"}
+    ],
+    "em_agency": {"name": "Missouri State Emergency Management Agency (SEMA)", "url": "https://sema.dps.mo.gov/"},
+    "nws_offices": "NWS St. Louis, Kansas City, Springfield, Paducah",
+    "key_counties": "St. Louis County, Jackson, St. Charles, Greene, Clay, Boone",
+    "peak_seasons": "March–June severe tornadoes & flash floods; Dec–Feb Midwest ice storms",
+    "local_brief": "Missouri sits at the crossroads of severe spring tornado corridors from Kansas City to Springfield and damaging winter ice storms across St. Louis and central counties. Flash flooding along the Missouri and Mississippi tributaries also triggers road closures and boil-water notices. Stage basement shelter kits with charged USB backups, 72-hour drinking water, and offline NWS alerts."
+  },
+  "MT": {
+    "utilities": [
+      {"name": "NorthWestern Energy", "phone": "1-888-467-2669", "url": "https://www.northwesternenergy.com/outages/outage-map", "coverage": "Billings, Bozeman, Missoula, Helena & Great Falls"},
+      {"name": "Montana-Dakota Utilities (MDU)", "phone": "1-800-638-3278", "url": "https://www.montana-dakota.com/outages/", "coverage": "Eastern Montana Plains"}
+    ],
+    "em_agency": {"name": "Montana Disaster & Emergency Services (DES)", "url": "https://readyandsafe.mt.gov/"},
+    "nws_offices": "NWS Great Falls, Billings, Missoula, Glasgow",
+    "key_counties": "Yellowstone, Gallatin, Missoula, Flathead, Cascade, Lewis and Clark",
+    "peak_seasons": "Oct–April arctic blizzards & high-wind events; July–Sept mountain wildfires",
+    "local_brief": "Montana's vast distances and -30°F arctic outbreaks turn rural transmission outages into serious survival tests across Gallatin, Flathead, and Yellowstone counties. High-elevation windstorms also heighten summer wildfire shutoff risks. Keep cold-weather vehicle jump-starters indoors overnight, maintain 72+ hours of off-grid water boiling and shelter warmth, and pack trunk winter survival bags."
+  },
+  "NE": {
+    "utilities": [
+      {"name": "Omaha Public Power District (OPPD)", "phone": "1-800-554-6773", "url": "https://ww3.oppd.com/power-outage-map/", "coverage": "Omaha Metro & 13 Southeastern Counties"},
+      {"name": "Lincoln Electric System / NPPD", "phone": "1-888-365-2412", "url": "https://www.les.com/outage-center", "coverage": "Lincoln & Statewide Public Power Districts"}
+    ],
+    "em_agency": {"name": "Nebraska Emergency Management Agency (NEMA)", "url": "https://nema.nebraska.gov/"},
+    "nws_offices": "NWS Omaha/Valley, Hastings, North Platte, Cheyenne",
+    "key_counties": "Douglas, Lancaster, Sarpy, Hall, Buffalo",
+    "peak_seasons": "April–June severe tornadoes & hail; Nov–March Great Plains blizzards & ice",
+    "local_brief": "Nebraska's public-power grid faces violent spring supercells across the Platte River valley and high-wind winter blizzards that drift rural highways shut in hours. Keep basement shelter supplies stocked with USB battery banks and NOAA alert access, and store cold-weather jump-starters indoors during arctic fronts."
+  },
+  "NV": {
+    "utilities": [
+      {"name": "NV Energy", "phone": "702-402-5555", "url": "https://www.nvenergy.com/outages-and-emergencies/view-current-outages", "coverage": "Las Vegas (Clark), Reno/Sparks (Washoe) & Carson City"}
+    ],
+    "em_agency": {"name": "Nevada Division of Emergency Management (DEM)", "url": "https://dem.nv.gov/"},
+    "nws_offices": "NWS Las Vegas, Reno, Elko",
+    "key_counties": "Clark, Washoe, Lyon, Carson City, Elko",
+    "peak_seasons": "June–Sept 115°F+ Mojave heat domes & wildfire smoke; Dec–March Sierra wind/snow",
+    "local_brief": "Nevada splits between extreme desert heat in Clark County—where losing air conditioning during 114°F afternoons creates urgent hydration risks—and Sierra Nevada winter windstorms and wildfire smoke in Washoe County. Stock two gallons of water per person daily during summer months, keep N95 smoke masks ready, and stage battery-powered cooling fans."
+  },
+  "NH": {
+    "utilities": [
+      {"name": "Eversource New Hampshire", "phone": "1-800-662-7764", "url": "https://outagemap.eversource.com/", "coverage": "Manchester, Nashua, Concord & Seacoast/Lakes"},
+      {"name": "Unitil / Liberty Utilities NH", "phone": "1-888-301-7700", "url": "https://outage-map.unitil.com/", "coverage": "Seacoast, Capital Region & Upper Valley"}
+    ],
+    "em_agency": {"name": "NH Homeland Security & Emergency Management", "url": "https://www.nh.gov/safety/divisions/hsem/"},
+    "nws_offices": "NWS Gray/Portland, Boston/Norton",
+    "key_counties": "Hillsborough, Rockingham, Merrimack, Strafford, Grafton",
+    "peak_seasons": "Nov–March heavy wet snow, ice storms & ISO-NE winter grid constraints",
+    "local_brief": "New Hampshire's heavily forested hills experience frequent winter tree-limb outages during Nor'easters and ice storms, often cutting electric well pumps in rural Merrimack and Grafton towns. Stage 72-hour potable water, protect basement plumbing from freezing, and keep off-grid water boiling gear ready for outdoor use."
+  },
+  "NJ": {
+    "utilities": [
+      {"name": "PSE&G (Public Service Electric & Gas)", "phone": "1-800-436-7734", "url": "https://outagecenter.pseg.com/", "coverage": "Newark, Jersey City, Trenton & Central/North NJ"},
+      {"name": "JCP&L / Atlantic City Electric", "phone": "1-888-544-4877", "url": "https://outages.firstenergycorp.com/nj.html", "coverage": "Monmouth, Ocean, Morris & South Jersey Shore"}
+    ],
+    "em_agency": {"name": "New Jersey Office of Emergency Management (NJOEM)", "url": "https://nj.gov/njoem/"},
+    "nws_offices": "NWS Philadelphia/Mount Holly, New York/Upton",
+    "key_counties": "Bergen, Middlesex, Essex, Hudson, Monmouth, Ocean",
+    "peak_seasons": "Aug–Nov coastal hurricanes & Nor'easter surge; June–Aug PJM heat peaks; Jan–Feb ice",
+    "local_brief": "New Jersey combines dense urban PJM load in Bergen and Essex counties with exposed barrier-island flood zones in Ocean and Monmouth counties. Coastal Nor'easters and tropical storms trigger multi-day outages and basement flooding. Pack waterproof insurance documents, keep power banks charged, and avoid driving through flooded shore roadways."
+  },
+  "NM": {
+    "utilities": [
+      {"name": "PNM (Public Service Co. of New Mexico)", "phone": "1-888-342-5766", "url": "https://outagemap.pnm.com/", "coverage": "Albuquerque, Santa Fe, Las Vegas & Silver City"},
+      {"name": "El Paso Electric / Xcel Energy SPS", "phone": "1-800-351-1621", "url": "https://www.epelectric.com/outage-center", "coverage": "Las Cruces, Roswell & Eastern Plains"}
+    ],
+    "em_agency": {"name": "NM Department of Homeland Security & Emergency Management", "url": "https://www.nmdhsem.org/"},
+    "nws_offices": "NWS Albuquerque, El Paso/Santa Teresa, Midland",
+    "key_counties": "Bernalillo, Dona Ana, Santa Fe, Sandoval, San Juan",
+    "peak_seasons": "April–July Red Flag wildfires & dust storms; July–Sept monsoon flash floods",
+    "local_brief": "New Mexico faces spring Red Flag wildfire windstorms, summer monsoon flash floods in arroyos, and intense desert heat. High-elevation cities like Santa Fe also require 3-minute rolling boils above 6,500 feet during water advisories. Keep N95 smoke masks, extra hydration water, and charged USB power reserves ready."
+  },
+  "NY": {
+    "utilities": [
+      {"name": "Con Edison (ConEd)", "phone": "1-800-752-6633", "url": "https://outagemap.coned.com/", "coverage": "New York City (5 Boroughs) & Westchester County"},
+      {"name": "National Grid / NYSEG / PSEG Long Island", "phone": "1-800-867-5222", "url": "https://outagemap.ny.nationalgridus.com/", "coverage": "Upstate NY, Buffalo, Albany, Syracuse & Long Island"}
+    ],
+    "em_agency": {"name": "NY Division of Homeland Security & Emergency Services (DHSES)", "url": "https://www.dhses.ny.gov/"},
+    "nws_offices": "NWS New York/Upton, Albany, Buffalo, Binghamton, Burlington",
+    "key_counties": "Kings, Queens, New York, Suffolk, Nassau, Erie, Westchester, Monroe",
+    "peak_seasons": "Nov–March lake-effect blizzards & Nor'easters; Aug–Oct coastal storms; July–Aug urban heat peaks",
+    "local_brief": "New York spans two distinct grid profiles: high-density ConEd urban networks and Long Island coastal feeders downstate, versus heavy Great Lakes snowbelts around Buffalo and Syracuse upstate. High-rise NYC apartments lose elevator and water-booster pressure during outages, making indoor-safe LiFePO4/USB batteries and stored bottled water essential."
+  },
+  "NC": {
+    "utilities": [
+      {"name": "Duke Energy Carolinas & Progress", "phone": "1-800-769-3766", "url": "https://outagemap.duke-energy.com/#/current-outages/nc", "coverage": "Charlotte, Raleigh-Durham, Greensboro & Coastal/Mountain NC"},
+      {"name": "Dominion Energy NC / Electric Co-ops", "phone": "1-866-366-4357", "url": "https://outagemap.dominionenergy.com/", "coverage": "Outer Banks & Rural Electric Cooperatives"}
+    ],
+    "em_agency": {"name": "North Carolina Emergency Management (NCEM)", "url": "https://www.ncdps.gov/ncem"},
+    "nws_offices": "NWS Raleigh, Morehead City, Wilmington, Greenville-Spartanburg, Blacksburg",
+    "key_counties": "Mecklenburg, Wake, Guilford, Forsyth, Cumberland, Buncombe, New Hanover",
+    "peak_seasons": "Aug–Nov Atlantic hurricanes & mountain flash floods; Dec–Feb Piedmont ice storms",
+    "local_brief": "North Carolina endures coastal hurricanes along the Outer Banks and Wilmington, catastrophic mountain river flooding in western counties like Buncombe, and heavy Piedmont ice storms across Raleigh and Charlotte. Keep 72-hour potable water, waterproof document pouches, and safe outdoor boiling gear ready year-round."
+  },
+  "ND": {
+    "utilities": [
+      {"name": "Xcel Energy / MDU / Otter Tail Power", "phone": "1-800-895-1999", "url": "https://www.outagemap-xcelenergy.com/", "coverage": "Fargo, Bismarck, Minot & Grand Forks"}
+    ],
+    "em_agency": {"name": "North Dakota Department of Emergency Services (NDDES)", "url": "https://www.des.nd.gov/"},
+    "nws_offices": "NWS Bismarck, Grand Forks",
+    "key_counties": "Cass, Burleigh, Grand Forks, Ward, Williams",
+    "peak_seasons": "Nov–April severe prairie blizzards & -40°F windchills; April Red River flooding",
+    "local_brief": "North Dakota winter blizzards combine 50+ mph open-prairie winds with extreme sub-zero temperatures that can isolate rural communities for days. Store high-amperage jump starters indoors overnight, maintain a single insulated warm room, and keep winter car survival kits in every vehicle."
+  },
+  "OH": {
+    "utilities": [
+      {"name": "AEP Ohio", "phone": "1-800-672-2231", "url": "https://outagemap.aepohio.com/", "coverage": "Columbus, Canton & Central/Southeastern Ohio"},
+      {"name": "FirstEnergy (Ohio Edison, Illuminating Co.) / Duke", "phone": "1-888-544-4877", "url": "https://outages.firstenergycorp.com/oh.html", "coverage": "Cleveland, Akron, Toledo & Cincinnati"}
+    ],
+    "em_agency": {"name": "Ohio Emergency Management Agency (Ohio EMA)", "url": "https://ema.ohio.gov/"},
+    "nws_offices": "NWS Cleveland, Wilmington, Pittsburgh, Charleston",
+    "key_counties": "Franklin, Cuyahoga, Hamilton, Summit, Montgomery, Lucas",
+    "peak_seasons": "March–July tornadoes & derechos; Dec–Feb lake-effect snow & freezing rain",
+    "local_brief": "Ohio sits inside PJM Interconnection and experiences both summer derecho wind outbreaks across Columbus and Cincinnati and lake-effect winter ice storms along Lake Erie. Keep charged USB power banks for overnight tornado alerts, protect basement pipes during winter outages, and verify sump-pump battery backups."
+  },
+  "OK": {
+    "utilities": [
+      {"name": "OG&E (Oklahoma Gas & Electric)", "phone": "1-800-522-6870", "url": "https://outagemap.oge.com/", "coverage": "Oklahoma City Metro, Norman & Central/Western OK"},
+      {"name": "Public Service Co. of Oklahoma (PSO)", "phone": "1-888-218-3919", "url": "https://outagemap.psoklahoma.com/", "coverage": "Tulsa Metro, Lawton & Eastern Oklahoma"}
+    ],
+    "em_agency": {"name": "Oklahoma Department of Emergency Management (OEM)", "url": "https://oklahoma.gov/oem.html"},
+    "nws_offices": "NWS Norman/Oklahoma City, Tulsa, Amarillo, Shreveport",
+    "key_counties": "Oklahoma, Tulsa, Cleveland, Canadian, Comanche",
+    "peak_seasons": "April–June violent Tornado Alley supercells; Dec–Feb severe ice storms; July–Aug heatwaves",
+    "local_brief": "Oklahoma experiences some of the nation's most intense spring tornado outbreaks alongside destructive winter ice storms that coat Tulsa and Oklahoma City trees in inches of glaze. Keep a stocked shelter go-bag with NOAA weather radio access, charged USB power banks, helmets, and 72-hour drinking water."
+  },
+  "OR": {
+    "utilities": [
+      {"name": "Portland General Electric (PGE)", "phone": "503-464-7777", "url": "https://portlandgeneral.com/outages", "coverage": "Portland Metro, Salem & Willamette Valley"},
+      {"name": "Pacific Power Oregon", "phone": "1-877-508-5088", "url": "https://www.pacificpower.net/outages-safety.html", "coverage": "Southern Oregon, Coast & Bend/Central OR"}
+    ],
+    "em_agency": {"name": "Oregon Department of Emergency Management (OEM)", "url": "https://www.oregon.gov/oem/"},
+    "nws_offices": "NWS Portland, Medford, Pendleton, Boise",
+    "key_counties": "Multnomah, Washington, Clackamas, Lane, Marion, Deschutes",
+    "peak_seasons": "Nov–Feb ice storms & Gorge windstorms; Aug–Oct wildfire smoke & PSPS; Cascadia seismic risk",
+    "local_brief": "Oregon faces Columbia River Gorge ice storms that snap Willamette Valley power lines, late-summer wildfire PSPS shutoffs, and long-term Cascadia Subduction Zone earthquake risk—where state agencies advise storing two weeks of emergency water and supplies. Keep N95 masks, off-grid boiling gear, and 100+ Wh battery backups ready."
+  },
+  "PA": {
+    "utilities": [
+      {"name": "PECO Energy", "phone": "1-800-841-4141", "url": "https://www.peco.com/Outages/CheckOutageStatus/", "coverage": "Philadelphia & Southeastern PA Suburbs"},
+      {"name": "PPL Electric / Duquesne Light / FirstEnergy", "phone": "1-800-342-5775", "url": "https://omap.prod.pplweb.com/", "coverage": "Allentown, Harrisburg, Pittsburgh & Central/Western PA"}
+    ],
+    "em_agency": {"name": "Pennsylvania Emergency Management Agency (PEMA)", "url": "https://www.pema.pa.gov/"},
+    "nws_offices": "NWS Philadelphia/Mt. Holly, State College, Pittsburgh, Binghamton",
+    "key_counties": "Philadelphia, Allegheny, Montgomery, Bucks, Delaware, Lancaster",
+    "peak_seasons": "Nov–March Nor'easters & Appalachian ice storms; June–Sept flash floods & severe storms",
+    "local_brief": "Pennsylvania's wooded PJM territory stretches from Philadelphia suburbs across the Alleghenies to Pittsburgh, facing heavy winter ice storms and steep-valley flash flooding from summer storms. Keep charged power banks, basement sump backups, and 72-hour potable water stocked ahead of storm watches."
+  },
+  "RI": {
+    "utilities": [
+      {"name": "Rhode Island Energy", "phone": "1-855-743-1101", "url": "https://outagemap.rienergy.com/", "coverage": "Providence, Warwick, Cranston & Coastal Counties"}
+    ],
+    "em_agency": {"name": "Rhode Island Emergency Management Agency (RIEMA)", "url": "https://riema.ri.gov/"},
+    "nws_offices": "NWS Boston/Norton",
+    "key_counties": "Providence, Kent, Washington, Newport, Bristol",
+    "peak_seasons": "Nov–March coastal Nor'easters; Aug–Oct Narragansett Bay hurricane surge",
+    "local_brief": "Rhode Island's Narragansett Bay coastline and exposed south-shore towns face intense wind and tidal surge during Atlantic hurricanes and winter Nor'easters. Keep waterproof document bags, 72-hour drinking water, and charged USB power reserves ready ahead of coastal storm watches."
+  },
+  "SC": {
+    "utilities": [
+      {"name": "Duke Energy Carolinas & Progress", "phone": "1-800-769-3766", "url": "https://outagemap.duke-energy.com/#/current-outages/sc", "coverage": "Greenville-Spartanburg & Pee Dee"},
+      {"name": "Dominion Energy SC / Santee Cooper", "phone": "1-888-333-4465", "url": "https://www.dominionenergy.com/south-carolina/report-outage-or-emergency", "coverage": "Charleston, Columbia & Lowcountry Coast"}
+    ],
+    "em_agency": {"name": "South Carolina Emergency Management Division (SCEMD)", "url": "https://www.scemd.org/"},
+    "nws_offices": "NWS Charleston, Columbia, Greenville-Spartanburg, Wilmington",
+    "key_counties": "Greenville, Richland, Charleston, Horry, Lexington, Spartanburg",
+    "peak_seasons": "Aug–Nov coastal hurricanes & Lowcountry surge; March–May severe tornadoes",
+    "local_brief": "South Carolina's Lowcountry islands and Charleston/Myrtle Beach metros face acute hurricane surge and inland flooding, while Upstate counties see severe spring storms and rare ice glaze. Keep I-26 evacuation fuel above half-tank during hurricane season and pack waterproof records plus 72-hour water."
+  },
+  "SD": {
+    "utilities": [
+      {"name": "Xcel Energy / Black Hills Energy / NorthWestern", "phone": "1-800-895-1999", "url": "https://www.outagemap-xcelenergy.com/", "coverage": "Sioux Falls, Rapid City & Statewide"}
+    ],
+    "em_agency": {"name": "South Dakota Office of Emergency Management", "url": "https://dps.sd.gov/emergency-services/emergency-management"},
+    "nws_offices": "NWS Sioux Falls, Rapid City, Aberdeen",
+    "key_counties": "Minnehaha, Pennington, Lincoln, Brown, Codington",
+    "peak_seasons": "Oct–April High Plains blizzards & ice; May–Aug severe thunderstorms",
+    "local_brief": "South Dakota's plains and Black Hills face sudden October-to-April blizzards and freezing rain that snap rural transmission lines across wide distances. Store cold-weather jump starters indoors overnight, keep winter car kits in trunks, and maintain 72-hour warm-room and boiling supplies."
+  },
+  "TN": {
+    "utilities": [
+      {"name": "Nashville Electric Service (NES)", "phone": "615-234-0000", "url": "https://www.nespower.com/outages/", "coverage": "Davidson County & Nashville Metro"},
+      {"name": "MLGW / KUB / EPB (TVA Distributors)", "phone": "901-544-6500", "url": "https://outagemap.mlgw.org/", "coverage": "Memphis, Knoxville & Chattanooga"}
+    ],
+    "em_agency": {"name": "Tennessee Emergency Management Agency (TEMA)", "url": "https://www.tn.gov/tema.html"},
+    "nws_offices": "NWS Nashville, Memphis, Morristown/Knoxville, Huntsville",
+    "key_counties": "Shelby, Davidson, Knox, Hamilton, Rutherford",
+    "peak_seasons": "March–May & Dec nocturnal tornadoes; Jan–Feb ice storms; summer TVA heat peaks",
+    "local_brief": "Tennessee suffers frequent nocturnal tornadoes across Middle and West Tennessee alongside damaging winter ice storms and flash flooding across the Tennessee Valley. Keep NOAA weather radios active overnight, charge USB backup batteries ahead of severe watches, and maintain 72-hour clean drinking water."
+  },
+  "TX": {
+    "utilities": [
+      {"name": "Oncor Electric Delivery", "phone": "1-888-313-4747", "url": "https://stormcenter.oncor.com/", "coverage": "Dallas-Fort Worth, Waco, Tyler & West Texas"},
+      {"name": "CenterPoint Energy / AEP Texas", "phone": "713-207-2222", "url": "https://gis.centerpointenergy.com/outagetracker/", "coverage": "Greater Houston, Corpus Christi & Rio Grande Valley"},
+      {"name": "Austin Energy / CPS Energy", "phone": "512-322-9100", "url": "https://outagemap.austinenergy.com/", "coverage": "Austin & San Antonio Metros"}
+    ],
+    "em_agency": {"name": "Texas Division of Emergency Management (TDEM)", "url": "https://tdem.texas.gov/"},
+    "nws_offices": "NWS Dallas/Fort Worth, Houston/Galveston, Austin/San Antonio, Corpus Christi, Lubbock",
+    "key_counties": "Harris, Dallas, Tarrant, Bexar, Travis, Collin, Hidalgo",
+    "peak_seasons": "June–Sept ERCOT 100°F+ heat peaks & Gulf hurricanes; Jan–Feb winter freezes; March–May tornadoes",
+    "local_brief": "Texas runs largely on the isolated ERCOT grid with minimal power-sharing ties to neighboring states, creating dual seasonal stress during 105°F+ summer heat domes and hard winter freezes—alongside Gulf Coast hurricanes in Houston and Corpus Christi. Prepare for both hot and cold blackouts by keeping 72+ hours of drinking water, LiFePO4/USB backup batteries, pipe-freeze insulation, and outdoor cooking gear."
+  },
+  "UT": {
+    "utilities": [
+      {"name": "Rocky Mountain Power", "phone": "1-877-508-5088", "url": "https://www.rockymountainpower.net/outages-safety.html", "coverage": "Wasatch Front (Salt Lake, Provo, Ogden) & Rural UT"}
+    ],
+    "em_agency": {"name": "Utah Division of Emergency Management (DEM)", "url": "https://dem.utah.gov/"},
+    "nws_offices": "NWS Salt Lake City, Grand Junction",
+    "key_counties": "Salt Lake, Utah, Davis, Weber, Washington",
+    "peak_seasons": "Nov–March Wasatch canyon windstorms & snow; July–Sept desert heat & wildfires; seismic risk",
+    "local_brief": "Utah's Wasatch Front faces severe downslope canyon windstorms, heavy mountain snow outages, summer wildfire smoke, and active Wasatch Fault earthquake preparedness. Store at least 72 hours (ideally 2 weeks) of water, cold-weather jump starters, and battery backups indoors."
+  },
+  "VT": {
+    "utilities": [
+      {"name": "Green Mountain Power (GMP)", "phone": "1-888-835-4672", "url": "https://outages.greenmountainpower.com/", "coverage": "Burlington, Montpelier, Rutland & Statewide"}
+    ],
+    "em_agency": {"name": "Vermont Emergency Management (VEM)", "url": "https://vem.vermont.gov/"},
+    "nws_offices": "NWS Burlington, Albany",
+    "key_counties": "Chittenden, Rutland, Washington, Windsor, Franklin",
+    "peak_seasons": "Nov–March heavy wet snow & ice storms; July–Aug mountain valley flash floods",
+    "local_brief": "Vermont's forested mountain valleys face both winter ice-storm outages and steep-terrain summer river flooding that can wash out rural access roads. Because many homes rely on electric well pumps and oil/wood-pellet heating controls, keep extended backup batteries, 72-hour potable water, and safe outdoor boiling gear ready."
+  },
+  "VA": {
+    "utilities": [
+      {"name": "Dominion Energy Virginia", "phone": "1-866-366-4357", "url": "https://outagemap.dominionenergy.com/", "coverage": "Northern VA, Richmond, Hampton Roads & Central VA"},
+      {"name": "Appalachian Power (APCo)", "phone": "1-800-956-4237", "url": "https://outagemap.appalachianpower.com/", "coverage": "Roanoke, Lynchburg & Southwest Virginia"}
+    ],
+    "em_agency": {"name": "Virginia Department of Emergency Management (VDEM)", "url": "https://www.vaemergency.gov/"},
+    "nws_offices": "NWS Wakefield/Norfolk, Baltimore/Washington, Blacksburg, Roanoke",
+    "key_counties": "Fairfax, Prince William, Virginia Beach, Loudoun, Chesterfield, Henrico",
+    "peak_seasons": "Aug–Nov Tidewater hurricanes & Nor'easters; June–Aug PJM derechos; Jan–Feb ice",
+    "local_brief": "Virginia spans Tidewater coastal hurricane flood zones in Hampton Roads, heavy PJM data-center grid corridors in Northern Virginia, and ice-prone Blue Ridge mountain lines in Southwest Virginia. Maintain charged power banks, 72-hour drinking water, and vehicle jump starters ahead of tropical or winter storm watches."
+  },
+  "WA": {
+    "utilities": [
+      {"name": "Puget Sound Energy (PSE)", "phone": "1-888-225-5773", "url": "https://www.pse.com/outage/outage-map", "coverage": "Bellevue, Tacoma, Olympia & Puget Sound Suburbs"},
+      {"name": "Seattle City Light / Snohomish PUD / Avista", "phone": "206-684-3000", "url": "https://www.seattle.gov/city-light/outages", "coverage": "Seattle, Everett & Spokane/Eastern WA"}
+    ],
+    "em_agency": {"name": "Washington Emergency Management Division (EMD)", "url": "https://mil.wa.gov/emergency-management-division"},
+    "nws_offices": "NWS Seattle/Tacoma, Spokane, Portland, Pendleton",
+    "key_counties": "King, Pierce, Snohomish, Spokane, Clark, Thurston",
+    "peak_seasons": "Oct–Feb Pacific windstorms & atmospheric rivers; July–Sept wildfires; Cascadia seismic risk",
+    "local_brief": "Washington experiences powerful autumn-winter Pacific bomb cyclones that topple Douglas firs onto Puget Sound distribution lines, alongside eastern wildfire smoke and long-term Cascadia earthquake risk (state EMD recommends 2 Weeks Ready). Keep N95 masks, 72+ hours of potable water, and indoor-safe backup power ready."
+  },
+  "WV": {
+    "utilities": [
+      {"name": "Appalachian Power / Mon Power (FirstEnergy)", "phone": "1-800-982-4237", "url": "https://outagemap.appalachianpower.com/", "coverage": "Charleston, Huntington, Morgantown & Statewide"}
+    ],
+    "em_agency": {"name": "West Virginia Emergency Management Division (WVEMD)", "url": "https://emd.wv.gov/"},
+    "nws_offices": "NWS Charleston, Pittsburgh, Baltimore/Washington, Blacksburg",
+    "key_counties": "Kanawha, Berkeley, Monongalia, Cabell, Wood",
+    "peak_seasons": "Dec–March Appalachian ice & wet snow; May–Aug hollow flash flooding",
+    "local_brief": "West Virginia's steep mountain ridges and narrow hollows amplify both winter ice-storm restoration times and summer flash flooding along creeks and rivers. Rural homes outside Charleston and Morgantown should maintain 72+ hours of sealed drinking water, safe outdoor boiling stoves, and cold-weather vehicle jump starters."
+  },
+  "WI": {
+    "utilities": [
+      {"name": "We Energies", "phone": "1-800-662-4797", "url": "https://www.we-energies.com/outagemapext/", "coverage": "Milwaukee Metro, Racine, Kenosha & Fox Valley"},
+      {"name": "Alliant Energy / WPS / MG&E", "phone": "1-800-255-4268", "url": "https://myaccount.alliantenergy.com/Portal/Outer/OutageMap.aspx", "coverage": "Madison, Green Bay & Central/Northern WI"}
+    ],
+    "em_agency": {"name": "Wisconsin Emergency Management (WEM)", "url": "https://wem.wi.gov/"},
+    "nws_offices": "NWS Milwaukee/Sullivan, Green Bay, La Crosse, Twin Cities",
+    "key_counties": "Milwaukee, Dane, Waukesha, Brown, Racine, Outagamie",
+    "peak_seasons": "Nov–March sub-zero blizzards & ice storms; May–Aug severe derechos & tornadoes",
+    "local_brief": "Wisconsin faces brutal sub-zero arctic cold snaps off Lake Michigan and northern snowbelts alongside severe summer windstorms across Madison and Milwaukee. Keep cold-weather battery reserves indoors, protect basement pipes with slow drips during sub-freezing blackouts, and maintain a single warm room."
+  },
+  "WY": {
+    "utilities": [
+      {"name": "Rocky Mountain Power / Black Hills Energy", "phone": "1-877-508-5088", "url": "https://www.rockymountainpower.net/outages-safety.html", "coverage": "Cheyenne, Casper, Laramie, Gillette & Statewide"}
+    ],
+    "em_agency": {"name": "Wyoming Office of Homeland Security (WOHS)", "url": "https://hls.wyo.gov/"},
+    "nws_offices": "NWS Cheyenne, Riverton",
+    "key_counties": "Laramie, Natrona, Campbell, Sweetwater, Albany",
+    "peak_seasons": "Oct–May 70+ mph I-80 blizzards & sub-zero freezes; July–Sept mountain wildfires",
+    "local_brief": "Wyoming's high-elevation plains and I-80 corridor experience 70+ mph winter ground blizzards that routinely close interstate highways and sever rural power lines in sub-zero cold. Above 6,500 feet, boil emergency water for three full minutes per CDC rules, keep jump-starters indoors overnight, and carry winter trunk survival gear."
+  }
+}

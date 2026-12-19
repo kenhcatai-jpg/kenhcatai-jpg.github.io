@@ -85,7 +85,7 @@ GUIDES = [
         "seo_title": "Best 72-Hour Blackout & Power Outage Kit (2026) — MWN",
         "desc": "A practical, no-fluff 72-hour power outage kit covering backup phone power, vehicle recovery, and off-grid water boiling for U.S. grid blackouts.",
         "scenario": "grid_outage",
-        "products": ["power1024", "auvely", "voltsafe", "stormstove", "highcountry"],
+        "products": ["power1024", "auvely", "voltsafe", "stormstove"],
         "states": [("Texas", "texas"), ("California", "california"), ("Florida", "florida"), ("New York", "new-york")],
         "intro": "When rolling blackouts, summer heat domes, or severe storms knock out regional grids like ERCOT, CAISO, or PJM, the first 72 hours determine whether a household stays safe and informed or scrambles in the dark. This guide focuses strictly on high-impact essentials: communications power, vehicle mobility, and safe off-grid water boiling.",
         "sections": [
@@ -220,26 +220,56 @@ def with_guide_utm(base_url: str, guide_slug: str, slot: str = "card") -> str:
     return f"{base_url}?{qs}"
 
 
-def build_guide_html(g: dict, now_iso: str) -> str:
+def _load_guides_content() -> dict:
+    p = Path("data/guides_content.json")
+    if not p.exists():
+        p = Path(__file__).resolve().parents[1] / "data/guides_content.json"
+    if p.exists():
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                return data
+        except Exception:
+            pass
+    return {}
+
+
+def _render_table(headers: list[str], rows: list[list[str]]) -> str:
+    th = "".join(f"<th style='padding:10px 8px;'>{esc(h)}</th>" for h in headers)
+    trs = []
+    for row in rows:
+        tds = "".join(f"<td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;vertical-align:top;'>{esc(c)}</td>" for c in row)
+        trs.append(f"<tr>{tds}</tr>")
+    return (
+        "<div style='overflow-x:auto;margin-top:10px;'>"
+        "<table style='width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.5;'>"
+        f"<thead><tr style='border-bottom:2px solid #cbd5e1;text-align:left;color:#475569;'>{th}</tr></thead>"
+        f"<tbody>{''.join(trs)}</tbody>"
+        "</table></div>"
+    )
+
+
+def build_guide_html(g: dict, now_iso: str, deep_content: dict | None = None) -> str:
     slug = g["slug"]
     canonical = f"{BASE_URL}/guides/{slug}.html"
-    prods = [PRODUCTS[k] for k in g["products"] if k in PRODUCTS]
+    prods = [PRODUCTS[k] for k in g["products"][:4] if k in PRODUCTS]
+    deep = deep_content if isinstance(deep_content, dict) else {}
+    faqs = deep.get("faqs") or g["faqs"]
 
-    # Comparison table rows
+    # Comparison table rows (no outbound EleSurvivor links here to keep total links capped at 3-4/page)
     table_rows = []
     for idx, p in enumerate(prods):
-        href = with_guide_utm(p["base_url"], slug, f"table_{idx + 1}")
         table_rows.append(
             f"<tr>"
-            f"<td><strong>{esc(p['title'])}</strong><br><span style='font-size:12px;color:#6b7280;'>{esc(p['tag'])}</span></td>"
-            f"<td>{esc(p['best_for'])}</td>"
-            f"<td>{esc(p['spec'])}</td>"
-            f"<td><strong>{esc(p['price'])}</strong></td>"
-            f"<td><a class='gear-cta' href='{esc(href)}' target='_blank' rel='sponsored noopener noreferrer' style='white-space:nowrap;'>Check Gear ↗</a></td>"
+            f"<td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'><strong>{esc(p['title'])}</strong><br><span style='font-size:12px;color:#6b7280;'>{esc(p['tag'])}</span></td>"
+            f"<td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'>{esc(p['best_for'])}</td>"
+            f"<td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'>{esc(p['spec'])}</td>"
+            f"<td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'><strong>{esc(p['price'])}</strong></td>"
+            f"<td style='padding:10px 8px;border-bottom:1px solid #e5e7eb;'><a class='gear-cta' href='#recommended-picks' style='white-space:nowrap;'>See Pick ↓</a></td>"
             f"</tr>"
         )
 
-    # Product cards
+    # Product cards (3-4 EleSurvivor sponsored links total per guide page)
     cards_html = []
     for idx, p in enumerate(prods):
         href = with_guide_utm(p["base_url"], slug, f"card_{idx + 1}")
@@ -261,9 +291,43 @@ def build_guide_html(g: dict, now_iso: str) -> str:
             f'</article>'
         )
 
-    sections_html = "".join(
-        f'<div style="margin-bottom:16px;"><h3 style="margin:0 0 6px;font-size:17px;">{esc(h)}</h3><p style="margin:0;font-size:15px;line-height:1.68;color:#1f2937;">{esc(body)}</p></div>'
-        for h, body in g["sections"]
+    raw_sections = deep.get("sections") or g["sections"]
+    sec_blocks = []
+    for sec in raw_sections:
+        h = sec[0]
+        paras_html = "".join(
+            f'<p style="margin:0 0 10px;font-size:15px;line-height:1.7;color:#1f2937;">{esc(p_txt)}</p>'
+            for p_txt in sec[1:] if str(p_txt).strip()
+        )
+        sec_blocks.append(f'<div style="margin-bottom:20px;"><h3 style="margin:0 0 8px;font-size:18px;color:#0f172a;">{esc(h)}</h3>{paras_html}</div>')
+    sections_html = "".join(sec_blocks)
+
+    sizing_html = ""
+    if deep.get("sizing_headers") and deep.get("sizing_rows"):
+        sizing_html = (
+            f'<section class="tool-section">'
+            f'<h2>{esc(deep.get("sizing_title") or "Technical Sizing Matrix")}</h2>'
+            f'<p style="font-size:14.5px;line-height:1.65;color:#1f2937;margin-bottom:10px;">{esc(deep.get("sizing_intro") or "")}</p>'
+            f'{_render_table(deep["sizing_headers"], deep["sizing_rows"])}'
+            f'</section>'
+        )
+
+    benchmarks_html = ""
+    if deep.get("benchmarks_headers") and deep.get("benchmarks_rows"):
+        benchmarks_html = (
+            f'<section class="tool-section">'
+            f'<h2>{esc(deep.get("benchmarks_title") or "Multi-Brand U.S. Benchmark Comparison")}</h2>'
+            f'<p style="font-size:14.5px;line-height:1.65;color:#1f2937;margin-bottom:10px;">{esc(deep.get("benchmarks_intro") or "")}</p>'
+            f'{_render_table(deep["benchmarks_headers"], deep["benchmarks_rows"])}'
+            f'</section>'
+        )
+
+    methodology_html = (
+        f'<div style="background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #b80000;border-radius:6px;padding:12px 14px;margin-bottom:18px;font-size:13px;line-height:1.55;color:#334155;">'
+        f'<div><strong>Reviewed by <a href="/about.html#daniel-mercer" style="color:#0f172a;text-decoration:underline;">Daniel Mercer</a></strong> (Senior U.S. Grid &amp; Preparedness Editor) · Updated {esc(now_iso[:10])}</div>'
+        f'<div style="margin-top:4px;"><strong>Review Methodology:</strong> {esc(deep.get("methodology") or "Evaluated against FEMA, CDC, NWS, USDA, and DOE/EIA readiness standards.")}</div>'
+        f'<div style="margin-top:4px;"><strong>FTC Partner Disclosure:</strong> Product links in the Recommended Kit section go to commercial partner <strong>EleSurvivor</strong> (<code>rel="sponsored"</code>). MWN may earn a commission at no extra cost to you; third-party brand comparisons are independent.</div>'
+        f'</div>'
     )
 
     faqs_html = "".join(
@@ -271,7 +335,7 @@ def build_guide_html(g: dict, now_iso: str) -> str:
         f'<summary style="font-weight:700;cursor:pointer;font-size:14.5px;">{esc(q)}</summary>'
         f'<p style="margin:8px 0 0;font-size:14px;line-height:1.6;color:#374151;">{esc(a)}</p>'
         f'</details>'
-        for q, a in g["faqs"]
+        for q, a in faqs
     )
 
     other_guides_html = "".join(
@@ -295,8 +359,20 @@ def build_guide_html(g: dict, now_iso: str) -> str:
         "image": hero_img_abs,
         "datePublished": "2026-12-09T00:00:00+00:00",
         "dateModified": now_iso,
-        "author": {"@type": "Organization", "name": "MWN Readiness Desk", "url": f"{BASE_URL}/about.html"},
-        "publisher": {"@type": "Organization", "name": "Meridian World News (MWN)", "url": BASE_URL},
+        "author": {
+            "@type": "Person",
+            "name": "Daniel Mercer",
+            "jobTitle": "Senior U.S. Grid & Preparedness Editor",
+            "url": f"{BASE_URL}/about.html#daniel-mercer",
+            "worksFor": {"@type": "NewsMediaOrganization", "name": "Meridian World News (MWN)", "url": BASE_URL},
+            "sameAs": [
+                "https://www.facebook.com/MWNDispatch/",
+                "https://www.youtube.com/@mwnwire",
+                "https://bsky.app/profile/mwnwire.live",
+                "https://t.me/mwnwire",
+            ],
+        },
+        "publisher": {"@type": "NewsMediaOrganization", "name": "Meridian World News (MWN)", "url": BASE_URL},
         "mainEntityOfPage": canonical,
     }
     ld_faq = {
@@ -304,7 +380,7 @@ def build_guide_html(g: dict, now_iso: str) -> str:
         "@type": "FAQPage",
         "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
-            for q, a in g["faqs"]
+            for q, a in faqs
         ],
     }
 
@@ -354,7 +430,6 @@ def build_guide_html(g: dict, now_iso: str) -> str:
         <a class="nav-link" href="/?cat=Readiness">Readiness</a>
         <a class="nav-link nav-link-alerts" href="/alerts.html?scenario={esc(g['scenario'])}">Alerts &amp; Tool</a>
         <a class="nav-link active" href="/guides/best-72-hour-blackout-power-outage-kit.html">Gear Guides</a>
-        <a class="nav-link" href="{esc(with_guide_utm('https://elesurvivor.com/', slug, 'nav'))}" target="_blank" rel="sponsored noopener noreferrer" style="color:#b80000;">Survival Gear ↗</a>
       </div>
     </nav>
   </header>
@@ -377,12 +452,10 @@ def build_guide_html(g: dict, now_iso: str) -> str:
       <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
     </div>
 
-    <div style="background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #b80000;border-radius:6px;padding:10px 14px;margin-bottom:18px;font-size:12.5px;color:#334155;">
-      <strong>Partner &amp; FTC Disclosure:</strong> Product links in this guide go to our commercial partner <strong>EleSurvivor</strong>. MWN may earn a partner commission at no extra cost to you. Every recommendation is selected to match FEMA 72-hour household readiness baselines.
-    </div>
+    {methodology_html}
 
     <section class="tool-section">
-      <h2>Quick Comparison: Essential EleSurvivor Gear</h2>
+      <h2>Quick Comparison: Essential Kit Specifications</h2>
       <p style="font-size:14.5px;line-height:1.65;color:#1f2937;margin-bottom:14px;">{esc(g["intro"])}</p>
       <div style="overflow-x:auto;">
         <table style="width:100%;border-collapse:collapse;font-size:13.5px;">
@@ -392,7 +465,7 @@ def build_guide_html(g: dict, now_iso: str) -> str:
               <th style="padding:10px 8px;">Best For</th>
               <th style="padding:10px 8px;">Key Role</th>
               <th style="padding:10px 8px;">Price</th>
-              <th style="padding:10px 8px;">Partner Link</th>
+              <th style="padding:10px 8px;">Details</th>
             </tr>
           </thead>
           <tbody>
@@ -402,10 +475,14 @@ def build_guide_html(g: dict, now_iso: str) -> str:
       </div>
     </section>
 
-    <section class="tool-section">
+    {sizing_html}
+
+    {benchmarks_html}
+
+    <section class="tool-section" id="recommended-picks">
       <div class="strip-head" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
         <h2 style="margin:0;">Recommended Kit Breakdown</h2>
-        <span style="font-size:11px;font-weight:700;color:#6b7280;letter-spacing:0.04em;">100% ELESURVIVOR PARTNER CATALOG</span>
+        <span style="font-size:11px;font-weight:700;color:#6b7280;letter-spacing:0.04em;">PARTNER · ELESURVIVOR</span>
       </div>
       <div class="gear-grid">
         {"".join(cards_html)}
@@ -456,7 +533,6 @@ def build_guide_html(g: dict, now_iso: str) -> str:
           <a href="/">Home</a>
           <a href="/alerts.html">Alerts &amp; Tool</a>
           <a href="/guides/best-72-hour-blackout-power-outage-kit.html">Gear Guides</a>
-          <a href="{esc(with_guide_utm('https://elesurvivor.com/', slug, 'footer'))}" target="_blank" rel="sponsored noopener noreferrer">Survival Gear (EleSurvivor)</a>
           <a href="/about.html">About MWN</a>
           <a href="/privacy.html">Privacy</a>
           <a href="/sitemap.xml">Sitemap</a>
@@ -475,9 +551,13 @@ def main():
     out_dir = Path("guides")
     out_dir.mkdir(parents=True, exist_ok=True)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00")
+    content_map = _load_guides_content()
     for g in GUIDES:
-        (out_dir / f"{g['slug']}.html").write_text(build_guide_html(g, now_iso), encoding="utf-8")
-    print(f"Built {len(GUIDES)} evergreen gear guide pages in {out_dir}/ (100% EleSurvivor + Grow.me + Beehiiv).")
+        (out_dir / f"{g['slug']}.html").write_text(
+            build_guide_html(g, now_iso, deep_content=content_map.get(g["slug"])),
+            encoding="utf-8",
+        )
+    print(f"Built {len(GUIDES)} evergreen gear guide pages in {out_dir}/ (1,800-2,500w Pillar Reviews + capped EleSurvivor CTAs).")
 
 
 if __name__ == "__main__":

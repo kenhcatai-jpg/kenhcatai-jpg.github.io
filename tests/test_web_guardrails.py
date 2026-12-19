@@ -1,4 +1,5 @@
 import html
+import json
 import re
 import subprocess
 import sys
@@ -535,6 +536,115 @@ def parse_it(raw: str) -> dict:
         self.assertEqual(ctx["top_duration_samples"][0]["page_path"], "/articles/texas-blackout-222222.html")
         self.assertGreater(ctx["applied_category_weights"]["Readiness"], ctx["applied_category_weights"]["World"])
         self.assertGreater(ctx["applied_category_weights"]["Personal Finance"], ctx["applied_category_weights"]["World"])
+
+    def test_sprint2_guides_depth_reviews_and_elesurvivor_cap(self):
+        guide_files = [
+            "guides/best-72-hour-blackout-power-outage-kit.html",
+            "guides/emergency-water-filtration-storage-guide.html",
+            "guides/hurricane-severe-storm-evacuation-go-bag-checklist.html",
+            "guides/solar-power-bank-emergency-charging-guide.html",
+            "guides/winter-freeze-ice-storm-home-survival-kit.html",
+        ]
+        brands = ("Jackery", "EcoFlow", "Anker", "Sawyer", "LifeStraw", "Goal Zero", "Berkey", "Coleman", "Jetboil", "NOCO")
+        for rel in guide_files:
+            txt = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            m = re.search(r"<main[^>]*>(.*?)</main>", txt, re.S)
+            self.assertIsNotNone(m, f"Missing <main> in {rel}")
+            body_text = re.sub(r"<[^>]+>", " ", m.group(1))
+            words = len(re.findall(r"[A-Za-z0-9'-]+", body_text))
+            self.assertGreaterEqual(words, 1800, f"{rel} too short: {words} words")
+            self.assertLessEqual(words, 2500, f"{rel} too long: {words} words")
+            es_links = re.findall(r'<a[^>]+href="https://(?:www\.)?elesurvivor\.com[^"]*"', txt, re.I)
+            self.assertGreaterEqual(len(es_links), 3, f"{rel} has too few EleSurvivor links: {len(es_links)}")
+            self.assertLessEqual(len(es_links), 4, f"{rel} exceeds EleSurvivor link cap: {len(es_links)}")
+            self.assertIn('"@type": "Person"', txt, f"Missing Person schema in {rel}")
+            self.assertIn('"@type": "FAQPage"', txt, f"Missing FAQPage schema in {rel}")
+            brand_hits = sum(1 for b in brands if b.lower() in body_text.lower())
+            self.assertGreaterEqual(brand_hits, 2, f"Missing multi-brand benchmarks in {rel}")
+
+    def test_sprint2_state_alerts_jaccard_below_40(self):
+        import random
+
+        def main_tokens(path: Path) -> set[str]:
+            txt = path.read_text(encoding="utf-8")
+            m = re.search(r"<main[^>]*>(.*?)</main>", txt, re.S)
+            self.assertIsNotNone(m, f"Missing <main> in {path.name}")
+            clean = re.sub(r"<[^>]+>", " ", m.group(1)).lower()
+            return {w for w in re.findall(r"[a-z0-9]{3,}", clean)}
+
+        def jaccard(a: set[str], b: set[str]) -> float:
+            return len(a & b) / max(1, len(a | b))
+
+        al_toks = main_tokens(REPO_ROOT / "alerts" / "alabama.html")
+        ak_toks = main_tokens(REPO_ROOT / "alerts" / "alaska.html")
+        self.assertLess(jaccard(al_toks, ak_toks), 0.40, "alabama vs alaska Jaccard >= 0.40")
+
+        all_states = sorted((REPO_ROOT / "alerts").glob("*.html"))
+        self.assertEqual(len(all_states), 51)
+        rng = random.Random(42)
+        for _ in range(10):
+            p1, p2 = rng.sample(all_states, 2)
+            j = jaccard(main_tokens(p1), main_tokens(p2))
+            self.assertLess(j, 0.40, f"{p1.name} vs {p2.name} Jaccard={j:.3f} >= 0.40")
+
+        sample_html = (REPO_ROOT / "alerts" / "texas.html").read_text(encoding="utf-8")
+        self.assertIn("<table", sample_html)
+        self.assertIn("data-pwa-install-btn", sample_html)
+        self.assertNotIn("faves.grow.me", sample_html)
+
+    def test_sprint2_cannibalization_rss_and_personal_finance(self):
+        import fetch_feeds as ff
+
+        expected_urls = [
+            "https://mwnwire.live/guides/72-hour-winter-blackout-checklist-us-households",
+            "https://mwnwire.live/readiness/2026-12-06-715c38ff",
+            "https://mwnwire.live/articles/how-to-prepare-for-winter-blackout-850a38.html",
+            "https://mwnwire.live/articles/how-to-prepare-for-a-power-outage-1e5f7f.html",
+            "https://mwnwire.live/articles/home-backup-power-checklist-3ce980.html",
+            "https://mwnwire.live/articles/pjm-rolling-blackout-warning-household-readiness-6ed793.html",
+            "https://mwnwire.live/articles/new-york-grid-cyberattack-blackout-readiness-62aa20.html",
+            "https://mwnwire.live/articles/hurricane-evacuation-go-bag-checklist-b789d5.html",
+        ]
+        articles = json.loads((REPO_ROOT / "data" / "articles.json").read_text(encoding="utf-8"))
+        news_by_url = {
+            x["url"]: x
+            for x in json.loads((REPO_ROOT / "data" / "news.json").read_text(encoding="utf-8")).get("articles", [])
+            if x.get("url")
+        }
+        slugs = json.loads((REPO_ROOT / "data" / "slugs.json").read_text(encoding="utf-8"))
+        titles = set()
+        for url in expected_urls:
+            self.assertIn(url, slugs, f"Missing slug mapping for {url}")
+            self.assertIn(url, articles, f"Missing article payload for {url}")
+            self.assertIn(url, news_by_url, f"Missing news entry for {url}")
+            art = articles[url]
+            titles.add(news_by_url[url].get("title", "").strip())
+            body = " ".join(art.get("paragraphs") or [])
+            self.assertIn("/guides/", body, f"Missing pillar /guides/ link in {url}")
+        self.assertEqual(len(titles), len(expected_urls), "Duplicate titles remain across Readiness cluster")
+
+        feed_names = {f["source"] for f in ff.FEEDS}
+        for retired in ("BBC World", "The Guardian", "BBC Business", "BBC Science", "The Register", "The Verge"):
+            self.assertNotIn(retired, feed_names, f"Retired non-US/tabloid feed still present: {retired}")
+        for required in ("CFPB Newsroom", "NPR Your Money", "NPR Economy"):
+            self.assertIn(required, feed_names, f"Missing US Personal Finance feed: {required}")
+
+        kp = json.loads((REPO_ROOT / "data" / "keyword_plan.json").read_text(encoding="utf-8"))
+        pf_queued = [x for x in (kp.get("keywords") or []) if x.get("cluster") == "personal_finance" and x.get("status") == "queued"]
+        self.assertGreaterEqual(len(pf_queued), 8, f"Expected >= 8 queued personal_finance keywords, got {len(pf_queued)}")
+
+    def test_sprint2_eeat_person_schema_and_trust_pages(self):
+        for rel in ("about.html", "editorial-policy.html"):
+            txt = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            for anchor in ("daniel-mercer", "claire-vance", "hannah-caldwell", "marcus-lin", "david-kowalski"):
+                self.assertIn(anchor, txt, f"Missing editor anchor {anchor} in {rel}")
+            for agency in ("NOAA", "NWS", "FEMA", "EIA", "DOE", "CDC"):
+                self.assertIn(agency, txt, f"Missing federal agency {agency} in {rel}")
+            self.assertNotIn("faves.grow.me", txt)
+
+        sample_art = (REPO_ROOT / "articles" / "how-to-prepare-for-a-power-outage-1e5f7f.html").read_text(encoding="utf-8")
+        self.assertIn('"@type": "Person"', sample_art)
+        self.assertIn("../about.html#", sample_art)
 
 
 if __name__ == "__main__":
