@@ -235,12 +235,88 @@ def _load_state_news_index() -> list[tuple[str, str, str, str]]:
     return out
 
 
-def _match_state_articles(name: str, grid_op: str, news_idx: list[tuple[str, str, str, str]], limit: int = 3) -> list[tuple[str, str, str]]:
+def _load_striking_boosts() -> tuple[dict, set[str]]:
+    """Load data/striking_links.json and known GSC-impression article paths."""
+    striking_links: dict = {}
+    sl_path = Path("data/striking_links.json")
+    if sl_path.exists():
+        try:
+            loaded = json.loads(sl_path.read_text(encoding="utf-8-sig"))
+            if isinstance(loaded, dict):
+                striking_links = loaded
+        except Exception:
+            pass
+
+    gsc_paths: set[str] = set()
+    for p in (Path("../mwn-reels-studio/data/gsc_striking_distance.json"), Path("../mwn-reels-studio/data/gsc_metrics.json"), Path("data/gsc_metrics.json")):
+        if not p.exists():
+            continue
+        try:
+            obj = json.loads(p.read_text(encoding="utf-8-sig"))
+            if not isinstance(obj, dict):
+                continue
+            win28 = (obj.get("windows") or {}).get("28d") or {}
+            for row in (win28.get("pages") or win28.get("top_pages") or []):
+                if isinstance(row, dict) and int(row.get("impressions") or 0) > 0:
+                    rp = str(row.get("path") or row.get("page") or "").strip()
+                    if rp:
+                        if rp.startswith("http"):
+                            from urllib.parse import urlparse
+                            rp = urlparse(rp).path
+                        gsc_paths.add("/" + rp.lstrip("/"))
+        except Exception:
+            pass
+    return striking_links, gsc_paths
+
+
+def _match_state_articles(
+    name: str,
+    grid_op: str,
+    news_idx: list[tuple[str, str, str, str]],
+    limit: int = 4,
+    state_slug: str = "",
+    striking_links: dict | None = None,
+    gsc_paths: set[str] | None = None,
+) -> list[tuple[str, str, str]]:
     st_pat = re.compile(r"\b" + re.escape(name) + r"\b", re.I)
     grid_tokens = [t for t in re.findall(r"[A-Za-z]{3,}", grid_op) if t.upper() in {"ERCOT", "PJM", "CAISO", "MISO", "NYISO", "SPP", "SERC", "TVA", "FRCC", "WECC"}]
     grid_pat = re.compile(r"\b(?:" + "|".join(map(re.escape, grid_tokens)) + r")\b", re.I) if grid_tokens else None
     matched: list[tuple[str, str, str]] = []
     seen_href: set[str] = set()
+    idx_by_href = {href: (title, href, pub) for title, _, href, pub in news_idx}
+
+    if isinstance(striking_links, dict) and state_slug:
+        alert_boosts = (striking_links.get("alerts") or {}).get(state_slug) or []
+        if isinstance(alert_boosts, list):
+            for it in alert_boosts:
+                if isinstance(it, dict):
+                    href = "/" + str(it.get("href") or it.get("path") or "").strip().lstrip("/")
+                    title = str(it.get("title") or "").strip()
+                    pub = str(it.get("published_at") or "")[:10]
+                else:
+                    href = "/" + str(it or "").strip().lstrip("/")
+                    title, pub = "", ""
+                if href in idx_by_href:
+                    t, h, p = idx_by_href[href]
+                    if h not in seen_href:
+                        matched.append((title or t, h, pub or p))
+                        seen_href.add(h)
+                elif href and href != "/" and title and href not in seen_href:
+                    matched.append((title, href, pub))
+                    seen_href.add(href)
+                if len(matched) >= limit:
+                    return matched
+
+    if gsc_paths:
+        for title, summary, href, pub in news_idx:
+            if href in seen_href or href not in gsc_paths:
+                continue
+            if st_pat.search(f"{title} {summary}") or (grid_pat and grid_pat.search(f"{title} {summary}")):
+                matched.append((title, href, pub))
+                seen_href.add(href)
+            if len(matched) >= limit:
+                return matched
+
     for title, summary, href, pub in news_idx:
         if href in seen_href:
             continue
@@ -653,13 +729,14 @@ def build_state_html(
 """
 
 
-def main():
+def main(offline: bool = False):
     import sys
-    offline = "--offline" in sys.argv[1:]
+    offline = offline or ("--offline" in sys.argv[1:])
     gear_path = Path("data/gear.json")
     gear_catalog = json.loads(gear_path.read_text(encoding="utf-8")) if gear_path.exists() else {}
     profiles = _load_state_profiles()
     news_idx = _load_state_news_index()
+    striking_links, gsc_paths = _load_striking_boosts()
     out_dir = Path("alerts")
     out_dir.mkdir(parents=True, exist_ok=True)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00")
@@ -667,7 +744,15 @@ def main():
     for row in STATES_DATA:
         code, name, slug, grid_op = row[0], row[1], row[2], row[3]
         prof = profiles.get(code)
-        st_articles = _match_state_articles(name, grid_op, news_idx, limit=3)
+        st_articles = _match_state_articles(
+            name,
+            grid_op,
+            news_idx,
+            limit=4,
+            state_slug=slug,
+            striking_links=striking_links,
+            gsc_paths=gsc_paths,
+        )
         nws_snap = _fetch_nws_snapshot(code, offline=offline)
         html_out = build_state_html(
             row,

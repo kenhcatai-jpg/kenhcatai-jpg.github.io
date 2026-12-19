@@ -336,12 +336,47 @@ class TestCtrRefresh(unittest.TestCase):
             self.assertEqual(res["updated"][0]["source"], "local_anti_gsc_ctr_refresh")
             self.assertEqual(res["updated"][0]["slug"], "impr-15-qualifies-444444")
 
+    def test_paired_queries_for_path_and_striking_pages_merge(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            now, urls, gsc_path, arts_path, news_path, slugs_path, log_path = self._write_fixture(tmp)
+            gsc_data = {"has_data": True, "windows": {"28d": {"top_pages": [], "top_queries": []}}}
+            striking_data = {
+                "has_data": True,
+                "windows": {
+                    "28d": {
+                        "pages": [
+                            {"path": "/articles/sap-ecc-deadline-guide-b5d378.html", "impressions": 40, "clicks": 0, "ctr": 0.0, "position": 8.2}
+                        ],
+                        "pairs": [
+                            {"query": "sap ecc 6 end of life 2027", "path": "/articles/sap-ecc-deadline-guide-b5d378.html", "impressions": 30, "clicks": 0, "ctr": 0.0, "position": 7.5},
+                            {"query": "sap ecc maintenance deadline", "path": "/articles/sap-ecc-deadline-guide-b5d378.html", "impressions": 10, "clicks": 0, "ctr": 0.0, "position": 9.1},
+                        ],
+                    }
+                },
+            }
+            slugs_map = json.loads(slugs_path.read_text(encoding="utf-8"))
+            arts_map = json.loads(arts_path.read_text(encoding="utf-8"))
+            news_obj = json.loads(news_path.read_text(encoding="utf-8"))
+            news_by_url = {str(a["url"]): a for a in news_obj["articles"]}
+            cands = rcg.select_ctr_candidates(
+                gsc_data=gsc_data,
+                slugs_map=slugs_map,
+                articles_map=arts_map,
+                news_by_url=news_by_url,
+                recently_refreshed=set(),
+                striking_data=striking_data,
+            )
+            self.assertEqual(len(cands), 1)
+            self.assertEqual(cands[0]["matched_queries"][0]["query"], "sap ecc 6 end of life 2027")
+
     def test_github_workflows_do_not_run_ai_evergreen_or_ctr_refresh(self):
         workflows_dir = REPO_ROOT / ".github" / "workflows"
         for wf in workflows_dir.glob("*.yml"):
             txt = wf.read_text(encoding="utf-8")
             self.assertNotIn("write_evergreen_seo.py", txt, msg=f"{wf.name} must not run write_evergreen_seo.py on GH Actions")
             self.assertNotIn("refresh_ctr_from_gsc.py", txt, msg=f"{wf.name} must not run refresh_ctr_from_gsc.py on GH Actions")
+            self.assertNotIn("optimize_striking_distance.py", txt, msg=f"{wf.name} must not run optimize_striking_distance.py on GH Actions")
 
 
 if __name__ == "__main__":

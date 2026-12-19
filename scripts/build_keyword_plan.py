@@ -35,11 +35,15 @@ SLUGS_PATH = Path("data/slugs.json")
 
 GSC_METRICS_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/gsc_metrics.json"
 LOCAL_GSC_PATH = Path("../mwn-reels-studio/data/gsc_metrics.json")
+GSC_STRIKING_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/gsc_striking_distance.json"
+LOCAL_GSC_STRIKING_PATH = Path("../mwn-reels-studio/data/gsc_striking_distance.json")
 TOPIC_WEIGHTS_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/topic_weights.json"
 
-GSC_POS_MIN = 5.0
-GSC_POS_MAX = 30.0
+GSC_POS_MIN = 4.0
+GSC_POS_MAX = 45.0
 GSC_MIN_IMPRESSIONS = int(os.environ.get("GSC_MIN_IMPRESSIONS", "2"))
+GSC_GAP_MIN_IMPR_28D = 5
+GSC_GAP_MIN_IMPR_90D = 10
 
 _UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 _BRAND_QUERY_RE = re.compile(r"\b(?:mwn|mwnwire|meridian\s+world\s+news|dashboard|alerts\.html)\b", re.I)
@@ -371,7 +375,7 @@ def _load_existing_published() -> tuple[set[str], list[tuple[str, float | None]]
                     kw = str(entry.get("primary_keyword") or "")
                     cid = infer_cluster(f"{kw} {headline} {entry.get('event_title', '')}", explicit_cluster=str(entry.get("cluster") or ""))
                     _add_page(url, headline or kw, str(entry.get("target_slug") or ""), ts=ts, is_readiness=True, cluster=cid)
-                    for k in (kw, headline, entry.get("event_title", "")):
+                    for k in (kw, headline, entry.get("target_slug", "")):
                         if k:
                             used_slugs.add(keyword_slug(str(k)))
                             titles.append((str(k), ts))
@@ -452,6 +456,11 @@ def _readiness_core_tokens(text: str) -> set[str]:
 def _is_same_readiness_topic(query: str, existing_title: str, query_slug: str = "", existing_slug: str = "") -> bool:
     if query_slug and existing_slug and (query_slug == existing_slug or query_slug in existing_slug):
         return True
+    q_states = set(_detect_states(query, []))
+    if q_states:
+        e_states = set(_detect_states(existing_title, []))
+        if not (q_states & e_states):
+            return False
     c1 = _readiness_core_tokens(query)
     c2 = _readiness_core_tokens(existing_title)
     if not c1 or not c2:
@@ -461,7 +470,7 @@ def _is_same_readiness_topic(query: str, existing_title: str, query_slug: str = 
         return False
     jaccard = len(shared) / len(c1 | c2)
     min_ratio = len(shared) / min(len(c1), len(c2))
-    return jaccard >= 0.50 or (len(shared) >= 2 and min_ratio >= 0.65) or (len(c1) == 1 and len(shared) == 1 and min_ratio >= 0.50)
+    return jaccard >= 0.50 or (len(shared) >= 2 and min_ratio >= 0.65) or (len(c1) == 1 and len(c2) <= 2 and len(shared) == 1 and min_ratio >= 0.50)
 
 
 def _match_existing_page_for_query(query: str, existing_pages: list[dict], gsc_top_pages: list[dict] | None = None) -> dict | None:
@@ -662,12 +671,40 @@ def _load_best_gsc_data() -> dict | None:
     return local or remote
 
 
+def _load_best_gsc_striking_data() -> dict | None:
+    remote = _fetch_json_safe(GSC_STRIKING_URL)
+    local = None
+    if LOCAL_GSC_STRIKING_PATH.exists():
+        try:
+            loaded = json.loads(LOCAL_GSC_STRIKING_PATH.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                local = loaded
+        except Exception:
+            local = None
+    if local and remote:
+        l_ts = eg.parse_iso_ts(str(local.get("updated_at") or "")) or 0.0
+        r_ts = eg.parse_iso_ts(str(remote.get("updated_at") or "")) or 0.0
+        return local if l_ts >= r_ts else remote
+    return local or remote
+
+
+def _is_weak_ranking_path(path: str) -> bool:
+    p = urllib.parse.urlparse(str(path or "").strip()).path or str(path or "").strip()
+    if not p.startswith("/"):
+        p = "/" + p
+    p_low = p.lower()
+    if p_low in ("/", "/index.html", "/readiness.html", "/alerts.html"):
+        return True
+    return p_low.startswith("/alerts/") and p_low.endswith(".html")
+
+
 def refresh_keyword_plan(
     max_age_hours: float = 0.0,
     max_keywords: int = 60,
     dry_run: bool = False,
     path: Path = PLAN_PATH,
     gsc_data_override: dict | None = None,
+    gsc_striking_override: dict | None = None,
 ) -> dict:
     existing = load_keyword_plan(path)
     if max_age_hours > 0 and existing.get("updated_at"):
@@ -677,6 +714,7 @@ def refresh_keyword_plan(
 
     used_slugs, existing_titles, existing_pages, cluster_counts = _load_existing_published()
     gsc_data = gsc_data_override if isinstance(gsc_data_override, dict) else _load_best_gsc_data()
+    striking_data = gsc_striking_override if isinstance(gsc_striking_override, dict) else _load_best_gsc_striking_data()
     tw_data = _fetch_json_safe(TOPIC_WEIGHTS_URL)
     cat_weights = (tw_data or {}).get("category_weights") or {}
     readiness_boost = max(0.85, min(1.35, float(cat_weights.get("Readiness", 1.0) or 1.0)))
@@ -684,7 +722,122 @@ def refresh_keyword_plan(
     entries_by_slug: dict[str, dict] = {}
     excluded_commercial = 0
 
-    # 1. GSC striking-distance opportunities (pos 5-30, impressions >= 2)
+    # 1a. Paired GSC striking-distance demand (90d & 28d) -> gsc_gap vs gsc_opportunity
+    if isinstance(striking_data, dict) and striking_data.get("has_data"):
+        s_windows = striking_data.get("windows") or {}
+        agg_pairs: dict[str, dict] = {}
+        s_top_pages: list[dict] = []
+        for win_name in ("90d", "28d"):
+            win_obj = s_windows.get(win_name) or {}
+            s_top_pages.extend([p for p in (win_obj.get("pages") or []) if isinstance(p, dict)])
+            for row in win_obj.get("pairs") or []:
+                if not isinstance(row, dict):
+                    continue
+                q = re.sub(r"\s+", " ", str(row.get("query") or "").strip())
+                if not q or _BRAND_QUERY_RE.search(q):
+                    continue
+                if is_commercial_keyword(q):
+                    excluded_commercial += 1
+                    continue
+                intent = classify_intent(q)
+                if not intent:
+                    continue
+                impr = int(row.get("impressions") or 0)
+                clicks = int(row.get("clicks") or 0)
+                pos = float(row.get("position") or 0.0)
+                raw_path = str(row.get("path") or urllib.parse.urlparse(str(row.get("page") or "")).path or "/")
+                if not raw_path.startswith("/"):
+                    raw_path = "/" + raw_path
+                key = q.lower()
+                rec = agg_pairs.setdefault(key, {
+                    "query": q,
+                    "intent": intent,
+                    "impr_28d": 0,
+                    "impr_90d": 0,
+                    "clicks_28d": 0,
+                    "clicks_90d": 0,
+                    "best_pos": None,
+                    "ranking_pages": set(),
+                })
+                if win_name == "28d":
+                    rec["impr_28d"] += impr
+                    rec["clicks_28d"] += clicks
+                else:
+                    rec["impr_90d"] += impr
+                    rec["clicks_90d"] += clicks
+                if pos > 0 and (rec["best_pos"] is None or pos < rec["best_pos"]):
+                    rec["best_pos"] = pos
+                rec["ranking_pages"].add(raw_path)
+
+        for rec in agg_pairs.values():
+            best_pos = rec["best_pos"]
+            if best_pos is None or not (GSC_POS_MIN <= best_pos <= GSC_POS_MAX):
+                continue
+            if rec["impr_90d"] < GSC_GAP_MIN_IMPR_90D and rec["impr_28d"] < GSC_GAP_MIN_IMPR_28D:
+                continue
+            q = rec["query"]
+            slug = keyword_slug(q)
+            if not slug or slug in entries_by_slug:
+                continue
+            cid = _match_cluster(q)
+            sug = [s for s in fetch_google_suggest_us(q) if s.lower() != q.lower() and classify_intent(s)]
+            time.sleep(0.15)
+
+            ranking_pages = sorted(rec["ranking_pages"])
+            matched_page = None
+            for rp in ranking_pages:
+                if _is_weak_ranking_path(rp):
+                    continue
+                if "/articles/" in rp or "/guides/" in rp:
+                    stem = Path(rp).stem
+                    if _is_same_readiness_topic(q, stem.replace("-", " "), query_slug=slug, existing_slug=stem):
+                        matched_page = {"url": f"https://mwnwire.live{rp}", "title": stem.replace("-", " ").title(), "slug": stem}
+                        break
+            if not matched_page:
+                matched_page = _match_existing_page_for_query(q, existing_pages, s_top_pages)
+                if matched_page:
+                    m_path = urllib.parse.urlparse(str(matched_page.get("url") or "")).path
+                    if _is_weak_ranking_path(m_path):
+                        matched_page = None
+
+            if matched_page:
+                source = "gsc_opportunity"
+                gsc_action = "update_existing"
+                base_score = 100.0
+            else:
+                source = "gsc_gap"
+                gsc_action = "write_new_evergreen"
+                base_score = 200.0
+
+            score = (
+                base_score
+                + rec["impr_28d"] * 3.0
+                + rec["impr_90d"] * 1.0
+                + max(0.0, 46.0 - best_pos)
+                + _cluster_rotation_bonus(cid, cluster_counts)
+            ) * readiness_boost
+            extra = {
+                "gsc_position": round(best_pos, 2),
+                "gsc_impressions": max(rec["impr_28d"], rec["impr_90d"]),
+                "impr_28d": rec["impr_28d"],
+                "impr_90d": rec["impr_90d"],
+                "clicks_28d": rec["clicks_28d"],
+                "clicks_90d": rec["clicks_90d"],
+                "ranking_pages": ranking_pages,
+                "gsc_action": gsc_action,
+            }
+            if matched_page:
+                extra["matched_existing_url"] = matched_page.get("url", "")
+                extra["matched_existing_title"] = matched_page.get("title", "")
+            entry = _build_entry(
+                q, sug, rec["intent"], source, cid, score,
+                used_slugs, existing_titles, extra=extra,
+            )
+            if gsc_action == "update_existing":
+                entry["status"] = "update_existing"
+            entries_by_slug[slug] = entry
+
+    # 1b. Legacy GSC striking-distance opportunities (gsc_metrics.json fallback)
     if isinstance(gsc_data, dict) and gsc_data.get("has_data"):
         windows = gsc_data.get("windows") or {}
         merged_gsc: dict[str, dict] = {}

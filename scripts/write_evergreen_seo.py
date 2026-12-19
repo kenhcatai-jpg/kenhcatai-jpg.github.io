@@ -18,6 +18,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -386,18 +387,57 @@ def select_gsc_opportunity(
     state: dict,
     locked_clusters: set[str] | None = None,
 ) -> dict | None:
-    """Pick highest-potential GSC query with good impressions at position 8-25."""
+    """Pick highest-potential GSC query with good impressions at position 4-45."""
     if not isinstance(gsc_data, dict) or not gsc_data.get("has_data"):
         return None
     windows = gsc_data.get("windows") or {}
     merged: dict[str, dict] = {}
-    for win_name in ("28d", "7d"):
-        rows = (windows.get(win_name) or {}).get("top_queries") or []
+    for win_name in ("90d", "28d", "7d"):
+        win_obj = windows.get(win_name) or {}
+        pairs = win_obj.get("pairs") or []
+        if pairs:
+            for row in pairs:
+                if not isinstance(row, dict):
+                    continue
+                q = re.sub(r"\s+", " ", str(row.get("query") or "").strip())
+                if not q or len(q) < 6 or _BRAND_QUERY_RE.search(q) or build_keyword_plan.is_commercial_keyword(q):
+                    continue
+                if not build_keyword_plan.classify_intent(q):
+                    continue
+                key = q.lower()
+                impr = int(row.get("impressions") or 0)
+                pos = float(row.get("position") or 0.0)
+                clicks = int(row.get("clicks") or 0)
+                raw_path = str(row.get("path") or urllib.parse.urlparse(str(row.get("page") or "")).path or "/")
+                if not raw_path.startswith("/"):
+                    raw_path = "/" + raw_path
+                rec = merged.setdefault(key, {
+                    "query": q,
+                    "impressions": 0,
+                    "position": pos,
+                    "clicks": 0,
+                    "window": win_name,
+                    "paths": set(),
+                })
+                if win_name == "28d" or rec["window"] == win_name:
+                    rec["impressions"] += impr
+                    rec["clicks"] += clicks
+                elif impr > rec["impressions"]:
+                    rec["impressions"] = impr
+                    rec["clicks"] = clicks
+                if pos > 0 and (rec["position"] <= 0 or pos < rec["position"]):
+                    rec["position"] = pos
+                rec["paths"].add(raw_path)
+            continue
+
+        rows = win_obj.get("top_queries") or []
         for row in rows:
             if not isinstance(row, dict):
                 continue
             q = re.sub(r"\s+", " ", str(row.get("query") or "").strip())
             if not q or len(q) < 6 or _BRAND_QUERY_RE.search(q) or build_keyword_plan.is_commercial_keyword(q):
+                continue
+            if not build_keyword_plan.classify_intent(q):
                 continue
             key = q.lower()
             impr = int(row.get("impressions") or 0)
@@ -410,25 +450,41 @@ def select_gsc_opportunity(
                     "position": pos,
                     "clicks": clicks,
                     "window": win_name,
+                    "paths": set(),
                 }
 
     published_kws = {str(p.get("keyword") or "").strip().lower() for p in (state.get("published") or [])}
-    now_ts = time.time()
+    pos_min = getattr(build_keyword_plan, "GSC_POS_MIN", GSC_POS_MIN)
+    pos_max = getattr(build_keyword_plan, "GSC_POS_MAX", GSC_POS_MAX)
     candidates: list[tuple[float, dict]] = []
     for key, row in merged.items():
         if key in published_kws:
             continue
-        if not (GSC_POS_MIN <= row["position"] <= GSC_POS_MAX):
+        if not (pos_min <= row["position"] <= pos_max):
             continue
         if row["impressions"] < GSC_MIN_IMPRESSIONS:
             continue
-        if any(build_keyword_plan._is_same_readiness_topic(row["query"], t) for t, _ in existing_titles):
+        q_slug = build_keyword_plan.keyword_slug(row["query"])
+        has_dedicated = False
+        for rp in row.get("paths") or ():
+            if build_keyword_plan._is_weak_ranking_path(rp):
+                continue
+            if "/articles/" in rp or "/guides/" in rp:
+                stem = Path(rp).stem
+                if build_keyword_plan._is_same_readiness_topic(
+                    row["query"], stem.replace("-", " "), query_slug=q_slug, existing_slug=stem
+                ):
+                    has_dedicated = True
+                    break
+        if has_dedicated:
+            continue
+        if any(build_keyword_plan._is_same_readiness_topic(row["query"], t, query_slug=q_slug) for t, _ in existing_titles):
             continue
         cid = build_keyword_plan.infer_cluster(row["query"])
         if locked_clusters and cid in locked_clusters:
             continue
         boost = _topic_weight_boost(row["query"], topic_weights)
-        score = row["impressions"] * (1.0 + (26.0 - row["position"]) / 25.0) * boost
+        score = row["impressions"] * (1.0 + max(0.0, 46.0 - row["position"]) / 45.0) * boost
         candidates.append((score, row))
 
     if not candidates:
@@ -496,6 +552,7 @@ def select_topic(
     gsc_data: dict | None,
     topic_weights: dict | None,
     topic_override: str = "",
+    gsc_only: bool = False,
 ) -> dict | None:
     if topic_override.strip():
         kw = topic_override.strip()
@@ -525,10 +582,11 @@ def select_topic(
         plan = build_keyword_plan.refresh_keyword_plan(max_age_hours=24.0)
     used_kws = {str(p.get("keyword") or "").strip().lower() for p in (state.get("published") or [])}
     used_slugs = {build_keyword_plan.keyword_slug(k) for k in used_kws if k}
-    now_ts = time.time()
     eligible_items: list[dict] = []
     for item in plan.get("keywords") or []:
         if item.get("status") != "queued":
+            continue
+        if gsc_only and item.get("source") not in ("gsc_gap", "gsc_opportunity"):
             continue
         kw = str(item.get("primary_keyword") or "").strip()
         slug = str(item.get("target_slug") or build_keyword_plan.keyword_slug(kw))
@@ -568,7 +626,7 @@ def select_topic(
         }
 
     gsc_pick = select_gsc_opportunity(gsc_data, topic_weights, existing_titles, state, locked_clusters=locked_clusters)
-    if gsc_pick:
+    if gsc_pick or gsc_only:
         return gsc_pick
     return select_backlog_topic(state, topic_weights, existing_titles, locked_clusters=locked_clusters)
 
@@ -769,12 +827,6 @@ def cmd_publish_local(
         return 1
 
     meta_desc = eg.fit_meta_description(raw_meta, paras, headline, min_len=140, max_len=155)
-    default_byline = (
-        "Claire Vance · MWN Personal Finance & Economy Desk"
-        if cluster_id == "personal_finance"
-        else "Daniel Mercer · MWN U.S. Readiness Desk"
-    )
-    byline = str(parsed.get("byline") or default_byline).strip() or default_byline
     keyword = str(parsed.get("keyword") or args.topic or headline).strip()
     if not args.force and build_keyword_plan.is_commercial_keyword(keyword):
         print("[EVERGREEN REJECT] Commercial/product-review keyword blocked (reserved for elesurvivor.com).", file=sys.stderr)
@@ -791,6 +843,12 @@ def cmd_publish_local(
         explicit_cluster=str(parsed.get("cluster") or ""),
         pillar=pillar,
     )
+    default_byline = (
+        "Claire Vance · MWN Personal Finance & Economy Desk"
+        if cluster_id == "personal_finance"
+        else "Daniel Mercer · MWN U.S. Readiness Desk"
+    )
+    byline = str(parsed.get("byline") or default_byline).strip() or default_byline
     if not args.force and cluster_id in _niche_locked_clusters(now_dt.strftime("%Y-%m-%d")):
         print(
             f"[EVERGREEN REJECT] Same-day UTC cluster lock: publish_niche_seo.py already published cluster '{cluster_id}' today.",
@@ -947,6 +1005,7 @@ def main() -> int:
     parser.add_argument("--license-url", default="", help="License URL (TASL)")
     parser.add_argument("--force", action="store_true", help="Bypass 2-3/week cadence gate")
     parser.add_argument("--topic", default="", help="Manually force a specific target keyword/question")
+    parser.add_argument("--gsc-only", action="store_true", help="Only select GSC-backed gap/opportunity topics (no Suggest/Trends/Backlog fallback)")
     args = parser.parse_args()
 
     force = args.force or os.environ.get("FORCE_EVERGREEN", "").strip().lower() in ("1", "true", "yes")
@@ -960,8 +1019,15 @@ def main() -> int:
         return cmd_publish_local(args, state, now_dt, allowed, reason)
 
     gsc_data, gsc_err = _fetch_json_safe(GSC_METRICS_URL)
+    striking_data = build_keyword_plan._load_best_gsc_striking_data()
     tw_data, tw_err = _fetch_json_safe(TOPIC_WEIGHTS_URL)
-    topic = select_topic(state, gsc_data, tw_data, topic_override=topic_override)
+    topic = select_topic(
+        state,
+        striking_data if isinstance(striking_data, dict) and striking_data.get("has_data") else gsc_data,
+        tw_data,
+        topic_override=topic_override,
+        gsc_only=bool(args.gsc_only),
+    )
 
     if args.status or args.dry_run:
         summary = {
@@ -969,7 +1035,8 @@ def main() -> int:
             "cadence_reason": reason,
             "last_published_at": state.get("last_published_at") or "",
             "total_evergreen_published": len(state.get("published") or []),
-            "gsc_ok": gsc_data is not None,
+            "gsc_only": bool(args.gsc_only),
+            "gsc_ok": gsc_data is not None or (isinstance(striking_data, dict) and bool(striking_data.get("has_data"))),
             "gsc_error": gsc_err,
             "topic_weights_ok": tw_data is not None,
             "topic_weights_error": tw_err,

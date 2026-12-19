@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
@@ -234,6 +235,86 @@ def _load_guides_content() -> dict:
     return {}
 
 
+def _load_guide_spoke_links(
+    striking_links_path: Path = Path("data/striking_links.json"),
+    news_path: Path = Path("data/news.json"),
+    slugs_path: Path = Path("data/slugs.json"),
+    articles_path: Path = Path("data/articles.json"),
+) -> dict[str, list[dict]]:
+    """Load boosted & indexed Readiness/GSC spoke article links keyed by guide slug."""
+    by_guide: dict[str, list[dict]] = {g["slug"]: [] for g in GUIDES}
+    seen_by_guide: dict[str, set[str]] = {g["slug"]: set() for g in GUIDES}
+
+    def _read_json(p: Path, default):
+        if not p.exists():
+            return default
+        try:
+            return json.loads(p.read_text(encoding="utf-8-sig"))
+        except Exception:
+            return default
+
+    news_obj = _read_json(news_path, {})
+    slugs_map = _read_json(slugs_path, {})
+    articles_map = _read_json(articles_path, {})
+    striking_links = _read_json(striking_links_path, {})
+
+    href_to_title: dict[str, str] = {}
+    readiness_pool: list[dict] = []
+    if isinstance(news_obj, dict) and isinstance(slugs_map, dict):
+        for a in news_obj.get("articles") or []:
+            if not isinstance(a, dict):
+                continue
+            u = str(a.get("url") or "")
+            rel = str(slugs_map.get(u) or "").strip()
+            if not rel or not rel.startswith("articles/"):
+                continue
+            href = "/" + rel.lstrip("/")
+            rep = articles_map.get(u) if isinstance(articles_map, dict) else None
+            if isinstance(rep, dict) and rep.get("noindex"):
+                continue
+            title = str(a.get("title") or "").strip()
+            if not title:
+                continue
+            href_to_title[href] = title
+            if a.get("category") == "Readiness" or (isinstance(rep, dict) and (rep.get("evergreen_seo") or rep.get("niche_seo"))):
+                readiness_pool.append({
+                    "href": href,
+                    "title": title,
+                    "text": f"{title} {a.get('summary') or ''}".lower(),
+                })
+
+    if isinstance(striking_links, dict):
+        guide_boosts = striking_links.get("guides") or {}
+        if isinstance(guide_boosts, dict):
+            for g_slug, items in guide_boosts.items():
+                if g_slug not in by_guide or not isinstance(items, list):
+                    continue
+                for it in items:
+                    if isinstance(it, dict):
+                        href = "/" + str(it.get("href") or it.get("path") or "").strip().lstrip("/")
+                        title = str(it.get("title") or href_to_title.get(href) or "").strip()
+                    else:
+                        href = "/" + str(it or "").strip().lstrip("/")
+                        title = href_to_title.get(href, "")
+                    if href and href != "/" and title and href not in seen_by_guide[g_slug]:
+                        by_guide[g_slug].append({"href": href, "title": title})
+                        seen_by_guide[g_slug].add(href)
+
+    for g in GUIDES:
+        g_slug = g["slug"]
+        tokens = [t for t in re.findall(r"[a-z0-9]{3,}", f"{g['slug']} {g['title']} {g.get('scenario', '')}".lower()) if t not in {"best", "guide", "kit", "for", "and", "the", "with", "home"}]
+        for item in readiness_pool:
+            if len(by_guide[g_slug]) >= 6:
+                break
+            href = item["href"]
+            if href in seen_by_guide[g_slug]:
+                continue
+            if any(tok in item["text"] for tok in tokens):
+                by_guide[g_slug].append({"href": href, "title": item["title"]})
+                seen_by_guide[g_slug].add(href)
+    return by_guide
+
+
 def _render_table(headers: list[str], rows: list[list[str]]) -> str:
     th = "".join(f"<th style='padding:10px 8px;'>{esc(h)}</th>" for h in headers)
     trs = []
@@ -249,7 +330,7 @@ def _render_table(headers: list[str], rows: list[list[str]]) -> str:
     )
 
 
-def build_guide_html(g: dict, now_iso: str, deep_content: dict | None = None) -> str:
+def build_guide_html(g: dict, now_iso: str, deep_content: dict | None = None, spoke_links: list[dict] | None = None) -> str:
     slug = g["slug"]
     canonical = f"{BASE_URL}/guides/{slug}.html"
     prods = [PRODUCTS[k] for k in g["products"][:4] if k in PRODUCTS]
@@ -383,6 +464,21 @@ def build_guide_html(g: dict, now_iso: str, deep_content: dict | None = None) ->
         ],
     }
 
+    spoke_section_html = ""
+    if spoke_links:
+        spoke_items = "".join(
+            f'<li><a href="{esc(it["href"])}">{esc(it["title"])}</a></li>'
+            for it in spoke_links[:8]
+            if it.get("href") and it.get("title")
+        )
+        if spoke_items:
+            spoke_section_html = (
+                '<section class="tool-section">'
+                '<h2>Related U.S. Preparedness &amp; Field Reports</h2>'
+                f'<ul style="margin:0;padding-left:20px;line-height:1.9;font-size:14.5px;">{spoke_items}</ul>'
+                '</section>'
+            )
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -512,6 +608,8 @@ def build_guide_html(g: dict, now_iso: str, deep_content: dict | None = None) ->
       <script async src="{BEEHIIV_ATTR_SRC}"></script>
     </section>
 
+    {spoke_section_html}
+
     <section class="tool-section">
       <h2>Live State Weather Alerts &amp; More Gear Guides</h2>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;">
@@ -551,9 +649,10 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00")
     content_map = _load_guides_content()
+    spoke_map = _load_guide_spoke_links()
     for g in GUIDES:
         (out_dir / f"{g['slug']}.html").write_text(
-            build_guide_html(g, now_iso, deep_content=content_map.get(g["slug"])),
+            build_guide_html(g, now_iso, deep_content=content_map.get(g["slug"]), spoke_links=spoke_map.get(g["slug"])),
             encoding="utf-8",
         )
     print(f"Built {len(GUIDES)} evergreen gear guide pages in {out_dir}/ (1,800-2,500w Pillar Reviews + capped EleSurvivor CTAs).")

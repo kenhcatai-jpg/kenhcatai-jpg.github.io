@@ -20,6 +20,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -35,6 +36,9 @@ import editorial_guard as eg  # noqa: E402
 GSC_METRICS_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/gsc_metrics.json"
 LOCAL_GSC_PATH = Path("data/gsc_metrics.json")
 SIBLING_GSC_PATH = Path("../mwn-reels-studio/data/gsc_metrics.json")
+GSC_STRIKING_URL = "https://raw.githubusercontent.com/kenhcatai-jpg/mwn-reels-studio/main/data/gsc_striking_distance.json"
+LOCAL_GSC_STRIKING_PATH = Path("data/gsc_striking_distance.json")
+SIBLING_GSC_STRIKING_PATH = Path("../mwn-reels-studio/data/gsc_striking_distance.json")
 ARTICLES_PATH = Path("data/articles.json")
 NEWS_PATH = Path("data/news.json")
 SLUGS_PATH = Path("data/slugs.json")
@@ -105,6 +109,74 @@ def load_gsc_metrics(
         candidates,
         key=lambda d: eg.parse_iso_ts(str(d.get("updated_at") or "")) or 0.0,
     )
+
+
+def load_gsc_striking_distance(
+    striking_path: Path | None = None,
+    fetch_remote: bool = True,
+) -> dict | None:
+    """Load the freshest valid paired GSC striking-distance payload."""
+    if striking_path is not None:
+        loaded = _read_json_safe(striking_path, None)
+        return loaded if isinstance(loaded, dict) else None
+
+    candidates: list[dict] = []
+    for p in (LOCAL_GSC_STRIKING_PATH, SIBLING_GSC_STRIKING_PATH):
+        obj = _read_json_safe(p, None)
+        if isinstance(obj, dict) and obj:
+            candidates.append(obj)
+    if fetch_remote:
+        remote = _fetch_remote_json(GSC_STRIKING_URL)
+        if isinstance(remote, dict) and remote:
+            candidates.append(remote)
+
+    if not candidates:
+        return None
+    return max(
+        candidates,
+        key=lambda d: eg.parse_iso_ts(str(d.get("updated_at") or "")) or 0.0,
+    )
+
+
+def extract_paired_queries_for_path(
+    striking_data: dict | None,
+    rel_path: str,
+    top_k: int = 5,
+) -> list[dict]:
+    """Return exact paired GSC queries for a given article path, ordered by impressions then position."""
+    if not isinstance(striking_data, dict):
+        return []
+    norm_target = "/" + str(rel_path or "").strip().lstrip("/")
+    windows = striking_data.get("windows") if isinstance(striking_data.get("windows"), dict) else {}
+    by_query: dict[str, dict] = {}
+    for win_name in ("28d", "90d"):
+        win_obj = windows.get(win_name)
+        if not isinstance(win_obj, dict):
+            continue
+        for row in win_obj.get("pairs") or []:
+            if not isinstance(row, dict):
+                continue
+            raw_p = str(row.get("path") or urllib.parse.urlparse(str(row.get("page") or "")).path or "").strip()
+            norm_p = "/" + raw_p.lstrip("/")
+            if norm_p != norm_target:
+                continue
+            q = re.sub(r"\s+", " ", str(row.get("query") or "").strip())
+            if not q:
+                continue
+            key = q.lower()
+            impr = int(row.get("impressions") or 0)
+            pos = float(row.get("position") or 99.0)
+            if key not in by_query or (win_name == "28d" and impr >= int(by_query[key].get("impressions") or 0)):
+                by_query[key] = {
+                    "query": q,
+                    "impressions": impr,
+                    "clicks": int(row.get("clicks") or 0),
+                    "ctr": float(row.get("ctr") or 0.0),
+                    "position": pos,
+                    "window": win_name,
+                }
+    ranked = sorted(by_query.values(), key=lambda r: (-int(r.get("impressions") or 0), float(r.get("position") or 99.0)))
+    return ranked[:top_k]
 
 
 def extract_slug_from_path(raw_path: str) -> str:
@@ -214,12 +286,30 @@ def select_ctr_candidates(
     recently_refreshed: set[str],
     limit: int = DEFAULT_MAX_PER_RUN,
     min_impressions: int = MIN_IMPRESSIONS,
+    striking_data: dict | None = None,
 ) -> list[dict]:
     """Select up to `limit` qualifying near-page-1 low-CTR articles eligible for refresh."""
-    if not isinstance(gsc_data, dict) or not gsc_data.get("has_data"):
+    has_gsc = isinstance(gsc_data, dict) and bool(gsc_data.get("has_data"))
+    has_striking = isinstance(striking_data, dict) and bool(striking_data.get("has_data"))
+    if not has_gsc and not has_striking:
         return []
 
-    pages, queries = _collect_gsc_pages_and_queries(gsc_data)
+    pages, queries = _collect_gsc_pages_and_queries(gsc_data) if has_gsc else ([], [])
+    if has_striking:
+        s_pages = ((striking_data.get("windows") or {}).get("28d") or {}).get("pages") or []
+        seen_paths = {
+            "/" + str(p.get("path") or urllib.parse.urlparse(str(p.get("page") or "")).path or "").strip().lstrip("/")
+            for p in pages
+            if isinstance(p, dict)
+        }
+        for sp in s_pages:
+            if not isinstance(sp, dict):
+                continue
+            sp_path = "/" + str(sp.get("path") or urllib.parse.urlparse(str(sp.get("page") or "")).path or "").strip().lstrip("/")
+            if sp_path not in seen_paths:
+                pages.append(sp)
+                seen_paths.add(sp_path)
+
     rev_slugs = {str(v).strip(): str(k).strip() for k, v in slugs_map.items() if isinstance(v, str)}
 
     candidates: list[dict] = []
@@ -255,12 +345,14 @@ def select_ctr_candidates(
             continue
 
         seen_slugs.add(slug)
-        matched = match_top_queries_for_article(
-            queries,
-            slug=slug,
-            title=str(news_item.get("title") or ""),
-            paragraphs=rep.get("paragraphs") or [],
-        )
+        matched = extract_paired_queries_for_path(striking_data, f"/{rel}", top_k=5) if striking_data else []
+        if not matched:
+            matched = match_top_queries_for_article(
+                queries,
+                slug=slug,
+                title=str(news_item.get("title") or ""),
+                paragraphs=rep.get("paragraphs") or [],
+            )
         candidates.append({
             "slug": slug,
             "path": f"/{rel}",
@@ -485,6 +577,7 @@ def list_ctr_candidates(
     news_list = news_obj.get("articles") or []
     news_by_url = {str(a.get("url") or ""): a for a in news_list if isinstance(a, dict) and a.get("url")}
     recent_slugs = load_recent_refreshed_slugs(log_path=log_path, now_dt=now, cooldown_days=cooldown_days)
+    striking_data = load_gsc_striking_distance(fetch_remote=fetch_remote) if gsc_path is None else None
     candidates = select_ctr_candidates(
         gsc_data=gsc_data,
         slugs_map=slugs_map,
@@ -493,6 +586,7 @@ def list_ctr_candidates(
         recently_refreshed=recent_slugs,
         limit=limit,
         min_impressions=min_impressions,
+        striking_data=striking_data,
     )
     enriched: list[dict[str, Any]] = []
     for cand in candidates:
@@ -553,6 +647,7 @@ def run_ctr_refresh(
     news_list = news_obj.get("articles") or []
     news_by_url = {str(a.get("url") or ""): a for a in news_list if isinstance(a, dict) and a.get("url")}
     recent_slugs = load_recent_refreshed_slugs(log_path=log_path, now_dt=now, cooldown_days=cooldown_days)
+    striking_data = load_gsc_striking_distance(fetch_remote=fetch_remote) if gsc_path is None else None
 
     candidates = select_ctr_candidates(
         gsc_data=gsc_data,
@@ -562,6 +657,7 @@ def run_ctr_refresh(
         recently_refreshed=recent_slugs,
         limit=limit,
         min_impressions=min_impressions,
+        striking_data=striking_data,
     )
     if not candidates:
         print("[CTR REFRESH] No qualifying near-page-1 low-CTR articles outside 21-day cooldown.")
