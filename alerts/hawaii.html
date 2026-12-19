@@ -49,7 +49,7 @@
   <script src="/analytics.js" defer></script>
   <script src="/pwa.js?v=5" defer></script>
   <script data-grow-initializer="">!(function(){window.growMe||((window.growMe=function(e){window.growMe._.push(e);}),(window.growMe._=[]));var e=document.createElement("script");(e.type="text/javascript"),(e.src="https://faves.grow.me/main.js"),(e.defer=!0),e.setAttribute("data-grow-faves-site-id","U2l0ZTo0OTdhNTFlZS01M2I0LTQ3YTktYjExYi00ODNlOGYyOWRhZTI=");var t=document.getElementsByTagName("script")[0];t.parentNode.insertBefore(e,t);})();</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Hawaii (HI) Weather Alerts & Blackout Guide — MWN", "description": "Live NWS weather alerts for Hawaii (HI), regional grid tips (Hawaiian Electric (Isolated Island Grids)), and a free offline 72-hour blackout checklist.", "url": "https://mwnwire.live/alerts/hawaii.html", "dateModified": "2026-12-18T20:28:13+00:00", "isPartOf": {"@type": "WebSite", "name": "Meridian World News (MWN)", "url": "https://mwnwire.live"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Hawaii (HI) Weather Alerts & Blackout Guide — MWN", "description": "Live NWS weather alerts for Hawaii (HI), regional grid tips (Hawaiian Electric (Isolated Island Grids)), and a free offline 72-hour blackout checklist.", "url": "https://mwnwire.live/alerts/hawaii.html", "dateModified": "2026-12-19T09:56:34+00:00", "isPartOf": {"@type": "WebSite", "name": "Meridian World News (MWN)", "url": "https://mwnwire.live"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I check active National Weather Service alerts in Hawaii?", "acceptedAnswer": {"@type": "Answer", "text": "This page queries the official NWS API (api.weather.gov) live for Hawaii (HI). You can also open the MWN Alerts & 72-Hour Blackout Tool to look up your exact 5-digit ZIP code and save up to 3 locations offline."}}, {"@type": "Question", "name": "What are the biggest weather and power outage risks in Hawaii?", "acceptedAnswer": {"@type": "Answer", "text": "Key hazards in Hawaii (Hawaiian Electric (Isolated Island Grids)) include: Pacific tropical cyclones, high-wind wildfire risk, and tsunami advisories. Keep 72-hour island self-sufficiency supplies including potable water, battery power, and evacuation kits."}}, {"@type": "Question", "name": "How much water and backup power should a Hawaii household store for 72 hours?", "acceptedAnswer": {"@type": "Answer", "text": "FEMA recommends at least 1 gallon of water per person per day (3 gallons per person for 72 hours, more in extreme heat), plus portable battery reserves for phones, NOAA weather radios, and essential lighting."}}]}</script>
 </head>
 <body>
@@ -84,9 +84,11 @@
         <p>Live National Weather Service alerts for Hawaii, regional grid profile (Hawaiian Electric (Isolated Island Grids)), and offline 72-hour emergency preparation.</p>
         <div class="state-hero-actions">
           <a class="mwn-pwa-btn" href="/alerts.html?state=HI&amp;scenario=hurricane" style="text-decoration:none;white-space:nowrap;">Open Interactive 72h Tool →</a>
+          <button type="button" class="tool-btn" data-pwa-install-btn data-pwa-category="Alerts &amp; Tool">Save Tool to Phone</button>
           <a class="mwn-tg-btn" href="https://t.me/mwnwire" target="_blank" rel="noopener noreferrer">Follow MWN on Telegram (@mwnwire)</a>
           <span class="state-grid-pill">Grid: Hawaiian Electric (Isolated Island Grids)</span>
         </div>
+        <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
       </div>
       <aside class="state-map-panel" aria-label="Hawaii U.S. location map">
         <div class="state-map-head">

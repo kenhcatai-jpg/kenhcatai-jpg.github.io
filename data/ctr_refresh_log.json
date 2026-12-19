@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-18T14:45:14.354516+00:00",
+  "updated_at": "2026-12-19T09:55:23.005801+00:00",
   "refreshes": [
     {
       "slug": "for-american-jews-chuck-schumer-leaves-a-proud-and-complex-legac-428b89",
@@ -56,6 +56,28 @@
       "new_seo_title": "SAP ECC 6.0 End of Life: 2027 Extended Maintenance Cost",
       "old_meta_description": "Rushing a migration frequently leads to operational downtime and massive budget overruns that far exceed the cost of SAP's extended maintenance premiums.",
       "new_meta_description": "Ahead of the SAP ECC 6.0 end of life deadline in 2027, enterprises weigh S/4HANA migration risks against rising 2027 extended maintenance cost premiums."
+    },
+    {
+      "slug": "how-russias-oil-outpost-in-india-is-sending-fuel-back-home-6fef7d",
+      "path": "/articles/how-russias-oil-outpost-in-india-is-sending-fuel-back-home-6fef7d.html",
+      "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+      "refreshed_at": "2026-12-19T09:55:23.005801+00:00",
+      "source": "gemini_bridge_ctr_audit_20261219",
+      "old_seo_title": "",
+      "new_seo_title": "Russia's Oil Outpost in India Ships Refined Fuel Back Home",
+      "old_meta_description": "The operation highlights how Russia leverages foreign assets to bypass Western-led market pressures.",
+      "new_meta_description": "A mostly Russian-owned refinery in India is shipping gasoline and diesel 16,000 miles back to Moscow to stabilize supplies and bypass Western sanctions."
+    },
+    {
+      "slug": "of-all-the-trains-on-the-northeast-corridor-joe-biden-walked-ont-b94c1b",
+      "path": "/articles/of-all-the-trains-on-the-northeast-corridor-joe-biden-walked-ont-b94c1b.html",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
+      "refreshed_at": "2026-12-19T09:55:23.005801+00:00",
+      "source": "gemini_bridge_ctr_audit_20261219",
+      "old_seo_title": "",
+      "new_seo_title": "Joe Biden Surprises Northeast Corridor Acela Train Riders",
+      "old_meta_description": "The encounter, reported by The New York Times, highlights Biden’s transition back to private life following his exit from the Oval Office.",
+      "new_meta_description": "Former President Joe Biden surprised Northeast Corridor Acela riders by sitting next to a New York Times reporter on his post-White House rail trip."
     }
   ]
 }

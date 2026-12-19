@@ -467,6 +467,7 @@
       try {
         if (typeof window.gtag === "function") {
           const payload = buildEventPayload(placement, p);
+          payload.transport_type = "beacon";
           window.gtag("event", "partner_click", payload);
         }
       } catch (_) {}

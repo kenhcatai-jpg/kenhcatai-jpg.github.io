@@ -362,6 +362,50 @@ def parse_it(raw: str) -> dict:
         )
         self.assertEqual(proc.returncode, 0, msg=proc.stderr or proc.stdout)
 
+    def test_ga4_event_tracking_parity_and_readiness_pwa_ctas(self):
+        analytics_js = (REPO_ROOT / "analytics.js").read_text(encoding="utf-8")
+        pwa_js = (REPO_ROOT / "pwa.js").read_text(encoding="utf-8")
+        promo_js = (REPO_ROOT / "promo.js").read_text(encoding="utf-8")
+
+        # analytics.js must stub window.gtag eagerly (before whenVisible) and track click + auxclick
+        self.assertIn("ensureGtagStub()", analytics_js)
+        self.assertLess(analytics_js.index("ensureGtagStub()"), analytics_js.index("whenVisible("))
+        self.assertIn('"elesurvivor_click"', analytics_js)
+        self.assertIn('"partner_click"', analytics_js)
+        self.assertIn('"outbound_click"', analytics_js)
+        self.assertIn('"auxclick"', analytics_js)
+        self.assertIn('transport_type: "beacon"', analytics_js)
+
+        # pwa.js must guard text-node clicks, include beacon transport, and create guide fallback if needed
+        self.assertIn("target.nodeType === 3", pwa_js)
+        self.assertIn('trackPwaEvent("pwa_install_click"', pwa_js)
+        self.assertIn('trackPwaEvent("pwa_app_installed"', pwa_js)
+        self.assertIn('trackPwaEvent("pwa_standalone_open"', pwa_js)
+        self.assertIn('transport_type: "beacon"', pwa_js)
+
+        # promo.js must restrict EleSurvivor to emergency/alerts/guides pages and use beacon transport
+        self.assertIn("isAlertsPage() || isGuidesPage() || isEmergencyArticle()", promo_js)
+        self.assertIn('payload.transport_type = "beacon"', promo_js)
+
+        # High-intent readiness templates and live pages must include data-pwa-install-btn + analytics.js + pwa.js
+        for rel in (
+            "alerts.html",
+            "readiness.html",
+            "alerts/florida.html",
+            "guides/best-72-hour-blackout-power-outage-kit.html",
+        ):
+            txt = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("analytics.js", txt, f"Missing analytics.js in {rel}")
+            self.assertIn("pwa.js", txt, f"Missing pwa.js in {rel}")
+            self.assertIn("data-pwa-install-btn", txt, f"Missing data-pwa-install-btn in {rel}")
+
+        # JS syntax check via node --check (when node is installed)
+        import shutil
+        if shutil.which("node"):
+            for js_name in ("analytics.js", "promo.js", "pwa.js", "sw.js", "newsletter.js", "app.js"):
+                res = subprocess.run(["node", "--check", str(REPO_ROOT / js_name)], capture_output=True, text=True, check=False)
+                self.assertEqual(res.returncode, 0, msg=f"node --check failed on {js_name}: {res.stderr}")
+
 
 if __name__ == "__main__":
     unittest.main()

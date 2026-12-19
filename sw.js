@@ -1,4 +1,4 @@
-const CACHE_VERSION = "mwn-pwa-v18";
+const CACHE_VERSION = "mwn-pwa-v19";
 const API_CACHE = "mwn-nws-api-v1";
 const IMG_CACHE = "mwn-img-v1";
 

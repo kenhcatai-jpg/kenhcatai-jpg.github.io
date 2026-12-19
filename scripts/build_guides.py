@@ -369,7 +369,11 @@ def build_guide_html(g: dict, now_iso: str) -> str:
         <h1>{esc(g["title"])}</h1>
         <p>{esc(g["desc"])}</p>
       </div>
-      <a class="mwn-pwa-btn" href="/alerts.html?scenario={esc(g['scenario'])}" style="text-decoration:none;white-space:nowrap;">Calculate Your 72h Kit →</a>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+        <a class="mwn-pwa-btn" href="/alerts.html?scenario={esc(g['scenario'])}" style="text-decoration:none;white-space:nowrap;">Calculate Your 72h Kit →</a>
+        <button type="button" class="tool-btn" data-pwa-install-btn data-pwa-category="Readiness">Save Offline Tool</button>
+      </div>
+      <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
     </div>
 
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-left:4px solid #b80000;border-radius:6px;padding:10px 14px;margin-bottom:18px;font-size:12.5px;color:#334155;">

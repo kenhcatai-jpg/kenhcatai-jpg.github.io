@@ -1275,10 +1275,12 @@ def build_readiness_hub_html(
         <div style="font-size:11.5px;font-weight:800;letter-spacing:0.07em;color:#b80000;text-transform:uppercase;margin-bottom:6px;">MWN U.S. HOUSEHOLD READINESS · {total_readiness} GUIDES &amp; BRIEFINGS · 5 GEAR CLUSTERS</div>
         <h1 style="font-family:var(--serif);font-size:clamp(1.75rem,3vw,2.45rem);line-height:1.15;margin:0 0 10px;color:#0f172a;">U.S. Household Readiness &amp; Emergency Preparedness Hub</h1>
         <p style="margin:0 0 16px;font-size:15px;line-height:1.6;color:#334155;max-width:820px;">FEMA, CDC, USDA, and NWS-grounded survival checklists, power-outage sizing math, and live state weather alert trackers organized by hazard cluster.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;align-items:center;">
           <a href="/alerts.html" style="background:#b80000;color:#fff;padding:9px 16px;border-radius:6px;font-weight:700;font-size:13.5px;">Open Live 50-State Alerts &amp; 72h Calculator →</a>
           <a href="/guides/best-72-hour-blackout-power-outage-kit.html" style="background:#fff;border:1px solid #cbd5e1;color:#0f172a;padding:9px 16px;border-radius:6px;font-weight:700;font-size:13.5px;">Browse 72h Blackout Gear Guide →</a>
+          <button type="button" class="mwn-pwa-btn" data-pwa-install-btn data-pwa-category="Readiness">Save Offline Tool</button>
         </div>
+        <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
         <div style="display:flex;flex-wrap:wrap;gap:8px;">{jump_pills}</div>
       </div>
     </section>

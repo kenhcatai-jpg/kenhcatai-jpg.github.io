@@ -137,7 +137,8 @@
           page_path: m.page_path,
           article_slug: m.article_slug,
           article_title: m.article_title,
-          category: cat
+          category: cat,
+          transport_type: "beacon"
         }, extraParams || {});
         window.gtag("event", eventName, payload);
       }
@@ -386,7 +387,13 @@
 
   function showGuide(btn, html) {
     const banner = btn.closest(".mwn-pwa-banner") || document;
-    const guide = banner.querySelector("[data-pwa-ios-guide]");
+    let guide = banner.querySelector("[data-pwa-ios-guide]");
+    if (!guide && btn && btn.parentElement) {
+      guide = document.createElement("div");
+      guide.className = "mwn-pwa-ios-guide";
+      guide.setAttribute("data-pwa-ios-guide", "");
+      btn.parentElement.insertAdjacentElement("afterend", guide);
+    }
     if (!guide) return;
     guide.innerHTML = html;
     guide.hidden = false;
@@ -438,7 +445,12 @@
   });
 
   document.addEventListener("click", async function (e) {
-    const btn = e.target.closest("[data-pwa-install-btn]");
+    let target = e.target;
+    if (target && target.nodeType === 3) {
+      target = target.parentElement;
+    }
+    if (!target || typeof target.closest !== "function") return;
+    const btn = target.closest("[data-pwa-install-btn]");
     if (!btn) return;
 
     const inApp = detectInAppBrowser();

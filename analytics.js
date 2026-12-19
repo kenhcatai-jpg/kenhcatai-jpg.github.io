@@ -205,8 +205,18 @@
     }
   } catch (e) {}
 
+  function ensureGtagStub() {
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag !== "function") {
+      window.gtag = function () { window.dataLayer.push(arguments); };
+    }
+  }
+
+  ensureGtagStub();
+
   function initGa4(id) {
     if (!id || !/^G-[A-Z0-9]+$/i.test(id)) return;
+    ensureGtagStub();
     if (window.__mwnGa4Initialized) return;
     window.__mwnGa4Initialized = true;
 
@@ -215,9 +225,6 @@
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
     document.head.appendChild(s);
 
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
-    window.gtag = window.gtag || gtag;
     window.gtag("js", new Date());
     window.gtag("config", id);
   }
@@ -341,21 +348,26 @@
       return "inline_link";
     }
 
-    document.addEventListener("click", function (e) {
+    function handleOutboundInteraction(e) {
+      if (e.type === "auxclick" && e.button !== 1) return;
       var target = e.target;
       if (target && target.nodeType === 3) {
         target = target.parentElement;
       }
       if (!target || typeof target.closest !== "function") return;
+      ensureGtagStub();
+      initGa4(GA4_MEASUREMENT_ID);
+
       var esLink = target.closest('a[href*="elesurvivor.com"]');
       if (esLink) {
+        var esPlacement = detectPlacement(esLink);
         if (typeof window.gtag === "function") {
           var attr = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
             ? window.mwnAttribution.get()
             : {};
           window.gtag("event", "elesurvivor_click", {
             link_url: esLink.href,
-            placement: detectPlacement(esLink),
+            placement: esPlacement,
             page_path: window.location.pathname || "/",
             origin_source: attr.utm_source || "(direct)",
             origin_medium: attr.utm_medium || "(none)",
@@ -366,32 +378,76 @@
             transport_type: "beacon"
           });
         }
+        try {
+          if (
+            !esLink.closest("#es-rail-wrap, #es-mob-inline, #es-mob-sticky") &&
+            window.goatcounter &&
+            typeof window.goatcounter.count === "function"
+          ) {
+            window.goatcounter.count({
+              path: "elesurvivor_click/" + esPlacement,
+              title: "EleSurvivor Click (" + esPlacement + ")",
+              event: true
+            });
+          }
+        } catch (_) {}
         return;
       }
+
       var partnerLink = target.closest('a[href*="lojesi.com"], a[href*="lumivorah.com"], a[href*="sleepershoulder.com"]');
-      if (!partnerLink) return;
-      if (partnerLink.closest("#es-rail-wrap, #es-mob-inline, #es-mob-sticky")) return;
-      if (typeof window.gtag === "function") {
-        var attrP = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
-          ? window.mwnAttribution.get()
-          : {};
-        var hrefLow = (partnerLink.href || "").toLowerCase();
-        var storeName = hrefLow.indexOf("lojesi.com") !== -1 ? "lojesi" : (hrefLow.indexOf("lumivorah.com") !== -1 ? "lumivorah" : "sleepershoulder");
-        window.gtag("event", "partner_click", {
-          store: storeName,
-          link_url: partnerLink.href,
-          placement: detectPlacement(partnerLink),
-          page_path: window.location.pathname || "/",
-          origin_source: attrP.utm_source || "(direct)",
-          origin_medium: attrP.utm_medium || "(none)",
-          origin_campaign: attrP.utm_campaign || "",
-          origin_content: attrP.utm_content || "",
-          first_source: attrP.first_source || "",
-          us_state: attrP.us_state || "",
-          transport_type: "beacon"
-        });
+      if (partnerLink) {
+        if (partnerLink.closest("#es-rail-wrap, #es-mob-inline, #es-mob-sticky")) return;
+        if (typeof window.gtag === "function") {
+          var attrP = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
+            ? window.mwnAttribution.get()
+            : {};
+          var hrefLow = (partnerLink.href || "").toLowerCase();
+          var storeName = hrefLow.indexOf("lojesi.com") !== -1 ? "lojesi" : (hrefLow.indexOf("lumivorah.com") !== -1 ? "lumivorah" : "sleepershoulder");
+          window.gtag("event", "partner_click", {
+            store: storeName,
+            link_url: partnerLink.href,
+            placement: detectPlacement(partnerLink),
+            page_path: window.location.pathname || "/",
+            origin_source: attrP.utm_source || "(direct)",
+            origin_medium: attrP.utm_medium || "(none)",
+            origin_campaign: attrP.utm_campaign || "",
+            origin_content: attrP.utm_content || "",
+            first_source: attrP.first_source || "",
+            us_state: attrP.us_state || "",
+            transport_type: "beacon"
+          });
+        }
+        return;
       }
-    }, true);
+
+      var extLink = target.closest('a[href^="http://"], a[href^="https://"]');
+      if (!extLink) return;
+      try {
+        var parsedUrl = new URL(extLink.href, window.location.origin);
+        var extHost = (parsedUrl.hostname || "").toLowerCase();
+        var curHost = (window.location.hostname || "").toLowerCase();
+        if (!extHost || extHost === curHost) return;
+        if (typeof window.gtag === "function") {
+          var attrO = (window.mwnAttribution && typeof window.mwnAttribution.get === "function")
+            ? window.mwnAttribution.get()
+            : {};
+          window.gtag("event", "outbound_click", {
+            link_url: extLink.href,
+            link_domain: extHost,
+            placement: detectPlacement(extLink),
+            page_path: window.location.pathname || "/",
+            origin_source: attrO.utm_source || "(direct)",
+            origin_medium: attrO.utm_medium || "(none)",
+            origin_campaign: attrO.utm_campaign || "",
+            us_state: attrO.us_state || "",
+            transport_type: "beacon"
+          });
+        }
+      } catch (_) {}
+    }
+
+    document.addEventListener("click", handleOutboundInteraction, true);
+    document.addEventListener("auxclick", handleOutboundInteraction, true);
   }
 
   initBehaviorTracking();
