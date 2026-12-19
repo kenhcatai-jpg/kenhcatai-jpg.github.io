@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-19T10:05:50.847329+00:00",
-  "total": 478,
+  "updated_at": "2026-12-19T12:05:31.977510+00:00",
+  "total": 476,
   "articles": [
+    {
+      "title": "High fuel costs are eating into city budgets, which has a domino effect",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+      "summary": "Even as retail gas prices ease, cities are still burning through their allotted fuel funds.",
+      "raw_context": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities. (Image credit: LM Otero).",
+      "image": "https://mwnwire.live/assets/images/083bc85d93.webp?v=3303a484",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-19T11:00:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@pborodenkov?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Pavel Borodenkov</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Even as retail gas prices ease, cities are still burning through their allotted fuel funds."
+    },
     {
       "title": "Florida Record Rainfall and 11 Tornado Warnings: Household Flood and Outage Readiness",
       "summary": "Up to 10 inches of rain and 11 tornado warnings hit Florida, stranding cars on US Route 19.",
@@ -102,11 +114,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-18T20:49:02+00:00",
+      "card_summary": "The friction inside the Federal Reserve points to broader shifts in administrative power.",
       "image_credit": "Photo: AgnosticPreachersKid / Wikimedia Commons (CC BY-SA 3.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
       "image_license_name": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "card_summary": "The friction inside the Federal Reserve points to broader shifts in administrative power."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -198,11 +210,11 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-18T15:13:01+00:00",
+      "card_summary": "For everyday electricity consumers, the project highlights the steep financial trade-offs shaping the modernization of regional power grids.",
       "image_credit": "Photo: Paul Shirk / U.S. DoD / DVIDS",
       "image_source_url": "https://www.dvidshub.net/image/9533015/new-tinker-electrical-peaking-plant-enables-energy-resilience",
       "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright",
-      "card_summary": "For everyday electricity consumers, the project highlights the steep financial trade-offs shaping the modernization of regional power grids."
+      "image_license_url": "https://www.dvidshub.net/about/copyright"
     },
     {
       "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
@@ -486,7 +498,7 @@
       "summary": "This pattern highlights a long-standing trend of chip makers avoiding penalties for global diversions.",
       "raw_context": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
       "image": "https://mwnwire.live/assets/images/ed0e9e8589.webp?v=f2c2a201",
-      "source": "NYT Business",
+      "source": "NYT Economy",
       "category": "Business",
       "published_at": "2026-12-17T14:44:48+00:00",
       "card_summary": "This pattern highlights a long-standing trend of chip makers avoiding penalties for global diversions.",
@@ -2346,8 +2358,9 @@
       "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
       "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
       "summary": "The outages persisted into Thursday, leaving jobless claimants unable to file for weekly assistance or track existing payments.",
+      "raw_context": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
       "image": "https://mwnwire.live/assets/images/122c028d52.jpg?v=7b37be5d",
-      "source": "NYT Business",
+      "source": "NYT Economy",
       "category": "Business",
       "published_at": "2026-12-10T23:37:59+00:00",
       "card_summary": "The outages persisted into Thursday, leaving jobless claimants unable to file for weekly assistance or track existing payments.",
@@ -3870,6 +3883,18 @@
       "image_license_url": "https://creativecommons.org/licenses/by/2.5"
     },
     {
+      "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
+      "summary": "Repeated power grid supply alerts underscore tightening reserve margins during winter peak demand—and why U.S. households need 72-hour backup plans.",
+      "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-08T12:05:12+00:00",
+      "image": "https://mwnwire.live/assets/images/2b6c3dfa8c.jpg?v=8d15621f",
+      "seo_title": "Power Grid Supply Alerts: Lessons for U.S. Homes",
+      "card_summary": "Repeated power grid supply alerts underscore tightening reserve margins during winter peak demand—and why U.S. households need 72-hour backup plans.",
+      "meta_description": "Repeated power grid supply alerts underscore tightening reserve margins during winter peak demand—and why U.S. households need 72-hour backup plans."
+    },
+    {
       "title": "ECC you later: SAP users prepare to sail past 2027 support deadline",
       "url": "https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236",
       "summary": "Ahead of the SAP ECC 6.0 end of life deadline in 2027, enterprises weigh S/4HANA migration risks against rising 2027 extended maintenance cost premiums.",
@@ -4278,6 +4303,18 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "Are you already spending too much? Here’s how to stop",
+      "summary": "Practical U.S. household budget steps to curb seasonal overspending, avoid high-interest card debt, and protect monthly cash flow.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-07T09:11:39+00:00",
+      "image": "https://mwnwire.live/assets/images/43bf54219a.jpg?v=729a3b03",
+      "seo_title": "Overspending This Season? Practical Budget Steps",
+      "card_summary": "Practical U.S. household budget steps to curb seasonal overspending, avoid high-interest card debt, and protect monthly cash flow.",
+      "meta_description": "Practical U.S. household budget steps to curb seasonal overspending, avoid high-interest card debt, and protect monthly cash flow."
+    },
+    {
       "title": "Zelensky warns UK that Russia 'hates you'",
       "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
       "summary": "The blunt assessment highlights a widening security perimeter that extends far beyond the active frontlines in Eastern Europe.",
@@ -4477,6 +4514,18 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+      "summary": "El Nino drought and extreme heat weaken forest carbon sinks, raising wildfire and utility stress risks across western U.S. states.",
+      "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-06T16:46:40+00:00",
+      "image": "https://mwnwire.live/assets/images/e9f33c56a6.jpg?v=429ed784",
+      "seo_title": "El Nino Weakens Natural Carbon Sinks & U.S. Drought",
+      "card_summary": "El Nino drought and extreme heat weaken forest carbon sinks, raising wildfire and utility stress risks across western U.S. states.",
+      "meta_description": "El Nino drought and extreme heat weaken forest carbon sinks, raising wildfire and utility stress risks across western U.S. states."
+    },
+    {
       "title": "Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger",
       "url": "https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html",
       "summary": "What began as a local tradition to keep shops open late has morphed into a massive day-drinking event that is straining the island’s resources.",
@@ -4531,6 +4580,18 @@
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/",
       "card_summary": "Every December, your smartphone transforms into a relentless highlight reel of your own consumer habits."
+    },
+    {
+      "title": "California could be the first state to require standards for powerful AI models",
+      "summary": "California lawmakers advance first-in-the-nation AI safety testing standards for frontier models, testing state oversight against federal tech policy.",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+      "source": "NPR National",
+      "category": "Innovation",
+      "published_at": "2026-12-06T12:38:44+00:00",
+      "image": "https://mwnwire.live/assets/images/aadc0d41de.jpg?v=c544e466",
+      "seo_title": "California AI Model Safety Standards Bill",
+      "card_summary": "California lawmakers advance first-in-the-nation AI safety testing standards for frontier models, testing state oversight against federal tech policy.",
+      "meta_description": "California lawmakers advance first-in-the-nation AI safety testing standards for frontier models, testing state oversight against federal tech policy."
     },
     {
       "title": "Planning for a Retirement They Didn’t Think They’d Live to See",
@@ -4779,6 +4840,16 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+      "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+      "summary": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
+      "raw_context": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-19T10:02:02+00:00"
+    },
+    {
       "title": "In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.",
       "url": "https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html",
       "summary": "In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.",
@@ -4797,6 +4868,26 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-19T10:01:52+00:00"
+    },
+    {
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+      "raw_context": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-19T10:01:35+00:00"
+    },
+    {
+      "title": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
+      "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
+      "summary": "The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in…",
+      "raw_context": "The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-19T10:01:34+00:00"
     },
     {
       "title": "F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway",
@@ -4859,43 +4950,13 @@
       "published_at": "2026-12-19T10:00:11+00:00"
     },
     {
-      "title": "British space worms splash down to help long-term space missions",
-      "url": "https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706",
-      "summary": "Tiny wrigglers return from ISS as part of UK project to help improve human health in space flight",
-      "raw_context": "British space worms have returned to Earth in time for Christmas in the hope that they carry important information about how humans can better cope with long-range space missions. Millimeter-long C. elegans worms have been inhabiting the International Space Station for the last seven months after a project led by the University of Exeter, with engineering from the University of Leicester and funding by the UK Space Agency, launched a miniature lab into space in April. The study is designed to uncover how biological organisms respond to the extreme conditions faced by astronauts. Space Minister Liz Lloyd said: \"Space worms might sound like science fiction, but this is a very real Christmas homecoming worth celebrating. \"British innovation is making space experiments smaller, and this mission will open up new opportunities that can help scientists unearth discoveries to keep astronauts healthy on the Moon,\" she said. The miniature laboratory, dubbed The Fluorescent Deep Space Petripods…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-19T09:19:00+00:00"
-    },
-    {
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "raw_context": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T08:04:25+00:00"
-    },
-    {
-      "title": "US says thousands of Somali refugees could be deported",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "raw_context": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T07:27:23+00:00"
-    },
-    {
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay. A landslide has killed more than 20 people in Peru…",
       "raw_context": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay. A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others.",
       "image": "",
-      "source": "The Guardian",
-      "category": "World",
+      "source": "Guardian US Environment",
+      "category": "Earth",
       "published_at": "2026-12-19T06:49:56+00:00"
     },
     {
@@ -4909,26 +4970,6 @@
       "published_at": "2026-12-19T05:26:16+00:00"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "raw_context": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T05:13:33+00:00"
-    },
-    {
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "raw_context": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T04:47:47+00:00"
-    },
-    {
       "title": "Rubio says Somalis without permanent residence can be deported",
       "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
       "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status…",
@@ -4939,14 +4980,14 @@
       "published_at": "2026-12-19T04:29:38+00:00"
     },
     {
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "raw_context": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+      "summary": "More than 4,400 Somalis without green cards could be forced to leave the country.",
+      "raw_context": "More than 4,400 Somalis without green cards could be forced to leave the country.",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T03:33:24+00:00"
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-19T04:05:07+00:00"
     },
     {
       "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
@@ -4957,16 +4998,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-19T03:21:01+00:00"
-    },
-    {
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "raw_context": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T03:10:23+00:00"
     },
     {
       "title": "San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes",
@@ -5039,34 +5070,14 @@
       "published_at": "2026-12-19T01:17:27+00:00"
     },
     {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "raw_context": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "title": "U.S. soldier who bet on Maduro's capture convicted of wire fraud",
+      "url": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+      "summary": "U.S. special forces soldier Gannon Ken Van Dyke was convicted of wire fraud, but acquitted on four other charges, including allegations that he used…",
+      "raw_context": "U.S. special forces soldier Gannon Ken Van Dyke was convicted of wire fraud, but acquitted on four other charges, including allegations that he used military secrets for personal gain.",
       "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T00:33:50+00:00"
-    },
-    {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "raw_context": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T00:12:39+00:00"
-    },
-    {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "raw_context": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-18T23:54:54+00:00"
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T23:53:28+00:00"
     },
     {
       "title": "CEO's widow reveals last text he sent before he was killed",
@@ -5087,16 +5098,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-18T23:48:00+00:00"
-    },
-    {
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks…",
-      "raw_context": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option to have multiple Chrome profiles. With yesterday's release of Apps Lab , there's finally a solution to that. I'm writing this on the Asus Googlebook 14, using the Linux version of Chrome, complete with my personal and work profiles, all my usual extensions, and the desktop-style new tab page and … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T23:47:42+00:00"
     },
     {
       "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
@@ -5129,16 +5130,6 @@
       "published_at": "2026-12-18T23:09:49+00:00"
     },
     {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for…",
-      "raw_context": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week. Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed . … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T23:04:08+00:00"
-    },
-    {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
@@ -5169,26 +5160,6 @@
       "published_at": "2026-12-18T22:03:54+00:00"
     },
     {
-      "title": "Perplexity's new agent collaborates with a medley of models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-      "summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
-      "raw_context": "AI biz Perplexity has rolled out a coding agent called Perplexity for Engineering, promising the ability to work with multiple models on any machine, from anywhere. But there are caveats. Positioned as a competitor to Anthropic's Claude Code, OpenAI's Codex, and Google's Antigravity, Perplexity for Engineering is designed to orchestrate AI models across Perplexity's Mac app, cloud, CLI (macOS and Linux), and devices connected via the CLI . Software tools run on the designated machine, which is where commands and file edits occur. But they're managed in the cloud, where Perplexity's agent resides and keeps track of task context, so it can switch models and environments as needed. \"Perplexity Computer launched as a cloud agent inside a sandbox,\" said co-founder and CEO Aravind Srinivas in a social media post . \"Adoption was fast, except among serious developers including our own engineers. The main blocker was the mismatch between a cloud sandbox and dev environments, where they have…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T21:24:17+00:00"
-    },
-    {
-      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-      "summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
-      "raw_context": "To find the root cause of an outage, you might think you'd need a frontier model, but researchers claim that open-weight LLMs can do just as good a job. According to Netdata CEO and founder Costa Tsaousis, comparatively small open-weight models, like GLM-5.3-Flash, running on a pair of RTX Pro 6000s, were able to identify the root cause of outages with 100 percent accuracy in testing. The trick, he tells El Reg , is feeding the right context into the model from the get-go. The open source observability platform is no stranger to machine learning-assisted incident analysis. In 2021, it introduced machine learning-based anomaly detection to help analysts cut incident response times by flagging anomalous behavior. However, Tsaousis emphasizes \"that this requires an experienced eye.\" These models simply track the behavior of individual metrics over time. When metrics start to deviate beyond that baseline, they're flagged for further analysis. In 2025, Netdata took the next step by…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T20:47:01+00:00"
-    },
-    {
       "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
       "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
       "summary": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely…",
@@ -5207,36 +5178,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-18T20:11:04+00:00"
-    },
-    {
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal. An Eritrean man who sought safety in the…",
-      "raw_context": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal. An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to Eritrea on Sunday.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-18T20:06:26+00:00"
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "raw_context": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-18T19:55:02+00:00"
-    },
-    {
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now…",
-      "raw_context": "Vampire Survivors developer Poncle's next title is Vampire Party , a party game with a retro style where you throw rocks at your opponents. It's out now on Steam , and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo 64 multiplayer classics such as Super Smash Bros. and Mario Party. You pick your character from a Super Smash Bros. -like character selection screen, hop into a match, and throw rocks and missiles or use special weapons against three other players. It's all very silly. You can play solo with CPUs or play with your friends with local or online mul … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T19:01:12+00:00"
     },
     {
       "title": "How are forests responding to global heating? Tree ring data has encouraging results",
@@ -5259,16 +5200,6 @@
       "published_at": "2026-12-18T18:13:57+00:00"
     },
     {
-      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-      "raw_context": "Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.”. Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T18:06:04+00:00"
-    },
-    {
       "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
       "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
       "summary": "At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in…",
@@ -5287,36 +5218,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-18T17:23:52+00:00"
-    },
-    {
-      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-      "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped. Canada ’s top court said on Friday that…",
-      "raw_context": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped. Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-18T17:18:16+00:00"
-    },
-    {
-      "title": "At least 21 killed by mudslide in Peruvian Andes",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "raw_context": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "image": "",
-      "source": "BBC Science",
-      "category": "Earth",
-      "published_at": "2026-12-18T17:01:26+00:00"
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "raw_context": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T16:25:48+00:00"
     },
     {
       "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
@@ -5359,76 +5260,6 @@
       "published_at": "2026-12-18T15:52:14+00:00"
     },
     {
-      "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
-      "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
-      "summary": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
-      "raw_context": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T15:40:40+00:00"
-    },
-    {
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now…",
-      "raw_context": "Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS , which beats its Black Friday low by $2. The same code drops it to $24.49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at Amazon for $24.99 ($35 off). Amazon Fire TV Stick 4K Plus. Where to Buy: $69.99 $24.49 at Woot (with code JINGLEBELLS for new customers) . $69.99 $27.99 at Woot (with code JINGLEBELLS for returning customers) . With so little separating the two in price, your choice largely depends on your priorities, especially since the newer model isn’t an upgrade in every respect. If you care most about picture and sound quality, the Plus…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T15:21:38+00:00"
-    },
-    {
-      "title": "007 First Light is getting a sequel",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available…",
-      "raw_context": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light , and that development is currently underway. While we don't know anything about the story or gameplay of the new game, the developer notes that it plans to \"expand on everything players loved about Bond's first adventure.\". The news comes at what could be a transformative time for the 007 franchise. While First Light rejuvenated the video game aspect of James Bond, a new era of the films is also underway. Dune director Denis … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T15:18:04+00:00"
-    },
-    {
-      "title": "The Snap Specs are a disaster",
-      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these…",
-      "raw_context": "This is what the AR future looks like. People will have questions. | Photo: Jared Soares / The Verge In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. A moment later, a glowing virtual dartboard appeared in my view, hovering in the middle of my living room. The Lens prompted me to place the dartboard on a wall. I looked around, still able to see my actual environment through the Specs' AR lenses, found an empty wall, and pinched my thumb and index finger to place the board. It stuck, a digital object … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T14:39:32+00:00"
-    },
-    {
-      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-      "raw_context": "1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month , published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T14:27:00+00:00"
-    },
-    {
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this…",
-      "raw_context": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie . The company says that the stream \"will feature footage from the film, giving a first look at the world of The Legend of Zelda brought to life in a live-action film.\" Whether that's in the form of a trailer or a clip from the movie is unclear, but the Direct will air on December 22nd at 9AM ET. The news comes soon after a big moment for the franchise, with Nintendo launching a remake of The Legend of Zelda: Ocarina of Time … . Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T14:21:39+00:00"
-    },
-    {
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a…",
-      "raw_context": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority . The most notable upgrade is that the 11A will use the Tensor G6 chipset first introduced with the Google Pixel 11 series earlier this year , and will skip the Tensor G5 that debuted over a year ago. The Pixel 10A debuted last February with the same Tensor G4 chipset found in its predecessor and overall the phone didn't feel like much of an upgrade over … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T14:18:28+00:00"
-    },
-    {
       "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
       "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The…",
@@ -5439,74 +5270,14 @@
       "published_at": "2026-12-18T14:15:36+00:00"
     },
     {
-      "title": "The Deadline to Spend Your F.S.A. Money May Be Looming",
-      "url": "https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html",
-      "summary": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
-      "raw_context": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
+      "title": "How does parental leave affect consumption habits?",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+      "raw_context": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending. (Image credit: AP Illustration / Peter Hamlin/AP Photo/AP Illustration / Pete).",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T14:00:04+00:00"
-    },
-    {
-      "title": "Silksong’s first expansion feels like a grand pirate adventure",
-      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry…",
-      "raw_context": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong , developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green swamp. Team Cherry had its work cut out for it in adding a new area that stood up to everything in the rest of the game. But Sea of Sorrow adds a new nautical-themed zone and sends Hornet on a thrilling quest filled with mysterious locales to explore and ferocious pirates trying to cut you down. Sea of Sorrow be … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T14:00:00+00:00"
-    },
-    {
-      "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
-      "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-      "summary": "Not much Christmas cheer for staff at chipmaker's datacenter business",
-      "raw_context": "Qualcomm is delivering some decidedly un-festive news to staff in its datacenter business, confirming job cuts exactly a year after completing its $2.4 billion acquisition of Alphawave Semi. In a filing with the London Stock Exchange (LSE) on Friday , the US chipmaker said it expects around 5 percent of former Alphawave employees who now work in its datacenter unit to lose their jobs as part of a company-wide headcount reduction. The announcement was issued by Qualcomm and its acquisition subsidiary, Aqua Acquisition Sub LLC. \"These further headcount reductions do not impact Qualcomm's and Bidco's fundamental rationale for the Acquisition,\" the filing states. The cuts mark a change of tune for Qualcomm, which previously said it did not anticipate material reductions in Alphawave's headcount beyond some potential trimming of corporate and administrative functions associated with the company's delisting from the LSE. Qualcomm hasn't said how many jobs are at risk globally, or how many…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T13:29:00+00:00"
-    },
-    {
-      "title": "The Costs of Lutnick’s Blame-Game Defense",
-      "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
-      "summary": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
-      "raw_context": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T13:04:53+00:00"
-    },
-    {
-      "title": "'Techflation' will swallow much of next year's IT budget increases",
-      "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-      "summary": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
-      "raw_context": "Companies are planning bigger technology budgets for 2027, but higher prices will absorb a substantial share of the increase before they buy any additional capability, according to IDC. The analyst's Future Enterprise Resiliency and Spending Outlook survey found that 59 percent of enterprises plan significantly higher budgets. Among those organizations, about 40 percent of the extra spending is attributable to higher hardware, software, and cloud prices. Across all enterprises surveyed, the average planned increase over expected 2026 spending was 20 percent. IDC calls this pressure \"techflation.\". Reg readers will be all too aware that prices for various IT essentials have been on a steep escalator over the past year or so as the AI infrastructure boom fuels demand for high-performance compute and squeezes component supplies. Average server selling prices rose 51 percent in the third quarter of 2026, compared with a year ago, for example. IDC reported in early December that average…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T12:29:00+00:00"
-    },
-    {
-      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-      "raw_context": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T12:20:42+00:00"
-    },
-    {
-      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
-      "raw_context": "Three neighboring Cambridgeshire councils have spent more than a week with disrupted online services after taking systems offline in response to what they describe as a Microsoft cybersecurity incident. Huntingdonshire, South Cambridgeshire, and Cambridge City councils began reporting problems on December 10, and while al three say no personal data was breached, benefits, council tax, planning and housing services were affected. Only South Cambridgeshire District Council has restored all systems, per a Thursday update , although it warned there may still be delays in council representatives responding to queries, owing to a week-long backlog caused by the downtime. Cambridge City Council is still working to restore services including housing repairs, tenancies, leaseholds, and land charges. Huntingdonshire District Council said work is ongoing to restore services related to benefits, business rates systems, and council tax. The disruption has also affected council meetings, which…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T11:45:00+00:00"
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-18T12:00:00+00:00"
     },
     {
       "title": "2026: The Most Surprising Year Ever in Tech",
@@ -5517,16 +5288,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-18T11:00:19+00:00"
-    },
-    {
-      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-      "raw_context": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T10:28:56+00:00"
     },
     {
       "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
@@ -5559,26 +5320,6 @@
       "published_at": "2026-12-18T10:00:00+00:00"
     },
     {
-      "title": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines",
-      "summary": "A proposed merger of Union Pacific and Norfolk Southern rail lines could make shipping more efficient. However, a coalition of smaller railroads, farmers…",
-      "raw_context": "A proposed merger of Union Pacific and Norfolk Southern rail lines could make shipping more efficient. However, a coalition of smaller railroads, farmers and others oppose the move.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T09:16:40+00:00"
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "raw_context": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T07:48:21+00:00"
-    },
-    {
       "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
       "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
       "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
@@ -5589,14 +5330,14 @@
       "published_at": "2026-12-18T03:32:43+00:00"
     },
     {
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "raw_context": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+      "raw_context": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
       "image": "",
-      "source": "BBC Business",
+      "source": "NYT Economy",
       "category": "Business",
-      "published_at": "2026-12-18T02:13:28+00:00"
+      "published_at": "2026-12-18T02:34:47+00:00"
     },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview",
@@ -5619,16 +5360,6 @@
       "published_at": "2026-12-18T01:02:00+00:00"
     },
     {
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "raw_context": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T00:42:47+00:00"
-    },
-    {
       "title": "Crack in California cliffside amid record tides prompts emergency repair work",
       "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
       "summary": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared. An alarming crack in a southern California…",
@@ -5639,14 +5370,14 @@
       "published_at": "2026-12-18T00:04:50+00:00"
     },
     {
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "raw_context": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+      "summary": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+      "raw_context": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
       "image": "",
-      "source": "BBC Business",
+      "source": "NYT Economy",
       "category": "Business",
-      "published_at": "2026-12-18T00:01:55+00:00"
+      "published_at": "2026-12-17T23:09:06+00:00"
     },
     {
       "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
@@ -5667,16 +5398,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-17T22:16:36+00:00"
-    },
-    {
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory. Donald Trump’s Board of Peace and a…",
-      "raw_context": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory. Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-17T21:58:47+00:00"
     },
     {
       "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
@@ -5769,16 +5490,6 @@
       "published_at": "2026-12-17T19:21:57+00:00"
     },
     {
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro. The international criminal court…",
-      "raw_context": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro. The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro . Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-17T19:21:42+00:00"
-    },
-    {
       "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
       "url": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
       "summary": ". A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large…",
@@ -5787,26 +5498,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-17T18:00:00+00:00"
-    },
-    {
-      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. A lawyer for ousted Venezuelan president Nicolás…",
-      "raw_context": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country. Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-17T17:52:54+00:00"
-    },
-    {
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-      "raw_context": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-17T17:26:57+00:00"
     },
     {
       "title": "Congress Sends Trump a Bipartisan Public Lands Bill",
@@ -5869,14 +5560,24 @@
       "published_at": "2026-12-17T14:00:41+00:00"
     },
     {
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-      "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions. Uganda’s army chief and potential…",
-      "raw_context": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions. Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical.",
+      "title": "How is Russia punching above its economic weight?",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+      "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively…",
+      "raw_context": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
       "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-17T09:45:09+00:00"
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-16T22:54:29+00:00"
+    },
+    {
+      "title": "China Fends Off Another Push to Curb Its Cheap Exports",
+      "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+      "summary": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
+      "raw_context": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-16T21:13:52+00:00"
     },
     {
       "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
@@ -5897,16 +5598,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-16T18:20:43+00:00"
-    },
-    {
-      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New…",
-      "raw_context": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-16T16:31:39+00:00"
     },
     {
       "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
@@ -5947,6 +5638,26 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-16T11:01:36+00:00"
+    },
+    {
+      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+      "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a…",
+      "raw_context": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-16T11:00:00+00:00"
+    },
+    {
+      "title": "Despite near-record taxpayer subsidies, farmers scrape by",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+      "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for…",
+      "raw_context": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy. (Image credit: Tom Williams).",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-16T09:07:57+00:00"
     },
     {
       "title": "Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting",
@@ -6019,16 +5730,6 @@
       "published_at": "2026-12-15T11:00:10+00:00"
     },
     {
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights. The soldiers, rifles slung over…",
-      "raw_context": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights. The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.”.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-15T05:00:12+00:00"
-    },
-    {
       "title": "Trump Administration Halts Disaster Aid to Minnesota",
       "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
       "summary": "The decision follows months of accusations by the president and his top officials that the Democratic-led state has tolerated rampant abuse of federal…",
@@ -6059,6 +5760,46 @@
       "published_at": "2026-12-14T21:38:06+00:00"
     },
     {
+      "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule",
+      "summary": "The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.",
+      "raw_context": "The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-13T12:15:50+00:00"
+    },
+    {
+      "title": "How to borrow smartly for the holidays",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6070891/how-to-borrow-smartly-for-the-holidays",
+      "summary": "NPR's Ayesha Rascoe talks with Benedict Guttman-Kenney, who teaches finance at Rice University, about holiday spending and how to avoid getting stuck in…",
+      "raw_context": "NPR's Ayesha Rascoe talks with Benedict Guttman-Kenney, who teaches finance at Rice University, about holiday spending and how to avoid getting stuck in a cycle of debt this season.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-13T12:15:42+00:00"
+    },
+    {
+      "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+      "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+      "raw_context": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism. (Image credit: Jenny Kane).",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-11T22:58:14+00:00"
+    },
+    {
+      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "raw_context": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-11T22:01:55+00:00"
+    },
+    {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
       "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
@@ -6069,6 +5810,36 @@
       "published_at": "2026-12-11T21:21:37+00:00"
     },
     {
+      "title": "Will this law lower your electricity bill?",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+      "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you…",
+      "raw_context": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money? (Image credit: Ted Shaffrey/AP).",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "title": "Economist discusses latest Consumer Price Index report",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
+      "summary": "NPR's Steve Inskeep speaks with economist Ken Rogoff about the Consumer Price Index inflation report released Thursday.",
+      "raw_context": "NPR's Steve Inskeep speaks with economist Ken Rogoff about the Consumer Price Index inflation report released Thursday.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-11T11:38:54+00:00"
+    },
+    {
+      "title": "Can the lessons of 1929 help us avert another economic crisis?",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+      "summary": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty.…",
+      "raw_context": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-11T10:00:00+00:00"
+    },
+    {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
@@ -6077,6 +5848,66 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-10T21:02:53+00:00"
+    },
+    {
+      "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+      "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
+      "summary": "Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.",
+      "raw_context": "Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-10T17:44:48+00:00"
+    },
+    {
+      "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+      "url": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+      "summary": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
+      "raw_context": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-10T17:36:52+00:00"
+    },
+    {
+      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+      "summary": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the…",
+      "raw_context": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department. (Image credit: Joe Raedle).",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-10T13:40:28+00:00"
+    },
+    {
+      "title": "Labor Department releases cost-of-living report",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report",
+      "summary": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago, and the Federal Reserve is once again raising interest…",
+      "raw_context": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago, and the Federal Reserve is once again raising interest rates.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-10T09:45:59+00:00"
+    },
+    {
+      "title": "CFPB Announces Finalization of Rule to Streamline Mortgage Servicing for Borrowers Experiencing Payment Difficulties",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/",
+      "summary": "Today, the Consumer Financial Protection Bureau announced the finalization of its rule entitled Streamlining Mortgage Servicing for Borrowers…",
+      "raw_context": "Today, the Consumer Financial Protection Bureau announced the finalization of its rule entitled Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (Final Rule), delivering regulatory relief both for borrowers struggling to make payments and for mortgage servicers.",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-12-10T05:00:00+00:00"
+    },
+    {
+      "title": "What higher fed rates mean for your wallet",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070663/what-higher-fed-rates-mean-for-your-wallet",
+      "summary": "The Federal Reserve raising rates affects everything from credit card rates to high yield savings accounts.",
+      "raw_context": "The Federal Reserve raising rates affects everything from credit card rates to high yield savings accounts.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-09T21:39:28+00:00"
     },
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
@@ -6099,6 +5930,26 @@
       "published_at": "2026-12-08T10:00:00+00:00"
     },
     {
+      "title": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+      "summary": "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a…",
+      "raw_context": "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week. (Image credit: Deena So'Oteh for NPR).",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-07T10:00:00+00:00"
+    },
+    {
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+      "raw_context": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data. (Image credit: Cynthia Lindsey).",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-04T10:00:00+00:00"
+    },
+    {
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
       "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
@@ -6107,6 +5958,26 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-03T19:28:02+00:00"
+    },
+    {
+      "title": "Navigating the holiday sales season can be tough. Here's how to track deals",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6060317/navigating-the-holiday-sales-season-can-be-tough-heres-how-to-track-deals",
+      "summary": "NPR's A Martinez speaks with Washington Post personal finance columnist Michelle Singletary on why it's so difficult to get a truly good deal while…",
+      "raw_context": "NPR's A Martinez speaks with Washington Post personal finance columnist Michelle Singletary on why it's so difficult to get a truly good deal while holiday shopping and tips to navigate the challenge.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-03T09:42:11+00:00"
+    },
+    {
+      "title": "CFPB Expands Financial Education Resources to Support Families’ Use of Trump Accounts",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-expands-financial-education-resources-to-support-families-use-of-trump-accounts/",
+      "summary": "Today the CFPB announced the release of five new family activities designed to help parents and caregivers talk with children about saving, investing,…",
+      "raw_context": "Today the CFPB announced the release of five new family activities designed to help parents and caregivers talk with children about saving, investing, and planning for the future through tax-advantaged Trump Accounts.",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-12-02T05:00:00+00:00"
     },
     {
       "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
@@ -6119,6 +5990,66 @@
       "published_at": "2026-11-30T23:29:26+00:00"
     },
     {
+      "title": "How to stay safe against deceptive marketing, according to an expert",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058083/how-to-stay-safe-against-deceptive-marketing-according-to-an-expert",
+      "summary": "NPR's Sacha Pfeiffer speaks with Bonnie Patten, executive director of Truth in Advertising, on one of the biggest online shopping days of the year.",
+      "raw_context": "NPR's Sacha Pfeiffer speaks with Bonnie Patten, executive director of Truth in Advertising, on one of the biggest online shopping days of the year.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-11-30T23:03:36+00:00"
+    },
+    {
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington,…",
+      "raw_context": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-11-29T13:31:15+00:00"
+    },
+    {
+      "title": "Can luxury save Macy's?",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
+      "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is…",
+      "raw_context": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination. (Image credit: Eugene Gologursky).",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-11-27T10:01:00+00:00"
+    },
+    {
+      "title": "What to know before using AI agents for holiday shopping",
+      "url": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
+      "summary": "59% of U.S. shoppers plan to use AI for holiday shopping this weekend, according to the National Retail Federation",
+      "raw_context": "59% of U.S. shoppers plan to use AI for holiday shopping this weekend, according to the National Retail Federation. (Image credit: Heather Diehl).",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-11-25T13:51:56+00:00"
+    },
+    {
+      "title": "Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/agencies-announce-dollar-thresholds-for-smaller-loan-exemption-from-appraisal-requirements-for-higher-priced-mortgage-loans/",
+      "summary": "The CFPB, FRB, and OCC are announcing that the 2027 threshold for higher-priced mortgage loans that are subject to special appraisal requirements will…",
+      "raw_context": "The CFPB, FRB, and OCC are announcing that the 2027 threshold for higher-priced mortgage loans that are subject to special appraisal requirements will increase from $34,200 to $35,500.",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-11-25T05:00:00+00:00"
+    },
+    {
+      "title": "Agencies Announce Dollar Thresholds for Applicability of Truth in Lending and Consumer Leasing Rules for Consumer Credit and Lease…",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/agencies-announce-dollar-thresholds-for-applicability-of-truth-in-lending-and-consumer-leasing-rules-for-consumer-credit-and-lease-transactions/",
+      "summary": "",
+      "raw_context": "",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-11-25T05:00:00+00:00"
+    },
+    {
       "title": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel",
       "url": "https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel",
       "summary": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel. . . An aerial view of a car driving on a winding mountain road inside a…",
@@ -6129,64 +6060,64 @@
       "published_at": "2026-11-24T19:25:33+00:00"
     },
     {
-      "title": "A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget",
-      "summary": "Tickets, travel, lodging, and stadium concessions push a single NFL game trip near $2,000, squeezing U.S. middle-class household budgets.",
-      "url": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-06T12:08:45+00:00",
-      "image": "https://mwnwire.live/assets/images/23324abe84.jpg?v=e7a8c167",
-      "seo_title": "Why an NFL Game Trip Now Costs Families $2,000 a Weekend",
-      "card_summary": "Tickets, travel, lodging, and stadium concessions push a single NFL game trip near $2,000, squeezing U.S. middle-class household budgets.",
-      "meta_description": "Tickets, travel, lodging, and stadium concessions push a single NFL game trip near $2,000, squeezing U.S. middle-class household budgets."
+      "title": "CFPB Joins Department of Justice and Other Federal Partners in Anti-Scam Efforts",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-joins-department-of-justice-and-other-federal-partners-in-anti-scam-efforts/",
+      "summary": "The CFPB joined the Department of Justice and federal partners to announce new and ongoing anti-scam efforts and protect consumers from financial fraud.",
+      "raw_context": "The CFPB joined the Department of Justice and federal partners to announce new and ongoing anti-scam efforts and protect consumers from financial fraud.",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-11-24T05:00:00+00:00"
     },
     {
-      "title": "California could be the first state to require standards for powerful AI models",
-      "summary": "California lawmakers advance first-in-the-nation AI safety testing standards for frontier models, testing state oversight against federal tech policy.",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-      "source": "NPR National",
-      "category": "Innovation",
-      "published_at": "2026-12-06T12:38:44+00:00",
-      "image": "https://mwnwire.live/assets/images/aadc0d41de.jpg?v=c544e466",
-      "seo_title": "California AI Model Safety Standards Bill",
-      "card_summary": "California lawmakers advance first-in-the-nation AI safety testing standards for frontier models, testing state oversight against federal tech policy.",
-      "meta_description": "California lawmakers advance first-in-the-nation AI safety testing standards for frontier models, testing state oversight against federal tech policy."
+      "title": "CFPB Announces New Initiative to Address OCC-Uncovered Debanking by Large Banks",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-new-initiative-to-address-occ-uncovered-debanking-by-large-banks/",
+      "summary": "Today, the Consumer Financial Protection Bureau (CFPB) announced the next step in its work to advance President Trump’s fight against the debanking of…",
+      "raw_context": "Today, the Consumer Financial Protection Bureau (CFPB) announced the next step in its work to advance President Trump’s fight against the debanking of businesses and individuals on the basis of their constitutionally protected rights",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-10-14T04:00:00+00:00"
     },
     {
-      "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
-      "summary": "Repeated power grid supply alerts underscore tightening reserve margins during winter peak demand—and why U.S. households need 72-hour backup plans.",
-      "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-08T12:05:12+00:00",
-      "image": "https://mwnwire.live/assets/images/2b6c3dfa8c.jpg?v=8d15621f",
-      "seo_title": "Power Grid Supply Alerts: Lessons for U.S. Homes",
-      "card_summary": "Repeated power grid supply alerts underscore tightening reserve margins during winter peak demand—and why U.S. households need 72-hour backup plans.",
-      "meta_description": "Repeated power grid supply alerts underscore tightening reserve margins during winter peak demand—and why U.S. households need 72-hour backup plans."
+      "title": "CFPB Proud to Support the National Strategy for Financial Literacy",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-proud-to-support-the-national-strategy-for-financial-literacy/",
+      "summary": "The CFPB is proud to support the new National Strategy for Financial Literacy to guide nationwide actions on building youth financial competency,…",
+      "raw_context": "The CFPB is proud to support the new National Strategy for Financial Literacy to guide nationwide actions on building youth financial competency, developing good saving and investing habits, improving Americans’ knowledge of digital financial literacy, and learning how to avoid fraud and scams.",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-10-02T04:00:00+00:00"
     },
     {
-      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-      "summary": "El Nino drought and extreme heat weaken forest carbon sinks, raising wildfire and utility stress risks across western U.S. states.",
-      "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-06T16:46:40+00:00",
-      "image": "https://mwnwire.live/assets/images/e9f33c56a6.jpg?v=429ed784",
-      "seo_title": "El Nino Weakens Natural Carbon Sinks & U.S. Drought",
-      "card_summary": "El Nino drought and extreme heat weaken forest carbon sinks, raising wildfire and utility stress risks across western U.S. states.",
-      "meta_description": "El Nino drought and extreme heat weaken forest carbon sinks, raising wildfire and utility stress risks across western U.S. states."
+      "title": "The CFPB to Cease Discretionary Publication of Complaint Narratives and Visualizations",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/the-cfpb-to-cease-discretionary-publication-of-complaint-narratives-and-visualizations/",
+      "summary": "",
+      "raw_context": "",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-08-14T04:00:00+00:00"
     },
     {
-      "title": "Are you already spending too much? Here’s how to stop",
-      "summary": "Practical U.S. household budget steps to curb seasonal overspending, avoid high-interest card debt, and protect monthly cash flow.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-07T09:11:39+00:00",
-      "image": "https://mwnwire.live/assets/images/43bf54219a.jpg?v=729a3b03",
-      "seo_title": "Overspending This Season? Practical Budget Steps",
-      "card_summary": "Practical U.S. household budget steps to curb seasonal overspending, avoid high-interest card debt, and protect monthly cash flow.",
-      "meta_description": "Practical U.S. household budget steps to curb seasonal overspending, avoid high-interest card debt, and protect monthly cash flow."
+      "title": "Deputy Director Mark Paoletta’s Remarks to the Financial Literacy and Education Commission",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/deputy-director-mark-paolettas-remarks-to-the-financial-literacy-and-education-commission/",
+      "summary": "Deputy Director Mark Paoletta provided remarks to the Financial Literacy and Education Commission.",
+      "raw_context": "Deputy Director Mark Paoletta provided remarks to the Financial Literacy and Education Commission.",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-07-27T04:00:00+00:00"
+    },
+    {
+      "title": "CFPB Announces Joint Final Rule on Adopting Uniform Standards for Reporting Financial Data",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-joint-final-rule-on-adopting-uniform-standards-for-reporting-financial-data/",
+      "summary": "",
+      "raw_context": "",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-06-25T04:00:00+00:00"
     }
   ]
 }
