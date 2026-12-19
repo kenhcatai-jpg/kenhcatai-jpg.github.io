@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:30:02.589054+00:00",
+  "updated_at": "2026-12-19T22:37:43.430607+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -22,14 +22,14 @@
   },
   "stats": {
     "total": 38,
-    "queued": 26,
-    "published": 12,
+    "queued": 25,
+    "published": 13,
     "update_existing": 0,
     "excluded_commercial": 9,
     "by_cluster": {
       "personal_finance": {
-        "queued": 8,
-        "published": 0,
+        "queued": 7,
+        "published": 1,
         "update_existing": 0
       },
       "water_filtration": {
@@ -78,7 +78,9 @@
       "photo_query": "how to lower winter electric bill during cold snap american household utility bill finance",
       "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
       "priority_score": 135.0,
-      "status": "queued"
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/how-to-lower-winter-electric-bill-during-cold-snap-551c89.html",
+      "published_at": "2026-12-19T22:37:43.430607+00:00"
     },
     {
       "id": "liheap-utility-bill-assistance-eligibility-by-state",

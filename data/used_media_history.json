@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Federal_Energy_Regulatory_Commission_%28FERC%29_%2855267116765%29.jpg/1280px-Federal_Energy_Regulatory_Commission_%28FERC%29_%2855267116765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "key": "thumb.wikimedia.org/wikipedia/commons/d/d9/Federal_Energy_Regulatory_Commission_%28FERC%29_%2855267116765%29.jpg",
-    "sha256": "7f0a79cf43280952ba627957cb2d97451bafbd1167c14a0eea3c4c8ce079406e",
-    "out_sha256": "7ea9b9c0a3d8cc3cb350dd9b9c1405c458366dfb7fa715e465f65c33698dcef2",
-    "dhash": 16459082585839619017,
-    "ts": 1797113147,
-    "article_id": "9be83ec226"
-  },
-  {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Switchyard_of_electric_substation_750kV.png/1280px-Switchyard_of_electric_substation_750kV.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "key": "thumb.wikimedia.org/wikipedia/commons/7/74/Switchyard_of_electric_substation_750kV.png",
-    "sha256": "443a9618ab3c43b89c7c8f75fdff9fbeb4b0f45ad9043f428f41f021a2754b48",
-    "out_sha256": "2034e031afe3a78696bd5533971393742065599747b3d8543c8daaee56e3d28c",
-    "dhash": 8562703901347983000,
-    "ts": 1797113215,
-    "article_id": "7eb9d04943"
-  },
-  {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Elon_Musk%2C_Tesla_Factory%2C_Fremont_%28CA%2C_USA%29_%288765031426%29.jpg/1280px-Elon_Musk%2C_Tesla_Factory%2C_Fremont_%28CA%2C_USA%29_%288765031426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "key": "thumb.wikimedia.org/wikipedia/commons/0/0c/Elon_Musk%2C_Tesla_Factory%2C_Fremont_%28CA%2C_USA%29_%288765031426%29.jpg",
     "sha256": "620b60d8acc09409b35209db2b277a8dd52068d206cd47568fdb0d5334de9f5f",
@@ -1897,5 +1879,14 @@
     "dhash": null,
     "ts": 1797711952,
     "article_id": ""
+  },
+  {
+    "url": "https://unsplash.com/photos/a-brick-wall-with-a-light-switch-on-it-TQdB6R9EB4o",
+    "key": "unsplash.com/photos/a-brick-wall-with-a-light-switch-on-it-TQdB6R9EB4o",
+    "sha256": "3c4e9c3d41f37b0150fc11b7b4db5f81c33ab3a3fd8e7a840d0e4a8836f74b00",
+    "out_sha256": "98b2e5bbcb21e700217f0c2a5c75c53a9badd791c53beba77cfac48531a26516",
+    "dhash": 9368211612420802697,
+    "ts": 1797719862,
+    "article_id": "8e7657c245"
   }
 ]
