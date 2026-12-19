@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:05:32.137686+00:00",
+  "updated_at": "2026-12-19T08:05:30.106845+00:00",
   "total": 478,
   "articles": [
     {
@@ -134,6 +134,30 @@
       "published_at": "2026-12-18T17:36:48+00:00",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@erniejourneys?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Ernie Journeys</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
       "card_summary": "For many workers surviving layoffs, unemployment checks historically arrived like clockwork to cover groceries, rent, and utility bills."
+    },
+    {
+      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+      "summary": "In a blog post published by open access director Rory Mir and staff technologist Lena Cohen, the advocacy group focused heavily on Google AI Overviews.",
+      "raw_context": "The Electronic Frontier Foundation (EFF) wants everyone to be able to get a version of Google search without generative AI features, much like the one the tech giant has agreed to make available to schools and families under a proposed FTC settlement. In a Thursday blog post , the EFF’s open access director Rory Mir and staff technologist Lena Cohen focused mostly on AI Overviews , the dreaded, often frustrating Google-generated summaries that appear atop many search results pages. Forcing the rest of Google’s search users to deal with AI Overviews without a dedicated off switch amounts to “clumsy self-preferencing,” the pair argue. Now that the FTC has accused Google of acting deceptively and unfairly by adding Gemini chatbot features to search for children without giving parents or schools the ability to disable them, it’s time to consider whether the same applies to adult users, too. The EFF wants Google to let users disable AI Overviews without logging in or installing additional…",
+      "image": "https://mwnwire.live/assets/images/8367e6b310.webp?v=3d9f009e",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T16:55:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@firmbee?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Firmbee.com</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "In a blog post published by open access director Rory Mir and staff technologist Lena Cohen, the advocacy group focused heavily on Google AI Overviews."
+    },
+    {
+      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+      "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+      "summary": "For related coverage, read our report on [Anthropic wants to pace AI development.",
+      "raw_context": "Anthropic is offering scientists up to $100 million to find out whether its AI has made hundreds of scientific discoveries or simply come up with some rather convincing nonsense. The AI biz this week unveiled Claude Conjectures , a collection of several hundred proposed biological discoveries that it wants researchers to investigate in the lab. Among the questions Claude has thrown up are whether sharks owe their famously keen sense of smell to a previously overlooked family of receptors, and whether hummingbirds get by without a type of immune cell found in other land vertebrates. The conjectures are the product of two months of work involving thousands of AI agents and Anthropic's molecular biologists. The agents combed through publicly available genetic and protein data, generating tens of thousands of potential discoveries. Anthropic had its bots scrutinize one another's findings before passing the more promising ideas to its human researchers. The company isn't claiming that…",
+      "image": "https://mwnwire.live/assets/images/5e45f9ac42.webp?v=7c390868",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T16:23:46+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@luvqs?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Lucas Vasques</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "For related coverage, read our report on [Anthropic wants to pace AI development."
     },
     {
       "title": "After 17 years at $7.25, the federal minimum wage faces a $25 push",
@@ -4698,234 +4722,14 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
-      "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
-      "summary": "At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in…",
-      "raw_context": "At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay. A landslide has killed more than 20 people in Peru…",
+      "raw_context": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay. A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T17:42:05+00:00"
-    },
-    {
-      "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-      "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump…",
-      "raw_context": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-18T20:11:04+00:00"
-    },
-    {
-      "title": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano",
-      "url": "https://www.noaa.gov/office-education/epp-msi/news/noaa-academic-partnership-program-honors-legacy-of-congressman-jos-e-serrano",
-      "summary": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano. . . The university campuses of the four lead Cooperative Science…",
-      "raw_context": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano. . . The university campuses of the four lead Cooperative Science Center institutions. Clockwise from the top left: University of Maryland Eastern Shore, City College of the City University of New York, Florida A&M University, Howard University. (Image credit: Courtesy of the Cooperative Science Centers) . . . Download Image . . . December 15, 2026 . . Congressman José E. Serrano passed away on December 14, 2026. He was 83 years old. Congressman Serrano devoted his career in local, state, and federal politics to supporting education, economic prosperity, and environmental restoration. In 2019, after announcing his intention to retire, Congress renamed NOAA’s Educational Partnership Program with Minority Serving Institutions in his honor, citing his support for increasing participation in the sciences. The José E. Serrano Educational Partnership Program , which recently celebrated its 25th anniversary,…",
-      "image": "",
-      "source": "NOAA News",
-      "category": "Earth",
-      "published_at": "2026-12-15T13:12:56+00:00"
-    },
-    {
-      "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
-      "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-      "summary": "A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over…",
-      "raw_context": "A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over rule-making.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T20:49:02+00:00"
-    },
-    {
-      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-      "summary": "The EFF wants to know",
-      "raw_context": "The Electronic Frontier Foundation (EFF) wants everyone to be able to get a version of Google search without generative AI features, much like the one the tech giant has agreed to make available to schools and families under a proposed FTC settlement. In a Thursday blog post , the EFF’s open access director Rory Mir and staff technologist Lena Cohen focused mostly on AI Overviews , the dreaded, often frustrating Google-generated summaries that appear atop many search results pages. Forcing the rest of Google’s search users to deal with AI Overviews without a dedicated off switch amounts to “clumsy self-preferencing,” the pair argue. Now that the FTC has accused Google of acting deceptively and unfairly by adding Gemini chatbot features to search for children without giving parents or schools the ability to disable them, it’s time to consider whether the same applies to adult users, too. The EFF wants Google to let users disable AI Overviews without logging in or installing additional…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T16:55:00+00:00"
-    },
-    {
-      "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-      "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-      "summary": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
-      "raw_context": "Anthropic is offering scientists up to $100 million to find out whether its AI has made hundreds of scientific discoveries or simply come up with some rather convincing nonsense. The AI biz this week unveiled Claude Conjectures , a collection of several hundred proposed biological discoveries that it wants researchers to investigate in the lab. Among the questions Claude has thrown up are whether sharks owe their famously keen sense of smell to a previously overlooked family of receptors, and whether hummingbirds get by without a type of immune cell found in other land vertebrates. The conjectures are the product of two months of work involving thousands of AI agents and Anthropic's molecular biologists. The agents combed through publicly available genetic and protein data, generating tens of thousands of potential discoveries. Anthropic had its bots scrutinize one another's findings before passing the more promising ideas to its human researchers. The company isn't claiming that…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T16:23:46+00:00"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "raw_context": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now…",
-      "raw_context": "Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS , which beats its Black Friday low by $2. The same code drops it to $24.49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at Amazon for $24.99 ($35 off). Amazon Fire TV Stick 4K Plus. Where to Buy: $69.99 $24.49 at Woot (with code JINGLEBELLS for new customers) . $69.99 $27.99 at Woot (with code JINGLEBELLS for returning customers) . With so little separating the two in price, your choice largely depends on your priorities, especially since the newer model isn’t an upgrade in every respect. If you care most about picture and sound quality, the Plus…",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T15:21:38+00:00"
-    },
-    {
-      "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
-      "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
-      "summary": ". The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2…",
-      "raw_context": ". The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-18T15:13:01+00:00"
-    },
-    {
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a…",
-      "raw_context": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority . The most notable upgrade is that the 11A will use the Tensor G6 chipset first introduced with the Google Pixel 11 series earlier this year , and will skip the Tensor G5 that debuted over a year ago. The Pixel 10A debuted last February with the same Tensor G4 chipset found in its predecessor and overall the phone didn't feel like much of an upgrade over … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T14:18:28+00:00"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare…",
-      "raw_context": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-18T23:43:27+00:00"
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for…",
-      "raw_context": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week. Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed . … Read the full story at The Verge.",
-      "image": "",
-      "source": "The Verge",
-      "category": "Innovation",
-      "published_at": "2026-12-18T23:04:08+00:00"
-    },
-    {
-      "title": "Warby Parker’s Next Big Bet: Smart Glasses",
-      "url": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
-      "summary": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
-      "raw_context": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T19:25:28+00:00"
-    },
-    {
-      "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
-      "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
-      "summary": ". During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an…",
-      "raw_context": ". During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-17T15:35:00+00:00"
-    },
-    {
-      "title": "Dive into the most loved marine content from 2026",
-      "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
-      "summary": "Dive into the most loved marine content from 2026. . . Sea lions swim underwater. Credit: NOAA Fisheries/David Huff. . (Image credit: NOAA…",
-      "raw_context": "Dive into the most loved marine content from 2026. . . Sea lions swim underwater. Credit: NOAA Fisheries/David Huff. . (Image credit: NOAA Fisheries/David Huff) . . . Download Image . . . December 15, 2026 . . 0. . . . Off. .",
-      "image": "",
-      "source": "NOAA News",
-      "category": "Earth",
-      "published_at": "2026-12-15T19:27:58+00:00"
-    },
-    {
-      "title": "Festive fisheries holiday cards",
-      "url": "https://www.noaa.gov/stories/shell-ebrate-holidays-with-festive-fisheries-cards-ext",
-      "summary": "Festive fisheries holiday cards. . . (Image credit: NOAA Fisheries) . . . Download Image . . . December 15, 2026 . . 0. . . . Off. .",
-      "raw_context": "Festive fisheries holiday cards. . . (Image credit: NOAA Fisheries) . . . Download Image . . . December 15, 2026 . . 0. . . . Off. .",
-      "image": "",
-      "source": "NOAA News",
-      "category": "Earth",
-      "published_at": "2026-12-15T19:24:55+00:00"
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "raw_context": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-18T01:32:25+00:00"
-    },
-    {
-      "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
-      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
-      "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action.…",
-      "raw_context": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T22:29:44+00:00"
-    },
-    {
-      "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
-      "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
-      "summary": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an…",
-      "raw_context": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T21:24:04+00:00"
-    },
-    {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen…",
-      "raw_context": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-17T20:52:29+00:00"
-    },
-    {
-      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
-      "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
-      "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for…",
-      "raw_context": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T20:24:05+00:00"
-    },
-    {
-      "title": "Georgia PSC orders large load customers to cover additional fuel costs",
-      "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
-      "summary": ". “It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public…",
-      "raw_context": ". “It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-16T16:14:20+00:00"
-    },
-    {
-      "title": "Stocks Rally After Weeks of Steep Losses",
-      "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
-      "summary": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
-      "raw_context": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T21:13:52+00:00"
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-19T06:49:56+00:00"
     },
     {
       "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
@@ -4936,6 +4740,26 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-19T05:26:16+00:00"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "raw_context": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-19T05:13:33+00:00"
+    },
+    {
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "raw_context": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-19T04:47:47+00:00"
     },
     {
       "title": "Rubio says Somalis without permanent residence can be deported",
@@ -4956,6 +4780,36 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-19T04:05:07+00:00"
+    },
+    {
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "raw_context": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-19T03:33:24+00:00"
+    },
+    {
+      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "summary": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the…",
+      "raw_context": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-19T03:21:01+00:00"
+    },
+    {
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "raw_context": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-19T03:10:23+00:00"
     },
     {
       "title": "San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes",
@@ -5078,156 +4932,6 @@
       "published_at": "2026-12-19T00:58:10+00:00"
     },
     {
-      "title": "CEO's widow reveals last text he sent before he was killed",
-      "url": "https://www.cbsnews.com/news/mangione-sentencing-united-healthcare-ceo-widow-family-shattered-killing/",
-      "summary": "Paulette Thompson cried in court as she read her victim impact statement and remarks on behalf of her sons Friday.",
-      "raw_context": "Paulette Thompson cried in court as she read her victim impact statement and remarks on behalf of her sons Friday.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T23:52:49+00:00"
-    },
-    {
-      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-      "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
-      "raw_context": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. (Image credit: Kevin Dietsch).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T23:47:40+00:00"
-    },
-    {
-      "title": "Judge Bars Trump’s Use of Guantánamo to Hold Immigration Detainees",
-      "url": "https://www.nytimes.com/2026/12/18/us/guantanamo-immigration-jail.html",
-      "summary": "Fewer than 1,000 migrants were held there over nearly two years, many in a prison built for wartime detainees. The administration had recently emptied it.",
-      "raw_context": "Fewer than 1,000 migrants were held there over nearly two years, many in a prison built for wartime detainees. The administration had recently emptied it.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T23:43:58+00:00"
-    },
-    {
-      "title": "Hundreds of mourners remember Jacky Liang at his funeral in Brooklyn",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6081493/hundreds-of-mourners-remember-jacky-liang-at-his-funeral-in-brooklyn",
-      "summary": "Chinese immigrant and chef Liang Jie Cai, 42,was laid to rest Friday after a public funeral service attended by hundreds in Brooklyn. He died after being…",
-      "raw_context": "Chinese immigrant and chef Liang Jie Cai, 42,was laid to rest Friday after a public funeral service attended by hundreds in Brooklyn. He died after being brutally beaten by three teenagers.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T23:09:49+00:00"
-    },
-    {
-      "title": "Scientists discover first new land mammal in the US for 88 years",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
-      "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains. Scientists have discovered the first…",
-      "raw_context": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains. Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Colorado. The tiny mammal, measuring just 76mm (3in) long and weighing less than 5g, will be called the Miipʉvʉchi shrew, or Sorex miipuvuchi , after the Ute word for tiny and is pronounced Me-poo-vooch.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-18T22:38:28+00:00"
-    },
-    {
-      "title": "A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6079886/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise",
-      "summary": "Orphines are a class of drug roughly ten times as potent as fentanyl. NPR's Scott Detrow talks with freelance reporter Jonathan Moens about his new…",
-      "raw_context": "Orphines are a class of drug roughly ten times as potent as fentanyl. NPR's Scott Detrow talks with freelance reporter Jonathan Moens about his new report that details its rise.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T22:03:54+00:00"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "raw_context": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T05:13:33+00:00"
-    },
-    {
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay. A landslide has killed more than 20 people in Peru…",
-      "raw_context": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay. A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-19T05:08:46+00:00"
-    },
-    {
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "raw_context": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T04:47:47+00:00"
-    },
-    {
-      "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-      "summary": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species. Forests have responded to a century of mounting…",
-      "raw_context": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species. Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating. Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144 species around the world, driving an increase in how efficiently trees use water. Scientists already knew trees were retaining more water, but had previously attributed this to the closure of tiny pores that regulate carbon dioxide and water flows, rather than an increase in photosynthesis.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-18T19:00:15+00:00"
-    },
-    {
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "raw_context": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T03:33:24+00:00"
-    },
-    {
-      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
-      "summary": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the…",
-      "raw_context": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-19T03:21:01+00:00"
-    },
-    {
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "raw_context": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-19T03:10:23+00:00"
-    },
-    {
-      "title": "At least 21 killed by mudslide in Peruvian Andes",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "raw_context": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "image": "",
-      "source": "BBC Science",
-      "category": "Earth",
-      "published_at": "2026-12-18T17:01:26+00:00"
-    },
-    {
-      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-      "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
-      "summary": ". The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies…",
-      "raw_context": ". The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-18T16:12:41+00:00"
-    },
-    {
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
@@ -5236,26 +4940,6 @@
       "source": "BBC World",
       "category": "World",
       "published_at": "2026-12-19T00:33:50+00:00"
-    },
-    {
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-      "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
-      "raw_context": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. (Image credit: Finn Gomez).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T15:53:15+00:00"
-    },
-    {
-      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-      "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-      "raw_context": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector. (Image credit: Susan Montoya Bryan).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T15:52:14+00:00"
     },
     {
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
@@ -5278,6 +4962,16 @@
       "published_at": "2026-12-18T23:54:54+00:00"
     },
     {
+      "title": "CEO's widow reveals last text he sent before he was killed",
+      "url": "https://www.cbsnews.com/news/mangione-sentencing-united-healthcare-ceo-widow-family-shattered-killing/",
+      "summary": "Paulette Thompson cried in court as she read her victim impact statement and remarks on behalf of her sons Friday.",
+      "raw_context": "Paulette Thompson cried in court as she read her victim impact statement and remarks on behalf of her sons Friday.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T23:52:49+00:00"
+    },
+    {
       "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
       "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
       "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm…",
@@ -5286,26 +4980,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-18T23:48:00+00:00"
-    },
-    {
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The…",
-      "raw_context": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today. (Image credit: Anna Moneymaker).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T14:15:36+00:00"
-    },
-    {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "raw_context": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "image": "",
-      "source": "BBC World",
-      "category": "World",
-      "published_at": "2026-12-18T21:18:24+00:00"
     },
     {
       "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
@@ -5318,24 +4992,54 @@
       "published_at": "2026-12-18T23:47:42+00:00"
     },
     {
-      "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
-      "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
-      "summary": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely…",
-      "raw_context": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+      "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+      "raw_context": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. (Image credit: Kevin Dietsch).",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T20:36:27+00:00"
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T23:47:40+00:00"
     },
     {
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal. An Eritrean man who sought safety in the…",
-      "raw_context": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal. An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to Eritrea on Sunday.",
+      "title": "Judge Bars Trump’s Use of Guantánamo to Hold Immigration Detainees",
+      "url": "https://www.nytimes.com/2026/12/18/us/guantanamo-immigration-jail.html",
+      "summary": "Fewer than 1,000 migrants were held there over nearly two years, many in a prison built for wartime detainees. The administration had recently emptied it.",
+      "raw_context": "Fewer than 1,000 migrants were held there over nearly two years, many in a prison built for wartime detainees. The administration had recently emptied it.",
       "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-18T20:06:26+00:00"
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T23:43:58+00:00"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare…",
+      "raw_context": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-18T23:43:27+00:00"
+    },
+    {
+      "title": "Hundreds of mourners remember Jacky Liang at his funeral in Brooklyn",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6081493/hundreds-of-mourners-remember-jacky-liang-at-his-funeral-in-brooklyn",
+      "summary": "Chinese immigrant and chef Liang Jie Cai, 42,was laid to rest Friday after a public funeral service attended by hundreds in Brooklyn. He died after being…",
+      "raw_context": "Chinese immigrant and chef Liang Jie Cai, 42,was laid to rest Friday after a public funeral service attended by hundreds in Brooklyn. He died after being brutally beaten by three teenagers.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T23:09:49+00:00"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for…",
+      "raw_context": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week. Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed . … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T23:04:08+00:00"
     },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -5346,6 +5050,96 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-18T22:55:08+00:00"
+    },
+    {
+      "title": "Scientists discover first new land mammal in the US for 88 years",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+      "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains. Scientists have discovered the first…",
+      "raw_context": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains. Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Colorado. The tiny mammal, measuring just 76mm (3in) long and weighing less than 5g, will be called the Miipʉvʉchi shrew, or Sorex miipuvuchi , after the Ute word for tiny and is pronounced Me-poo-vooch.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-18T22:38:28+00:00"
+    },
+    {
+      "title": "A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079886/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise",
+      "summary": "Orphines are a class of drug roughly ten times as potent as fentanyl. NPR's Scott Detrow talks with freelance reporter Jonathan Moens about his new…",
+      "raw_context": "Orphines are a class of drug roughly ten times as potent as fentanyl. NPR's Scott Detrow talks with freelance reporter Jonathan Moens about his new report that details its rise.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T22:03:54+00:00"
+    },
+    {
+      "title": "Perplexity's new agent collaborates with a medley of models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+      "summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
+      "raw_context": "AI biz Perplexity has rolled out a coding agent called Perplexity for Engineering, promising the ability to work with multiple models on any machine, from anywhere. But there are caveats. Positioned as a competitor to Anthropic's Claude Code, OpenAI's Codex, and Google's Antigravity, Perplexity for Engineering is designed to orchestrate AI models across Perplexity's Mac app, cloud, CLI (macOS and Linux), and devices connected via the CLI . Software tools run on the designated machine, which is where commands and file edits occur. But they're managed in the cloud, where Perplexity's agent resides and keeps track of task context, so it can switch models and environments as needed. \"Perplexity Computer launched as a cloud agent inside a sandbox,\" said co-founder and CEO Aravind Srinivas in a social media post . \"Adoption was fast, except among serious developers including our own engineers. The main blocker was the mismatch between a cloud sandbox and dev environments, where they have…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T21:24:17+00:00"
+    },
+    {
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "raw_context": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "image": "",
+      "source": "BBC World",
+      "category": "World",
+      "published_at": "2026-12-18T21:18:24+00:00"
+    },
+    {
+      "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
+      "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+      "summary": "A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over…",
+      "raw_context": "A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over rule-making.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T20:49:02+00:00"
+    },
+    {
+      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+      "summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
+      "raw_context": "To find the root cause of an outage, you might think you'd need a frontier model, but researchers claim that open-weight LLMs can do just as good a job. According to Netdata CEO and founder Costa Tsaousis, comparatively small open-weight models, like GLM-5.3-Flash, running on a pair of RTX Pro 6000s, were able to identify the root cause of outages with 100 percent accuracy in testing. The trick, he tells El Reg , is feeding the right context into the model from the get-go. The open source observability platform is no stranger to machine learning-assisted incident analysis. In 2021, it introduced machine learning-based anomaly detection to help analysts cut incident response times by flagging anomalous behavior. However, Tsaousis emphasizes \"that this requires an experienced eye.\" These models simply track the behavior of individual metrics over time. When metrics start to deviate beyond that baseline, they're flagged for further analysis. In 2025, Netdata took the next step by…",
+      "image": "",
+      "source": "The Register",
+      "category": "Innovation",
+      "published_at": "2026-12-18T20:47:01+00:00"
+    },
+    {
+      "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
+      "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
+      "summary": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely…",
+      "raw_context": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T20:36:27+00:00"
+    },
+    {
+      "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump…",
+      "raw_context": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-18T20:11:04+00:00"
+    },
+    {
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal. An Eritrean man who sought safety in the…",
+      "raw_context": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal. An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to Eritrea on Sunday.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-18T20:06:26+00:00"
     },
     {
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
@@ -5368,94 +5162,14 @@
       "published_at": "2026-12-18T19:55:02+00:00"
     },
     {
-      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-      "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in…",
-      "raw_context": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no. (Image credit: Paul Blake).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T10:00:00+00:00"
-    },
-    {
-      "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
-      "url": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-      "summary": "",
-      "raw_context": "",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T10:00:00+00:00"
-    },
-    {
-      "title": "Sadness and fear weigh heavy as family and community gather to mourn Jacky Liang",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-      "summary": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway…",
-      "raw_context": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness. (Image credit: Janice Chung for NPR).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T10:00:00+00:00"
-    },
-    {
-      "title": "Perplexity's new agent collaborates with a medley of models",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
-      "summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
-      "raw_context": "AI biz Perplexity has rolled out a coding agent called Perplexity for Engineering, promising the ability to work with multiple models on any machine, from anywhere. But there are caveats. Positioned as a competitor to Anthropic's Claude Code, OpenAI's Codex, and Google's Antigravity, Perplexity for Engineering is designed to orchestrate AI models across Perplexity's Mac app, cloud, CLI (macOS and Linux), and devices connected via the CLI . Software tools run on the designated machine, which is where commands and file edits occur. But they're managed in the cloud, where Perplexity's agent resides and keeps track of task context, so it can switch models and environments as needed. \"Perplexity Computer launched as a cloud agent inside a sandbox,\" said co-founder and CEO Aravind Srinivas in a social media post . \"Adoption was fast, except among serious developers including our own engineers. The main blocker was the mismatch between a cloud sandbox and dev environments, where they have…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T21:24:17+00:00"
-    },
-    {
-      "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
-      "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
-      "raw_context": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
+      "title": "Warby Parker’s Next Big Bet: Smart Glasses",
+      "url": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+      "summary": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
+      "raw_context": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-18T18:13:57+00:00"
-    },
-    {
-      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-      "summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
-      "raw_context": "To find the root cause of an outage, you might think you'd need a frontier model, but researchers claim that open-weight LLMs can do just as good a job. According to Netdata CEO and founder Costa Tsaousis, comparatively small open-weight models, like GLM-5.3-Flash, running on a pair of RTX Pro 6000s, were able to identify the root cause of outages with 100 percent accuracy in testing. The trick, he tells El Reg , is feeding the right context into the model from the get-go. The open source observability platform is no stranger to machine learning-assisted incident analysis. In 2021, it introduced machine learning-based anomaly detection to help analysts cut incident response times by flagging anomalous behavior. However, Tsaousis emphasizes \"that this requires an experienced eye.\" These models simply track the behavior of individual metrics over time. When metrics start to deviate beyond that baseline, they're flagged for further analysis. In 2025, Netdata took the next step by…",
-      "image": "",
-      "source": "The Register",
-      "category": "Innovation",
-      "published_at": "2026-12-18T20:47:01+00:00"
-    },
-    {
-      "title": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines",
-      "summary": "A proposed merger of Union Pacific and Norfolk Southern rail lines could make shipping more efficient. However, a coalition of smaller railroads, farmers…",
-      "raw_context": "A proposed merger of Union Pacific and Norfolk Southern rail lines could make shipping more efficient. However, a coalition of smaller railroads, farmers and others oppose the move.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T09:16:40+00:00"
-    },
-    {
-      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-      "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped. Canada ’s top court said on Friday that…",
-      "raw_context": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped. Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-18T17:18:16+00:00"
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "raw_context": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T16:25:48+00:00"
+      "published_at": "2026-12-18T19:25:28+00:00"
     },
     {
       "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
@@ -5468,14 +5182,24 @@
       "published_at": "2026-12-18T19:01:12+00:00"
     },
     {
-      "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
-      "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
-      "summary": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
-      "raw_context": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
+      "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+      "summary": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species. Forests have responded to a century of mounting…",
+      "raw_context": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species. Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating. Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144 species around the world, driving an increase in how efficiently trees use water. Scientists already knew trees were retaining more water, but had previously attributed this to the closure of tiny pores that regulate carbon dioxide and water flows, rather than an increase in photosynthesis.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-18T19:00:15+00:00"
+    },
+    {
+      "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+      "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
+      "raw_context": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-18T15:40:40+00:00"
+      "published_at": "2026-12-18T18:13:57+00:00"
     },
     {
       "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
@@ -5488,6 +5212,16 @@
       "published_at": "2026-12-18T18:06:04+00:00"
     },
     {
+      "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+      "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
+      "summary": "At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in…",
+      "raw_context": "At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T17:42:05+00:00"
+    },
+    {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
       "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
@@ -5498,24 +5232,94 @@
       "published_at": "2026-12-18T17:23:52+00:00"
     },
     {
-      "title": "The Deadline to Spend Your F.S.A. Money May Be Looming",
-      "url": "https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html",
-      "summary": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
-      "raw_context": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped. Canada ’s top court said on Friday that…",
+      "raw_context": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped. Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-18T14:00:04+00:00"
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-18T17:18:16+00:00"
     },
     {
-      "title": "The Costs of Lutnick’s Blame-Game Defense",
-      "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
-      "summary": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
-      "raw_context": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
+      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "raw_context": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "image": "",
+      "source": "BBC Science",
+      "category": "Earth",
+      "published_at": "2026-12-18T17:01:26+00:00"
+    },
+    {
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "raw_context": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-18T16:25:48+00:00"
+    },
+    {
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+      "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
+      "summary": ". The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies…",
+      "raw_context": ". The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-18T16:12:41+00:00"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "raw_context": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+      "raw_context": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. (Image credit: Finn Gomez).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:53:15+00:00"
+    },
+    {
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+      "raw_context": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector. (Image credit: Susan Montoya Bryan).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T15:52:14+00:00"
+    },
+    {
+      "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
+      "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
+      "summary": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
+      "raw_context": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-18T13:04:53+00:00"
+      "published_at": "2026-12-18T15:40:40+00:00"
+    },
+    {
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now…",
+      "raw_context": "Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS , which beats its Black Friday low by $2. The same code drops it to $24.49 (about $46 off) for new customers, putting it roughly on par with its replacement, the Fire TV Stick 4K, which is also on sale at Amazon for $24.99 ($35 off). Amazon Fire TV Stick 4K Plus. Where to Buy: $69.99 $24.49 at Woot (with code JINGLEBELLS for new customers) . $69.99 $27.99 at Woot (with code JINGLEBELLS for returning customers) . With so little separating the two in price, your choice largely depends on your priorities, especially since the newer model isn’t an upgrade in every respect. If you care most about picture and sound quality, the Plus…",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T15:21:38+00:00"
     },
     {
       "title": "007 First Light is getting a sequel",
@@ -5528,14 +5332,14 @@
       "published_at": "2026-12-18T15:18:04+00:00"
     },
     {
-      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-      "raw_context": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+      "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+      "summary": ". The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2…",
+      "raw_context": ". The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
       "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T12:20:42+00:00"
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-18T15:13:01+00:00"
     },
     {
       "title": "The Snap Specs are a disaster",
@@ -5568,6 +5372,36 @@
       "published_at": "2026-12-18T14:21:39+00:00"
     },
     {
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a…",
+      "raw_context": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority . The most notable upgrade is that the 11A will use the Tensor G6 chipset first introduced with the Google Pixel 11 series earlier this year , and will skip the Tensor G5 that debuted over a year ago. The Pixel 10A debuted last February with the same Tensor G4 chipset found in its predecessor and overall the phone didn't feel like much of an upgrade over … Read the full story at The Verge.",
+      "image": "",
+      "source": "The Verge",
+      "category": "Innovation",
+      "published_at": "2026-12-18T14:18:28+00:00"
+    },
+    {
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The…",
+      "raw_context": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today. (Image credit: Anna Moneymaker).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T14:15:36+00:00"
+    },
+    {
+      "title": "The Deadline to Spend Your F.S.A. Money May Be Looming",
+      "url": "https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html",
+      "summary": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
+      "raw_context": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-18T14:00:04+00:00"
+    },
+    {
       "title": "Silksong’s first expansion feels like a grand pirate adventure",
       "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
       "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry…",
@@ -5588,14 +5422,14 @@
       "published_at": "2026-12-18T13:29:00+00:00"
     },
     {
-      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-      "raw_context": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "title": "The Costs of Lutnick’s Blame-Game Defense",
+      "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
+      "summary": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
+      "raw_context": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
       "image": "",
-      "source": "BBC Business",
+      "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-18T10:28:56+00:00"
+      "published_at": "2026-12-18T13:04:53+00:00"
     },
     {
       "title": "'Techflation' will swallow much of next year's IT budget increases",
@@ -5608,6 +5442,16 @@
       "published_at": "2026-12-18T12:29:00+00:00"
     },
     {
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "raw_context": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-18T12:20:42+00:00"
+    },
+    {
       "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
       "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
       "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
@@ -5616,16 +5460,6 @@
       "source": "The Register",
       "category": "Innovation",
       "published_at": "2026-12-18T11:45:00+00:00"
-    },
-    {
-      "title": "Crack in California cliffside amid record tides prompts emergency repair work",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
-      "summary": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared. An alarming crack in a southern California…",
-      "raw_context": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared. An alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to hit the region’s shoreline during an El Niño year. Video captured by an observer this week showed debris toppled down a slope and dust spewed into the air near Dana Point’s Salt Creek beach as crews removed loose rocks.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-18T00:04:50+00:00"
     },
     {
       "title": "2026: The Most Surprising Year Ever in Tech",
@@ -5648,6 +5482,56 @@
       "published_at": "2026-12-18T11:00:00+00:00"
     },
     {
+      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "raw_context": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-18T10:28:56+00:00"
+    },
+    {
+      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
+      "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in…",
+      "raw_context": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no. (Image credit: Paul Blake).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T10:00:00+00:00"
+    },
+    {
+      "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
+      "url": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
+      "summary": "",
+      "raw_context": "",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T10:00:00+00:00"
+    },
+    {
+      "title": "Sadness and fear weigh heavy as family and community gather to mourn Jacky Liang",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
+      "summary": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway…",
+      "raw_context": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness. (Image credit: Janice Chung for NPR).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T10:00:00+00:00"
+    },
+    {
+      "title": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines",
+      "summary": "A proposed merger of Union Pacific and Norfolk Southern rail lines could make shipping more efficient. However, a coalition of smaller railroads, farmers…",
+      "raw_context": "A proposed merger of Union Pacific and Norfolk Southern rail lines could make shipping more efficient. However, a coalition of smaller railroads, farmers and others oppose the move.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-18T09:16:40+00:00"
+    },
+    {
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
@@ -5656,6 +5540,126 @@
       "source": "BBC Business",
       "category": "Business",
       "published_at": "2026-12-18T07:48:21+00:00"
+    },
+    {
+      "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+      "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+      "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
+      "raw_context": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-18T03:32:43+00:00"
+    },
+    {
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "raw_context": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-18T02:13:28+00:00"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "raw_context": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-18T01:32:25+00:00"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "raw_context": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-18T01:02:00+00:00"
+    },
+    {
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+      "raw_context": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-18T00:42:47+00:00"
+    },
+    {
+      "title": "Crack in California cliffside amid record tides prompts emergency repair work",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
+      "summary": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared. An alarming crack in a southern California…",
+      "raw_context": "Ritz-Carlton, Laguna Nigel, which is perched on top of the cliff, owns the slope where the crack appeared. An alarming crack in a southern California cliffside below a luxury hotel has prompted emergency repair work, as record high tides and storms continue to hit the region’s shoreline during an El Niño year. Video captured by an observer this week showed debris toppled down a slope and dust spewed into the air near Dana Point’s Salt Creek beach as crews removed loose rocks.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-18T00:04:50+00:00"
+    },
+    {
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "raw_context": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-18T00:01:55+00:00"
+    },
+    {
+      "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
+      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+      "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action.…",
+      "raw_context": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T22:29:44+00:00"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a…",
+      "raw_context": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T22:16:36+00:00"
+    },
+    {
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory. Donald Trump’s Board of Peace and a…",
+      "raw_context": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory. Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-17T21:58:47+00:00"
+    },
+    {
+      "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+      "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+      "summary": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an…",
+      "raw_context": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T21:24:04+00:00"
+    },
+    {
+      "title": "Stocks Rally After Weeks of Steep Losses",
+      "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
+      "summary": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
+      "raw_context": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T21:13:52+00:00"
     },
     {
       "title": "National Park Passes Will Not Feature Trump’s Face in 2027",
@@ -5668,6 +5672,46 @@
       "published_at": "2026-12-17T21:06:51+00:00"
     },
     {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "raw_context": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T20:58:38+00:00"
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen…",
+      "raw_context": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T20:52:29+00:00"
+    },
+    {
+      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+      "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+      "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for…",
+      "raw_context": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T20:24:05+00:00"
+    },
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "raw_context": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-17T19:55:41+00:00"
+    },
+    {
       "title": "Illinois accuses Bayer of fraud over sales of insecticide-coated seeds",
       "url": "https://www.theguardian.com/us-news/2026/dec/17/illinois-bayer-insecticide-seeds-neonicotinoid-lawsuit",
       "summary": "Action focuses on neonicotinoid chemicals, which critics say harm bees and other pollinators and possibly humans. Bayer has engaged in consumer fraud in…",
@@ -5678,6 +5722,26 @@
       "published_at": "2026-12-17T19:24:22+00:00"
     },
     {
+      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+      "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+      "summary": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+      "raw_context": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-17T19:21:57+00:00"
+    },
+    {
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro. The international criminal court…",
+      "raw_context": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro. The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro . Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-17T19:21:42+00:00"
+    },
+    {
       "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
       "url": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
       "summary": ". A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large…",
@@ -5686,6 +5750,26 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-17T18:00:00+00:00"
+    },
+    {
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. A lawyer for ousted Venezuelan president Nicolás…",
+      "raw_context": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country. Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-17T17:52:54+00:00"
+    },
+    {
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "raw_context": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "image": "",
+      "source": "BBC Business",
+      "category": "Business",
+      "published_at": "2026-12-17T17:26:57+00:00"
     },
     {
       "title": "Congress Sends Trump a Bipartisan Public Lands Bill",
@@ -5718,6 +5802,16 @@
       "published_at": "2026-12-17T15:46:57+00:00"
     },
     {
+      "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
+      "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+      "summary": ". During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an…",
+      "raw_context": ". During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-17T15:35:00+00:00"
+    },
+    {
       "title": "U.S. Forces Among Nearly 2 Million Exposed to ‘Forever Chemicals’ in Japan, Study Says",
       "url": "https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html",
       "summary": "The contamination has long been known, but it had remained unclear how many people may have been affected by the dangerous chemicals, also known as PFAS.",
@@ -5736,6 +5830,16 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-17T14:00:41+00:00"
+    },
+    {
+      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+      "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions. Uganda’s army chief and potential…",
+      "raw_context": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions. Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-17T09:45:09+00:00"
     },
     {
       "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
@@ -5758,6 +5862,16 @@
       "published_at": "2026-12-16T18:20:43+00:00"
     },
     {
+      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New…",
+      "raw_context": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-16T16:31:39+00:00"
+    },
+    {
       "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
       "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890/",
       "summary": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO…",
@@ -5766,6 +5880,16 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-16T16:21:23+00:00"
+    },
+    {
+      "title": "Georgia PSC orders large load customers to cover additional fuel costs",
+      "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+      "summary": ". “It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public…",
+      "raw_context": ". “It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-16T16:14:20+00:00"
     },
     {
       "title": "Robotaxi charging depots proliferate across the US",
@@ -5808,6 +5932,26 @@
       "published_at": "2026-12-16T00:01:38+00:00"
     },
     {
+      "title": "Dive into the most loved marine content from 2026",
+      "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
+      "summary": "Dive into the most loved marine content from 2026. . . Sea lions swim underwater. Credit: NOAA Fisheries/David Huff. . (Image credit: NOAA…",
+      "raw_context": "Dive into the most loved marine content from 2026. . . Sea lions swim underwater. Credit: NOAA Fisheries/David Huff. . (Image credit: NOAA Fisheries/David Huff) . . . Download Image . . . December 15, 2026 . . 0. . . . Off. .",
+      "image": "",
+      "source": "NOAA News",
+      "category": "Earth",
+      "published_at": "2026-12-15T19:27:58+00:00"
+    },
+    {
+      "title": "Festive fisheries holiday cards",
+      "url": "https://www.noaa.gov/stories/shell-ebrate-holidays-with-festive-fisheries-cards-ext",
+      "summary": "Festive fisheries holiday cards. . . (Image credit: NOAA Fisheries) . . . Download Image . . . December 15, 2026 . . 0. . . . Off. .",
+      "raw_context": "Festive fisheries holiday cards. . . (Image credit: NOAA Fisheries) . . . Download Image . . . December 15, 2026 . . 0. . . . Off. .",
+      "image": "",
+      "source": "NOAA News",
+      "category": "Earth",
+      "published_at": "2026-12-15T19:24:55+00:00"
+    },
+    {
       "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
       "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
       "summary": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of records. The US Environmental…",
@@ -5818,6 +5962,16 @@
       "published_at": "2026-12-15T16:00:01+00:00"
     },
     {
+      "title": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano",
+      "url": "https://www.noaa.gov/office-education/epp-msi/news/noaa-academic-partnership-program-honors-legacy-of-congressman-jos-e-serrano",
+      "summary": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano. . . The university campuses of the four lead Cooperative Science…",
+      "raw_context": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano. . . The university campuses of the four lead Cooperative Science Center institutions. Clockwise from the top left: University of Maryland Eastern Shore, City College of the City University of New York, Florida A&M University, Howard University. (Image credit: Courtesy of the Cooperative Science Centers) . . . Download Image . . . December 15, 2026 . . Congressman José E. Serrano passed away on December 14, 2026. He was 83 years old. Congressman Serrano devoted his career in local, state, and federal politics to supporting education, economic prosperity, and environmental restoration. In 2019, after announcing his intention to retire, Congress renamed NOAA’s Educational Partnership Program with Minority Serving Institutions in his honor, citing his support for increasing participation in the sciences. The José E. Serrano Educational Partnership Program , which recently celebrated its 25th anniversary,…",
+      "image": "",
+      "source": "NOAA News",
+      "category": "Earth",
+      "published_at": "2026-12-15T13:12:56+00:00"
+    },
+    {
       "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
       "url": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
       "summary": "A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.",
@@ -5826,6 +5980,16 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-15T11:00:10+00:00"
+    },
+    {
+      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights. The soldiers, rifles slung over…",
+      "raw_context": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights. The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.”.",
+      "image": "",
+      "source": "The Guardian",
+      "category": "World",
+      "published_at": "2026-12-15T05:00:12+00:00"
     },
     {
       "title": "Trump Administration Halts Disaster Aid to Minnesota",
@@ -5846,186 +6010,6 @@
       "source": "NPR Science",
       "category": "Earth",
       "published_at": "2026-12-14T21:57:08+00:00"
-    },
-    {
-      "title": "Inside one company's plans to mass-produce nuclear power",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-      "raw_context": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years. (Image credit: Callaghan O'Hare for NPR).",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-12-08T10:00:00+00:00"
-    },
-    {
-      "title": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel",
-      "url": "https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel",
-      "summary": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel. . . An aerial view of a car driving on a winding mountain road inside a…",
-      "raw_context": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel. . . An aerial view of a car driving on a winding mountain road inside a colorful autumn forest. (stock image) (Image credit: rusm/Getty Images) . . . . . November 24, 2026 . . As millions of Americans hit the roads, rails and skies to celebrate Turkey Day, the weather will likely bring major holiday headaches to both sides of the country. A powerful coastal storm will lash the eastern half of the nation as a Pacific system brings rain and mountain snow to the West. Here’s your Thanksgiving week forecast from NOAA’s Weather Prediction Center : Wednesday: Storms on the horizon . A developing autumn storm will bring scattered showers and a few thunderstorms across the lower Mississippi Valley and Southeast for the busy pre-Thanksgiving travel day. Later Wednesday into Thursday morning, chillier air will wrap into the mid-Mississippi Valley, bringing the chance for some significant wet snow around the St.…",
-      "image": "",
-      "source": "NOAA News",
-      "category": "Earth",
-      "published_at": "2026-11-24T19:25:33+00:00"
-    },
-    {
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "raw_context": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T02:13:28+00:00"
-    },
-    {
-      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "raw_context": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T00:42:47+00:00"
-    },
-    {
-      "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-      "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-      "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
-      "raw_context": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-18T03:32:43+00:00"
-    },
-    {
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "raw_context": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-18T00:01:55+00:00"
-    },
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "raw_context": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-18T01:02:00+00:00"
-    },
-    {
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory. Donald Trump’s Board of Peace and a…",
-      "raw_context": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory. Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-17T21:58:47+00:00"
-    },
-    {
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro. The international criminal court…",
-      "raw_context": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro. The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro . Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are accused of committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-17T19:21:42+00:00"
-    },
-    {
-      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. A lawyer for ousted Venezuelan president Nicolás…",
-      "raw_context": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges. A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country. Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-17T17:52:54+00:00"
-    },
-    {
-      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-      "raw_context": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-      "image": "",
-      "source": "BBC Business",
-      "category": "Business",
-      "published_at": "2026-12-17T17:26:57+00:00"
-    },
-    {
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-      "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions. Uganda’s army chief and potential…",
-      "raw_context": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions. Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-17T09:45:09+00:00"
-    },
-    {
-      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New…",
-      "raw_context": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo. The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-16T16:31:39+00:00"
-    },
-    {
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights. The soldiers, rifles slung over…",
-      "raw_context": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights. The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.”.",
-      "image": "",
-      "source": "The Guardian",
-      "category": "World",
-      "published_at": "2026-12-15T05:00:12+00:00"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a…",
-      "raw_context": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-17T22:16:36+00:00"
-    },
-    {
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "raw_context": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-17T20:58:38+00:00"
-    },
-    {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "raw_context": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-17T19:55:41+00:00"
-    },
-    {
-      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
-      "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-      "summary": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
-      "raw_context": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-17T19:21:57+00:00"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -6068,6 +6052,16 @@
       "published_at": "2026-12-09T19:24:38+00:00"
     },
     {
+      "title": "Inside one company's plans to mass-produce nuclear power",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
+      "raw_context": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years. (Image credit: Callaghan O'Hare for NPR).",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-08T10:00:00+00:00"
+    },
+    {
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
       "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
@@ -6086,6 +6080,16 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-11-30T23:29:26+00:00"
+    },
+    {
+      "title": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel",
+      "url": "https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel",
+      "summary": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel. . . An aerial view of a car driving on a winding mountain road inside a…",
+      "raw_context": "Thanksgiving week weather: Potent coastal storms, rain and snow to impact travel. . . An aerial view of a car driving on a winding mountain road inside a colorful autumn forest. (stock image) (Image credit: rusm/Getty Images) . . . . . November 24, 2026 . . As millions of Americans hit the roads, rails and skies to celebrate Turkey Day, the weather will likely bring major holiday headaches to both sides of the country. A powerful coastal storm will lash the eastern half of the nation as a Pacific system brings rain and mountain snow to the West. Here’s your Thanksgiving week forecast from NOAA’s Weather Prediction Center : Wednesday: Storms on the horizon . A developing autumn storm will bring scattered showers and a few thunderstorms across the lower Mississippi Valley and Southeast for the busy pre-Thanksgiving travel day. Later Wednesday into Thursday morning, chillier air will wrap into the mid-Mississippi Valley, bringing the chance for some significant wet snow around the St.…",
+      "image": "",
+      "source": "NOAA News",
+      "category": "Earth",
+      "published_at": "2026-11-24T19:25:33+00:00"
     }
   ]
 }

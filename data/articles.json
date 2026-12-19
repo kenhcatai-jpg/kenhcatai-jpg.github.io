@@ -11370,5 +11370,96 @@
     "image_source_url": "https://pixabay.com/photos/office-freelancer-computer-business-625893/",
     "image_license_name": "Pixabay Content License",
     "image_license_url": "https://pixabay.com/service/license-summary/"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788": {
+    "byline": "MWN Tech & Silicon Valley Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Digital rights group Electronic Frontier Foundation is demanding Google provide all web searchers with a dedicated toggle to turn off artificial intelligence summaries, following a federal settlement that gives schools and parents that exact control, according to a report by The Register.",
+      "## What Happened",
+      "In a blog post published by open access director Rory Mir and staff technologist Lena Cohen, the advocacy group focused heavily on Google AI Overviews. These machine-generated summaries appear at the top of web search results pages. The EFF argued that forcing standard search users to view these automated outputs without a built-in off switch constitutes clumsy self-preferencing by the internet search giant.",
+      "The group's campaign follows formal regulatory action by the Federal Trade Commission. The agency accused Google of operating deceptively and unfairly by introducing Gemini chatbot features into services used by children without providing parents or educational institutions the ability to disable them. Under a proposed FTC settlement, Google agreed to make an AI-free search experience available to schools and families.",
+      "The EFF maintains that adult web users deserve the very same basic level of control. Currently, everyday consumers who wish to bypass AI Overviews must rely on third-party browser tools or complex workarounds. The foundation argues that Google should offer a direct option allowing anyone to turn off AI Overviews without forcing them to log into an account or share personal profile data. For related coverage, read our report on [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](/articles/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launch-d45859.html).",
+      "## Why It Matters for U.S. Households",
+      "For millions of American households relying on web searches daily for health info, news, and everyday facts, forced AI summaries alter how people consume information. Generative models can produce inaccurate summaries or prioritize unverified details, placing traditional links further down the page. When search tools replace direct sources with automated blurbs, finding clear, original documentation requires extra effort for ordinary families.",
+      "This debate highlights an ongoing conflict between major tech platforms and individual consumer choices. As online providers embed generative features into baseline web tools, households face increased screen clutter and potential exposure to incorrect summaries. Establishing universal opt-out controls creates a vital standard for digital autonomy, letting families decide how their search tools present everyday information.",
+      "## Key Takeaways & Practical Checklist",
+      "- Demand equal opt-out rights: The Electronic Frontier Foundation advocates for a clean, account-free toggle to remove AI search summaries for all web users.",
+      "- Protect student search tools: Parents and educators can use new administrative settings stemming from the FTC settlement to turn off Gemini features for children.",
+      "- Adjust individual browsing habits: Users looking to avoid AI summaries must currently rely on third-party extensions or alternative search engines while official options remain limited.",
+      "- Track regulatory pressure: Legal actions over default search settings demonstrate growing official focus on how tech platforms roll out automated tools to consumers.",
+      "As federal regulators finalize enforcement terms around search defaults, the protections created for educational environments will test Google's willingness to give adult users identical control. Regulators now face decisions on whether basic opt-out tools should become a standard feature for all consumers across the open web."
+    ],
+    "faqs": [
+      {
+        "q": "Why is the EFF asking Google to let everyone disable AI Overviews?",
+        "a": "The EFF argues that forcing AI search summaries on adult users without an opt-out switch is unfair self-preferencing, especially after Google agreed to provide an AI-free search option for schools under an FTC settlement."
+      },
+      {
+        "q": "What did the FTC accuse Google of doing regarding children's search features?",
+        "a": "The FTC accused Google of acting deceptively and unfairly by adding Gemini chatbot features to search services for kids without giving parents or schools a way to turn them off."
+      }
+    ],
+    "written_at": "2026-12-19T08:18:49.186402+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launch-d45859.html",
+        "anchor": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launch-d45859.html",
+      "anchor": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+    },
+    "card_summary": "In a blog post published by open access director Rory Mir and staff technologist Lena Cohen, the advocacy group focused heavily on Google AI Overviews.",
+    "image": "https://mwnwire.live/assets/images/8367e6b310.webp?v=3d9f009e",
+    "image_credit": "Photo by <a href=\"https://unsplash.com/@firmbee?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Firmbee.com</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+  },
+  "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779": {
+    "byline": "MWN Tech & Silicon Valley Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Anthropic is putting up to $100 million on the line to challenge independent scientists to test whether its artificial intelligence models generated actual biological breakthroughs or plausible nonsense, according to a report by The Register.",
+      "## What Happened",
+      "The San Francisco-based artificial intelligence firm unveiled Claude Conjectures, a repository containing several hundred biological hypotheses that require physical laboratory validation. The program represents the output of a two-month sprint where Anthropic deployed thousands of autonomous AI agents working alongside the company's internal molecular biologists.",
+      "During that sprint, the automated agents combed through publicly accessible genetic sequences and protein databases, outputting tens of thousands of candidate discoveries. Anthropic instructed its automated systems to cross-examine and critique one another's outputs before filtering the most viable findings to staff scientists for review.",
+      "Rather than claiming confirmed scientific breakthroughs, Anthropic openly acknowledges it does not know if the generated theories hold up under real-world conditions. The resulting conjectures span diverse evolutionary questions, such as whether sharks rely on an unmapped receptor family for their sharp sense of smell, or whether hummingbirds survive without a specific immune cell standard in other land vertebrates. For related coverage, read our report on [Anthropic wants to pace AI development. Wall Street is betting on acceleration](/articles/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-0e0621.html).",
+      "## Why It Matters for U.S. Households",
+      "For everyday Americans, the boundary between automated text generation and genuine medical progress carries direct consequences for healthcare pipelines and drug costs. Pharmaceutical development typically demands years of bench work and massive private capital, costs that ultimately trickle down into household insurance premiums and prescription copays. If autonomous agent systems can reliably surface overlooked biological targets, therapeutic discovery could accelerate. If they simply output synthetic patterns dressed in technical jargon, research institutions risk misallocating scarce laboratory funding and staff hours chasing computational mirages.",
+      "The initiative also highlights a broader shift in how Silicon Valley tests high-stakes artificial intelligence systems. While consumers regularly encounter automated tools answering emails or drafting school assignments, placing generative software at the center of molecular biology touches matters of public health and physical safety. Ensuring that synthetic hypotheses face rigorous wet-lab scrutiny protects patients from premature clinical optimism, establishing whether massive commercial computing scale can genuinely aid empirical inquiry.",
+      "## Key Takeaways & Practical Checklist",
+      "- Scrutinize AI biomedical claims: Treat algorithmically generated biomedical headlines with caution until independent, peer-reviewed wet-lab experiments replicate and verify the findings.",
+      "- Track laboratory resource allocation: Watch how university departments and independent research institutes evaluate corporate grants before shifting bench staff away from proven projects.",
+      "- Recognize the value of open biological databases: Publicly funded genetic and protein repositories continue to serve as the foundational data source powering modern algorithmic exploration.",
+      "Academic research centers and independent laboratories must now decide whether to divert physical bench equipment toward verifying Anthropic's speculative catalog. That choice will demonstrate whether Silicon Valley computing clusters can uncover real biological truths, or if physical discovery still requires human-driven laboratory legwork from start to finish."
+    ],
+    "faqs": [
+      {
+        "q": "What is Anthropic asking scientists to test?",
+        "a": "Anthropic wants independent researchers to physically investigate Claude Conjectures, a collection of several hundred AI-generated biological theories spanning topics like shark sensory receptors and hummingbird immune cells."
+      },
+      {
+        "q": "How were the Claude Conjectures generated?",
+        "a": "Thousands of AI agents combed through public genetic and protein data over two months, reviewed one another's proposed findings, and passed the most promising candidates to Anthropic's molecular biologists."
+      }
+    ],
+    "written_at": "2026-12-19T08:21:34.976274+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-0e0621.html",
+        "anchor": "Anthropic wants to pace AI development. Wall Street is betting on acceleration"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-0e0621.html",
+      "anchor": "Anthropic wants to pace AI development. Wall Street is betting on acceleration"
+    },
+    "card_summary": "For related coverage, read our report on [Anthropic wants to pace AI development.",
+    "image": "https://mwnwire.live/assets/images/5e45f9ac42.webp?v=7c390868",
+    "image_credit": "Photo by <a href=\"https://unsplash.com/@luvqs?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Lucas Vasques</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
   }
 }
