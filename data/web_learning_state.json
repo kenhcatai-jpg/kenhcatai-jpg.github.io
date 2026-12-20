@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20T20:15:20.498346+00:00",
+  "updated_at": "2026-12-20T22:09:01.606488+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-21T02:11:41+07:00",
+  "ga4_updated_at": "2026-12-21T04:11:45+07:00",
   "topic_weights_updated_at": "2026-12-20T23:18:33+07:00",
   "total_sessions_7d": 82,
   "threshold_sessions": 200,
@@ -45,6 +45,6 @@
     "wrote": 2,
     "held": 0,
     "internal_links_inserted": 2,
-    "candidates": 8
+    "candidates": 7
   }
 }
