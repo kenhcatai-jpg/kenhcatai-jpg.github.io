@@ -647,8 +647,21 @@ def parse_it(raw: str) -> dict:
             self.assertIn(required, feed_names, f"Missing US Personal Finance feed: {required}")
 
         kp = json.loads((REPO_ROOT / "data" / "keyword_plan.json").read_text(encoding="utf-8"))
-        pf_queued = [x for x in (kp.get("keywords") or []) if x.get("cluster") == "personal_finance" and x.get("status") == "queued"]
-        self.assertGreaterEqual(len(pf_queued), 8, f"Expected >= 8 queued personal_finance keywords, got {len(pf_queued)}")
+        pf_active = [
+            x for x in (kp.get("keywords") or [])
+            if x.get("cluster") == "personal_finance" and x.get("status") in ("queued", "published")
+        ]
+        self.assertGreaterEqual(
+            len(pf_active),
+            8,
+            f"Expected >= 8 active (queued/published) personal_finance keywords, got {len(pf_active)}",
+        )
+        for item in pf_active:
+            if item.get("status") == "published":
+                self.assertTrue(
+                    str(item.get("published_url") or "").startswith("https://mwnwire.live/"),
+                    f"Published personal_finance keyword missing valid published_url: {item}",
+                )
 
     def test_sprint2_eeat_person_schema_and_trust_pages(self):
         for rel in ("about.html", "editorial-policy.html"):
