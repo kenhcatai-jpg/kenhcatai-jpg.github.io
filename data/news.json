@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:05:36.193631+00:00",
+  "updated_at": "2026-12-20T14:05:33.486992+00:00",
   "total": 478,
   "articles": [
     {
@@ -296,8 +296,8 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-18T16:00:00+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@joshwp?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Josh Power</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "The update transforms the text-and-voice assistant into an active visual scanner."
+      "card_summary": "The update transforms the text-and-voice assistant into an active visual scanner.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@joshwp?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Josh Power</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
@@ -822,11 +822,11 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-16T16:14:20+00:00",
+      "card_summary": "Regulators designed the order to protect standard utility customers from bearing the financial weight of specialized commercial expansion.",
       "image_credit": "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Georgia_State_Capitol,_Atlanta,_West_view_20160716_1.jpg",
       "image_license_name": "CC BY-SA 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "card_summary": "Regulators designed the order to protect standard utility customers from bearing the financial weight of specialized commercial expansion."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
@@ -5031,6 +5031,21 @@
       "image_license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "summary": "Handing over granular financial data to profit-driven tech enterprises creates long-term risks that stretch far beyond immediate cost-cutting victories.",
+      "raw_context": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data. (Image credit: Cynthia Lindsey).",
+      "image": "https://mwnwire.live/assets/images/15ee403b93.webp?v=00ef7daa",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "image_credit": "Photo: fancycrave1 / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/code-programming-hacking-html-web-820275/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Handing over granular financial data to profit-driven tech enterprises creates long-term risks that stretch far beyond immediate cost-cutting victories."
+    },
+    {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "summary": "The findings focus on mathematical vulnerabilities rather than immediate security failures.",
@@ -5088,6 +5103,56 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Senate approves spy authority while defense bill falls short",
+      "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+      "summary": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to…",
+      "raw_context": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T14:02:03+00:00"
+    },
+    {
+      "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+      "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+      "summary": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation…",
+      "raw_context": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T14:01:31+00:00"
+    },
+    {
+      "title": "Timothée Chalamet calls for AI guardrails on SNL appearance",
+      "url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
+      "summary": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
+      "raw_context": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T13:46:59+00:00"
+    },
+    {
+      "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+      "summary": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting…",
+      "raw_context": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T13:12:15+00:00"
+    },
+    {
+      "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "raw_context": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T12:26:37+00:00"
+    },
+    {
       "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
       "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
       "summary": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has…",
@@ -5095,7 +5160,47 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-20T11:51:18+00:00"
+      "published_at": "2026-12-20T12:15:01+00:00"
+    },
+    {
+      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+      "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+      "summary": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can…",
+      "raw_context": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-20T12:13:03+00:00"
+    },
+    {
+      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+      "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+      "summary": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+      "raw_context": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T12:10:36+00:00"
+    },
+    {
+      "title": "Somerville, Mass., is hosting a 'Seinfeld'-style Festivus celebration",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6071900/somerville-mass-is-hosting-a-seinfeld-style-festivus-celebration",
+      "summary": "One Massachusetts city plans to recreate a fictional holiday from the sitcom \"Seinfeld.\" NPR's Ayesha Rascoe talks to Mayor Jake Wilson about…",
+      "raw_context": "One Massachusetts city plans to recreate a fictional holiday from the sitcom \"Seinfeld.\" NPR's Ayesha Rascoe talks to Mayor Jake Wilson about Somerville's event.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T12:02:42+00:00"
+    },
+    {
+      "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
+      "summary": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to…",
+      "raw_context": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty. Humans have long revered these mighty trees, which grow only under precise conditions in a narrow band on the western slope of California’s Sierra Nevada.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-20T12:00:11+00:00"
     },
     {
       "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
@@ -5118,16 +5223,6 @@
       "published_at": "2026-12-20T10:01:54+00:00"
     },
     {
-      "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
-      "summary": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting…",
-      "raw_context": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T10:01:50+00:00"
-    },
-    {
       "title": "Do My Colleagues Want to Ruin My Health?",
       "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
       "summary": "",
@@ -5136,16 +5231,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-20T10:01:43+00:00"
-    },
-    {
-      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-      "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-      "summary": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
-      "raw_context": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T10:01:38+00:00"
     },
     {
       "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
@@ -5188,16 +5273,6 @@
       "published_at": "2026-12-20T10:00:50+00:00"
     },
     {
-      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
-      "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-      "summary": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can…",
-      "raw_context": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-20T10:00:45+00:00"
-    },
-    {
       "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
       "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
       "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
@@ -5206,16 +5281,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-20T10:00:38+00:00"
-    },
-    {
-      "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-      "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
-      "raw_context": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T10:00:19+00:00"
     },
     {
       "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
@@ -5245,7 +5310,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-20T06:51:42+00:00"
+      "published_at": "2026-12-20T06:51:43+00:00"
     },
     {
       "title": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
@@ -5276,16 +5341,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-20T00:38:41+00:00"
-    },
-    {
-      "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-      "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
-      "summary": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation…",
-      "raw_context": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-19T23:56:26+00:00"
     },
     {
       "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
@@ -5366,26 +5421,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-19T18:30:08+00:00"
-    },
-    {
-      "title": "Rubio says Somalis without permanent residence can be deported",
-      "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
-      "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status…",
-      "raw_context": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-19T18:28:00+00:00"
-    },
-    {
-      "title": "4 arrests made in deadly campsite shooting",
-      "url": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/",
-      "summary": "Four people have been arrested in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle,…",
-      "raw_context": "Four people have been arrested in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's officials said.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-19T17:47:50+00:00"
     },
     {
       "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
@@ -5526,16 +5561,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-18T16:12:41+00:00"
-    },
-    {
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-      "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
-      "raw_context": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. (Image credit: Finn Gomez).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T15:53:15+00:00"
     },
     {
       "title": "How does parental leave affect consumption habits?",
@@ -5858,16 +5883,6 @@
       "published_at": "2026-12-16T00:01:38+00:00"
     },
     {
-      "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
-      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
-      "summary": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of records. The US Environmental…",
-      "raw_context": "Researchers, historians and activists are calling on EPA to reverse its decision to ‘retire’ huge public archive of records. The US Environmental Protection Agency (EPA) is planning to shut down a huge public archive of records that chronicles decades of the agency’s policies and responses to environmental disasters. The searchable database of more than 116,000 documents published from the 1990s through the 2010s will be wiped from the EPA’s website on 31 December. The records, many of which can’t be found anywhere else, include old EPA webpages, research on the regional impacts of the climate crisis, soil sampling records at Superfund sites across the country, investigations into 3M’s groundwater contamination in Alabama and the agency’s response to the BP oil spill .",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-15T16:00:01+00:00"
-    },
-    {
       "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
       "url": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
       "summary": "A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.",
@@ -6046,16 +6061,6 @@
       "source": "NPR Your Money",
       "category": "Personal Finance",
       "published_at": "2026-12-07T10:00:00+00:00"
-    },
-    {
-      "title": "AI agents can save you money — but this is what you have to give up",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
-      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
-      "raw_context": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data. (Image credit: Cynthia Lindsey).",
-      "image": "",
-      "source": "NPR Your Money",
-      "category": "Personal Finance",
-      "published_at": "2026-12-04T10:00:00+00:00"
     },
     {
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
