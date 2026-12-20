@@ -12499,5 +12499,102 @@
     "card_summary": "The federal agency made the downloadable holiday imagery available through its public communication portal on December 15, 2026.",
     "image": "https://mwnwire.live/assets/images/3b3b8a5b38.webp?v=7dcb0fb8",
     "image_credit": "Photo by <a href=\"https://unsplash.com/@francesco_ungaro?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Francesco Ungaro</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+  },
+  "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/": {
+    "byline": "Daniel Mercer · MWN Readiness & Infrastructure Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Georgia energy regulators have ordered large load customers to pay for their own additional fuel costs, according to a report from Utility Dive, establishing clear rules to prevent high-capacity commercial power users from shifting operational expenses onto residential utility accounts.",
+      "## What Happened",
+      "The Georgia Public Service Commission issued the directive to address the rising power demands driven by heavy industrial facilities and digital infrastructure. Utility Dive reported that state officials took action to isolate the rising cost of generation fuel associated with supplying these large-scale facilities across the regional electric grid.",
+      "Regulators designed the order to protect standard utility customers from bearing the financial weight of specialized commercial expansion. Tom Krause, public information officer for the Georgia Public Service Commission, stated that the decision is a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers. For related coverage, read our report on [Construction begins on large gas plant with carbon capture, possibly a first in the US](/articles/construction-begins-on-large-gas-plant-with-carbon-capture-possi-0c683c.html).",
+      "## Why It Matters for U.S. Households",
+      "The explosive growth of artificial intelligence and digital infrastructure requires unprecedented amounts of electric power. When massive computing facilities draw continuous loads from regional power systems, utility providers must generate extra electricity, frequently running peak natural gas or coal units. Without state regulatory interventions, utilities blend those increased fuel expenses into general rates, causing monthly energy bills for everyday households to rise.",
+      "Georgia's protective measure highlights how state utility boards must handle the broad national expansion of heavy power users. As tech companies build large data facilities across the United States, regulators face growing pressure to protect residential ratepayers. Requiring commercial operations to shoulder their own fuel supply costs ensures that corporate energy expansion does not compromise household financial security.",
+      "## Key Takeaways & Practical Checklist",
+      "- Track regional public service commission rulings to monitor how large commercial electricity accounts affect residential rate structures in your area.",
+      "- Examine monthly power statements for fuel cost adjustments and regulatory fee line items to understand what drives localized bill increases.",
+      "- Engage with local utility regulatory proceedings or consumer advocacy groups that champion equitable grid cost distribution between industrial users and households.",
+      "Utility commissions across the nation face immediate policy trade-offs as industrial power demand surges, forcing regulators to choose between corporate grid expansion incentives and long-term price stability for residential consumers. Households preparing for service disruptions can review our [72-hour blackout and power outage kit guide](/guides/best-72-hour-blackout-power-outage-kit.html)."
+    ],
+    "faqs": [
+      {
+        "q": "Why did the Georgia Public Service Commission issue this order for large load customers?",
+        "a": "The commission issued the order to ensure that data centers and high-capacity industrial facilities do not shift their extra fuel and operational expenses onto existing electricity ratepayers."
+      },
+      {
+        "q": "Who will pay for the extra fuel costs under this ruling?",
+        "a": "Under the ruling reported by Utility Dive, large load commercial customers must directly cover the additional fuel expenses required to serve their facilities rather than passing those costs to residential utility accounts."
+      }
+    ],
+    "written_at": "2026-12-20T12:08:12.533148+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/construction-begins-on-large-gas-plant-with-carbon-capture-possi-0c683c.html",
+        "anchor": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
+      },
+      {
+        "kind": "guide",
+        "matched": "blackout_72h",
+        "href": "/guides/best-72-hour-blackout-power-outage-kit.html",
+        "anchor": "72-hour blackout and power outage kit guide"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/construction-begins-on-large-gas-plant-with-carbon-capture-possi-0c683c.html",
+      "anchor": "Construction begins on large gas plant with carbon capture, possibly a first in the US"
+    },
+    "card_summary": "Regulators designed the order to protect standard utility customers from bearing the financial weight of specialized commercial expansion.",
+    "image": "https://mwnwire.live/assets/images/388a7444d1.webp?v=35e7eb27",
+    "image_credit": "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Georgia_State_Capitol,_Atlanta,_West_view_20160716_1.jpg",
+    "image_license_name": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": {
+    "byline": "Marcus Lin · MWN Tech & Security Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "OpenAI introduced live video chat features for ChatGPT, enabling users to point their smartphone cameras at everyday physical surroundings and receive real-time conversational answers about what the system sees, according to reporting from TechCrunch AI.",
+      "## What Happened",
+      "The update transforms the text-and-voice assistant into an active visual scanner. Instead of snapping a single photo and waiting for an uploaded image to process, users can now broadcast continuous video directly through the smartphone application. The artificial intelligence evaluates the live visual stream on the fly, interpreting objects, reading printed text, and reacting to changes in the room.",
+      "OpenAI engineered the tool to handle simultaneous visual and audio data. By combining conversational speech with a persistent video feed, the system can follow along as a person moves around a room or works on a project. This shift signals a major transition from static prompts toward fluid, context-aware machine vision operating inside personal devices. For related coverage, read our report on [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors](/articles/is-anthropic-restricting-ai-research-for-safety-or-to-80b55b.html).",
+      "## Why It Matters for U.S. Households",
+      "For American households, this shift alters routine domestic chores and technical tasks. A homeowner trying to fix a faulty washing machine or replace a circuit breaker can now aim their camera at the hardware and receive instant verbal guidance. Parents helping children with handwritten math homework or cooks decoding unfamiliar ingredients can skip lengthy written explanations entirely, relying instead on direct visual assistance.",
+      "That continuous visibility comes with steep privacy and bandwidth trade-offs. Pointing an active camera around a home risks exposing sensitive personal items, from opened bank statements and prescription labels to family members walking into view. Transmitting sustained video feeds also demands heavy mobile data usage and dependable internet connections, making local network strength a primary factor in how reliably the tool functions.",
+      "## Key Takeaways & Practical Checklist",
+      "- Audit smartphone application permissions to ensure ChatGPT accesses camera hardware only while the program actively runs.",
+      "- Clear sensitive documents, financial notices, and personal identifiers from tabletops before pointing the phone camera during a session.",
+      "- Run live video sessions over trusted home Wi-Fi networks whenever possible to avoid burning through expensive mobile carrier data plans.",
+      "State privacy watchdogs and consumer advocates are scrutinizing how corporate servers retain and process unedited video feeds from living spaces. OpenAI now faces the burden of proving that live domestic footage remains locked down, ephemeral, and strictly insulated from future model training runs."
+    ],
+    "faqs": [
+      {
+        "q": "How does the new live video feature work in ChatGPT?",
+        "a": "Users point their phone camera at their physical surroundings to stream live video to ChatGPT, allowing the software to answer questions in real time based on what it sees."
+      },
+      {
+        "q": "What can users show ChatGPT with the camera update?",
+        "a": "Users can display any physical objects, documents, or spaces around them to receive immediate conversational feedback about their direct environment."
+      }
+    ],
+    "written_at": "2026-12-20T12:10:38.702353+00:00",
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/is-anthropic-restricting-ai-research-for-safety-or-to-80b55b.html",
+        "anchor": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/is-anthropic-restricting-ai-research-for-safety-or-to-80b55b.html",
+      "anchor": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors"
+    },
+    "card_summary": "The update transforms the text-and-voice assistant into an active visual scanner.",
+    "image": "https://mwnwire.live/assets/images/036af853ac.webp?v=f225e0b1",
+    "image_credit": "Photo by <a href=\"https://unsplash.com/@joshwp?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Josh Power</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
   }
 }

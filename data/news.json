@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T10:05:30.616681+00:00",
-  "total": 480,
+  "updated_at": "2026-12-20T12:05:36.193631+00:00",
+  "total": 478,
   "articles": [
     {
       "title": "What to know about Trump Accounts — and its $1,000 gift",
@@ -11,11 +11,11 @@
       "source": "NPR Your Money",
       "category": "Personal Finance",
       "published_at": "2026-12-20T10:00:00+00:00",
+      "card_summary": "The hesitancy stems primarily from political associations with President Trump and growing privacy concerns regarding government data collection.",
       "image_credit": "Photo: The White House / Wikimedia Commons (Public Domain)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_delivers_remarks_at_a_National_Day_of_Prayer_event,_Thursday,_May_1,_2025.jpg",
       "image_license_name": "Public Domain",
-      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "card_summary": "The hesitancy stems primarily from political associations with President Trump and growing privacy concerns regarding government data collection."
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
       "title": "Illinois Broadwing Gas Plant Breaks Ground: Midwest Grid Margins and Household Readiness",
@@ -286,6 +286,18 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Dinkytown_minimum_wage_march-protest_march.jpg",
       "image_license_name": "CC BY 2.0",
       "image_license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "The update transforms the text-and-voice assistant into an active visual scanner.",
+      "raw_context": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "image": "https://mwnwire.live/assets/images/036af853ac.webp?v=f225e0b1",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@joshwp?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Josh Power</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "The update transforms the text-and-voice assistant into an active visual scanner."
     },
     {
       "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
@@ -802,6 +814,21 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "Georgia PSC orders large load customers to cover additional fuel costs",
+      "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+      "summary": "Regulators designed the order to protect standard utility customers from bearing the financial weight of specialized commercial expansion.",
+      "raw_context": ". “It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
+      "image": "https://mwnwire.live/assets/images/388a7444d1.webp?v=35e7eb27",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-16T16:14:20+00:00",
+      "image_credit": "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Georgia_State_Capitol,_Atlanta,_West_view_20160716_1.jpg",
+      "image_license_name": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "card_summary": "Regulators designed the order to protect standard utility customers from bearing the financial weight of specialized commercial expansion."
+    },
+    {
       "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
       "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
       "summary": "This performance relies on a strategy called disaggregated inference, which separates the two distinct phases of running an AI model.",
@@ -1025,8 +1052,8 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-12-15T19:24:55+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@francesco_ungaro?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Francesco Ungaro</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "The federal agency made the downloadable holiday imagery available through its public communication portal on December 15, 2026."
+      "card_summary": "The federal agency made the downloadable holiday imagery available through its public communication portal on December 15, 2026.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@francesco_ungaro?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Francesco Ungaro</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
@@ -5061,6 +5088,46 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+      "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+      "summary": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has…",
+      "raw_context": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T11:51:18+00:00"
+    },
+    {
+      "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+      "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in…",
+      "raw_context": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T10:05:08+00:00"
+    },
+    {
+      "title": "Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating College, Police Say",
+      "url": "https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html",
+      "summary": "The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the…",
+      "raw_context": "The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T10:01:54+00:00"
+    },
+    {
+      "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+      "summary": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting…",
+      "raw_context": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T10:01:50+00:00"
+    },
+    {
       "title": "Do My Colleagues Want to Ruin My Health?",
       "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
       "summary": "",
@@ -5076,9 +5143,19 @@
       "summary": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
       "raw_context": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "The New York Times",
+      "category": "US & Canada",
       "published_at": "2026-12-20T10:01:38+00:00"
+    },
+    {
+      "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+      "summary": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state.…",
+      "raw_context": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T10:01:23+00:00"
     },
     {
       "title": "Under Trump, Efforts to Dispose of Military Explosives Have Stalled",
@@ -5089,6 +5166,26 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-20T10:01:05+00:00"
+    },
+    {
+      "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
+      "url": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
+      "summary": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
+      "raw_context": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T10:00:57+00:00"
+    },
+    {
+      "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
+      "summary": "Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.",
+      "raw_context": "Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T10:00:50+00:00"
     },
     {
       "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
@@ -5116,8 +5213,8 @@
       "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
       "raw_context": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "The New York Times",
+      "category": "US & Canada",
       "published_at": "2026-12-20T10:00:19+00:00"
     },
     {
@@ -5129,16 +5226,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-20T08:27:10+00:00"
-    },
-    {
-      "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "summary": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-      "raw_context": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T07:56:49+00:00"
     },
     {
       "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
@@ -5161,16 +5248,6 @@
       "published_at": "2026-12-20T06:51:42+00:00"
     },
     {
-      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-      "summary": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his…",
-      "raw_context": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T05:02:02+00:00"
-    },
-    {
       "title": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
       "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
       "summary": "Four people were killed Saturday in the third U.S. military strike in as many days on an alleged drug-smuggling boat in Latin American waters, the…",
@@ -5189,26 +5266,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-20T01:56:58+00:00"
-    },
-    {
-      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-      "summary": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a…",
-      "raw_context": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T00:45:50+00:00"
-    },
-    {
-      "title": "Lake Superior Shipwreck From 1880 Is Found Intact",
-      "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html",
-      "summary": "The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.",
-      "raw_context": "The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T00:42:41+00:00"
     },
     {
       "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
@@ -5301,16 +5358,6 @@
       "published_at": "2026-12-19T19:26:14+00:00"
     },
     {
-      "title": "F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway",
-      "url": "https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html",
-      "summary": "Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.",
-      "raw_context": "Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-19T18:57:12+00:00"
-    },
-    {
       "title": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
       "url": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/",
       "summary": "In June, several Giants players added Bible verses to their rainbow-themed caps as San Francisco hosted its annual game celebrating LGBTQ+ fans.",
@@ -5341,26 +5388,6 @@
       "published_at": "2026-12-19T17:47:50+00:00"
     },
     {
-      "title": "NYC's iconic Plaza Hotel prepares to close for yearslong renovations",
-      "url": "https://www.cbsnews.com/video/nycs-iconic-plaza-hotel-prepares-to-close-for-yearslong-renovations/",
-      "summary": "The Plaza Hotel in New York City has appeared in novels, television and film. Now, the hotel will close for several years for renovations.",
-      "raw_context": "The Plaza Hotel in New York City has appeared in novels, television and film. Now, the hotel will close for several years for renovations.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-19T16:22:00+00:00"
-    },
-    {
-      "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
-      "summary": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.",
-      "raw_context": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-19T15:34:18+00:00"
-    },
-    {
       "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
       "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
       "summary": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
@@ -5381,16 +5408,6 @@
       "published_at": "2026-12-19T12:37:34+00:00"
     },
     {
-      "title": "In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.",
-      "url": "https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html",
-      "summary": "In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.",
-      "raw_context": "In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-19T12:22:54+00:00"
-    },
-    {
       "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
       "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
       "summary": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
@@ -5399,16 +5416,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-19T10:02:02+00:00"
-    },
-    {
-      "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
-      "summary": "Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of…",
-      "raw_context": "Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-19T10:01:52+00:00"
     },
     {
       "title": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
@@ -5519,16 +5526,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-18T16:12:41+00:00"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "raw_context": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-18T16:00:00+00:00"
     },
     {
       "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -5799,16 +5796,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-16T16:21:23+00:00"
-    },
-    {
-      "title": "Georgia PSC orders large load customers to cover additional fuel costs",
-      "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
-      "summary": ". “It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public…",
-      "raw_context": ". “It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-16T16:14:20+00:00"
     },
     {
       "title": "Robotaxi charging depots proliferate across the US",
