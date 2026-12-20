@@ -260,6 +260,7 @@ def _load_guide_spoke_links(
 
     href_to_title: dict[str, str] = {}
     readiness_pool: list[dict] = []
+    explicit_by_guide: dict[str, list[dict]] = {g["slug"]: [] for g in GUIDES}
     if isinstance(news_obj, dict) and isinstance(slugs_map, dict):
         for a in news_obj.get("articles") or []:
             if not isinstance(a, dict):
@@ -276,12 +277,27 @@ def _load_guide_spoke_links(
             if not title:
                 continue
             href_to_title[href] = title
+            eg_meta = rep.get("evergreen_seo") if isinstance(rep, dict) else None
+            if isinstance(eg_meta, dict):
+                raw_hub = str(eg_meta.get("hub_target") or eg_meta.get("pillar_guide") or "").strip()
+                if raw_hub.startswith("/guides/") and raw_hub.endswith(".html"):
+                    g_key = Path(raw_hub).stem
+                    if g_key in explicit_by_guide:
+                        explicit_by_guide[g_key].append({"href": href, "title": title})
             if a.get("category") == "Readiness" or (isinstance(rep, dict) and (rep.get("evergreen_seo") or rep.get("niche_seo"))):
                 readiness_pool.append({
                     "href": href,
                     "title": title,
                     "text": f"{title} {a.get('summary') or ''}".lower(),
                 })
+
+    for g_slug, items in explicit_by_guide.items():
+        for it in items:
+            if len(by_guide[g_slug]) >= 6:
+                break
+            if it["href"] not in seen_by_guide[g_slug]:
+                by_guide[g_slug].append(it)
+                seen_by_guide[g_slug].add(it["href"])
 
     if isinstance(striking_links, dict):
         guide_boosts = striking_links.get("guides") or {}
@@ -290,6 +306,8 @@ def _load_guide_spoke_links(
                 if g_slug not in by_guide or not isinstance(items, list):
                     continue
                 for it in items:
+                    if len(by_guide[g_slug]) >= 6:
+                        break
                     if isinstance(it, dict):
                         href = "/" + str(it.get("href") or it.get("path") or "").strip().lstrip("/")
                         title = str(it.get("title") or href_to_title.get(href) or "").strip()
@@ -468,12 +486,13 @@ def build_guide_html(g: dict, now_iso: str, deep_content: dict | None = None, sp
     if spoke_links:
         spoke_items = "".join(
             f'<li><a href="{esc(it["href"])}">{esc(it["title"])}</a></li>'
-            for it in spoke_links[:8]
+            for it in spoke_links[:6]
             if it.get("href") and it.get("title")
         )
         if spoke_items:
             spoke_section_html = (
-                '<section class="tool-section">'
+                '<section class="tool-section" id="related-readiness-deep-dives" aria-label="Related Readiness Deep-Dives">'
+                '<div style="font-size:11px;font-weight:800;letter-spacing:0.06em;color:#b80000;text-transform:uppercase;margin-bottom:4px;">Related Readiness Deep-Dives</div>'
                 '<h2>Related U.S. Preparedness &amp; Field Reports</h2>'
                 f'<ul style="margin:0;padding-left:20px;line-height:1.9;font-size:14.5px;">{spoke_items}</ul>'
                 '</section>'

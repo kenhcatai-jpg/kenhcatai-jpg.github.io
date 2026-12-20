@@ -288,6 +288,266 @@ class TestStrikingDistanceAndGscGap(unittest.TestCase):
         self.assertEqual(matched[0][1], "/articles/texas-freeze-333.html")
         self.assertEqual(matched[1][1], "/articles/texas-water-444.html")
 
+    def test_hub_and_spoke_anti_cannibalization_gate_blocks_hub_and_top30(self):
+        hubs = [
+            {"slug": "best-72-hour-blackout-power-outage-kit", "title": "Best 72-Hour Blackout & Power Outage Kit"},
+            {"slug": "emergency-water-filtration-storage-guide", "title": "Emergency Water Filtration & Storage Guide"},
+        ]
+        top30 = [
+            {
+                "path": "/articles/how-to-prepare-for-winter-blackout-850a38.html",
+                "slug": "how-to-prepare-for-winter-blackout",
+                "title": "How to Prepare for Winter Blackout Outages: Heat, Pipes and Backup Power",
+                "keyword": "how to prepare for winter blackout",
+                "position": 14.0,
+                "paired_queries": ["winter power outage preparation checklist"],
+            }
+        ]
+        existing = [
+            {
+                "slug": "how-to-boil-water-during-power-outage",
+                "title": "How to Boil Water During Power Outage: CDC 1-Minute Rule & Safe Options",
+                "keyword": "how to boil water during power outage",
+            }
+        ]
+
+        # 1. Overlaps Hub title/slug -> blocked
+        ok_hub, reason_hub, _ = wes.check_anti_cannibalization(
+            "best 72 hour blackout power outage kit",
+            hub_records=hubs,
+            top30_records=top30,
+            existing_records=existing,
+        )
+        self.assertFalse(ok_hub)
+        self.assertIn("overlaps_hub", reason_hub)
+
+        # 2. Overlaps Top-30 GSC URL / paired query -> blocked
+        ok_top30, reason_top30, _ = wes.check_anti_cannibalization(
+            "winter power outage preparation checklist",
+            hub_records=hubs,
+            top30_records=top30,
+            existing_records=existing,
+        )
+        self.assertFalse(ok_top30)
+        self.assertIn("overlaps_top30", reason_top30)
+
+        # 3. Overlaps existing article -> blocked
+        ok_ex, reason_ex, _ = wes.check_anti_cannibalization(
+            "how to boil water during power outage",
+            hub_records=hubs,
+            top30_records=top30,
+            existing_records=existing,
+        )
+        self.assertFalse(ok_ex)
+        self.assertIn("overlaps_existing", reason_ex)
+
+        # 4. Distinct adjacent spoke angle -> allowed
+        ok_spoke, reason_spoke, _ = wes.check_anti_cannibalization(
+            "how long does food last in fridge without power",
+            hub_records=hubs,
+            top30_records=top30,
+            existing_records=existing,
+        )
+        self.assertTrue(ok_spoke, reason_spoke)
+
+    def test_hub_power_injection_and_apply_json_bidirectional_links(self):
+        hub = "/guides/best-72-hour-blackout-power-outage-kit.html"
+        paras = [
+            "An unopened refrigerator keeps perishable food below 40 degrees for about four hours during a power outage.",
+            "## USDA Four-Hour Refrigerator Rule",
+            "Keep doors shut during outages in South Carolina and track freezer ice crystals before discarding food.",
+            "### Freezer & Cooler Thresholds",
+            "A full freezer holds safe cold temperatures for roughly 48 hours if the door remains closed.",
+            "| Storage Compartment | Safe Hours | Threshold |\n| --- | --- | --- |\n| Closed Fridge | 4 hours | 40 F |\n| Full Freezer | 48 hours | 0 F |",
+            "- Check dairy and meat temperatures immediately once utility power returns.",
+            "## Household Action Plan",
+            "Use a calibrated appliance thermometer so your family never guesses on food safety after a storm.",
+        ]
+        updated, stats = wes.inject_hub_and_spoke_links(
+            paras,
+            hub,
+            alert_href="/alerts/south-carolina.html",
+            alert_state_name="South Carolina",
+            headline="How Long Does Food Last in the Fridge Without Power?",
+            cluster_id="blackout_72h",
+        )
+        self.assertGreaterEqual(stats["hub_link_count"], 2)
+        self.assertLessEqual(stats["hub_link_count"], 3)
+        self.assertEqual(wes.count_hub_links(updated, hub), stats["hub_link_count"])
+        self.assertIn("/alerts/south-carolina.html", " ".join(updated))
+
+        # Verify varied anchor texts across the injected Hub links
+        anchors = set(
+            __import__("re").findall(
+                r"\[([^\[\]]+)\]\(/guides/best-72-hour-blackout-power-outage-kit\.html\)",
+                " ".join(updated),
+            )
+        )
+        self.assertGreaterEqual(len(anchors), 2)
+
+        # End-to-end apply_spoke_json + build_guides bidirectional link check in temp dir
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            img_path = tmp / "sample.png"
+            # Minimal valid 1x1 PNG or test with mocked _process_and_save
+            img_path.write_bytes(b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR")
+
+            long_body = [
+                "An unopened refrigerator holds safe food temperatures below 40 degrees for four hours during a utility blackout, while a full freezer stays cold for up to 48 hours.",
+                "## How Long Food Lasts Without Power",
+                "In South Carolina coastal outages and Texas summer grid events, keeping refrigerator doors closed preserves cold air longest so households avoid preventable spoilage.",
+                "Food safety during utility blackouts depends on keeping perishable meat, poultry, milk, and leftovers below 40 degrees Fahrenheit inside an insulated compartment.",
+                "### Freezer and Cooler Rules",
+                "A half-full freezer holds safe sub-zero temperatures for roughly 24 hours, whereas a tightly packed full freezer retains cold air for up to 48 hours.",
+                "| Compartment | Safe Window | Key Threshold |\n| --- | --- | --- |\n| Closed Fridge | 4 hours | 40 F |\n| Full Freezer | 48 hours | 0 F |",
+                "- Pack digital appliance thermometers inside both refrigerator and freezer shelves ahead of severe storm watches.",
+                "## Cooler Staging & Ice Pack Strategy",
+                "Transfer high-priority dairy, infant formula, and meat to insulated hard coolers packed with frozen gel blocks if restoration estimates exceed four hours.",
+                "## When to Discard Perishable Food",
+                "Never taste questionable meat, poultry, or dairy to judge safety after an extended utility outage because spoilage bacteria may not alter odor.",
+            ]
+            topics_extra = [
+                "insulated cooler staging with frozen gel packs",
+                "appliance thermometer placement on the middle shelf",
+                "separating raw meats inside sealed leak-proof bins",
+                "checking ice crystals before refreezing thawed packages",
+                "discarding soft cheeses and opened dairy above forty degrees",
+                "keeping dry goods and shelf-stable canned meals accessible",
+                "monitoring county utility restoration notices in South Carolina",
+                "coordinating backup cooler ice blocks in Texas heatwaves",
+                "labeling expiration times when grid power drops overnight",
+                "avoiding unnecessary door openings during multi-hour outages",
+            ]
+            idx_e = 0
+            while sum(len(p.split()) for p in long_body) < 820:
+                detail = topics_extra[idx_e % len(topics_extra)]
+                idx_e += 1
+                long_body.append(
+                    f"Step {idx_e} for household readiness covers {detail}, ensuring families verify USDA 40-degree storage limits, "
+                    f"track cumulative outage duration accurately, protect refrigerated medications in separate coolers, "
+                    f"and follow state emergency management food safety guidance without opening main appliance seals."
+                )
+
+            spoke_json = tmp / "spoke.json"
+            spoke_json.write_text(json.dumps({
+                "headline": "How Long Does Food Last in the Fridge Without Power? USDA 4-Hour Rules",
+                "seo_title": "How Long Does Food Last in Fridge Without Power?",
+                "meta_description": "Learn USDA 4-hour refrigerator and 48-hour freezer food safety timelines during U.S. power outages, plus cooler thresholds for South Carolina and Texas.",
+                "keyword": "how long does food last in fridge without power",
+                "hub_target": hub,
+                "alert_hub_target": "/alerts/south-carolina.html",
+                "spoke_intent_angle": "food_safety_timeline",
+                "cluster": "blackout_72h",
+                "paragraphs": long_body,
+                "faqs": [
+                    {"q": "How long is milk safe in a fridge without power?", "a": "Milk stays safe up to four hours in an unopened refrigerator held below 40 degrees Fahrenheit."},
+                    {"q": "Can I refreeze thawed meat after a blackout?", "a": "You can safely refreeze meat only if it still contains ice crystals or remained at 40 degrees or below."},
+                    {"q": "How long does a full freezer stay cold?", "a": "A full unopened freezer keeps food frozen for about 48 hours, or 24 hours if half full."},
+                ],
+                "image": str(img_path),
+                "credit": "Photo: U.S. Department of Agriculture (Public Domain)",
+            }), encoding="utf-8")
+
+            arts_p = tmp / "articles.json"
+            news_p = tmp / "news.json"
+            slugs_p = tmp / "slugs.json"
+            state_p = tmp / "state.json"
+            plan_p = tmp / "plan.json"
+            niche_p = tmp / "niche.json"
+            arts_p.write_text("{}", encoding="utf-8")
+            news_p.write_text('{"articles": []}', encoding="utf-8")
+            slugs_p.write_text("{}", encoding="utf-8")
+            state_p.write_text('{"published": [], "used_backlog_ids": []}', encoding="utf-8")
+            plan_p.write_text('{"keywords": []}', encoding="utf-8")
+            niche_p.write_text("[]", encoding="utf-8")
+
+            def _fake_save(raw_bytes, out_path, is_portrait_bias=False, apply_grade=True):
+                out_path.parent.mkdir(parents=True, exist_ok=True)
+                out_path.write_bytes(b"RIFF\x1a\x00\x00\x00WEBPVP8 ")
+                return True
+
+            with mock.patch.object(wes.media_engine, "_is_duplicate_media", return_value=False), \
+                 mock.patch.object(wes.media_engine, "_process_and_save", side_effect=_fake_save), \
+                 mock.patch.object(wes.media_engine, "_record_used_media"):
+                res = wes.apply_spoke_json(
+                    spoke_json,
+                    force=True,
+                    skip_build=True,
+                    articles_path=arts_p,
+                    news_path=news_p,
+                    slugs_path=slugs_p,
+                    state_path=state_p,
+                    plan_path=plan_p,
+                    niche_log_path=niche_p,
+                    gsc_data_override={"has_data": False},
+                    assets_dir=tmp / "assets",
+                    now_dt=datetime(2026, 12, 22, 3, 0, 0, tzinfo=timezone.utc),
+                )
+
+            self.assertEqual(res["status"], "published", msg=res)
+            self.assertEqual(res["published_count"], 1)
+            self.assertGreaterEqual(res["published"][0]["hub_link_count"], 2)
+
+            arts_data = json.loads(arts_p.read_text(encoding="utf-8"))
+            pub_url = res["published"][0]["url"]
+            eg_blk = arts_data[pub_url]["evergreen_seo"]
+            self.assertEqual(eg_blk["hub_target"], hub)
+            self.assertEqual(eg_blk["spoke_intent_angle"], "food_safety_timeline")
+            self.assertTrue(eg_blk["anti_cannibalization_checked"])
+
+            state_data = json.loads(state_p.read_text(encoding="utf-8"))
+            self.assertEqual(state_data["published"][0]["hub_target"], hub)
+            self.assertTrue(state_data["published"][0]["anti_cannibalization_checked"])
+
+            spoke_map = build_guides._load_guide_spoke_links(
+                striking_links_path=tmp / "missing_sl.json",
+                news_path=news_p,
+                slugs_path=slugs_p,
+                articles_path=arts_p,
+            )
+            guide_slug = "best-72-hour-blackout-power-outage-kit"
+            self.assertTrue(any("how-long-does-food-last" in x["href"] for x in spoke_map[guide_slug]))
+            guide_html = build_guides.build_guide_html(
+                build_guides.GUIDES[0],
+                "2026-12-22T03:00:00+00:00",
+                spoke_links=spoke_map[guide_slug],
+            )
+            self.assertIn("Related Readiness Deep-Dives", guide_html)
+
+            # Verify apply_spoke_json rejects a Hub-cannibalizing payload
+            bad_json = tmp / "bad_spoke.json"
+            bad_json.write_text(json.dumps({
+                "headline": "72-Hour Blackout Power Outage Kit Guide",
+                "meta_description": "A complete 72-hour blackout power outage kit guide for U.S. households preparing for extended grid blackouts and severe weather.",
+                "keyword": "72 hour blackout power outage kit",
+                "hub_target": hub,
+                "paragraphs": long_body,
+                "faqs": [
+                    {"q": "How long is milk safe in a fridge without power?", "a": "Milk stays safe up to four hours in an unopened refrigerator held below 40 degrees Fahrenheit."},
+                    {"q": "Can I refreeze thawed meat after a blackout?", "a": "You can safely refreeze meat only if it still contains ice crystals or remained at 40 degrees or below."},
+                    {"q": "How long does a full freezer stay cold?", "a": "A full unopened freezer keeps food frozen for about 48 hours, or 24 hours if half full."},
+                ],
+                "image": str(img_path),
+                "credit": "Photo: U.S. Department of Agriculture (Public Domain)",
+            }), encoding="utf-8")
+            with mock.patch.object(wes.media_engine, "_is_duplicate_media", return_value=False):
+                bad_res = wes.apply_spoke_json(
+                    bad_json,
+                    force=True,
+                    skip_build=True,
+                    articles_path=arts_p,
+                    news_path=news_p,
+                    slugs_path=slugs_p,
+                    state_path=state_p,
+                    plan_path=plan_p,
+                    niche_log_path=niche_p,
+                    gsc_data_override={"has_data": False},
+                    assets_dir=tmp / "assets",
+                    now_dt=datetime(2026, 12, 22, 4, 0, 0, tzinfo=timezone.utc),
+                )
+            self.assertEqual(bad_res["status"], "rejected")
+            self.assertIn("Anti-cannibalization gate blocked", bad_res["errors"][0])
+
 
 if __name__ == "__main__":
     unittest.main()
