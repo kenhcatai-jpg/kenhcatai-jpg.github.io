@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001191",
-    "key": "images.nasa.gov/details/GSFC_20171208_Archive_e001191",
-    "sha256": "89e565b820f0f5f490bde9dc8887e545156e9f77be6e1277919e46b996691122",
-    "out_sha256": "3e80124b822d897eccb59022b6c08d22bac3f51d6565c9dcaf2bc21976fb49a1",
-    "dhash": 12577818973799510845,
-    "ts": 1797215554,
-    "article_id": "niche_photo"
-  },
-  {
-    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001191/GSFC_20171208_Archive_e001191~large.jpg",
-    "key": "images-assets.nasa.gov/image/GSFC_20171208_Archive_e001191/GSFC_20171208_Archive_e001191~large.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1797215554,
-    "article_id": ""
-  },
-  {
     "url": "https://unsplash.com/photos/rough-ocean-waves-under-stormy-cloudy-skies-zubelyFQIZw",
     "key": "unsplash.com/photos/rough-ocean-waves-under-stormy-cloudy-skies-zubelyFQIZw",
     "sha256": "6740e0862b0348732525e39bc527a307557200611281efdf72e8fdfa17e892a2",
@@ -1906,5 +1888,14 @@
     "dhash": null,
     "ts": 1797819324,
     "article_id": ""
+  },
+  {
+    "url": "https://unsplash.com/photos/ffcMy3EepIc",
+    "key": "unsplash.com/photos/ffcMy3EepIc",
+    "sha256": "5ac9f7906f9838f7f32c1e29544dcc5a0b3f8825c58350ce4b11e40ed2be19b1",
+    "out_sha256": "cf962b5db657ae3765851006d3e1eb9328dddd3c3caf05eee3eaa6bf924d40f4",
+    "dhash": 17352493551945048288,
+    "ts": 1797820444,
+    "article_id": "1d4ec3810d"
   }
 ]

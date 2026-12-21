@@ -133,5 +133,15 @@
     "primary_keyword": "illinois natural gas grid reliability readiness",
     "target_slug": "illinois-broadwing-gas-plant-grid-readiness",
     "cluster": "blackout_72h"
+  },
+  {
+    "date": "2026-12-21",
+    "url": "https://mwnwire.live/articles/holiday-winter-storm-travel-outage-readiness-dae0fc.html",
+    "source_url": "https://www.cbsnews.com/video/powerful-storm-already-grounding-flights-impacting-holiday-week-travel/",
+    "headline": "Holiday Winter Storm Grounds Flights Across U.S.: Household Travel and Power Readiness",
+    "event_title": "Powerful storm already grounding flights, impacting holiday week travel",
+    "primary_keyword": "holiday winter storm travel outage readiness",
+    "target_slug": "holiday-winter-storm-travel-outage-readiness",
+    "cluster": "winter_freeze"
   }
 ]
