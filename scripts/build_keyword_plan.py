@@ -720,6 +720,12 @@ def refresh_keyword_plan(
     readiness_boost = max(0.85, min(1.35, float(cat_weights.get("Readiness", 1.0) or 1.0)))
 
     entries_by_slug: dict[str, dict] = {}
+    existing_by_slug: dict[str, dict] = {}
+    for old_it in existing.get("keywords") or []:
+        if isinstance(old_it, dict):
+            oslug = str(old_it.get("target_slug") or old_it.get("id") or keyword_slug(str(old_it.get("primary_keyword") or "")))
+            if oslug:
+                existing_by_slug[oslug] = old_it
     excluded_commercial = 0
 
     # 1a. Paired GSC striking-distance demand (90d & 28d) -> gsc_gap vs gsc_opportunity
@@ -943,6 +949,27 @@ def refresh_keyword_plan(
                 primary, secondaries, intent, "google_suggest_us", cid, score,
                 used_slugs, existing_titles,
             )
+
+    pages_by_slug = {str(pg.get("slug") or "").lower(): pg for pg in existing_pages if pg.get("slug") and pg.get("url")}
+    for oslug, prev in existing_by_slug.items():
+        if prev.get("status") == "published" and prev.get("published_url") and oslug not in entries_by_slug:
+            entries_by_slug[oslug] = dict(prev)
+
+    for slug, entry in entries_by_slug.items():
+        prev = existing_by_slug.get(slug)
+        if prev:
+            if prev.get("status") == "published" and entry.get("status") != "published":
+                entry["status"] = "published"
+            if prev.get("published_url") and not entry.get("published_url"):
+                entry["published_url"] = str(prev["published_url"])
+            if prev.get("published_at") and not entry.get("published_at"):
+                entry["published_at"] = str(prev["published_at"])
+        if entry.get("status") == "published" and not entry.get("published_url"):
+            matched = pages_by_slug.get(slug.lower()) or _match_existing_page_for_query(
+                str(entry.get("primary_keyword") or ""), existing_pages
+            )
+            if matched and matched.get("url"):
+                entry["published_url"] = str(matched["url"])
 
     ranked = sorted(
         entries_by_slug.values(),

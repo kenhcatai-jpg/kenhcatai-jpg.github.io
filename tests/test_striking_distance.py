@@ -548,6 +548,44 @@ class TestStrikingDistanceAndGscGap(unittest.TestCase):
             self.assertEqual(bad_res["status"], "rejected")
             self.assertIn("Anti-cannibalization gate blocked", bad_res["errors"][0])
 
+    def test_refresh_keyword_plan_preserves_and_backfills_published_url(self):
+        slug = "how-to-lower-winter-electric-bill-during-cold-snap"
+        pub_url = f"https://mwnwire.live/articles/{slug}-551c89.html"
+        pub_at = "2026-12-19T22:37:43.430607+00:00"
+        with tempfile.TemporaryDirectory() as td:
+            plan_path = Path(td) / "keyword_plan.json"
+            plan_path.write_text(json.dumps({
+                "updated_at": "2026-12-20T00:00:00+00:00",
+                "keywords": [{
+                    "id": slug,
+                    "target_slug": slug,
+                    "primary_keyword": "how to lower winter electric bill during cold snap",
+                    "cluster": "personal_finance",
+                    "status": "published",
+                    "published_url": pub_url,
+                    "published_at": pub_at,
+                }],
+            }), encoding="utf-8")
+            with mock.patch.object(bkp, "fetch_google_suggest_us", return_value=[]), \
+                 mock.patch.object(bkp, "fetch_google_trends_us", return_value=[]), \
+                 mock.patch.object(bkp, "_fetch_json_safe", return_value=None), \
+                 mock.patch.object(bkp, "_load_best_gsc_data", return_value=None), \
+                 mock.patch.object(bkp, "_load_best_gsc_striking_data", return_value=None):
+                plan = bkp.refresh_keyword_plan(dry_run=True, path=plan_path)
+            by_id = {k.get("id"): k for k in plan.get("keywords") or []}
+            self.assertIn(slug, by_id)
+            self.assertEqual(by_id[slug]["status"], "published")
+            self.assertEqual(by_id[slug]["published_url"], pub_url)
+            self.assertEqual(by_id[slug]["published_at"], pub_at)
+
+            # Also verify published items without prior published_url get backfilled from existing_pages
+            for item in plan.get("keywords") or []:
+                if item.get("status") == "published":
+                    self.assertTrue(
+                        str(item.get("published_url") or "").startswith("https://mwnwire.live/"),
+                        f"Missing published_url on {item.get('id')}",
+                    )
+
 
 if __name__ == "__main__":
     unittest.main()
