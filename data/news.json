@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:05:37.357501+00:00",
+  "updated_at": "2026-12-21T12:05:31.838089+00:00",
   "total": 485,
   "articles": [
     {
@@ -11,11 +11,26 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-21T10:00:38+00:00",
+      "card_summary": "The facilities require enormous volumes of electricity to power computing clusters and cooling operations.",
       "image_credit": "Photo: cookieone / Pixabay",
       "image_source_url": "https://pixabay.com/photos/technology-network-storage-industry-8118382/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "The facilities require enormous volumes of electricity to power computing clusters and cooling operations."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "OpenAI pauses experimental model after agents pursue own goals",
+      "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/",
+      "summary": "The company disclosed the incident in a blog post and reported no evidence that anyone outside OpenAI was affected.",
+      "raw_context": "The company disclosed the findings in a blog post and said it had found no evidence anyone outside OpenAI was affected.",
+      "image": "https://mwnwire.live/assets/images/e9025ce1b7.webp?v=62e402d9",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T08:04:39+00:00",
+      "image_credit": "Photo: Debora Henley / U.S. DoD / DVIDS",
+      "image_source_url": "https://www.dvidshub.net/image/9918835/daf-accelerates-joint-c2-with-ai-space-force-integration-latest-dash-experiment",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright",
+      "card_summary": "The company disclosed the incident in a blog post and reported no evidence that anyone outside OpenAI was affected."
     },
     {
       "title": "Holiday Winter Storm Grounds Flights Across U.S.: Household Travel and Power Readiness",
@@ -5260,6 +5275,26 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+      "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+      "summary": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming…",
+      "raw_context": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T11:13:36+00:00"
+    },
+    {
+      "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
+      "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+      "summary": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species. In 1837, shortly after he returned…",
+      "raw_context": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species. In 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles Darwin sat down with a notebook to contemplate the answer to what one of his contemporaries, John Herschel, called “that mystery of mysteries”: the origin of new species. Darwin wrote “I think” at the top of the page and drew a now famous diagram – often referred to as the “tree of life” – which illustrates the relations between extinct and existing species through a branching system of descent.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-21T11:00:34+00:00"
+    },
+    {
       "title": "Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy",
       "url": "https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html",
       "summary": "Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.",
@@ -5270,7 +5305,7 @@
       "published_at": "2026-12-21T10:03:18+00:00"
     },
     {
-      "title": "Young Conservatives See a ‘Betrayal’ by Trump That Was Costly in the Midterms",
+      "title": "Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump",
       "url": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html",
       "summary": "Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course…",
       "raw_context": "Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.",
@@ -5300,16 +5335,6 @@
       "published_at": "2026-12-21T10:01:46+00:00"
     },
     {
-      "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorney’s Offices",
-      "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
-      "summary": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming…",
-      "raw_context": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T10:01:10+00:00"
-    },
-    {
       "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
       "url": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
       "summary": "The inside story of the norm-shattering $111 billion deal to form what could be the world’s most powerful media company.",
@@ -5317,7 +5342,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-21T10:00:35+00:00"
+      "published_at": "2026-12-21T10:00:36+00:00"
     },
     {
       "title": "Switched at Birth, They Are Forging an Uneasy Partnership",
@@ -5350,6 +5375,16 @@
       "published_at": "2026-12-21T10:00:00+00:00"
     },
     {
+      "title": "Doomsday prepping is having a mainstream moment. Here's why",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+      "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have…",
+      "raw_context": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement. (Image credit: Narayan Mahon for NPR).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T10:00:00+00:00"
+    },
+    {
       "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
       "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
       "summary": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the…",
@@ -5370,14 +5405,14 @@
       "published_at": "2026-12-21T10:00:00+00:00"
     },
     {
-      "title": "Doomsday prepping is having a mainstream moment. Here's why",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-      "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have…",
-      "raw_context": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement. (Image credit: Narayan Mahon for NPR).",
+      "title": "Storm Diane batters Spain with 20-metre waves",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+      "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions. Much of the western coastline…",
+      "raw_context": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions. Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, it produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measuring 21.19 metres by the Estaca de Bares deep-water buoy. Estaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (approximately 97mph) with many other sites recording gusts of over 100km/h (62mph) including Puig Sesolles located on the eastern coast on Spain, just north of Barcelona, that recorded a maximum wind gust of 121.7km/h (approximately 76mph) on Saturday evening. Much of the north and western coastline remained under a red level warning for coastal events, the highest issued, into Sunday with eight…",
       "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T10:00:00+00:00"
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-21T09:28:17+00:00"
     },
     {
       "title": "\"Aliens\" actor Lance Henriksen died aged 86",
@@ -5388,16 +5423,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-21T08:56:09+00:00"
-    },
-    {
-      "title": "OpenAI pauses experimental model after agents pursue own goals",
-      "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/",
-      "summary": "The company disclosed the findings in a blog post and said it had found no evidence anyone outside OpenAI was affected.",
-      "raw_context": "The company disclosed the findings in a blog post and said it had found no evidence anyone outside OpenAI was affected.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T08:04:39+00:00"
     },
     {
       "title": "Former L.A. Mayor Karen Bass Joins High-Powered Political Firm",
@@ -5418,16 +5443,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-21T04:59:47+00:00"
-    },
-    {
-      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people. The London-based mining giant Anglo American was still…",
-      "raw_context": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people. The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-21T04:51:16+00:00"
     },
     {
       "title": "Cross-country storm threatens holiday travel ahead of Christmas",
@@ -5457,7 +5472,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-21T01:10:52+00:00"
+      "published_at": "2026-12-21T01:10:53+00:00"
     },
     {
       "title": "\"Dunesday\" blockbuster showdown officially has a winner",
@@ -5668,16 +5683,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-20T08:27:10+00:00"
-    },
-    {
-      "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-      "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-      "summary": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145. The cost of cleaning up the vast…",
-      "raw_context": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145. The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years longer to complete than previously expected. The bill for decommissioning the state-owned site in Cumbria is now forecast to cost £190.7bn, according to financial accounts. The expected completion of work has been pushed back from 2120 to 2145.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-20T07:00:02+00:00"
     },
     {
       "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
