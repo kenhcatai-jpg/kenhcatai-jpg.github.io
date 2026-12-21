@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/nvidias-board-tells-congress-it-had-to-bring-jensen-2b5d17.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T19:31:59+00:00</news:publication_date>
+      <news:title>Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/2b5d17a7eb.webp?v=40955e10</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-9c5da6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:05:35+00:00</news:publication_date>
+      <news:title>OpenAI wants partners for GPT-Ada, a powerful unreleased AI model</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/9c5da6acef.webp?v=b22a2ffc</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/proton-takes-on-google-translate-with-a-privacy-focused-31666a.html</loc>
     <news:news>
       <news:publication>
@@ -222,34 +250,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/ff0251114d.webp?v=93f534b3</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/is-anthropic-restricting-ai-research-for-safety-or-to-80b55b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T20:05:57+00:00</news:publication_date>
-      <news:title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/80b55bc7f0.webp?v=0a3bf352</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/holiday-catalogs-dont-have-prices-why-886aeb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T19:20:42+00:00</news:publication_date>
-      <news:title>Holiday Catalogs Don’t Have Prices. Why?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/886aeb965e.webp?v=f1d0b022</image:loc>
     </image:image>
   </url>
 </urlset>

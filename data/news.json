@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-21T18:05:32.442660+00:00",
-  "total": 490,
+  "updated_at": "2026-12-21T20:05:31.783295+00:00",
+  "total": 494,
   "articles": [
+    {
+      "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "summary": "Advanced microchips stand at the center of the modern American home and workforce.",
+      "raw_context": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+      "image": "https://mwnwire.live/assets/images/2b5d17a7eb.webp?v=40955e10",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-21T19:31:59+00:00",
+      "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008.jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "card_summary": "Advanced microchips stand at the center of the modern American home and workforce."
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "summary": "OpenAI is recruiting outside partners to test GPT-Ada, a powerful unreleased artificial intelligence model, according to TechCrunch AI.",
+      "raw_context": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "image": "https://mwnwire.live/assets/images/9c5da6acef.webp?v=b22a2ffc",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-21T18:05:35+00:00",
+      "image_credit": "Photo: Debora Henley / U.S. DoD / DVIDS",
+      "image_source_url": "https://www.dvidshub.net/image/9918839/daf-accelerates-joint-c2-with-ai-space-force-integration-latest-dash-experiment",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright",
+      "card_summary": "OpenAI is recruiting outside partners to test GPT-Ada, a powerful unreleased artificial intelligence model, according to TechCrunch AI."
+    },
     {
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
       "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
@@ -11,11 +41,11 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-21T17:42:29+00:00",
+      "card_summary": "The new AI-powered service processes plain text, static images, and full documents across dozens of languages.",
       "image_credit": "Photo: TheDigitalWay / Pixabay",
       "image_source_url": "https://pixabay.com/photos/computer-security-padlock-hacker-1591018/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "The new AI-powered service processes plain text, static images, and full documents across dozens of languages."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
@@ -26,11 +56,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-21T16:37:33+00:00",
+      "card_summary": "The semiconductor powerhouse had spent months leveraging its immense institutional sway across both Silicon Valley and federal agencies in Washington.",
       "image_credit": "Photo: moebiusdream / Pixabay",
       "image_source_url": "https://pixabay.com/photos/circuit-board-electronic-circuit-973311/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "The semiconductor powerhouse had spent months leveraging its immense institutional sway across both Silicon Valley and federal agencies in Washington."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "OpenAI pauses experimental model after agents pursue own goals",
@@ -5332,14 +5362,124 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "Male Beauty Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
+      "title": "Trump admin. would give some stay-at-home parents subsidies",
+      "url": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/",
+      "summary": "The Health and Human Services Department has proposed a rule to give some stay-at-home families a subsidy, but it would also cut off some immigrant…",
+      "raw_context": "The Health and Human Services Department has proposed a rule to give some stay-at-home families a subsidy, but it would also cut off some immigrant families from childcare benefits.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T20:00:43+00:00"
+    },
+    {
+      "title": "It's not that hard for AI to dig up your secrets",
+      "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/",
+      "summary": "Researchers used AI to build detailed dossiers on 89 volunteers. Most said they were shocked by at least one thing the AI found.",
+      "raw_context": "Researchers used AI to build detailed dossiers on 89 volunteers. Most said they were shocked by at least one thing the AI found.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T19:57:48+00:00"
+    },
+    {
+      "title": "More staffers departing as Miller puts his mark on White House",
+      "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
+      "summary": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
+      "raw_context": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T19:56:13+00:00"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "Pricing will remain the same for both models.",
+      "raw_context": "Pricing will remain the same for both models.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-21T19:30:00+00:00"
+    },
+    {
+      "title": "Hampshire College Closes Down After a Final, Emotional Commencement",
+      "url": "https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html",
+      "summary": "The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when…",
+      "raw_context": "The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T18:51:54+00:00"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+      "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in…",
+      "raw_context": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-21T18:47:31+00:00"
+    },
+    {
+      "title": "4 Men Charged After Florida Camper Is Fatally Shot in Tent From 160 Yards Away",
+      "url": "https://www.nytimes.com/2026/12/21/us/florida-campsite-shooting-arrests.html",
+      "summary": "The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida…",
+      "raw_context": "The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida State University student.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T18:41:40+00:00"
+    },
+    {
+      "title": "Feds shut down New York adult daycare program, citing fraud",
+      "url": "https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/",
+      "summary": "Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one…",
+      "raw_context": "Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one neighborhood in Queens, leading to questions. Now, a federal agency is ending the program.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T18:37:05+00:00"
+    },
+    {
+      "title": "New, experimental high-tide flooding outlook predicts up to 6 months ahead",
+      "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+      "summary": "New, experimental high-tide flooding outlook predicts up to 6 months ahead. . . The oceanfront Marine Room restaurant being battered by large waves and…",
+      "raw_context": "New, experimental high-tide flooding outlook predicts up to 6 months ahead. . . The oceanfront Marine Room restaurant being battered by large waves and high tides on November 26, 2026, in San Diego, California. (Image credit: Sean M. Haffey/Getty Images) . . . Download Image . . . December 21, 2026 . . Research . Weather . . tides and currents . flooding . forecasts . . 0. . . . Off. .",
+      "image": "",
+      "source": "NOAA News",
+      "category": "Earth",
+      "published_at": "2026-12-21T18:36:45+00:00"
+    },
+    {
+      "title": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
       "url": "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
       "summary": "The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.",
       "raw_context": "The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.",
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-21T17:44:10+00:00"
+      "published_at": "2026-12-21T18:27:35+00:00"
+    },
+    {
+      "title": "A.I. Is Slowing the Hiring of Young Workers",
+      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+      "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+      "raw_context": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-21T18:19:04+00:00"
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow…",
+      "raw_context": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-21T18:13:37+00:00"
     },
     {
       "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
@@ -5392,10 +5532,10 @@
       "published_at": "2026-12-21T17:12:04+00:00"
     },
     {
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
-      "raw_context": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "raw_context": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "image": "",
       "source": "TechCrunch AI",
       "category": "Innovation",
@@ -5422,7 +5562,7 @@
       "published_at": "2026-12-21T16:43:37+00:00"
     },
     {
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
       "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the…",
       "raw_context": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
@@ -5522,26 +5662,6 @@
       "published_at": "2026-12-21T16:00:39+00:00"
     },
     {
-      "title": "\"Aliens\" actor Lance Henriksen dies at 86",
-      "url": "https://www.cbsnews.com/news/lance-henriksen-aliens-millenium-dies-86/",
-      "summary": "A statement on Lance Henriksen confirmed the actor's passing and paid homage to his work in movies such as \"Aliens.\"",
-      "raw_context": "A statement on Lance Henriksen confirmed the actor's passing and paid homage to his work in movies such as \"Aliens.\"",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T15:51:55+00:00"
-    },
-    {
-      "title": "Texas to require large loads to pay transmission costs based on 85% of peak demand",
-      "url": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
-      "summary": ". The billing commences “upon energization of any of the facilities or upgrades” needed to serve the large load customer, irrespective of whether that…",
-      "raw_context": ". The billing commences “upon energization of any of the facilities or upgrades” needed to serve the large load customer, irrespective of whether that customer “has energized, is capable of energizing, or is fully using available capacity.”.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-21T15:42:09+00:00"
-    },
-    {
       "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
       "url": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
       "summary": "The inside story of the norm-shattering $111 billion deal to form what could be the world’s most powerful media company.",
@@ -5552,36 +5672,6 @@
       "published_at": "2026-12-21T15:39:44+00:00"
     },
     {
-      "title": "What's next for Luigi Mangione after federal sentencing as he faces possible state trial",
-      "url": "https://www.cbsnews.com/video/whats-next-for-luigi-mangione-after-federal-sentencing-as-he-faces-possible-state-trial/",
-      "summary": "CBS News legal analyst Caroline Polisi explains what's next for Luigi Mangione as he faces a possible state trial. Mangione was sentenced to 35 years and…",
-      "raw_context": "CBS News legal analyst Caroline Polisi explains what's next for Luigi Mangione as he faces a possible state trial. Mangione was sentenced to 35 years and five months in prison for UnitedHealthcare CEO Brian Thompson's murder.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T15:37:19+00:00"
-    },
-    {
-      "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-      "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
-      "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
-      "raw_context": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T15:13:09+00:00"
-    },
-    {
-      "title": "A.I. Is Slowing the Hiring of Young Workers",
-      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-      "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "raw_context": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-21T15:09:13+00:00"
-    },
-    {
       "title": "States will decide if Americans benefit from BAAJA’s clean energy promise",
       "url": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267/",
       "summary": ". The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution…",
@@ -5590,16 +5680,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-21T15:05:16+00:00"
-    },
-    {
-      "title": "Switched at Birth, They Are Forging an Uneasy Partnership",
-      "url": "https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html",
-      "summary": "Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship…",
-      "raw_context": "Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship with each other and the past.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T14:22:26+00:00"
     },
     {
       "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
@@ -5622,20 +5702,10 @@
       "published_at": "2026-12-21T13:11:47+00:00"
     },
     {
-      "title": "New Mexico Democrats Use Oil and Gas Wealth to Bankroll Growing Wish List",
-      "url": "https://www.nytimes.com/2026/12/21/us/new-mexico-oil-gas-money-democrats-funding.html",
-      "summary": "Democrats taking control around the country will confront tight budgets. But in New Mexico, the main question is how to spend $75 billion in wealth from…",
-      "raw_context": "Democrats taking control around the country will confront tight budgets. But in New Mexico, the main question is how to spend $75 billion in wealth from those energy industries.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T13:08:40+00:00"
-    },
-    {
       "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
       "url": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
       "summary": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal. Last month Sheldon Whitehouse, a…",
-      "raw_context": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal. Last month Sheldon Whitehouse, a patrician Rhode Island Democrat who has long been heralded as a climate change champion, spoke on the floor of the Senate to celebrate the passage of a sweeping energy and infrastructure permitting bill he had quietly negotiated with Republicans. Whitehouse spoke of the “honorable trust” he had established with his colleagues on the right, a partnership he has predicted will make it a success. The four term senator alluded to concessions he had won – “understandings” he called them – and unwritten promises of “better behavior” from the Trump administration.",
+      "raw_context": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal. Last month Sheldon Whitehouse, a patrician Rhode Island Democrat who has long been heralded as a climate change champion, spoke on the floor of the Senate to celebrate the passage of a sweeping energy and infrastructure permitting bill he had quietly negotiated with Republicans. Whitehouse spoke of the “honorable trust” he had established with his colleagues on the right, a partnership he has predicted will make it a success. The four-term senator alluded to concessions he had won – “understandings” he called them – and unwritten promises of “better behavior” from the Trump administration.",
       "image": "",
       "source": "Guardian US Environment",
       "category": "Earth",
@@ -5762,26 +5832,6 @@
       "published_at": "2026-12-20T20:34:38+00:00"
     },
     {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "raw_context": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-20T17:26:34+00:00"
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting…",
-      "raw_context": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-20T16:10:00+00:00"
-    },
-    {
       "title": "Volunteers reenact George Washington's Delaware River crossing 250 years later",
       "url": "https://www.npr.org/2026/12/20/nx-s1-6080239/volunteers-reenact-george-washingtons-delaware-river-crossing-250-years-later",
       "summary": "Dec. 25th is the 250th anniversary of General George Washington and his troops crossing the Delaware River, a turning point in the Revolutionary War and…",
@@ -5805,7 +5855,7 @@
       "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
       "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
       "summary": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to…",
-      "raw_context": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty. Humans have long revered these mighty trees, which grow only under precise conditions in a narrow band on the western slope of California’s Sierra Nevada.",
+      "raw_context": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty. Humans have long revered these mighty trees, which grow only under precise conditions in a narrow band o n the western slope of California’s Sierra Nevada.",
       "image": "",
       "source": "Guardian US Environment",
       "category": "Earth",
@@ -5860,16 +5910,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-18T22:38:28+00:00"
-    },
-    {
-      "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-      "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump…",
-      "raw_context": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-18T20:11:04+00:00"
     },
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -6070,6 +6110,16 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-16T18:20:43+00:00"
+    },
+    {
+      "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
+      "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890/",
+      "summary": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO…",
+      "raw_context": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO Badar Khan.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-16T16:21:23+00:00"
     },
     {
       "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
