@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T00:05:34.662362+00:00",
+  "updated_at": "2026-12-21T02:15:24.626404+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-21T06:11:40+07:00",
-  "topic_weights_updated_at": "2026-12-20T23:18:33+07:00",
+  "ga4_updated_at": "2026-12-21T08:12:04+07:00",
+  "topic_weights_updated_at": "2026-12-21T07:17:59+07:00",
   "total_sessions_7d": 82,
   "threshold_sessions": 200,
   "excluded_noindex_pages": 4,
@@ -24,7 +24,7 @@
   },
   "applied_category_weights": {
     "Readiness": 1.2,
-    "Earth": 1.18,
+    "Earth": 1.2,
     "Personal Finance": 1.2,
     "Economy": 1.0,
     "Markets": 0.9,
@@ -37,14 +37,14 @@
   },
   "top_categories": [
     "Readiness",
-    "Personal Finance"
+    "Earth"
   ],
   "top_duration_samples": [],
   "avoid_bounce_samples": [],
   "last_run_summary": {
-    "wrote": 0,
+    "wrote": 2,
     "held": 0,
-    "internal_links_inserted": 0,
-    "candidates": 5
+    "internal_links_inserted": 4,
+    "candidates": 9
   }
 }
