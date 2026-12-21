@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-21T16:05:35.560168+00:00",
-  "total": 486,
+  "updated_at": "2026-12-21T18:05:32.442660+00:00",
+  "total": 490,
   "articles": [
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "summary": "The new AI-powered service processes plain text, static images, and full documents across dozens of languages.",
+      "raw_context": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "image": "https://mwnwire.live/assets/images/31666a4eb4.webp?v=35aa1120",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-21T17:42:29+00:00",
+      "image_credit": "Photo: TheDigitalWay / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/computer-security-padlock-hacker-1591018/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "The new AI-powered service processes plain text, static images, and full documents across dozens of languages."
+    },
+    {
+      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "summary": "The semiconductor powerhouse had spent months leveraging its immense institutional sway across both Silicon Valley and federal agencies in Washington.",
+      "raw_context": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "image": "https://mwnwire.live/assets/images/d5ea58c64e.webp?v=67894b68",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-21T16:37:33+00:00",
+      "image_credit": "Photo: moebiusdream / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/circuit-board-electronic-circuit-973311/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "The semiconductor powerhouse had spent months leveraging its immense institutional sway across both Silicon Valley and federal agencies in Washington."
+    },
     {
       "title": "OpenAI pauses experimental model after agents pursue own goals",
       "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/",
@@ -26,8 +56,8 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-21T14:52:36+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@nicolasjleclercq?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Nicolas J Leclercq</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "AI agent Instinct now lets shoppers browse Amazon products, but Amazon requires users to complete purchases through Alexa, according to TechCrunch AI."
+      "card_summary": "AI agent Instinct now lets shoppers browse Amazon products, but Amazon requires users to complete purchases through Alexa, according to TechCrunch AI.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@nicolasjleclercq?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Nicolas J Leclercq</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
@@ -38,11 +68,11 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-21T14:34:10+00:00",
+      "card_summary": "However, independent software researchers warn that using this mathematical metric alone leaves dangerous blind spots in safety evaluations.",
       "image_credit": "Photo: geralt / Pixabay",
       "image_source_url": "https://pixabay.com/photos/ai-robot-technology-coding-10171006/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "However, independent software researchers warn that using this mathematical metric alone leaves dangerous blind spots in safety evaluations."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
@@ -460,10 +490,10 @@
       "image_credit": "Photo by <a href=\"https://unsplash.com/@joshwp?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Josh Power</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
-      "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+      "title": "Construction begins on large gas plant with carbon capture, possibly a US first",
       "url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
       "summary": "For everyday electricity consumers, the project highlights the steep financial trade-offs shaping the modernization of regional power grids.",
-      "raw_context": ". The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+      "raw_context": ". The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Backed by Google, it has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
       "image": "https://mwnwire.live/assets/images/0c683c60c4.webp?v=f93651fe",
       "source": "Utility Dive",
       "category": "Earth",
@@ -5302,24 +5332,194 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
-      "summary": "The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with…",
-      "raw_context": "The rules, a priority for Vice President JD Vance, will use a fund for low-income working parents. They will also cut off American children with immigrant parents from the benefits.",
+      "title": "Male Beauty Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
+      "url": "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
+      "summary": "The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.",
+      "raw_context": "The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.",
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-21T15:57:26+00:00"
+      "published_at": "2026-12-21T17:44:10+00:00"
     },
     {
-      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-      "summary": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
-      "raw_context": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+      "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+      "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+      "summary": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation…",
+      "raw_context": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T17:30:21+00:00"
+    },
+    {
+      "title": "Roblox safety features show cracks as mom warns of \"predator's buffet\"",
+      "url": "https://www.cbsnews.com/news/roblox-safety-features-age-verification-lawsuits/",
+      "summary": "Roblox has rolled out several safety updates, but some features remain susceptible to workarounds, researchers and users have found.",
+      "raw_context": "Roblox has rolled out several safety updates, but some features remain susceptible to workarounds, researchers and users have found.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T17:29:04+00:00"
+    },
+    {
+      "title": "Washington State passes heat pump-forward commercial energy code",
+      "url": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
+      "summary": ". The new provisions go into effect in May and are the second set of state codes to create incentives for building owners to transition to heat pumps…",
+      "raw_context": ". The new provisions go into effect in May and are the second set of state codes to create incentives for building owners to transition to heat pumps when they need to replace central air conditioning.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-21T17:23:47+00:00"
+    },
+    {
+      "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and…",
+      "raw_context": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T17:18:09+00:00"
+    },
+    {
+      "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
+      "summary": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms.…",
+      "raw_context": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T17:12:04+00:00"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "raw_context": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-21T17:00:00+00:00"
+    },
+    {
+      "title": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
+      "url": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
+      "summary": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”",
+      "raw_context": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T16:58:01+00:00"
+    },
+    {
+      "title": "One Way to Get a Climate Grant Back: Call It Something Else",
+      "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
+      "summary": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
+      "raw_context": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-21T16:43:37+00:00"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the…",
+      "raw_context": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-21T16:42:11+00:00"
+    },
+    {
+      "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+      "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+      "summary": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
+      "raw_context": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-21T15:54:44+00:00"
+      "published_at": "2026-12-21T16:37:18+00:00"
+    },
+    {
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway. The copper miner Anglo American is…",
+      "raw_context": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway. The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River, which flows through the country’s capital, Santiago.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-21T16:32:03+00:00"
+    },
+    {
+      "title": "Abdul El-Sayed will take oath in January using Michigan's oldest known Quran",
+      "url": "https://www.cbsnews.com/news/el-sayed-senate-oath-michigan-oldest-known-quran/",
+      "summary": "Sen.-elect Abdul El-Sayed, 42, will take the oath in January on a Quran held at the University of Michigan's Bentley Historical Library. Its director…",
+      "raw_context": "Sen.-elect Abdul El-Sayed, 42, will take the oath in January on a Quran held at the University of Michigan's Bentley Historical Library. Its director says that, as far as is known, it has the oldest provenance in the state.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T16:25:00+00:00"
+    },
+    {
+      "title": "Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html",
+      "summary": "A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.",
+      "raw_context": "A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T16:22:35+00:00"
+    },
+    {
+      "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+      "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+      "summary": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming…",
+      "raw_context": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T16:10:06+00:00"
+    },
+    {
+      "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+      "summary": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with…",
+      "raw_context": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T16:07:49+00:00"
+    },
+    {
+      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+      "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company…",
+      "raw_context": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-21T16:06:32+00:00"
+    },
+    {
+      "title": "College sports could be on the verge of a major shake-up",
+      "url": "https://www.cbsnews.com/video/college-sports-could-be-on-the-verge-of-a-major-shake-up/",
+      "summary": "A sweeping new bill could reshape how schools compensate athletes, regulate transfers and more, setting new rules for how colleges operate and compete…",
+      "raw_context": "A sweeping new bill could reshape how schools compensate athletes, regulate transfers and more, setting new rules for how colleges operate and compete across college sports. Jason Allen reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T16:02:00+00:00"
+    },
+    {
+      "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+      "summary": "‘Profit for purpose’ company set up in 2021 aimed to sell biodiversity and carbon credits and ecosystem services to fund projects. A rewilding company…",
+      "raw_context": "‘Profit for purpose’ company set up in 2021 aimed to sell biodiversity and carbon credits and ecosystem services to fund projects. A rewilding company that once owned three Highland estates has told its scientific staff they could be laid off amid fears the business could close down entirely. Highlands Rewilding was set up in 2021 by Jeremy Leggett, a former Greenpeace UK chief scientist, to prove that rewilding could be paid for by selling biodiversity and carbon credits, and “ecosystem services”, on the open market.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-21T16:00:39+00:00"
     },
     {
       "title": "\"Aliens\" actor Lance Henriksen dies at 86",
@@ -5332,14 +5532,14 @@
       "published_at": "2026-12-21T15:51:55+00:00"
     },
     {
-      "title": "One Way to Get a Climate Grant Back: Call It Something Else",
-      "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
-      "summary": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
-      "raw_context": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
+      "title": "Texas to require large loads to pay transmission costs based on 85% of peak demand",
+      "url": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432/",
+      "summary": ". The billing commences “upon energization of any of the facilities or upgrades” needed to serve the large load customer, irrespective of whether that…",
+      "raw_context": ". The billing commences “upon energization of any of the facilities or upgrades” needed to serve the large load customer, irrespective of whether that customer “has energized, is capable of energizing, or is fully using available capacity.”.",
       "image": "",
-      "source": "NYT Climate",
+      "source": "Utility Dive",
       "category": "Earth",
-      "published_at": "2026-12-21T15:50:20+00:00"
+      "published_at": "2026-12-21T15:42:09+00:00"
     },
     {
       "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
@@ -5362,16 +5562,6 @@
       "published_at": "2026-12-21T15:37:19+00:00"
     },
     {
-      "title": "Former L.A. Mayor Karen Bass Joins High-Powered Political Firm",
-      "url": "https://www.nytimes.com/2026/12/21/us/karen-bass-mayor-consultant.html",
-      "summary": "Days after leaving office, Ms. Bass joined the consulting firm Actum and plans to work in California and Washington, D.C.",
-      "raw_context": "Days after leaving office, Ms. Bass joined the consulting firm Actum and plans to work in California and Washington, D.C.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T15:31:42+00:00"
-    },
-    {
       "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
       "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
       "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
@@ -5380,16 +5570,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-21T15:13:09+00:00"
-    },
-    {
-      "title": "Frankie Valli, Four Seasons frontman, dies at 92",
-      "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
-      "summary": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
-      "raw_context": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T15:12:24+00:00"
     },
     {
       "title": "A.I. Is Slowing the Hiring of Young Workers",
@@ -5402,34 +5582,14 @@
       "published_at": "2026-12-21T15:09:13+00:00"
     },
     {
-      "title": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
-      "url": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
-      "summary": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”",
-      "raw_context": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”",
+      "title": "States will decide if Americans benefit from BAAJA’s clean energy promise",
+      "url": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267/",
+      "summary": ". The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution…",
+      "raw_context": ". The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T15:08:50+00:00"
-    },
-    {
-      "title": "Christmas week storm threatens to disrupt record holiday travel rush",
-      "url": "https://www.cbsnews.com/video/christmas-week-storm-threatens-to-disrupt-record-holiday-travel-rush/",
-      "summary": "A Christmas week storm is threatening to disrupt what the FAA projects will be the busiest holiday travel period in 20 years, with bad weather expected…",
-      "raw_context": "A Christmas week storm is threatening to disrupt what the FAA projects will be the busiest holiday travel period in 20 years, with bad weather expected from coast to coast. CBS News chief meteorologist Rob Marciano is tracking the storm.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T15:05:57+00:00"
-    },
-    {
-      "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
-      "summary": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms.…",
-      "raw_context": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T14:59:32+00:00"
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-21T15:05:16+00:00"
     },
     {
       "title": "Switched at Birth, They Are Forging an Uneasy Partnership",
@@ -5440,16 +5600,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-21T14:22:26+00:00"
-    },
-    {
-      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-      "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company…",
-      "raw_context": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-21T14:16:04+00:00"
     },
     {
       "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
@@ -5482,16 +5632,6 @@
       "published_at": "2026-12-21T13:08:40+00:00"
     },
     {
-      "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
-      "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
-      "summary": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go. Scientists have found a way to make recyclable…",
-      "raw_context": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go. Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one go. Making plastic from CO 2 that can be reused has long been an industry goal and now chemists in Japan have found a way to produce it at room temperatures, under atmospheric pressure and without a catalyst.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-21T13:00:36+00:00"
-    },
-    {
       "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
       "url": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
       "summary": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal. Last month Sheldon Whitehouse, a…",
@@ -5500,26 +5640,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-21T12:00:35+00:00"
-    },
-    {
-      "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
-      "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
-      "summary": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming…",
-      "raw_context": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T11:13:36+00:00"
-    },
-    {
-      "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
-      "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
-      "summary": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species. In 1837, shortly after he returned…",
-      "raw_context": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of species. In 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles Darwin sat down with a notebook to contemplate the answer to what one of his contemporaries, John Herschel, called “that mystery of mysteries”: the origin of new species. Darwin wrote “I think” at the top of the page and drew a now famous diagram – often referred to as the “tree of life” – which illustrates the relations between extinct and existing species through a branching system of descent.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-21T11:00:34+00:00"
     },
     {
       "title": "Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy",
@@ -5562,10 +5682,10 @@
       "published_at": "2026-12-21T10:00:00+00:00"
     },
     {
-      "title": "El Niño flooding raises a tough question: should communities move?",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael",
-      "summary": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline…",
-      "raw_context": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline development, even if that makes the housing shortage worse. (Image credit: JOSH EDELSON/AFP via Getty Images).",
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+      "summary": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the…",
+      "raw_context": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest. (Image credit: Mark Makela).",
       "image": "",
       "source": "NPR National",
       "category": "US & Canada",
@@ -5582,44 +5702,14 @@
       "published_at": "2026-12-21T10:00:00+00:00"
     },
     {
-      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-      "summary": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the…",
-      "raw_context": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest. (Image credit: Mark Makela).",
+      "title": "El Niño flooding raises a tough question: should communities move?",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael",
+      "summary": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline…",
+      "raw_context": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline development, even if that makes the housing shortage worse. (Image credit: JOSH EDELSON/AFP via Getty Images).",
       "image": "",
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-21T10:00:00+00:00"
-    },
-    {
-      "title": "Cross-country storm threatens holiday travel ahead of Christmas",
-      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the…",
-      "raw_context": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T02:43:05+00:00"
-    },
-    {
-      "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
-      "url": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
-      "summary": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the…",
-      "raw_context": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T01:10:53+00:00"
-    },
-    {
-      "title": "\"Dunesday\" blockbuster showdown officially has a winner",
-      "url": "https://www.cbsnews.com/video/dunesday-blockbuster-showdown-officially-winner/",
-      "summary": "The blockbuster showdown between \"Avengers: Doomsday\" and \"Dune: Part Three\" has a winner. Carter Evans has the details.",
-      "raw_context": "The blockbuster showdown between \"Avengers: Doomsday\" and \"Dune: Part Three\" has a winner. Carter Evans has the details.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T01:05:39+00:00"
     },
     {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -5692,6 +5782,16 @@
       "published_at": "2026-12-20T16:10:00+00:00"
     },
     {
+      "title": "Volunteers reenact George Washington's Delaware River crossing 250 years later",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6080239/volunteers-reenact-george-washingtons-delaware-river-crossing-250-years-later",
+      "summary": "Dec. 25th is the 250th anniversary of General George Washington and his troops crossing the Delaware River, a turning point in the Revolutionary War and…",
+      "raw_context": "Dec. 25th is the 250th anniversary of General George Washington and his troops crossing the Delaware River, a turning point in the Revolutionary War and a foundational moment in the nation's history. Reporter Emily Neil spends time with the reenactors of the event.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-20T12:02:46+00:00"
+    },
+    {
       "title": "Somerville, Mass., is hosting a 'Seinfeld'-style Festivus celebration",
       "url": "https://www.npr.org/2026/12/20/nx-s1-6071900/somerville-mass-is-hosting-a-seinfeld-style-festivus-celebration",
       "summary": "One Massachusetts city plans to recreate a fictional holiday from the sitcom \"Seinfeld.\" NPR's Ayesha Rascoe talks to Mayor Jake Wilson about…",
@@ -5712,16 +5812,6 @@
       "published_at": "2026-12-20T12:00:11+00:00"
     },
     {
-      "title": "Do My Colleagues Want to Ruin My Health?",
-      "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-      "summary": "",
-      "raw_context": "",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-20T10:01:44+00:00"
-    },
-    {
       "title": "Under Trump, Efforts to Dispose of Military Explosives Have Stalled",
       "url": "https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html",
       "summary": "The controversial decision in Iowa last month to blow up old military explosives raised calls for safer disposal methods. Two such efforts have been…",
@@ -5730,26 +5820,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-20T10:01:05+00:00"
-    },
-    {
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-      "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete…",
-      "raw_context": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself. (Image credit: Rebecca Blackwell).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T08:27:10+00:00"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his…",
-      "raw_context": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-19T20:43:28+00:00"
     },
     {
       "title": "The U.S. Banned Trichloroethylene, a Toxic Chemical. It’s Still on the Market.",
@@ -5814,8 +5884,8 @@
     {
       "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
       "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
-      "summary": ". The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies…",
-      "raw_context": ". The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+      "summary": ". The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies…",
+      "raw_context": ". The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies to cancel such projects.",
       "image": "",
       "source": "Utility Dive",
       "category": "Earth",
@@ -6000,26 +6070,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-16T18:20:43+00:00"
-    },
-    {
-      "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
-      "url": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890/",
-      "summary": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO…",
-      "raw_context": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO Badar Khan.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-16T16:21:23+00:00"
-    },
-    {
-      "title": "Robotaxi charging depots proliferate across the US",
-      "url": "https://www.utilitydive.com/news/robotaxi-charging-depots-proliferate-across-the-us/877368/",
-      "summary": "Fleet-charging company Voltera added 400 new charging stalls in six cities this year, with more coming in the next two years, the company said.",
-      "raw_context": "Fleet-charging company Voltera added 400 new charging stalls in six cities this year, with more coming in the next two years, the company said.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-16T15:34:00+00:00"
     },
     {
       "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
