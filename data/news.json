@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T08:05:34.518840+00:00",
-  "total": 500,
+  "updated_at": "2026-12-22T10:05:45.651748+00:00",
+  "total": 502,
   "articles": [
     {
       "title": "How to Make Baby Formula in a Power Cut Safely: CDC Water & Storage Rules",
@@ -262,8 +262,8 @@
       "summary": "The facilities require enormous volumes of electricity to power computing clusters and cooling operations.",
       "raw_context": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
       "image": "https://mwnwire.live/assets/images/6d8262c390.webp?v=fbd3243d",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-21T10:00:38+00:00",
       "card_summary": "The facilities require enormous volumes of electricity to power computing clusters and cooling operations.",
       "image_credit": "Photo: cookieone / Pixabay",
@@ -5530,6 +5530,16 @@
       "published_at": "2026-12-11T22:01:55+00:00"
     },
     {
+      "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
+      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries…",
+      "raw_context": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-22T10:01:23+00:00"
+    },
+    {
       "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
       "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
       "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in…",
@@ -5588,6 +5598,96 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-17T21:24:04+00:00"
+    },
+    {
+      "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "summary": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to…",
+      "raw_context": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T10:02:39+00:00"
+    },
+    {
+      "title": "Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths",
+      "url": "https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html",
+      "summary": "Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.",
+      "raw_context": "Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T10:02:25+00:00"
+    },
+    {
+      "title": "Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park",
+      "url": "https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html",
+      "summary": "At Santa’s Wonderland in College Station, Texas, snow falls in 75-degree weather and four Santas take great care to look like one.",
+      "raw_context": "At Santa’s Wonderland in College Station, Texas, snow falls in 75-degree weather and four Santas take great care to look like one.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T10:02:10+00:00"
+    },
+    {
+      "title": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane",
+      "url": "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html",
+      "summary": "A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.",
+      "raw_context": "A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T10:01:52+00:00"
+    },
+    {
+      "title": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html",
+      "summary": "The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.",
+      "raw_context": "The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T10:00:34+00:00"
+    },
+    {
+      "title": "2028's presidential swing states could be larger after Democrats won big this year",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+      "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties…",
+      "raw_context": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map. (Image credit: Ronaldo Schemidt).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "title": "Farmer express relief after passage of farm bill",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6087852/farmer-express-relief-after-passage-of-farm-bill",
+      "summary": "Farmers are welcoming the certainty of Congress passing a new farm bill, after years of ad hoc patches to farm policy.",
+      "raw_context": "Farmers are welcoming the certainty of Congress passing a new farm bill, after years of ad hoc patches to farm policy.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T09:45:26+00:00"
+    },
+    {
+      "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+      "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities. Traffic-related nitrogen dioxide…",
+      "raw_context": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities. Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found. NO 2 pollution can come from a wide range of sources, from wood-burning stoves to the industrial burning of fossil fuels. But the leading source is pollution from petrol and diesel vehicles.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-22T09:00:02+00:00"
+    },
+    {
+      "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+      "summary": "The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for…",
+      "raw_context": "The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T08:50:54+00:00"
     },
     {
       "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
@@ -5660,14 +5760,24 @@
       "published_at": "2026-12-22T01:55:38+00:00"
     },
     {
-      "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
-      "summary": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and…",
-      "raw_context": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
+      "title": "He Wrote the Ultimate Guide to Stewart’s Shops Ice Cream Flavors",
+      "url": "https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.html",
+      "summary": "The graphic designer Mitch Smith spent nearly a year codifying all the flavors of his favorite ice cream chain.",
+      "raw_context": "The graphic designer Mitch Smith spent nearly a year codifying all the flavors of his favorite ice cream chain.",
       "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T01:26:43+00:00"
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-22T10:02:34+00:00"
+    },
+    {
+      "title": "Have Yourself a Mall-y Christmas",
+      "url": "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
+      "summary": "In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.",
+      "raw_context": "In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-22T10:01:02+00:00"
     },
     {
       "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
@@ -5750,16 +5860,6 @@
       "published_at": "2026-12-21T23:59:29+00:00"
     },
     {
-      "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-      "summary": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
-      "raw_context": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T23:38:07+00:00"
-    },
-    {
       "title": "One Way to Get a Climate Grant Back: Call It Something Else",
       "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
       "summary": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
@@ -5770,26 +5870,6 @@
       "published_at": "2026-12-21T23:20:42+00:00"
     },
     {
-      "title": "Sports Law Seen as Imperfect Solution to College Athletics Problems",
-      "url": "https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html",
-      "summary": "The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related…",
-      "raw_context": "The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T23:05:50+00:00"
-    },
-    {
-      "title": "Lawmakers Leave Town Without Taking Up Bill Protecting Organ Donors",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/organ-donors-insurance-house.html",
-      "summary": "House lawmakers declined to vote on a measure meant to shield organ donors from insurance and job discrimination, despite broad bipartisan support.",
-      "raw_context": "House lawmakers declined to vote on a measure meant to shield organ donors from insurance and job discrimination, despite broad bipartisan support.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T22:24:59+00:00"
-    },
-    {
       "title": "Social ranking may shape these monkeys' immune response, new study suggests",
       "url": "https://www.npr.org/2026/12/21/nx-s1-6081348/social-ranking-may-shape-these-monkeys-immune-response-new-study-suggests",
       "summary": "A study in Science Advances finds that macaques with higher social standing have stronger antibody responses to flu vaccines — a partial physiological…",
@@ -5798,16 +5878,6 @@
       "source": "NPR Science",
       "category": "Earth",
       "published_at": "2026-12-21T22:18:54+00:00"
-    },
-    {
-      "title": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
-      "url": "https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html",
-      "summary": "Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political…",
-      "raw_context": "Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T22:15:37+00:00"
     },
     {
       "title": "2026: The images that stayed with us",
@@ -5848,16 +5918,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-21T17:23:47+00:00"
-    },
-    {
-      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’. The…",
-      "raw_context": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’. The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed on high levels of snowmelt in the Andes. The company said on Monday that its engineers had managed to stop discharges from its Los Bronces copper mine into a tributary of the Mapocho River, which flows through the country’s capital, Santiago.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-21T16:32:03+00:00"
     },
     {
       "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
@@ -5958,46 +6018,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-21T13:18:07+00:00"
-    },
-    {
-      "title": "What You Could Get in First Class on Your Domestic Flight",
-      "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
-      "summary": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
-      "raw_context": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-21T10:02:09+00:00"
-    },
-    {
-      "title": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
-      "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
-      "summary": "A reader is frustrated by a workplace party dress code.",
-      "raw_context": "A reader is frustrated by a workplace party dress code.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-21T10:01:46+00:00"
-    },
-    {
-      "title": "Schools limiting screen time",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6077478-e1/schools-limiting-screen-time",
-      "summary": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
-      "raw_context": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T22:28:52+00:00"
-    },
-    {
-      "title": "Why the 1914 Christmas truce still has meaning today",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6081550/why-the-1914-christmas-truce-still-has-meaning-today",
-      "summary": "NPR's Felix Contreras visits a memorial commemorating one of the most improbable moments in military history, the 1914 Christmas truce, to learn what…",
-      "raw_context": "NPR's Felix Contreras visits a memorial commemorating one of the most improbable moments in military history, the 1914 Christmas truce, to learn what lessons it holds for us today.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-20T22:28:50+00:00"
     },
     {
       "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
