@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-22T04:05:30.663960+00:00",
-  "total": 498,
+  "updated_at": "2026-12-22T06:05:32.137148+00:00",
+  "total": 499,
   "articles": [
+    {
+      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "summary": "The U.S. House of Representatives voted 331-0 to tighten export restrictions on advanced computer chips, according to The New York Times.",
+      "raw_context": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+      "image": "https://mwnwire.live/assets/images/f8ed0a57df.webp?v=929c9d0a",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T05:42:29+00:00",
+      "card_summary": "The U.S. House of Representatives voted 331-0 to tighten export restrictions on advanced computer chips, according to The New York Times.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@sfhashemi?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Syed F Hashemi</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
     {
       "title": "Louisiana Approves 7 Gas Plants for Meta AI Data Center: Grid and Utility Bill Readiness",
       "summary": "Louisiana approved Entergy's seven gas plants for a Meta AI data center, testing federal rules on utility bills and household grid outage readiness.",
@@ -32,18 +44,6 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet_in_London_2025_(cropped).jpg",
       "image_license_name": "CC BY 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
-      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-      "summary": "The U.S. House of Representatives voted 331-0 to tighten export restrictions on advanced computer chips, according to The New York Times.",
-      "raw_context": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
-      "image": "https://mwnwire.live/assets/images/f8ed0a57df.webp?v=929c9d0a",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T23:27:12+00:00",
-      "card_summary": "The U.S. House of Representatives voted 331-0 to tighten export restrictions on advanced computer chips, according to The New York Times.",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@sfhashemi?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Syed F Hashemi</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -81,11 +81,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-21T21:06:30+00:00",
+      "card_summary": "Elon Musk and SpaceX are donating $20 billion in company shares to Trump accounts for children, according to NYT Business.",
       "image_credit": "Photo: The White House / Wikimedia Commons (Public Domain)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:P20250530MR-0551_President_Donald_Trump_participates_in_a_press_conference_with_departing_DOGE_adviser_Elon_Musk_(cropped).jpg",
       "image_license_name": "Public Domain",
-      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "card_summary": "Elon Musk and SpaceX are donating $20 billion in company shares to Trump accounts for children, according to NYT Business."
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
       "title": "Social Security may become insolvent sooner, researchers warn",
@@ -108,11 +108,11 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-21T20:14:47+00:00",
+      "card_summary": "Google is blaming an editorial lapse for a deleted Google Cloud blog post that linked AI search to website traffic declines, according to TechCrunch AI.",
       "image_credit": "Photo: 422737 / Pixabay",
       "image_source_url": "https://pixabay.com/photos/google-www-search-online-seek-485611/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Google is blaming an editorial lapse for a deleted Google Cloud blog post that linked AI search to website traffic declines, according to TechCrunch AI."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
@@ -128,6 +128,18 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_008.jpg",
       "image_license_name": "CC BY 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "Anthropic has released new Sonnet and Opus artificial intelligence models built with enhanced 3D skills, according to TechCrunch AI.",
+      "raw_context": "Pricing will remain the same for both models.",
+      "image": "https://mwnwire.live/assets/images/6de10fd07a.webp?v=604b9f32",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-21T19:30:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Jakub Żerdzicki</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Anthropic has released new Sonnet and Opus artificial intelligence models built with enhanced 3D skills, according to TechCrunch AI."
     },
     {
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -173,6 +185,18 @@
       "image_source_url": "https://pixabay.com/photos/circuit-board-electronic-circuit-973311/",
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+      "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "summary": "The company stated that the incident remained contained and no one outside OpenAI was affected.",
+      "raw_context": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+      "image": "https://mwnwire.live/assets/images/20480c817c.webp?v=a527f0c8",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-21T16:06:33+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@king_designer99?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Numan Ali</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "The company stated that the incident remained contained and no one outside OpenAI was affected."
     },
     {
       "title": "OpenAI pauses experimental model after agents pursue own goals",
@@ -5480,6 +5504,26 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html",
+      "summary": "The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.",
+      "raw_context": "The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T04:46:47+00:00"
+    },
+    {
+      "title": "Abdul El-Sayed will take oath in January using Michigan's oldest known Quran",
+      "url": "https://www.cbsnews.com/news/el-sayed-senate-oath-michigan-oldest-known-quran/",
+      "summary": "Sen.-elect Abdul El-Sayed, 42, will take the oath in January on a Quran held at the University of Michigan's Bentley Historical Library. Its director…",
+      "raw_context": "Sen.-elect Abdul El-Sayed, 42, will take the oath in January on a Quran held at the University of Michigan's Bentley Historical Library. Its director says that, as far as is known, it has the oldest provenance in the state.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T04:18:24+00:00"
+    },
+    {
       "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
       "url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
       "summary": "Victor Manuel Rocha was arrested in 2023 and later sentenced to 15 years in federal prison after admitting he worked for decades as a covert agent for…",
@@ -5577,7 +5621,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-22T00:48:31+00:00"
+      "published_at": "2026-12-22T00:48:00+00:00"
     },
     {
       "title": "How Frankie Valli skyrocketed to fame and created hits like \"Sherry\"",
@@ -5627,7 +5671,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-21T23:38:06+00:00"
+      "published_at": "2026-12-21T23:38:07+00:00"
     },
     {
       "title": "One Way to Get a Climate Grant Back: Call It Something Else",
@@ -5710,16 +5754,6 @@
       "published_at": "2026-12-21T20:21:18+00:00"
     },
     {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "summary": "Pricing will remain the same for both models.",
-      "raw_context": "Pricing will remain the same for both models.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-21T19:30:00+00:00"
-    },
-    {
       "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
       "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
       "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in…",
@@ -5728,16 +5762,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-21T18:47:32+00:00"
-    },
-    {
-      "title": "4 Men Charged After Florida Camper Is Fatally Shot in Tent From 160 Yards Away",
-      "url": "https://www.nytimes.com/2026/12/21/us/florida-campsite-shooting-arrests.html",
-      "summary": "The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida…",
-      "raw_context": "The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida State University student.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T18:41:40+00:00"
     },
     {
       "title": "New, experimental high-tide flooding outlook predicts up to 6 months ahead",
@@ -5808,16 +5832,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-21T16:32:03+00:00"
-    },
-    {
-      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-      "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company…",
-      "raw_context": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-21T16:06:33+00:00"
     },
     {
       "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
