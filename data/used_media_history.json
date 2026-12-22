@@ -1771,5 +1771,32 @@
     "dhash": null,
     "ts": 1797962914,
     "article_id": ""
+  },
+  {
+    "url": "https://www.dvidshub.net/image/10162804/public-works-division-conducts-powerline-repairs",
+    "key": "www.dvidshub.net/image/10162804/public-works-division-conducts-powerline-repairs",
+    "sha256": "ebb4454fe2c2d8c04cd08d87a9e739a2a2d7770bbbe8a9209ede61542440b8b9",
+    "out_sha256": "20e59e3fe088f3ac2c6cca37cba937ff33fd86ad96034174f573a8612bd8a9b4",
+    "dhash": 1455819768623123909,
+    "ts": 1797970164,
+    "article_id": "45ce9d7fee"
+  },
+  {
+    "url": "https://d34w7g4gy10iej.cloudfront.net/photos/2612/10162804.jpg",
+    "key": "d34w7g4gy10iej.cloudfront.net/photos/2612/10162804.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1797970164,
+    "article_id": ""
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Figure_2-_Percentage_Change_in_Medicaid_Enrollment%2C_December_2007_through_December_2009_%285577590025%29.jpg/1280px-Figure_2-_Percentage_Change_in_Medicaid_Enrollment%2C_December_2007_through_December_2009_%285577590025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "key": "thumb.wikimedia.org/wikipedia/commons/6/65/Figure_2-_Percentage_Change_in_Medicaid_Enrollment%2C_December_2007_through_December_2009_%285577590025%29.jpg",
+    "sha256": "a56a574c475420ed41b160b9bdfcbe6f216fbe589a291b2c7bcc420d00a94611",
+    "out_sha256": "e55cef9e8c7a86386b1a5e8ecd7385d9262e76c96fa07206d54f88be7c2f48d8",
+    "dhash": 542201280871224259,
+    "ts": 1797970213,
+    "article_id": "9962a46817"
   }
 ]
