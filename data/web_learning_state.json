@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-22T14:07:20.533343+00:00",
+  "updated_at": "2026-12-22T18:08:34.299684+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-22T20:11:44+07:00",
-  "topic_weights_updated_at": "2026-12-22T15:18:04+07:00",
-  "total_sessions_7d": 69,
+  "ga4_updated_at": "2026-12-23T00:11:42+07:00",
+  "topic_weights_updated_at": "2026-12-22T23:17:48+07:00",
+  "total_sessions_7d": 59,
   "threshold_sessions": 200,
-  "excluded_noindex_pages": 3,
+  "excluded_noindex_pages": 2,
   "mode": "ramp_up",
   "mode_label": "Chạy đà (<200 sessions)",
   "policy": {
@@ -42,9 +42,9 @@
   "top_duration_samples": [],
   "avoid_bounce_samples": [],
   "last_run_summary": {
-    "wrote": 1,
+    "wrote": 2,
     "held": 0,
-    "internal_links_inserted": 1,
-    "candidates": 10
+    "internal_links_inserted": 4,
+    "candidates": 14
   }
 }
