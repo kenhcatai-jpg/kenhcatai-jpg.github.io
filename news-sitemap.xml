@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/house-unanimously-votes-to-tighten-chip-export-f8ed0a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T23:27:11+00:00</news:publication_date>
+      <news:title>House Unanimously Votes to Tighten Chip Export Restrictions</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/f8ed0a57df.webp?v=929c9d0a</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/microsoft-ceo-blasts-ai-labs-for-creating-a-522454.html</loc>
     <news:news>
       <news:publication>
@@ -8,10 +22,24 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-21T21:55:48+00:00</news:publication_date>
-      <news:title>Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it</news:title>
+      <news:title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</news:title>
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/5224544e09.webp?v=cbe5caa1</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mwnwire.live/articles/openai-is-loosening-restrictions-on-its-models-for-f6c8b3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:35:40+00:00</news:publication_date>
+      <news:title>OpenAI is loosening restrictions on its models for cybersecurity pros</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/f6c8b31ce8.webp?v=77adafd7</image:loc>
     </image:image>
   </url>
   <url>
@@ -264,20 +292,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/5bba210003.webp?v=644e96bb</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/buy-now-pay-later-loans-being-used-more-and-more-for-ff0251.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T22:19:17+00:00</news:publication_date>
-      <news:title>Buy now, pay later loans being used more and more for groceries</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/ff0251114d.webp?v=93f534b3</image:loc>
     </image:image>
   </url>
 </urlset>

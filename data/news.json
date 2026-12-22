@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-21T22:05:31.508750+00:00",
-  "total": 496,
+  "updated_at": "2026-12-22T00:05:29.134029+00:00",
+  "total": 497,
   "articles": [
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "summary": "The U.S. House of Representatives voted 331-0 to tighten export restrictions on advanced computer chips, according to The New York Times.",
+      "raw_context": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+      "image": "https://mwnwire.live/assets/images/f8ed0a57df.webp?v=929c9d0a",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T23:27:11+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@sfhashemi?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Syed F Hashemi</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "The U.S. House of Representatives voted 331-0 to tighten export restrictions on advanced computer chips, according to The New York Times."
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "summary": "In his Sunday post, Nadella argued that leading AI developers bear direct responsibility for the current wave of digital security threats.",
       "raw_context": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
@@ -11,11 +23,23 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-21T21:55:48+00:00",
+      "card_summary": "In his Sunday post, Nadella argued that leading AI developers bear direct responsibility for the current wave of digital security threats.",
       "image_credit": "Photo: LeWeb14 / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/86704644@N00/11315186824",
       "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "card_summary": "In his Sunday post, Nadella argued that leading AI developers bear direct responsibility for the current wave of digital security threats."
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "summary": "OpenAI is relaxing safety guardrails on its artificial intelligence models for vetted cybersecurity professionals, according to TechCrunch AI.",
+      "raw_context": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "image": "https://mwnwire.live/assets/images/f6c8b31ce8.webp?v=77adafd7",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@tashakostyuk?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Tasha Kostyuk</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "OpenAI is relaxing safety guardrails on its artificial intelligence models for vetted cybersecurity professionals, according to TechCrunch AI."
     },
     {
       "title": "Social Security may become insolvent sooner, researchers warn",
@@ -26,8 +50,8 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-21T20:16:10+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@silverkblack?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Vitaly Gariev</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Researchers at the Penn Wharton Budget Model warn the program's trust fund is running dry faster than expected."
+      "card_summary": "Researchers at the Penn Wharton Budget Model warn the program's trust fund is running dry faster than expected.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@silverkblack?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Vitaly Gariev</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
@@ -5389,6 +5413,126 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "In This U.S. Boat Strike, a Rare Case of Survivors",
+      "url": "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html",
+      "summary": "Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.",
+      "raw_context": "Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T23:59:29+00:00"
+    },
+    {
+      "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+      "summary": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
+      "raw_context": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T23:38:06+00:00"
+    },
+    {
+      "title": "One Way to Get a Climate Grant Back: Call It Something Else",
+      "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
+      "summary": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
+      "raw_context": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-21T23:20:42+00:00"
+    },
+    {
+      "title": "More staffers departing as Miller puts his mark on White House",
+      "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
+      "summary": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
+      "raw_context": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T23:19:00+00:00"
+    },
+    {
+      "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and…",
+      "raw_context": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T23:06:11+00:00"
+    },
+    {
+      "title": "Sports Law Seen as Imperfect Solution to College Athletics Problems",
+      "url": "https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html",
+      "summary": "The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related…",
+      "raw_context": "The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T23:05:50+00:00"
+    },
+    {
+      "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+      "summary": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and…",
+      "raw_context": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T22:29:02+00:00"
+    },
+    {
+      "title": "Lawmakers Leave Town Without Taking Up Bill Protecting Organ Donors",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/organ-donors-insurance-house.html",
+      "summary": "House lawmakers declined to vote on a measure meant to shield organ donors from insurance and job discrimination, despite broad bipartisan support.",
+      "raw_context": "House lawmakers declined to vote on a measure meant to shield organ donors from insurance and job discrimination, despite broad bipartisan support.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T22:24:59+00:00"
+    },
+    {
+      "title": "Social ranking may shape these monkeys' immune response, new study suggests",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6081348/social-ranking-may-shape-these-monkeys-immune-response-new-study-suggests",
+      "summary": "A study in Science Advances finds that macaques with higher social standing have stronger antibody responses to flu vaccines — a partial physiological…",
+      "raw_context": "A study in Science Advances finds that macaques with higher social standing have stronger antibody responses to flu vaccines — a partial physiological explanation for social determinants of health.",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-21T22:18:54+00:00"
+    },
+    {
+      "title": "Feds shut down New York adult daycare program, citing fraud",
+      "url": "https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/",
+      "summary": "Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one…",
+      "raw_context": "Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one neighborhood in Queens, leading to questions. Now, a federal agency is ending the program.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T22:16:51+00:00"
+    },
+    {
+      "title": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
+      "url": "https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html",
+      "summary": "Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political…",
+      "raw_context": "Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T22:15:37+00:00"
+    },
+    {
+      "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
+      "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
+      "summary": "The white supremacist who killed 10 people and wounded three others in a Buffalo, New York, mass shooting has been found guilty of federal hate crimes…",
+      "raw_context": "The white supremacist who killed 10 people and wounded three others in a Buffalo, New York, mass shooting has been found guilty of federal hate crimes and firearms violations.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T22:06:09+00:00"
+    },
+    {
       "title": "SpaceX launches Starship to orbit in latest test",
       "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/",
       "summary": "SpaceX engineers hope to recover the rocket's two stages in a first for orbit-class space vehicles.",
@@ -5396,17 +5540,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-21T21:58:58+00:00"
-    },
-    {
-      "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
-      "summary": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with…",
-      "raw_context": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T21:48:36+00:00"
+      "published_at": "2026-12-21T21:58:00+00:00"
     },
     {
       "title": "Frankie Valli, Four Seasons frontman, dies at 92",
@@ -5419,26 +5553,6 @@
       "published_at": "2026-12-21T21:42:00+00:00"
     },
     {
-      "title": "Congress Passes New Export Restrictions on A.I. Chips",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-      "summary": "The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to…",
-      "raw_context": "The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access advanced chips.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T21:37:09+00:00"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "raw_context": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-21T21:35:40+00:00"
-    },
-    {
       "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
       "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
       "summary": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
@@ -5447,36 +5561,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-21T21:06:30+00:00"
-    },
-    {
-      "title": "More staffers departing as Miller puts his mark on White House",
-      "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
-      "summary": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
-      "raw_context": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T21:02:28+00:00"
-    },
-    {
-      "title": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
-      "url": "https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html",
-      "summary": "Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political…",
-      "raw_context": "Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T20:45:19+00:00"
-    },
-    {
-      "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
-      "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
-      "summary": "The white supremacist who killed 10 people and wounded three others in a Buffalo, New York, mass shooting has been found guilty of federal hate crimes…",
-      "raw_context": "The white supremacist who killed 10 people and wounded three others in a Buffalo, New York, mass shooting has been found guilty of federal hate crimes and firearms violations.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T20:37:32+00:00"
     },
     {
       "title": "2026: The images that stayed with us",
@@ -5509,16 +5593,6 @@
       "published_at": "2026-12-21T20:21:18+00:00"
     },
     {
-      "title": "One Way to Get a Climate Grant Back: Call It Something Else",
-      "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
-      "summary": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
-      "raw_context": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-21T20:18:02+00:00"
-    },
-    {
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
@@ -5527,16 +5601,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-21T20:14:47+00:00"
-    },
-    {
-      "title": "Tactical Missteps by Gavin Newsom Have Put California Death Row Commutations in Jeopardy",
-      "url": "https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html",
-      "summary": "Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.",
-      "raw_context": "Legal experts say tactical missteps by Gov. Gavin Newsom have put his plan to commute all California death sentences in jeopardy.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T20:13:50+00:00"
     },
     {
       "title": "Trump admin. would give some stay-at-home parents subsidies",
@@ -5549,14 +5613,14 @@
       "published_at": "2026-12-21T20:00:43+00:00"
     },
     {
-      "title": "It's not that hard for AI to dig up your secrets",
+      "title": "Sniffing out your secrets with AI isn't hard. It costs about $100.",
       "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/",
       "summary": "Researchers used AI to build detailed dossiers on 89 volunteers. Most said they were shocked by at least one thing the AI found.",
       "raw_context": "Researchers used AI to build detailed dossiers on 89 volunteers. Most said they were shocked by at least one thing the AI found.",
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-21T19:57:48+00:00"
+      "published_at": "2026-12-21T19:57:00+00:00"
     },
     {
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
@@ -5567,6 +5631,16 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-21T19:30:00+00:00"
+    },
+    {
+      "title": "Will There Be Baseball Next Season?",
+      "url": "https://www.cbsnews.com/video/will-there-be-baseball-next-season/",
+      "summary": "Major League Baseball and its players are in the middle of their most contentious labor fight in decades, and the two sides remain far apart on a salary…",
+      "raw_context": "Major League Baseball and its players are in the middle of their most contentious labor fight in decades, and the two sides remain far apart on a salary cap. Marcus Semien, Mets infielder and longtime player rep, and Bruce Meyer, interim executive director and chief negotiator of the MLB Players Association, argue a salary cap would hurt players at every level, while the league says it would raise pay at the bottom and level the field for smaller markets. If the two sides can't agree before the start of the season, it will be the fans who pay the price.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-21T19:00:00+00:00"
     },
     {
       "title": "Hampshire College Closes Down After a Final, Emotional Commencement",
@@ -5597,16 +5671,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-21T18:41:40+00:00"
-    },
-    {
-      "title": "Feds shut down New York adult daycare program, citing fraud",
-      "url": "https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/",
-      "summary": "Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one…",
-      "raw_context": "Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one neighborhood in Queens, leading to questions. Now, a federal agency is ending the program.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T18:37:05+00:00"
     },
     {
       "title": "New, experimental high-tide flooding outlook predicts up to 6 months ahead",
@@ -5649,26 +5713,6 @@
       "published_at": "2026-12-21T18:13:37+00:00"
     },
     {
-      "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-      "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
-      "summary": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation…",
-      "raw_context": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T17:30:21+00:00"
-    },
-    {
-      "title": "Roblox safety features show cracks as mom warns of \"predator's buffet\"",
-      "url": "https://www.cbsnews.com/news/roblox-safety-features-age-verification-lawsuits/",
-      "summary": "Roblox has rolled out several safety updates, but some features remain susceptible to workarounds, researchers and users have found.",
-      "raw_context": "Roblox has rolled out several safety updates, but some features remain susceptible to workarounds, researchers and users have found.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T17:29:04+00:00"
-    },
-    {
       "title": "Washington State passes heat pump-forward commercial energy code",
       "url": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
       "summary": ". The new provisions go into effect in May and are the second set of state codes to create incentives for building owners to transition to heat pumps…",
@@ -5679,34 +5723,14 @@
       "published_at": "2026-12-21T17:23:47+00:00"
     },
     {
-      "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
-      "summary": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms.…",
-      "raw_context": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T17:12:04+00:00"
-    },
-    {
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "raw_context": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "raw_context": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "image": "",
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-21T17:00:00+00:00"
-    },
-    {
-      "title": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
-      "url": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
-      "summary": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”",
-      "raw_context": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T16:58:01+00:00"
     },
     {
       "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
@@ -5737,16 +5761,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-21T16:32:03+00:00"
-    },
-    {
-      "title": "Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html",
-      "summary": "A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.",
-      "raw_context": "A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T16:22:35+00:00"
     },
     {
       "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
@@ -5882,7 +5896,7 @@
       "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
       "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
       "summary": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to…",
-      "raw_context": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty. Humans have long revered these mighty trees, which grow only under precise conditions in a narrow band o n the western slope of California’s Sierra Nevada.",
+      "raw_context": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty. Humans have long revered these mighty trees, which grow only under precise conditions in a narrow band on the western slope of California’s Sierra Nevada.",
       "image": "",
       "source": "Guardian US Environment",
       "category": "Earth",
