@@ -83,5 +83,91 @@
       "boost_guide:best-72-hour-blackout-power-outage-kit",
       "boost_alert:new-york"
     ]
+  },
+  {
+    "slug": "g-o-p-leadership-fight-reveals-the-partys-trump-conundrum-9da5ea",
+    "path": "/articles/g-o-p-leadership-fight-reveals-the-partys-trump-conundrum-9da5ea.html",
+    "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
+    "applied_at": "2026-12-22T03:01:44.000157+00:00",
+    "tier": "A",
+    "baseline": {
+      "position": 7.2,
+      "impr_28d": 20,
+      "impr_90d": 20,
+      "ctr_28d": 0.0
+    },
+    "changes": [
+      "seo_title",
+      "meta_description",
+      "section:## Why the RNC Leadership Fight Exposes the GOP's Trump Conundrum",
+      "section:## What Delegate Votes Mean for Donors and Endorsements",
+      "outbound:/articles/mississippi-passes-state-legislative-redistricting-plan-in-bid-t-fb2872.html",
+      "outbound:/articles/trump-inaugural-fund-moved-nearly-170-million-to-his-library-44bb3e.html",
+      "faq:What is the GOP leadership fight at the ",
+      "faq:Why does the RNC chair race matter to Re",
+      "faq:What would a challenger victory signal a",
+      "inbound:mississippi-passes-state-legislative-redistricting-plan-in-bid-t-fb2872",
+      "inbound:trump-inaugural-fund-moved-nearly-170-million-to-his-library-44bb3e",
+      "boost_guide:best-72-hour-blackout-power-outage-kit",
+      "boost_alert:texas",
+      "boost_alert:florida"
+    ]
+  },
+  {
+    "slug": "can-pakistan-deliver-on-its-pledge-to-protect-a-crucial-industry-f65cbd",
+    "path": "/articles/can-pakistan-deliver-on-its-pledge-to-protect-a-crucial-industry-f65cbd.html",
+    "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+    "applied_at": "2026-12-22T03:01:44.000157+00:00",
+    "tier": "A",
+    "baseline": {
+      "position": 4.1,
+      "impr_28d": 16,
+      "impr_90d": 16,
+      "ctr_28d": 0.0
+    },
+    "changes": [
+      "seo_title",
+      "meta_description",
+      "section:## Why the Reko Diq Mine Attack Threatens Pakistan's Economy",
+      "section:## The Gap Between Security Pledges and Borderland Reality",
+      "outbound:/articles/pakistan-accuses-india-s-spy-agency-of-masterminding-copper-mine-8aaf9e.html",
+      "outbound:/articles/rare-earth-shortages-raise-the-stakes-for-trumps-meeting-with-xi-759a63.html",
+      "faq:Why is the Reko Diq mining project criti",
+      "faq:How does the attack affect U.S. and glob",
+      "faq:What have Pakistani officials pledged in",
+      "inbound:pakistan-accuses-india-s-spy-agency-of-masterminding-copper-mine-8aaf9e",
+      "inbound:rare-earth-shortages-raise-the-stakes-for-trumps-meeting-with-xi-759a63",
+      "boost_guide:best-72-hour-blackout-power-outage-kit",
+      "boost_alert:texas",
+      "boost_alert:florida"
+    ]
+  },
+  {
+    "slug": "christians-unite-against-ais-potential-threats-to-humanity-1c567f",
+    "path": "/articles/christians-unite-against-ais-potential-threats-to-humanity-1c567f.html",
+    "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
+    "applied_at": "2026-12-22T03:01:44.000157+00:00",
+    "tier": "A",
+    "baseline": {
+      "position": 6.8,
+      "impr_28d": 15,
+      "impr_90d": 15,
+      "ctr_28d": 0.0
+    },
+    "changes": [
+      "seo_title",
+      "meta_description",
+      "section:## Why Conservative and Liberal Denominations Formed an AI Coalition",
+      "section:## How Faith-Based Pressure Could Shape Washington AI Guardrails",
+      "outbound:/articles/democrats-propose-bill-putting-congress-on-record-against-an-a-i-ea6f48.html",
+      "outbound:/articles/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-0e0621.html",
+      "faq:What is the Christian coalition against ",
+      "faq:Why are both conservative and liberal ch",
+      "faq:What AI rules are Christian leaders push",
+      "inbound:democrats-propose-bill-putting-congress-on-record-against-an-a-i-ea6f48",
+      "inbound:anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-0e0621",
+      "boost_guide:best-72-hour-blackout-power-outage-kit",
+      "boost_alert:new-york"
+    ]
   }
 ]
