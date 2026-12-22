@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T22:37:43.428613+00:00",
-  "last_published_at": "2026-12-19T22:37:17.889776+00:00",
+  "updated_at": "2026-12-22T06:32:57.336257+00:00",
+  "last_published_at": "2026-12-22T06:32:48.655024+00:00",
   "used_backlog_ids": [
     "prevent-pipes-freezing-winter-blackout"
   ],
@@ -90,6 +90,30 @@
       "pillar": "personal_finance",
       "word_count": 945,
       "meta_len": 151
+    },
+    {
+      "published_at": "2026-12-22T06:32:48.655024+00:00",
+      "url": "https://mwnwire.live/articles/how-to-make-baby-formula-in-a-power-cut-e71ff7.html",
+      "headline": "How to Make Baby Formula in a Power Cut Safely: CDC Water & Storage Rules",
+      "keyword": "how to make baby formula in a power cut",
+      "target_slug": "how-to-make-baby-formula-in-a-power-cut",
+      "seo_title": "How To Make Baby Formula In A Power Cut",
+      "secondary_keywords": [
+        "how to prepare formula when out",
+        "how to prepare formula milk in advance",
+        "ready-to-feed baby formula power outage",
+        "boil water advisory infant formula"
+      ],
+      "mode": "hub_and_spoke_evergreen",
+      "cluster": "water_filtration",
+      "pillar": "water_filtration",
+      "hub_target": "/guides/emergency-water-filtration-storage-guide.html",
+      "alert_hub_target": "/alerts/arizona.html",
+      "spoke_intent_angle": "how-to-make-baby-formula-in-a-power-cut",
+      "anti_cannibalization_checked": true,
+      "hub_link_count": 3,
+      "word_count": 1235,
+      "meta_len": 146
     }
   ],
   "last_check": {}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:15:04.330015+00:00",
+  "updated_at": "2026-12-22T06:32:57.350376+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -22,8 +22,8 @@
   },
   "stats": {
     "total": 36,
-    "queued": 27,
-    "published": 9,
+    "queued": 26,
+    "published": 10,
     "update_existing": 0,
     "excluded_commercial": 23,
     "by_cluster": {
@@ -38,8 +38,8 @@
         "update_existing": 0
       },
       "water_filtration": {
-        "queued": 3,
-        "published": 1,
+        "queued": 2,
+        "published": 2,
         "update_existing": 0
       },
       "solar_power_bank": {
@@ -173,7 +173,9 @@
       "photo_query": "how to make baby formula in a power cut emergency drinking water storage bottles",
       "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
       "priority_score": 108.68,
-      "status": "queued"
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/how-to-make-baby-formula-in-a-power-cut-e71ff7.html",
+      "published_at": "2026-12-22T06:32:57.350376+00:00"
     },
     {
       "id": "how-much-water-per-person-for-emergency-storage",
