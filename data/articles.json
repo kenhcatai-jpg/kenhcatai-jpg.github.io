@@ -13759,5 +13759,54 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet_in_London_2025_(cropped).jpg",
     "image_license_name": "CC BY 4.0",
     "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "https://mwnwire.live/articles/louisiana-meta-data-center-gas-plants-grid-readiness-a59e15.html": {
+    "byline": "Daniel Mercer · MWN U.S. Readiness Desk",
+    "read_time": "5 min read",
+    "paragraphs": [
+      "Louisiana utility regulators approved a sweeping plan by Entergy to build seven natural gas-fired power plants for a new Meta artificial intelligence data center, creating an immediate test of Congress's newly signed federal permitting law, according to reporting from The Verge.",
+      "The Louisiana Public Service Commission voted to clear Entergy's generation package after sharp debate among state commissioners and consumer advocates over whether residential electricity customers could end up footing part of the bill for hyperscale computing growth in rural Louisiana.",
+      "## What Happened in the Louisiana Utility Ruling",
+      "Entergy's proposal centers on constructing seven new natural gas power generation facilities to deliver continuous electricity to Meta's planned AI campus. Unlike intermittent commercial loads that ramp down during evening hours, large AI training clusters draw near-constant power around the clock, forcing utilities to add dedicated baseload generation and high-voltage transmission upgrades.",
+      "The regulatory dispute focuses on whether the Entergy and Meta arrangement complies with the federal permitting legislation signed by President Donald Trump earlier this month. Known as Bipa, the law includes statutory language crafted by Congress to block massive data centers from shifting infrastructure costs onto everyday residential ratepayers. Consumer groups argue that state regulators must back up those federal rules with transparent accounting firewalls before construction financing begins.",
+      "Historically, regulated investor-owned utilities finance new power plants by adding capital recovery charges into their general rate base, which spreads debt obligations across millions of homes and small businesses. Consumer advocates warned Louisiana regulators that approving seven gas units primarily for one corporate campus creates long-term cost-recovery exposure if projected commercial revenues fall short, if fuel procurement costs spike, or if transmission upgrades expand beyond initial engineering estimates.",
+      "Entergy and supporters of the Meta campus counter that dedicated generation helps stabilize regional power supplies and brings major construction investment to rural parishes. Even so, utility watchdogs note that gas turbines ordered for industrial customers still share regional pipeline capacity, substation transformers, and grid balancing obligations with surrounding residential neighborhoods.",
+      "## Why Large Data Center Loads Matter for U.S. Grid Readiness",
+      "Across the Gulf Coast and major U.S. power markets, rapid data center construction is colliding with aging transmission equipment and more frequent severe weather. When multi-hundred-megawatt computing hubs connect to regional grids, utilities must maintain larger reserve margins so industrial demand does not squeeze residential cooling and heating supplies during summer heat waves or winter freezes. See also our related readiness guide: [Illinois Broadwing Gas Plant Breaks Ground: Midwest Grid Margins and Household…](/articles/illinois-broadwing-gas-plant-grid-readiness-f3f4cb.html).",
+      "Residents across the region can track developing storm threats and utility advisories through [live Louisiana weather alerts](/alerts/louisiana.html), while households in neighboring [live Texas weather alerts](/alerts/texas.html) face parallel questions as commercial developers expand high-load computing campuses across the South. Even when a facility is paired with new on-site or nearby generation, localized substation congestion and storm damage along distribution corridors remain the primary cause of multi-day residential blackouts.",
+      "Relying heavily on seven new natural gas units also ties local grid reliability to fuel supply lines and pipeline pressure during hard freezes. Cold snaps in southern states have repeatedly shown that freezing wellheads, compressor station interruptions, and surges in simultaneous gas heating and electric demand can turn tight reserve margins into localized rolling outages within hours. Families who rely on electric heat pumps, well water pumps, or powered home medical devices face higher disruption risks whenever reserve margins narrow.",
+      "Because utility commission cost-allocation formulas take months or years to show up on monthly statements, households benefit from treating grid expansion news as an early readiness signal rather than waiting for summer peak billing or storm advisories. Preparing ahead of seasonal peaks gives families time to test battery runtimes, seal attic and window air leaks that drive up kilowatt-hour consumption, and organize offline emergency supplies before hardware stores sell out during an active warning. Reviewing our [72-hour blackout and power outage kit guide](/guides/best-72-hour-blackout-power-outage-kit.html) and [solar power bank and off-grid emergency charging guide](/guides/solar-power-bank-emergency-charging-guide.html) helps families build an independent buffer before peak-season stress hits local feeders.",
+      "## Practical Household Steps for Utility Rate and Outage Readiness",
+      "While Louisiana regulators and federal overseers examine how Entergy structures its long-term contracts with Meta, homeowners and renters can take straightforward steps to guard both household budgets and emergency power continuity: See also our related readiness guide: [PJM Summer 2027 Data-Center Strain: Beat-the-Heat Outage Plan](/articles/pjm-rolling-blackout-warning-household-readiness-6ed793.html).",
+      "- Monitor Louisiana Public Service Commission dockets and Entergy rider filings to spot proposed fuel-adjustment or infrastructure-recovery surcharges before they take effect on monthly electric bills.",
+      "- Inspect monthly utility statements line by line for base-rate changes, storm-recovery fees, and peak-demand pricing tiers that often shift during periods of rapid commercial load growth.",
+      "- Build a 72-hour home blackout kit with at least one gallon of drinking water per person per day, shelf-stable food, battery-powered weather radios, and dedicated LED lanterns rather than open candles.",
+      "- Keep portable battery power stations and high-capacity USB power banks charged above 80 percent ahead of severe weather so medical devices, phones, and Wi-Fi routers stay online during short feeder trips.",
+      "- Follow strict generator safety rules by running portable fuel generators outdoors at least 20 feet away from windows, doors, and garage vents, backed by battery-operated carbon monoxide alarms on every floor.",
+      "State utility commissions in Louisiana and peer industrial corridors are now tasked with enforcing the cost-isolation protections written into Bipa as Entergy moves from permitting approval into construction scheduling and long-term rate-case accounting."
+    ],
+    "schema_type": "NewsArticle",
+    "written_at": "2026-12-22T02:36:40.874510+00:00",
+    "image": "https://mwnwire.live/assets/images/6ae84e97d0.webp?v=e24b2991",
+    "image_credit": "Photo by <a href=https://unsplash.com/@qwitka?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Maksym Kaharlytskyi</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
+    "niche_source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "niche_seo": {
+      "primary_keyword": "louisiana data center power grid readiness",
+      "secondary_keywords": [
+        "entergy louisiana utility bill risk",
+        "ai data center grid strain",
+        "louisiana power outage readiness",
+        "federal permitting law utility protection"
+      ],
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_slug": "louisiana-meta-data-center-gas-plants-grid-readiness",
+      "seo_title": "Louisiana Meta Data Center Gas Plants: Grid Readiness"
+    },
+    "seo_title": "Louisiana Meta Data Center Gas Plants: Grid Readiness",
+    "image_source_url": "https://unsplash.com/photos/red-and-white-tower-under-blue-sky-during-night-time-u13zBF4r56A",
+    "image_license_name": "Unsplash License",
+    "image_license_url": "https://unsplash.com/license",
+    "card_summary": "Louisiana approved Entergy's seven gas plants for a Meta AI data center, testing federal rules on utility bills and household grid outage readiness."
   }
 }
