@@ -1,32 +1,5 @@
 [
   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Jensen_huang_stanford_2026-04-09_033.jpg/1280px-Jensen_huang_stanford_2026-04-09_033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "key": "thumb.wikimedia.org/wikipedia/commons/4/48/Jensen_huang_stanford_2026-04-09_033.jpg",
-    "sha256": "e09ff7f832b0c5485716a97fd911fe71a8c21359382d516fea9419ab7b819fbe",
-    "out_sha256": "27798d86a3734c6ddf9dcb548754f7277e1124e1e275b5915e059d8a22acc2da",
-    "dhash": 9661096116482660556,
-    "ts": 1797300368,
-    "article_id": "42dbf6caa4"
-  },
-  {
-    "url": "https://www.flickr.com/photos/9283814@N02/3359906897",
-    "key": "www.flickr.com/photos/9283814@N02/3359906897",
-    "sha256": "5007f8015b37a9375f41656cf9dd38e32033fabf4b05c902263ad74b95f3b18d",
-    "out_sha256": "7a333d438c8f213ff483bf010733be1ffaaf58946fd4a6d378f248322a3842e8",
-    "dhash": 9208960655756426471,
-    "ts": 1797300417,
-    "article_id": "43dd2a4493"
-  },
-  {
-    "url": "https://live.staticflickr.com/3635/3359906897_8bf39d8c33_b.jpg",
-    "key": "live.staticflickr.com/3635/3359906897_8bf39d8c33_b.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1797300417,
-    "article_id": ""
-  },
-  {
     "url": "https://unsplash.com/photos/green-and-grey-transmission-tower-during-nighttime-AA5v6sMcalY",
     "key": "unsplash.com/photos/green-and-grey-transmission-tower-during-nighttime-AA5v6sMcalY",
     "sha256": "dcd0a9e06c69290f88e8e9d535e5fa254789d6edc556ee2648a05ab4ca67f2e3",
@@ -1861,5 +1834,14 @@
     "dhash": null,
     "ts": 1797898496,
     "article_id": ""
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Timoth%C3%A9e_Chalamet_in_London_2025_%28cropped%29.jpg/1280px-Timoth%C3%A9e_Chalamet_in_London_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "key": "thumb.wikimedia.org/wikipedia/commons/8/80/Timoth%C3%A9e_Chalamet_in_London_2025_%28cropped%29.jpg",
+    "sha256": "911f5e9a7ff103522431df193bb692347470fd1ad895e01cb281ad845dc90ea2",
+    "out_sha256": "bc5170362b66bd93e58e57b21cd2f5c8e2179fb93cbd312ff87226f0f72d8a3b",
+    "dhash": 13128867705127114638,
+    "ts": 1797905232,
+    "article_id": "d83abc0798"
   }
 ]
