@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-22T22:05:35.255058+00:00",
-  "total": 512,
+  "updated_at": "2026-12-23T00:05:32.960755+00:00",
+  "total": 513,
   "articles": [
+    {
+      "title": "NASA astronauts gear up for unexpected Christmas Eve spacewalk",
+      "url": "https://www.cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair/",
+      "summary": "NASA astronauts are preparing for an unexpected Christmas Eve spacewalk after an ammonia pump failed, according to CBS News.",
+      "raw_context": "A minimum of two spacewalks will be needed to replace a failed ammonia pump and restore the system to normal operation.",
+      "image": "https://mwnwire.live/assets/images/5fcc11ef7c.webp?v=1b049de3",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T23:46:36+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@nasa?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">NASA</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "NASA astronauts are preparing for an unexpected Christmas Eve spacewalk after an ammonia pump failed, according to CBS News."
+    },
     {
       "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
       "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
@@ -11,11 +23,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-22T21:03:08+00:00",
+      "card_summary": "The legislative push threatens to reorder global technology trade and spark foreign retaliation.",
       "image_credit": "Photo: jplenio / Pixabay",
       "image_source_url": "https://pixabay.com/photos/technology-industry-big-data-cpu-3092486/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "The legislative push threatens to reorder global technology trade and spark foreign retaliation."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
@@ -31,6 +43,21 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Figure_2-_Percentage_Change_in_Medicaid_Enrollment,_December_2007_through_December_2009_(5577590025).jpg",
       "image_license_name": "Public Domain",
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "title": "Democrats question legality of Social Security email to retirees",
+      "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
+      "summary": "Democratic lawmakers are questioning whether a recent Social Security email sent to retirees broke federal law, according to CBS News.",
+      "raw_context": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
+      "image": "https://mwnwire.live/assets/images/849a9c6d0f.webp?v=93d88e5b",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T18:24:00+00:00",
+      "image_credit": "Photo: APK / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Wilbur_J._Cohen_Federal_Building.jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "card_summary": "Democratic lawmakers are questioning whether a recent Social Security email sent to retirees broke federal law, according to CBS News."
     },
     {
       "title": "Transmission spending to blame for 20% of retail electricity price rise: LBL",
@@ -101,11 +128,11 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-22T14:32:44+00:00",
+      "card_summary": "Engine Ventures executive in residence Andy Klump warns the rules threaten to slow power grid expansion.",
       "image_credit": "Photo: Photomat / Pixabay",
       "image_source_url": "https://pixabay.com/photos/industry-perfomance-heaven-3196696/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Engine Ventures executive in residence Andy Klump warns the rules threaten to slow power grid expansion."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Social Security may become insolvent sooner, researchers warn",
@@ -5622,6 +5649,76 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen",
+      "url": "https://www.nytimes.com/2026/12/22/us/former-kansas-mayor-pardon.html",
+      "summary": "Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.",
+      "raw_context": "Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T23:55:45+00:00"
+    },
+    {
+      "title": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
+      "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
+      "summary": "David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.",
+      "raw_context": "David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T23:41:31+00:00"
+    },
+    {
+      "title": "Judge Overturns Georgia House Race, Narrowing a Democratic Edge",
+      "url": "https://www.nytimes.com/2026/12/22/us/judge-overturns-georgia-house-election.html",
+      "summary": "A state judge found that a newcomer who ousted a Republican incumbent in a State House race did not meet residency requirements. The Democrat is…",
+      "raw_context": "A state judge found that a newcomer who ousted a Republican incumbent in a State House race did not meet residency requirements. The Democrat is appealing the decision.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T23:29:29+00:00"
+    },
+    {
+      "title": "Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html",
+      "summary": "Conspiracy theories proliferated when officials in Lucas County discovered more than 2,500 uncounted votes ahead of a recount that flipped the result in…",
+      "raw_context": "Conspiracy theories proliferated when officials in Lucas County discovered more than 2,500 uncounted votes ahead of a recount that flipped the result in a state legislative race.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T23:26:43+00:00"
+    },
+    {
+      "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
+      "url": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
+      "summary": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
+      "raw_context": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-22T23:14:06+00:00"
+    },
+    {
+      "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+      "summary": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.",
+      "raw_context": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T23:13:08+00:00"
+    },
+    {
+      "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
+      "summary": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are…",
+      "raw_context": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T22:56:56+00:00"
+    },
+    {
       "title": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
       "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html",
       "summary": "Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative…",
@@ -5629,7 +5726,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-22T21:56:54+00:00"
+      "published_at": "2026-12-22T22:24:58+00:00"
     },
     {
       "title": "Pentagon Ignores Own Rules to Approve a Musical Performance at Turning Point USA Event",
@@ -5640,16 +5737,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-22T21:48:54+00:00"
-    },
-    {
-      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-      "summary": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on…",
-      "raw_context": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T21:33:56+00:00"
     },
     {
       "title": "Ford sued by families of students who died due to carbon monoxide leak",
@@ -5689,27 +5776,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-22T21:08:19+00:00"
-    },
-    {
-      "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-      "summary": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law.…",
-      "raw_context": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T21:05:33+00:00"
-    },
-    {
-      "title": "Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes",
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html",
-      "summary": "Conspiracy theories proliferated when officials in Lucas County discovered more than 2,500 uncounted votes ahead of a recount that flipped the result in…",
-      "raw_context": "Conspiracy theories proliferated when officials in Lucas County discovered more than 2,500 uncounted votes ahead of a recount that flipped the result in a state legislative race.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T21:02:03+00:00"
+      "published_at": "2026-12-22T21:08:00+00:00"
     },
     {
       "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
@@ -5732,16 +5799,6 @@
       "published_at": "2026-12-22T21:00:00+00:00"
     },
     {
-      "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
-      "url": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
-      "summary": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are…",
-      "raw_context": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T20:58:09+00:00"
-    },
-    {
       "title": "Grammarly and Authors Settle Lawsuit Over A.I. Tool",
       "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
       "summary": "A group of prominent writers had accused the company of appropriating their identities through an artificial intelligence editing service for users.",
@@ -5762,16 +5819,6 @@
       "published_at": "2026-12-22T20:44:33+00:00"
     },
     {
-      "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
-      "summary": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying,…",
-      "raw_context": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T20:44:01+00:00"
-    },
-    {
       "title": "AI agents are asking questions about their consciousness",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
@@ -5780,16 +5827,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-22T20:43:51+00:00"
-    },
-    {
-      "title": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
-      "summary": "Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu.",
-      "raw_context": "Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T20:17:50+00:00"
     },
     {
       "title": "The Chaos of Amazon Is Staring Right at Us",
@@ -5852,16 +5889,6 @@
       "published_at": "2026-12-22T18:46:37+00:00"
     },
     {
-      "title": "Democrats question legality of Social Security email to retirees",
-      "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
-      "summary": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
-      "raw_context": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T18:24:47+00:00"
-    },
-    {
       "title": "Trucking groups push for more action on dangerous \"chameleon carriers\"",
       "url": "https://www.cbsnews.com/news/chameleon-carriers-trucking-groups-federal-efforts/",
       "summary": "Chameleon carriers, trucking companies that evade regulators by changing their names and registrations, have left a trail of deadly crashes on America's…",
@@ -5890,16 +5917,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-22T17:21:21+00:00"
-    },
-    {
-      "title": "King tides, massive waves present \"deadly hazard\" in Pacific Northwest",
-      "url": "https://www.cbsnews.com/news/coast-guard-warns-king-tides-massive-waves-pacific-northwest-deadly-hazard/",
-      "summary": "The U.S. Coast Guard has warned of potentially \"deadly hazards\" associated with visiting Washington and Oregon beaches this week, which are expected to…",
-      "raw_context": "The U.S. Coast Guard has warned of potentially \"deadly hazards\" associated with visiting Washington and Oregon beaches this week, which are expected to see massive waves.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T17:08:02+00:00"
     },
     {
       "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
