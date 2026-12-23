@@ -1744,5 +1744,41 @@
     "dhash": 6942433982788710564,
     "ts": 1798056501,
     "article_id": "d573be3349"
+  },
+  {
+    "url": "https://pixabay.com/photos/supermarket-stalls-coolers-market-949913/",
+    "key": "pixabay.com/photos/supermarket-stalls-coolers-market-949913",
+    "sha256": "5d91793bf9d5e147bc55644aade65ae57270ce79ffcffc9ed08d1b1dd4274754",
+    "out_sha256": "31ce7e8cc4acb4651d55009ec0d22961d236109700274b2c738870bc2e054115",
+    "dhash": 73089080978985329,
+    "ts": 1798063600,
+    "article_id": "c5b09ad97d"
+  },
+  {
+    "url": "https://pixabay.com/get/ga4619fcb3e6af7ceb6bdb2bf18ddba14e2aa0396a333e6c051bb1a29737ca165dff015629f030a9011689f6859fd820b11f2d20ef54571093e7878ab26f62e73_1280.jpg",
+    "key": "pixabay.com/get/ga4619fcb3e6af7ceb6bdb2bf18ddba14e2aa0396a333e6c051bb1a29737ca165dff015629f030a9011689f6859fd820b11f2d20ef54571093e7878ab26f62e73_1280.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1798063600,
+    "article_id": ""
+  },
+  {
+    "url": "https://commons.wikimedia.org/w/index.php?curid=124292102",
+    "key": "commons.wikimedia.org/w/index.php",
+    "sha256": "2cbdf5eb36b429afbff88bc040b4044a6f843f998a925de8e745154f349a055b",
+    "out_sha256": "7328273c0941bef1af50585f00b42ed0de602f67efcc1d86f0e56dbb228f0fe5",
+    "dhash": 14175617423451108505,
+    "ts": 1798063638,
+    "article_id": "9ee8902f62"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/ChubuElectricPower_HIGASHI-SHIMIZU_electric_power_substation.jpg",
+    "key": "upload.wikimedia.org/wikipedia/commons/8/87/ChubuElectricPower_HIGASHI-SHIMIZU_electric_power_substation.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1798063638,
+    "article_id": ""
   }
 ]

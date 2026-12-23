@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-23T20:05:32.733497+00:00",
+  "updated_at": "2026-12-23T22:05:33.592524+00:00",
   "total": 529,
   "articles": [
+    {
+      "title": "Democrats question legality of Social Security email to retirees",
+      "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
+      "summary": "Democratic lawmakers are questioning whether a recent Social Security email sent to retirees broke federal law, according to CBS News.",
+      "raw_context": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
+      "image": "https://mwnwire.live/assets/images/849a9c6d0f.webp?v=93d88e5b",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T21:10:51+00:00",
+      "card_summary": "Democratic lawmakers are questioning whether a recent Social Security email sent to retirees broke federal law, according to CBS News.",
+      "image_credit": "Photo: APK / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Wilbur_J._Cohen_Federal_Building.jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+      "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+      "summary": "U.S. consumer prices rose 3.8 percent in November from a year earlier, keeping financial pressure on American households, according to NYT Business.",
+      "raw_context": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+      "image": "https://mwnwire.live/assets/images/c5b09ad97d.webp?v=80e224e0",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T20:34:12+00:00",
+      "image_credit": "Photo: ElasticComputeFarm / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/supermarket-stalls-coolers-market-949913/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "U.S. consumer prices rose 3.8 percent in November from a year earlier, keeping financial pressure on American households, according to NYT Business."
+    },
     {
       "title": "Tornado Rips Through East Texas, Killing One and Causing Injuries",
       "url": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
@@ -38,8 +68,23 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-23T17:19:49+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@kooyy?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Koy Gregerson</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "Severe weather is snarling Christmas holiday travel across multiple U.S. regions, according to NPR National."
+      "card_summary": "Severe weather is snarling Christmas holiday travel across multiple U.S. regions, according to NPR National.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@kooyy?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Koy Gregerson</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+      "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+      "summary": "Utility company PPL and grid software provider Camus Energy have partnered to deploy flexible interconnection for data centers, according to Utility Dive.",
+      "raw_context": ". It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
+      "image": "https://mwnwire.live/assets/images/9ee8902f62.webp?v=9c38569b",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-23T16:01:45+00:00",
+      "image_credit": "Photo: Jihara19 / Openverse (CC BY-SA)",
+      "image_source_url": "https://commons.wikimedia.org/w/index.php?curid=124292102",
+      "image_license_name": "CC BY-SA",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "card_summary": "Utility company PPL and grid software provider Camus Energy have partnered to deploy flexible interconnection for data centers, according to Utility Dive."
     },
     {
       "title": "A New Orleans backyard staple, almost erased by Hurricane Katrina, stages a comeback",
@@ -50,11 +95,11 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-23T15:00:37+00:00",
+      "card_summary": "Local cooks and growers are rebuilding the regional harvest to keep the holiday staple alive.",
       "image_credit": "Photo: Infrogmation of New Orleans / Wikimedia Commons (CC BY 2.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:IFrog_Backyard_Angel_Trumpet_Carrollton_New_Orleans.jpg",
       "image_license_name": "CC BY 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
-      "card_summary": "Local cooks and growers are rebuilding the regional harvest to keep the holiday staple alive."
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0"
     },
     {
       "title": "New DOE Grid Equipment Rules Could Slow U.S. Power Buildout and Raise Outage Risks",
@@ -167,21 +212,6 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Figure_2-_Percentage_Change_in_Medicaid_Enrollment,_December_2007_through_December_2009_(5577590025).jpg",
       "image_license_name": "Public Domain",
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
-    },
-    {
-      "title": "Democrats question legality of Social Security email to retirees",
-      "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
-      "summary": "Democratic lawmakers are questioning whether a recent Social Security email sent to retirees broke federal law, according to CBS News.",
-      "raw_context": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
-      "image": "https://mwnwire.live/assets/images/849a9c6d0f.webp?v=93d88e5b",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T18:24:00+00:00",
-      "image_credit": "Photo: APK / Wikimedia Commons (CC BY 4.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Wilbur_J._Cohen_Federal_Building.jpg",
-      "image_license_name": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "card_summary": "Democratic lawmakers are questioning whether a recent Social Security email sent to retirees broke federal law, according to CBS News."
     },
     {
       "title": "Transmission spending to blame for 20% of retail electricity price rise: LBNL",
@@ -5797,7 +5827,117 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+      "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
+      "summary": "Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco…",
+      "raw_context": "Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco Rubio anew to run for president.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T21:56:41+00:00"
+    },
+    {
+      "title": "Administration Sends Money Meant For Blue-State Water Projects to Florida",
+      "url": "https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html",
+      "summary": "Democratic lawmakers blasted the shift of hundreds of millions to an Everglades restoration project just after Congress adjourned for the year.",
+      "raw_context": "Democratic lawmakers blasted the shift of hundreds of millions to an Everglades restoration project just after Congress adjourned for the year.",
+      "image": "",
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-23T21:56:20+00:00"
+    },
+    {
+      "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
+      "url": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
+      "summary": "A season of downtime might make you nostalgic for predigital holiday activities.",
+      "raw_context": "A season of downtime might make you nostalgic for predigital holiday activities.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-23T21:52:32+00:00"
+    },
+    {
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "summary": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy…",
+      "raw_context": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T21:51:25+00:00"
+    },
+    {
+      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+      "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded. Millions of Californians are bracing for a major…",
+      "raw_context": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded. Millions of Californians are bracing for a major high tide event over the holiday weekend, with the potential for severe flooding in coastal areas. The so-called “king tides” are due to arrive just as a cold snap sweeps across the region, bringing some of the coldest temperatures San Francisco has ever recorded. Incoming rain, forecast to begin in the Bay Area starting on Christmas Eve, could also exacerbate flooding.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-23T21:46:48+00:00"
+    },
+    {
+      "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
+      "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
+      "summary": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date…",
+      "raw_context": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T21:45:30+00:00"
+    },
+    {
+      "title": "MLB defends push for salary caps in letter to Congress",
+      "url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/",
+      "summary": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight…",
+      "raw_context": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight with players.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T21:28:00+00:00"
+    },
+    {
+      "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+      "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+      "summary": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress…",
+      "raw_context": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T21:07:45+00:00"
+    },
+    {
+      "title": "Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+      "summary": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive…",
+      "raw_context": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T20:57:06+00:00"
+    },
+    {
+      "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+      "summary": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal…",
+      "raw_context": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T20:50:49+00:00"
+    },
+    {
+      "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
+      "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
+      "summary": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
+      "raw_context": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-23T20:11:55+00:00"
+    },
+    {
+      "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
       "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
       "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and…",
       "raw_context": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
@@ -5807,24 +5947,14 @@
       "published_at": "2026-12-23T19:59:00+00:00"
     },
     {
-      "title": "Judge pauses Trump administration's plan to deport Somali refugees",
-      "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
-      "summary": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees.",
-      "raw_context": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T19:52:50+00:00"
-    },
-    {
-      "title": "UAE investors pull stake in Trump family cryptocurrency company",
+      "title": "UAE investors pull stake in Trump family crypto company",
       "url": "https://www.cbsnews.com/news/uae-investors-exit-world-liberty-financial-stake/",
       "summary": "UAE-affiliated investors donated their ownership interest in World Liberty Financial to an independent trust.",
       "raw_context": "UAE-affiliated investors donated their ownership interest in World Liberty Financial to an independent trust.",
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-23T19:49:14+00:00"
+      "published_at": "2026-12-23T19:49:00+00:00"
     },
     {
       "title": "Trump’s Hunt for Immigrant Voter Fraud Slows After Election",
@@ -5845,26 +5975,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-23T19:14:27+00:00"
-    },
-    {
-      "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-      "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-      "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a…",
-      "raw_context": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T19:13:57+00:00"
-    },
-    {
-      "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-      "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-      "summary": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress…",
-      "raw_context": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T19:10:12+00:00"
     },
     {
       "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
@@ -5889,22 +5999,12 @@
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and…",
-      "raw_context": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and…",
+      "raw_context": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "image": "",
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-23T18:51:10+00:00"
-    },
-    {
-      "title": "Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-      "summary": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive…",
-      "raw_context": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T18:44:19+00:00"
     },
     {
       "title": "Woman and her dogs rescued after 2 days stuck in car in snow",
@@ -5914,7 +6014,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-23T18:40:35+00:00"
+      "published_at": "2026-12-23T18:40:00+00:00"
     },
     {
       "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
@@ -5937,16 +6037,6 @@
       "published_at": "2026-12-23T16:43:29+00:00"
     },
     {
-      "title": "America Needs More Missiles. Why Isn’t This City Making Them Booming?",
-      "url": "https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html",
-      "summary": "Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few…",
-      "raw_context": "Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T16:34:02+00:00"
-    },
-    {
       "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
       "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
       "summary": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s…",
@@ -5955,16 +6045,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-23T16:24:24+00:00"
-    },
-    {
-      "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
-      "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
-      "summary": ". It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
-      "raw_context": ". It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-23T16:01:45+00:00"
     },
     {
       "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
@@ -6007,26 +6087,6 @@
       "published_at": "2026-12-23T15:37:13+00:00"
     },
     {
-      "title": "AI brain devices could enable \"mental surveillance,\" experts warn",
-      "url": "https://www.cbsnews.com/news/ai-brain-computer-interfaces-mental-surveillance-risks/",
-      "summary": "Could AI-driven devices one day monitor people's thoughts? Neuroscientist Narayan Sankaran discusses the enormous potential — and risks — of brain…",
-      "raw_context": "Could AI-driven devices one day monitor people's thoughts? Neuroscientist Narayan Sankaran discusses the enormous potential — and risks — of brain interface technology.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T15:34:48+00:00"
-    },
-    {
-      "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
-      "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
-      "summary": ". The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of…",
-      "raw_context": ". The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-23T15:34:13+00:00"
-    },
-    {
       "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
       "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
       "summary": "A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.",
@@ -6057,16 +6117,6 @@
       "published_at": "2026-12-23T15:09:16+00:00"
     },
     {
-      "title": "Deadly storms rip through U.S., damaging homes and causing travel delays",
-      "url": "https://www.cbsnews.com/video/deadly-storms-rip-through-us-damaging-homes-and-causing-travel-delays/",
-      "summary": "Severe storms and heavy winds ripped through the U.S. overnight, including a deadly tornado in Texas that damaged homes and businesses. Ash-har Quraishi…",
-      "raw_context": "Severe storms and heavy winds ripped through the U.S. overnight, including a deadly tornado in Texas that damaged homes and businesses. Ash-har Quraishi reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T15:00:04+00:00"
-    },
-    {
       "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
       "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
       "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian…",
@@ -6085,16 +6135,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-23T14:22:06+00:00"
-    },
-    {
-      "title": "How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits",
-      "url": "https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html",
-      "summary": "Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.",
-      "raw_context": "Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T13:48:53+00:00"
     },
     {
       "title": "Robert Eisenman, Who Helped Unlock the Dead Sea Scrolls, Dies at 89",
@@ -6127,16 +6167,6 @@
       "published_at": "2026-12-23T13:20:10+00:00"
     },
     {
-      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-      "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded. Millions of Californians are bracing for a major…",
-      "raw_context": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded. Millions of Californians are bracing for a major high tide event that is expected to peak beginning on Wednesday afternoon, with the potential for severe flooding in coastal areas. The so-called “king tides” are due to arrive just as a cold snap sweeps across the region, bringing some of the coldest temperatures San Francisco has ever recorded. Incoming rain, forecast to begin in the Bay Area starting on Christmas Eve, could also exacerbate flooding.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-23T11:00:30+00:00"
-    },
-    {
       "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
       "url": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
       "summary": "What led Paul Weiss, a law firm that once prided itself on left-leaning pro bono work, to capitulate under the Trump administration’s retribution campaign?",
@@ -6165,26 +6195,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-23T10:02:41+00:00"
-    },
-    {
-      "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
-      "url": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
-      "summary": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
-      "raw_context": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-23T10:02:34+00:00"
-    },
-    {
-      "title": "Napa 84-Year-Old Could Lose His ‘Christmas Tree House’",
-      "url": "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html",
-      "summary": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern…",
-      "raw_context": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T10:02:21+00:00"
     },
     {
       "title": "Are We Starting to Talk Like Chatbots?",
@@ -6237,13 +6247,13 @@
       "published_at": "2026-12-23T09:41:40+00:00"
     },
     {
-      "title": "Storms could stall holiday travel. Here are the rights consumers have when delayed",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/storms-could-stall-holiday-travel-here-are-the-rights-consumers-have-when-delayed",
-      "summary": "What rights do consumers have if holiday travel is delayed by bad weather? NPR's Leila Fadel asks consumer travel journalist Scott Laird.",
-      "raw_context": "What rights do consumers have if holiday travel is delayed by bad weather? NPR's Leila Fadel asks consumer travel journalist Scott Laird.",
+      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+      "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel…",
+      "raw_context": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions. (Image credit: Kena Betancur/Getty Images).",
       "image": "",
-      "source": "NPR Your Money",
-      "category": "Personal Finance",
+      "source": "NPR National",
+      "category": "US & Canada",
       "published_at": "2026-12-23T09:40:59+00:00"
     },
     {
@@ -6427,16 +6437,6 @@
       "published_at": "2026-12-21T20:36:21+00:00"
     },
     {
-      "title": "The lawsuits are starting. When could we see more Epstein files?",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-      "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more…",
-      "raw_context": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon. (Image credit: Angela Weiss).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T20:23:58+00:00"
-    },
-    {
       "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
       "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
       "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in…",
@@ -6545,6 +6545,16 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-18T17:23:52+00:00"
+    },
+    {
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+      "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
+      "summary": ". The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies…",
+      "raw_context": ". The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-18T16:12:41+00:00"
     },
     {
       "title": "How does parental leave affect consumption habits?",
