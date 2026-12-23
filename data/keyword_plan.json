@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T06:32:57.350376+00:00",
+  "updated_at": "2026-12-23T08:10:05.571151+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -12,10 +12,10 @@
       "min_impressions": 2
     },
     "cluster_rotation_counts": {
-      "blackout_72h": 9,
+      "blackout_72h": 11,
       "winter_freeze": 8,
       "hurricane_gobag": 10,
-      "water_filtration": 1,
+      "water_filtration": 2,
       "solar_power_bank": 2,
       "personal_finance": 1
     }
@@ -25,7 +25,7 @@
     "queued": 26,
     "published": 10,
     "update_existing": 0,
-    "excluded_commercial": 23,
+    "excluded_commercial": 22,
     "by_cluster": {
       "blackout_72h": {
         "queued": 7,
@@ -37,14 +37,14 @@
         "published": 1,
         "update_existing": 0
       },
-      "water_filtration": {
-        "queued": 2,
-        "published": 2,
-        "update_existing": 0
-      },
       "solar_power_bank": {
         "queued": 4,
         "published": 0,
+        "update_existing": 0
+      },
+      "water_filtration": {
+        "queued": 2,
+        "published": 2,
         "update_existing": 0
       },
       "hurricane_gobag": {
@@ -150,73 +150,6 @@
       "photo_query": "does homeowners insurance cover food spoilage from power outage american household utility",
       "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
       "priority_score": 110.7,
-      "status": "queued"
-    },
-    {
-      "id": "how-to-make-baby-formula-in-a-power-cut",
-      "target_slug": "how-to-make-baby-formula-in-a-power-cut",
-      "primary_keyword": "how to make baby formula in a power cut",
-      "secondary_keywords": [
-        "how to prepare formula when out",
-        "how to prepare formula milk in advance"
-      ],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "water_filtration",
-      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
-      "target_alert_states": [
-        "louisiana",
-        "arizona"
-      ],
-      "suggested_title": "How To Make Baby Formula In A Power Cut?",
-      "seo_title": "How To Make Baby Formula In A Power Cut?",
-      "photo_query": "how to make baby formula in a power cut emergency drinking water storage bottles",
-      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 108.68,
-      "status": "published",
-      "published_url": "https://mwnwire.live/articles/how-to-make-baby-formula-in-a-power-cut-e71ff7.html",
-      "published_at": "2026-12-22T06:32:57.350376+00:00"
-    },
-    {
-      "id": "how-much-water-per-person-for-emergency-storage",
-      "target_slug": "how-much-water-per-person-for-emergency-storage",
-      "primary_keyword": "how much water per person for emergency storage",
-      "secondary_keywords": [
-        "how much water for emergency storage"
-      ],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "water_filtration",
-      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
-      "target_alert_states": [
-        "louisiana",
-        "arizona"
-      ],
-      "suggested_title": "How Much Water Per Person For Emergency Storage?",
-      "seo_title": "How Much Water Per Person For Emergency Storage?",
-      "photo_query": "how much water per person for emergency storage emergency drinking water storage bottles",
-      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 106.65,
-      "status": "queued"
-    },
-    {
-      "id": "how-to-purify-water-in-an-emergency-without-power",
-      "target_slug": "how-to-purify-water-in-an-emergency-without-power",
-      "primary_keyword": "how to purify water in an emergency without power",
-      "secondary_keywords": [],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "water_filtration",
-      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
-      "target_alert_states": [
-        "louisiana",
-        "arizona"
-      ],
-      "suggested_title": "How To Purify Water In An Emergency Without Power?",
-      "seo_title": "How To Purify Water In An Emergency Without Power?",
-      "photo_query": "how to purify water in an emergency without power emergency drinking water storage bottles",
-      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 102.6,
       "status": "queued"
     },
     {
@@ -342,6 +275,48 @@
       "photo_query": "how to run cpap during power outage portable solar panel charging power bank outdoor",
       "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
       "priority_score": 91.12,
+      "status": "queued"
+    },
+    {
+      "id": "how-much-water-per-person-for-emergency-storage",
+      "target_slug": "how-much-water-per-person-for-emergency-storage",
+      "primary_keyword": "how much water per person for emergency storage",
+      "secondary_keywords": [
+        "how much water for emergency storage"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "water_filtration",
+      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
+      "target_alert_states": [
+        "louisiana",
+        "arizona"
+      ],
+      "suggested_title": "How Much Water Per Person For Emergency Storage?",
+      "seo_title": "How Much Water Per Person For Emergency Storage?",
+      "photo_query": "how much water per person for emergency storage emergency drinking water storage bottles",
+      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
+      "priority_score": 85.05,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-purify-water-in-an-emergency-without-power",
+      "target_slug": "how-to-purify-water-in-an-emergency-without-power",
+      "primary_keyword": "how to purify water in an emergency without power",
+      "secondary_keywords": [],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "water_filtration",
+      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
+      "target_alert_states": [
+        "louisiana",
+        "arizona"
+      ],
+      "suggested_title": "How To Purify Water In An Emergency Without Power?",
+      "seo_title": "How To Purify Water In An Emergency Without Power?",
+      "photo_query": "how to purify water in an emergency without power emergency drinking water storage bottles",
+      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
+      "priority_score": 81.0,
       "status": "queued"
     },
     {
@@ -650,6 +625,28 @@
       "status": "queued"
     },
     {
+      "id": "how-to-lower-winter-electric-bill-during-cold-snap",
+      "target_slug": "how-to-lower-winter-electric-bill-during-cold-snap",
+      "primary_keyword": "how to lower winter electric bill during cold snap",
+      "secondary_keywords": [],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "personal_finance",
+      "pillar_guide": "/readiness.html",
+      "target_alert_states": [
+        "florida",
+        "texas"
+      ],
+      "suggested_title": "How To Lower Winter Electric Bill During Cold Snap?",
+      "seo_title": "How To Lower Winter Electric Bill During Cold Snap?",
+      "photo_query": "how to lower winter electric bill during cold snap american household utility bill finance",
+      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
+      "priority_score": 113.4,
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/how-to-lower-winter-electric-bill-during-cold-snap-551c89.html",
+      "published_at": "2026-12-19T22:37:43.430607+00:00"
+    },
+    {
       "id": "how-to-boil-water-during-power-outage",
       "target_slug": "how-to-boil-water-during-power-outage",
       "primary_keyword": "how to boil water during power outage",
@@ -672,31 +669,9 @@
       "seo_title": "How To Boil Water During Power Outage?",
       "photo_query": "how to boil water during power outage emergency drinking water storage bottles",
       "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 120.83,
+      "priority_score": 99.23,
       "status": "published",
       "published_url": "https://mwnwire.live/articles/how-to-boil-water-during-power-outage-a7bd8a.html"
-    },
-    {
-      "id": "how-to-lower-winter-electric-bill-during-cold-snap",
-      "target_slug": "how-to-lower-winter-electric-bill-during-cold-snap",
-      "primary_keyword": "how to lower winter electric bill during cold snap",
-      "secondary_keywords": [],
-      "intent": "state_season_readiness",
-      "source": "google_suggest_us",
-      "cluster": "personal_finance",
-      "pillar_guide": "/readiness.html",
-      "target_alert_states": [
-        "florida",
-        "texas"
-      ],
-      "suggested_title": "How To Lower Winter Electric Bill During Cold Snap?",
-      "seo_title": "How To Lower Winter Electric Bill During Cold Snap?",
-      "photo_query": "how to lower winter electric bill during cold snap american household utility bill finance",
-      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
-      "priority_score": 113.4,
-      "status": "published",
-      "published_url": "https://mwnwire.live/articles/how-to-lower-winter-electric-bill-during-cold-snap-551c89.html",
-      "published_at": "2026-12-19T22:37:43.430607+00:00"
     },
     {
       "id": "how-to-prepare-for-winter-blackout",
@@ -724,6 +699,31 @@
       "priority_score": 87.75,
       "status": "published",
       "published_url": "https://mwnwire.live/articles/how-to-prepare-for-winter-blackout-850a38.html"
+    },
+    {
+      "id": "how-to-make-baby-formula-in-a-power-cut",
+      "target_slug": "how-to-make-baby-formula-in-a-power-cut",
+      "primary_keyword": "how to make baby formula in a power cut",
+      "secondary_keywords": [
+        "how to prepare formula when out",
+        "how to prepare formula milk in advance"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "water_filtration",
+      "pillar_guide": "/guides/emergency-water-filtration-storage-guide.html",
+      "target_alert_states": [
+        "louisiana",
+        "arizona"
+      ],
+      "suggested_title": "How To Make Baby Formula In A Power Cut?",
+      "seo_title": "How To Make Baby Formula In A Power Cut?",
+      "photo_query": "how to make baby formula in a power cut emergency drinking water storage bottles",
+      "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
+      "priority_score": 87.08,
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/how-to-make-baby-formula-in-a-power-cut-e71ff7.html",
+      "published_at": "2026-12-22T06:32:57.350376+00:00"
     },
     {
       "id": "how-to-heat-home-during-winter-power-outage",
