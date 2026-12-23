@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-23T14:05:36.151511+00:00",
-  "total": 522,
+  "updated_at": "2026-12-23T16:05:36.150681+00:00",
+  "total": 526,
   "articles": [
+    {
+      "title": "Tornado Rips Through East Texas, Killing One and Causing Injuries",
+      "url": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
+      "summary": "Local officials said the severe storm damaged an estimated 100 to 150 homes across the affected area.",
+      "raw_context": "The storm damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.",
+      "image": "https://mwnwire.live/assets/images/edd5d7b022.webp?v=09794de1",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T15:41:06+00:00",
+      "image_credit": "Photo: NWS Fort Worth / Wikimedia Commons (Public Domain)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:EF2_tornado_damage_near_Blum,_Texas_May_2021.jpg",
+      "image_license_name": "Public Domain",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "card_summary": "Local officials said the severe storm damaged an estimated 100 to 150 homes across the affected area."
+    },
     {
       "title": "New DOE Grid Equipment Rules Could Slow U.S. Power Buildout and Raise Outage Risks",
       "summary": "New DOE restrictions on foreign grid gear could delay U.S. power upgrades and raise blackout risks. Learn how households can prepare.",
@@ -24,7 +39,7 @@
       "summary": "The legislative push threatens to reorder global technology trade and spark foreign retaliation.",
       "raw_context": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
       "image": "https://mwnwire.live/assets/images/8743c34830.webp?v=27cb1d43",
-      "source": "NYT Business",
+      "source": "NYT Economy",
       "category": "Business",
       "published_at": "2026-12-23T01:11:17+00:00",
       "card_summary": "The legislative push threatens to reorder global technology trade and spark foreign retaliation.",
@@ -5755,94 +5770,114 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-      "raw_context": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+      "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+      "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by…",
+      "raw_context": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
       "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-11T22:01:55+00:00"
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T15:59:18+00:00"
     },
     {
-      "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "summary": "With mine’s entrance blocked by debris, workers reportedly climbed in to ventilation shafts to escape flood waters. Dozens of miners are trapped at a…",
-      "raw_context": "With mine’s entrance blocked by debris, workers reportedly climbed in to ventilation shafts to escape flood waters. Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods linked to El Niño. Thirty-six workers are believed to have been trapped, of whom two are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the capital, La Paz.",
+      "title": "Ways to keep heating costs down this winter",
+      "url": "https://www.cbsnews.com/video/ways-to-keep-heating-costs-down-this-winter/",
+      "summary": "While oil costs have dropped in recent weeks, winter weather has arrived with higher heating bills not far behind. Ash-har Quraishi reports on ways to…",
+      "raw_context": "While oil costs have dropped in recent weeks, winter weather has arrived with higher heating bills not far behind. Ash-har Quraishi reports on ways to keep costs down this season.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T15:54:53+00:00"
+    },
+    {
+      "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
+      "url": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+      "summary": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
+      "raw_context": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T15:45:39+00:00"
+    },
+    {
+      "title": "Season’s Greetings! With an Assist From A.I.",
+      "url": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+      "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+      "raw_context": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-23T15:44:54+00:00"
+    },
+    {
+      "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+      "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+      "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel…",
+      "raw_context": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T15:43:28+00:00"
+    },
+    {
+      "title": "Firm Backed by Emirati Royal Pulls Investment With Trump Family Crypto Firm",
+      "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+      "summary": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the country braces for heightened scrutiny from Congress…",
+      "raw_context": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the country braces for heightened scrutiny from Congress next year.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T15:41:19+00:00"
+    },
+    {
+      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River. The governor of Santiago has told the…",
+      "raw_context": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River. The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the worst water contamination disaster in the history of the capital”. Claudio Orrego said the people of his city felt “sadness and anger” towards the London-listed mining company after repeated, massive spills of toxic chemicals from the Los Bronces copper mine into the Mapocho River, which flows through the Chilean capital of 8 million people.",
       "image": "",
       "source": "Guardian US Environment",
       "category": "Earth",
-      "published_at": "2026-12-23T12:33:43+00:00"
+      "published_at": "2026-12-23T15:37:13+00:00"
     },
     {
-      "title": "One Killed, Several Injured as Tornado Rips Through East Texas",
-      "url": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
-      "summary": "The tornado damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.",
-      "raw_context": "The tornado damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.",
+      "title": "AI brain devices could enable \"mental surveillance,\" experts warn",
+      "url": "https://www.cbsnews.com/news/ai-brain-computer-interfaces-mental-surveillance-risks/",
+      "summary": "Could AI-driven devices one day monitor people's thoughts? Neuroscientist Narayan Sankaran discusses the enormous potential — and risks — of brain…",
+      "raw_context": "Could AI-driven devices one day monitor people's thoughts? Neuroscientist Narayan Sankaran discusses the enormous potential — and risks — of brain interface technology.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T15:34:48+00:00"
+    },
+    {
+      "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
+      "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
+      "summary": "A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.",
+      "raw_context": "A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.",
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-23T09:02:07+00:00"
+      "published_at": "2026-12-23T15:26:46+00:00"
     },
     {
-      "title": "Prices Remained Elevated in November Despite Falling Energy Costs",
+      "title": "Price Increases Kept Pressure on U.S. Consumers in November",
       "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
       "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a…",
       "raw_context": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-23T13:39:43+00:00"
+      "published_at": "2026-12-23T15:19:03+00:00"
     },
     {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "raw_context": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+      "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations…",
+      "raw_context": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
       "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-22T13:33:18+00:00"
-    },
-    {
-      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-      "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-      "raw_context": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-22T21:00:05+00:00"
-    },
-    {
-      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "raw_context": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-18T02:34:47+00:00"
-    },
-    {
-      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
-      "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in…",
-      "raw_context": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-21T18:47:32+00:00"
-    },
-    {
-      "title": "A.I. Is Slowing the Hiring of Young Workers",
-      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-      "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "raw_context": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-21T18:19:04+00:00"
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T15:15:40+00:00"
     },
     {
       "title": "Cross-country storm threatens holiday travel ahead of Christmas",
@@ -5852,17 +5887,97 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-23T13:57:25+00:00"
+      "published_at": "2026-12-23T15:13:45+00:00"
     },
     {
-      "title": "Robert Eisenman, Who Helped Unlock the Dead Sea Scrolls, Dies at 89",
-      "url": "https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html",
-      "summary": "He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”",
-      "raw_context": "He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”",
+      "title": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+      "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
+      "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the…",
+      "raw_context": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T15:12:37+00:00"
+    },
+    {
+      "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
+      "summary": "With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in…",
+      "raw_context": "With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.",
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-23T13:43:40+00:00"
+      "published_at": "2026-12-23T15:09:16+00:00"
+    },
+    {
+      "title": "A New Orleans backyard staple, almost erased by Hurricane Katrina, stages a comeback",
+      "url": "https://www.theguardian.com/environment/2026/dec/23/mirliton-squash-new-orleans-hurricane-katrina",
+      "summary": "After the storm drowned the mirliton vines that once flourished throughout the city, residents are working to keep the vegetable, and tradition, alive.…",
+      "raw_context": "After the storm drowned the mirliton vines that once flourished throughout the city, residents are working to keep the vegetable, and tradition, alive. Download Feast , with more than 8,000 global recipes from Guardian chefs like Yotam Ottolenghi and Meera Sodha. See the Guardian’s guide to this veg, AKA chayote . To New Orleans-raised chef Toya Boudy, the holidays are synonymous with mirliton, a pale-green, pear-shaped squash. Come late fall, the vegetable is ready to harvest. With its soft flesh, it often stars in pies and dressings. Or it’s served stuffed with a ground meat mixture, sausage, crawfish or shrimp. Feast brings flavors from around the globe to your table, with more than 8,000 recipes spanning dozens of cuisines.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-23T15:00:37+00:00"
+    },
+    {
+      "title": "Deadly storms rip through U.S., damaging homes and causing travel delays",
+      "url": "https://www.cbsnews.com/video/deadly-storms-rip-through-us-damaging-homes-and-causing-travel-delays/",
+      "summary": "Severe storms and heavy winds ripped through the U.S. overnight, including a deadly tornado in Texas that damaged homes and businesses. Ash-har Quraishi…",
+      "raw_context": "Severe storms and heavy winds ripped through the U.S. overnight, including a deadly tornado in Texas that damaged homes and businesses. Ash-har Quraishi reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T15:00:04+00:00"
+    },
+    {
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian…",
+      "raw_context": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El Niño. In Bolivia, thirty-six workers are believed to have been trapped, and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the capital La Paz.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-23T14:57:51+00:00"
+    },
+    {
+      "title": "How 2028 hopefuls are laying the groundwork for White House bids",
+      "url": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/",
+      "summary": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle.",
+      "raw_context": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T14:46:53+00:00"
+    },
+    {
+      "title": "New twist in Alex Murdaugh case ahead of retrial",
+      "url": "https://www.cbsnews.com/video/new-twist-in-alex-murdaugh-case-ahead-of-retrial/",
+      "summary": "A new twist in the Alex Murdaugh murder case is unfolding ahead of its April retrial as a potential key witness is dead. Lilia Luciano spoke with…",
+      "raw_context": "A new twist in the Alex Murdaugh murder case is unfolding ahead of its April retrial as a potential key witness is dead. Lilia Luciano spoke with attorney Eric Bland, who represented the victims of Murdaugh's financial crimes, about the case.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T14:41:09+00:00"
+    },
+    {
+      "title": "Afghan refugee deported from U.S. to Africa says he feels unsafe and hopeless",
+      "url": "https://www.cbsnews.com/video/afghan-refugee-deported-from-us-to-africa-says-he-feels-unsafe-and-hopeless/",
+      "summary": "Refugees deported to Africa from the U.S. told Camilo Montoya-Galvez that they feel unsafe and scared in the country they were sent to as part of the…",
+      "raw_context": "Refugees deported to Africa from the U.S. told Camilo Montoya-Galvez that they feel unsafe and scared in the country they were sent to as part of the Trump administration's crackdown on illegal immigration.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T14:37:48+00:00"
+    },
+    {
+      "title": "Trump defends apparent deal for Red Cross site, says it would be good for White House expansion",
+      "url": "https://www.cbsnews.com/video/trump-defends-apparent-deal-for-red-cross-site-says-it-would-be-good-for-white-house-expansion/",
+      "summary": "President Trump defended his administration's apparent deal with the American Red Cross to acquire its historic headquarters site, which the nonprofit…",
+      "raw_context": "President Trump defended his administration's apparent deal with the American Red Cross to acquire its historic headquarters site, which the nonprofit says it was not consulted on. Jonah Kaplan reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T14:30:28+00:00"
     },
     {
       "title": "Police Use of Force on Students Surges in Houston School District",
@@ -5872,7 +5987,37 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-23T13:27:04+00:00"
+      "published_at": "2026-12-23T14:22:06+00:00"
+    },
+    {
+      "title": "How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits",
+      "url": "https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html",
+      "summary": "Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.",
+      "raw_context": "Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T13:48:52+00:00"
+    },
+    {
+      "title": "Robert Eisenman, Who Helped Unlock the Dead Sea Scrolls, Dies at 89",
+      "url": "https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html",
+      "summary": "He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”",
+      "raw_context": "He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T13:43:41+00:00"
+    },
+    {
+      "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
+      "url": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html",
+      "summary": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
+      "raw_context": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T13:38:12+00:00"
     },
     {
       "title": "Mistletoe claims world record for largest genome ever assembled",
@@ -5892,7 +6037,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-23T12:04:02+00:00"
+      "published_at": "2026-12-23T12:04:03+00:00"
     },
     {
       "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
@@ -5905,136 +6050,6 @@
       "published_at": "2026-12-23T11:00:30+00:00"
     },
     {
-      "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
-      "summary": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s…",
-      "raw_context": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T11:00:21+00:00"
-    },
-    {
-      "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
-      "url": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
-      "summary": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
-      "raw_context": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-23T10:02:34+00:00"
-    },
-    {
-      "title": "Napa 84-Year-Old Could Lose His ‘Christmas Tree House’",
-      "url": "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html",
-      "summary": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern…",
-      "raw_context": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T10:02:21+00:00"
-    },
-    {
-      "title": "America Needs More Missiles. The City Making Them Isn’t Booming.",
-      "url": "https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html",
-      "summary": "Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few…",
-      "raw_context": "Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T10:02:02+00:00"
-    },
-    {
-      "title": "Women are becoming grandmothers later. What that means for families",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
-      "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on…",
-      "raw_context": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare. (Image credit: Christina Bianchi).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T10:00:00+00:00"
-    },
-    {
-      "title": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
-      "url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
-      "summary": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of…",
-      "raw_context": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T09:46:00+00:00"
-    },
-    {
-      "title": "Shopping for toys this holiday season? Here's how to find sustainable options",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options",
-      "summary": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this…",
-      "raw_context": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this holiday season.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T09:41:47+00:00"
-    },
-    {
-      "title": "Architect shares how to build a structurally sound gingerbread house",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house",
-      "summary": "NPR's Steve Inskeep works with Derek Marks, an architect at David M. Schwarz Architects in Washington, D.C., to build a structurally sound gingerbread…",
-      "raw_context": "NPR's Steve Inskeep works with Derek Marks, an architect at David M. Schwarz Architects in Washington, D.C., to build a structurally sound gingerbread house this holiday season.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T09:41:40+00:00"
-    },
-    {
-      "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
-      "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
-      "summary": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
-      "raw_context": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T09:38:00+00:00"
-    },
-    {
-      "title": "How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits",
-      "url": "https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html",
-      "summary": "Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.",
-      "raw_context": "Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T13:48:52+00:00"
-    },
-    {
-      "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
-      "url": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html",
-      "summary": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
-      "raw_context": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T13:38:12+00:00"
-    },
-    {
-      "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
-      "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
-      "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
-      "raw_context": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T04:34:00+00:00"
-    },
-    {
-      "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
-      "url": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
-      "summary": "Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95…",
-      "raw_context": "Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T03:58:02+00:00"
-    },
-    {
       "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
       "url": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
       "summary": "What led Paul Weiss, a law firm that once prided itself on left-leaning pro bono work, to capitulate under the Trump administration’s retribution campaign?",
@@ -6045,14 +6060,14 @@
       "published_at": "2026-12-23T11:00:25+00:00"
     },
     {
-      "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-      "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-      "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by…",
-      "raw_context": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+      "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+      "summary": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s…",
+      "raw_context": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
       "image": "",
-      "source": "CBS News",
+      "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-23T01:36:07+00:00"
+      "published_at": "2026-12-23T11:00:21+00:00"
     },
     {
       "title": "5 Warm Weather Hotels Where You Can Escape the Cold",
@@ -6075,64 +6090,24 @@
       "published_at": "2026-12-23T10:02:40+00:00"
     },
     {
-      "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
-      "url": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
-      "summary": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
-      "raw_context": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
+      "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
+      "url": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
+      "summary": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
+      "raw_context": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T10:00:36+00:00"
+      "source": "NYT Climate",
+      "category": "Earth",
+      "published_at": "2026-12-23T10:02:34+00:00"
     },
     {
-      "title": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
-      "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
-      "summary": "David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.",
-      "raw_context": "David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.",
+      "title": "Napa 84-Year-Old Could Lose His ‘Christmas Tree House’",
+      "url": "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html",
+      "summary": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern…",
+      "raw_context": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.",
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-23T00:47:33+00:00"
-    },
-    {
-      "title": "How a plumber's son reinvented the mighty bucket",
-      "url": "https://www.cbsnews.com/video/how-plumbers-son-reinvented-mighty-bucket/",
-      "summary": "While many new inventions are emerging from the AI and tech world, a plumber's 26-year-old son reinvented the bucket. Tony Dokoupil has the story.",
-      "raw_context": "While many new inventions are emerging from the AI and tech world, a plumber's 26-year-old son reinvented the bucket. Tony Dokoupil has the story.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T00:35:27+00:00"
-    },
-    {
-      "title": "Inside the deadly San Francisco Bible study hostage situation",
-      "url": "https://www.cbsnews.com/video/inside-deadly-san-francisco-bible-study-hostage-situation/",
-      "summary": "A hostage situation played out at a Bible study group in San Francisco earlier this month, in which two victims were killed. Jonathan Vigliotti has newly…",
-      "raw_context": "A hostage situation played out at a Bible study group in San Francisco earlier this month, in which two victims were killed. Jonathan Vigliotti has newly released video.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T00:24:25+00:00"
-    },
-    {
-      "title": "U.S. deportees sent to war-torn African country they're not from",
-      "url": "https://www.cbsnews.com/video/us-deportees-sent-war-torn-african-country-not-from/",
-      "summary": "The Trump administration sends some deportees to countries other than the ones they came from, like the Central African Republic, one of the most…",
-      "raw_context": "The Trump administration sends some deportees to countries other than the ones they came from, like the Central African Republic, one of the most dangerous in the world. Camilo Montoya-Galvez traveled to the war-torn country and spoke with deportees there.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T00:21:44+00:00"
-    },
-    {
-      "title": "Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen",
-      "url": "https://www.nytimes.com/2026/12/22/us/former-kansas-mayor-pardon.html",
-      "summary": "Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.",
-      "raw_context": "Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T23:55:45+00:00"
+      "published_at": "2026-12-23T10:02:21+00:00"
     },
     {
       "title": "Are We Starting to Talk Like Chatbots?",
@@ -6145,14 +6120,14 @@
       "published_at": "2026-12-23T10:02:16+00:00"
     },
     {
-      "title": "Season’s Greetings! With an Assist From A.I.",
-      "url": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
-      "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
-      "raw_context": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+      "title": "America Needs More Missiles. The City Making Them Isn’t Booming.",
+      "url": "https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html",
+      "summary": "Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few…",
+      "raw_context": "Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.",
       "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-23T10:01:55+00:00"
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T10:02:02+00:00"
     },
     {
       "title": "Have We Reached the End of Normal?",
@@ -6163,6 +6138,36 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-23T10:01:49+00:00"
+    },
+    {
+      "title": "Women are becoming grandmothers later. What that means for families",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+      "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on…",
+      "raw_context": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare. (Image credit: Christina Bianchi).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T10:00:00+00:00"
+    },
+    {
+      "title": "Shopping for toys this holiday season? Here's how to find sustainable options",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options",
+      "summary": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this…",
+      "raw_context": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this holiday season.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T09:41:47+00:00"
+    },
+    {
+      "title": "Architect shares how to build a structurally sound gingerbread house",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house",
+      "summary": "NPR's Steve Inskeep works with Derek Marks, an architect at David M. Schwarz Architects in Washington, D.C., to build a structurally sound gingerbread…",
+      "raw_context": "NPR's Steve Inskeep works with Derek Marks, an architect at David M. Schwarz Architects in Washington, D.C., to build a structurally sound gingerbread house this holiday season.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T09:41:40+00:00"
     },
     {
       "title": "Storms could stall holiday travel. Here are the rights consumers have when delayed",
@@ -6185,34 +6190,14 @@
       "published_at": "2026-12-23T09:40:34+00:00"
     },
     {
-      "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
-      "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation. Public lands advocates are raising deep…",
-      "raw_context": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation. Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logging, mining, grazing and oil and gas drilling. Doug Burgum, the interior secretary, launched a sweeping reorganization of frontline agencies that oversee national parks, wildlife conservation and energy extraction with two secretarial orders issued on Monday.",
+      "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
+      "url": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
+      "summary": "Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95…",
+      "raw_context": "Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.",
       "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-22T21:15:51+00:00"
-    },
-    {
-      "title": "US could face shortfall of grid equipment by 2030: Johns Hopkins report",
-      "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
-      "summary": ". Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
-      "raw_context": ". Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-22T17:21:21+00:00"
-    },
-    {
-      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-      "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
-      "raw_context": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it. (Image credit: Mandel Ngan).",
-      "image": "",
-      "source": "NPR National",
+      "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-22T15:48:40+00:00"
+      "published_at": "2026-12-23T03:58:03+00:00"
     },
     {
       "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
@@ -6225,34 +6210,14 @@
       "published_at": "2026-12-22T23:14:06+00:00"
     },
     {
-      "title": "California faces more destructive king tides, peaking over holiday weekend",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
-      "summary": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate flooding. California is facing another round of…",
-      "raw_context": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate flooding. California is facing another round of potentially destructive king tides , which are expected to peak on 23 December through Christmas Day and coincide with heavy rains in parts of the state. The National Weather Service has issued a coastal flood advisory , warning that the San Francisco Bay Area could see up to 2.1ft of flooding in low-lying areas. The advisory adds that the area could see high surf, with large breaking waves up to 35ft, through Monday.",
+      "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+      "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation. Public lands advocates are raising deep…",
+      "raw_context": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation. Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logging, mining, grazing and oil and gas drilling. Doug Burgum, the interior secretary, launched a sweeping reorganization of frontline agencies that oversee national parks, wildlife conservation and energy extraction with two secretarial orders issued on Monday.",
       "image": "",
       "source": "Guardian US Environment",
       "category": "Earth",
-      "published_at": "2026-12-22T14:00:08+00:00"
-    },
-    {
-      "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
-      "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
-      "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the…",
-      "raw_context": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis. The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis. Last week, the US Congress passed legislation to ban Chinese cars until at least 2042 over national security and job concerns , with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban would halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-22T13:00:04+00:00"
-    },
-    {
-      "title": "2028's presidential swing states could be larger after Democrats won big this year",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
-      "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties…",
-      "raw_context": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map. (Image credit: Ronaldo Schemidt).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T10:00:00+00:00"
+      "published_at": "2026-12-22T21:15:51+00:00"
     },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -6265,14 +6230,14 @@
       "published_at": "2026-12-22T21:13:30+00:00"
     },
     {
-      "title": "Farmers express relief after passage of farm bill",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6087852/farmer-express-relief-after-passage-of-farm-bill",
-      "summary": "Farmers are welcoming the certainty of Congress passing a new farm bill, after years of ad hoc patches to farm policy.",
-      "raw_context": "Farmers are welcoming the certainty of Congress passing a new farm bill, after years of ad hoc patches to farm policy.",
+      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+      "raw_context": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
       "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T09:45:26+00:00"
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-22T21:00:05+00:00"
     },
     {
       "title": "AI agents are asking questions about their consciousness",
@@ -6285,6 +6250,16 @@
       "published_at": "2026-12-22T20:43:51+00:00"
     },
     {
+      "title": "US could face shortfall of grid equipment by 2030: Johns Hopkins report",
+      "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
+      "summary": ". Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
+      "raw_context": ". Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-22T17:21:21+00:00"
+    },
+    {
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
@@ -6295,14 +6270,84 @@
       "published_at": "2026-12-22T16:41:50+00:00"
     },
     {
-      "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-      "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-      "summary": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
-      "raw_context": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+      "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
+      "raw_context": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it. (Image credit: Mandel Ngan).",
       "image": "",
-      "source": "NYT Tech",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T15:48:40+00:00"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in…",
+      "raw_context": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "image": "",
+      "source": "TechCrunch AI",
       "category": "Innovation",
-      "published_at": "2026-12-22T15:54:21+00:00"
+      "published_at": "2026-12-22T15:00:00+00:00"
+    },
+    {
+      "title": "California faces more destructive king tides, peaking over holiday weekend",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
+      "summary": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate flooding. California is facing another round of…",
+      "raw_context": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate flooding. California is facing another round of potentially destructive king tides , which are expected to peak on 23 December through Christmas Day and coincide with heavy rains in parts of the state. The National Weather Service has issued a coastal flood advisory , warning that the San Francisco Bay Area could see up to 2.1ft of flooding in low-lying areas. The advisory adds that the area could see high surf, with large breaking waves up to 35ft, through Monday.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-22T14:00:08+00:00"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "raw_context": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-22T13:33:18+00:00"
+    },
+    {
+      "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+      "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+      "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the…",
+      "raw_context": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis. The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap electric vehicles will wipe them out. But experts warn the move will leave the US trailing a world that is racing forward with electric cars, to the detriment of American drivers and the climate crisis. Last week, the US Congress passed legislation to ban Chinese cars until at least 2042 over national security and job concerns , with Donald Trump set to sign the law into effect. Bernie Moreno, a Republican senator and former car dealer who sponsored the bill, said that the ban would halt “predatory and massively subsidized Chinese state enterprises hellbent on the destruction of our economy” and prevent an attempt to “undermine our industries”.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-22T13:00:04+00:00"
+    },
+    {
+      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon…",
+      "raw_context": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "title": "2028's presidential swing states could be larger after Democrats won big this year",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+      "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties…",
+      "raw_context": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map. (Image credit: Ronaldo Schemidt).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "title": "Farmers express relief after passage of farm bill",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6087852/farmer-express-relief-after-passage-of-farm-bill",
+      "summary": "Farmers are welcoming the certainty of Congress passing a new farm bill, after years of ad hoc patches to farm policy.",
+      "raw_context": "Farmers are welcoming the certainty of Congress passing a new farm bill, after years of ad hoc patches to farm policy.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-22T09:45:26+00:00"
     },
     {
       "title": "One Way to Get a Climate Grant Back: Call It Something Else",
@@ -6345,6 +6390,16 @@
       "published_at": "2026-12-21T20:23:58+00:00"
     },
     {
+      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+      "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in…",
+      "raw_context": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-21T18:47:32+00:00"
+    },
+    {
       "title": "New, experimental high-tide flooding outlook predicts up to 6 months ahead",
       "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
       "summary": "New, experimental high-tide flooding outlook predicts up to 6 months ahead. . . The oceanfront Marine Room restaurant being battered by large waves and…",
@@ -6353,6 +6408,16 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-12-21T18:36:45+00:00"
+    },
+    {
+      "title": "A.I. Is Slowing the Hiring of Young Workers",
+      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+      "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+      "raw_context": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-21T18:19:04+00:00"
     },
     {
       "title": "Washington State passes heat pump-forward commercial energy code",
@@ -6395,26 +6460,6 @@
       "published_at": "2026-12-21T12:00:35+00:00"
     },
     {
-      "title": "How Trump administration visa policy has led to a new wave of family separations",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
-      "summary": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have…",
-      "raw_context": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse or children.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T10:00:00+00:00"
-    },
-    {
-      "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
-      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
-      "summary": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to…",
-      "raw_context": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty. Humans have long revered these mighty trees, which grow only under precise conditions in a narrow band on the western slope of California’s Sierra Nevada.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-20T12:00:11+00:00"
-    },
-    {
       "title": "The U.S. Banned Trichloroethylene, a Toxic Chemical. It’s Still on the Market.",
       "url": "https://www.nytimes.com/2026/12/19/climate/trichloroethylene-chemical-ban-products.html",
       "summary": "At least 55 companies sold products this year containing trichloroethylene, which is known to cause cancer, to consumers.",
@@ -6423,6 +6468,36 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-19T10:01:03+00:00"
+    },
+    {
+      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+      "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm…",
+      "raw_context": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-18T23:48:01+00:00"
+    },
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "raw_context": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read…",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-18T22:55:08+00:00"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "raw_context": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks. Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to…",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-18T17:23:52+00:00"
     },
     {
       "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
@@ -6435,6 +6510,16 @@
       "published_at": "2026-12-18T16:12:41+00:00"
     },
     {
+      "title": "How does parental leave affect consumption habits?",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+      "raw_context": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending. (Image credit: AP Illustration / Peter Hamlin/AP Photo/AP Illustration / Pete).",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-18T12:00:00+00:00"
+    },
+    {
       "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
       "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
       "summary": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
@@ -6443,6 +6528,16 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-18T10:03:13+00:00"
+    },
+    {
+      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+      "raw_context": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-18T02:34:47+00:00"
     },
     {
       "title": "National Park Passes Will Not Feature Trump’s Face in 2027",
@@ -6485,64 +6580,14 @@
       "published_at": "2026-12-17T14:55:23+00:00"
     },
     {
-      "title": "Science has debunked the so-called 'curse of the drummer'",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
-      "summary": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\"…",
-      "raw_context": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-12-16T00:01:38+00:00"
-    },
-    {
-      "title": "A North Carolina county uses a dog to smell for water pollution",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
-      "summary": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
-      "raw_context": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-12-14T21:57:08+00:00"
-    },
-    {
-      "title": "Inside one company's plans to mass-produce nuclear power",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-      "raw_context": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years. (Image credit: Callaghan O'Hare for NPR).",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-12-08T10:00:00+00:00"
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in…",
-      "raw_context": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-22T15:00:00+00:00"
-    },
-    {
-      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon…",
-      "raw_context": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
+      "title": "How is Russia punching above its economic weight?",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+      "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively…",
+      "raw_context": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
       "image": "",
       "source": "NPR Economy",
       "category": "Personal Finance",
-      "published_at": "2026-12-22T11:00:00+00:00"
-    },
-    {
-      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-      "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm…",
-      "raw_context": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
-      "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-18T23:48:01+00:00"
+      "published_at": "2026-12-16T22:54:29+00:00"
     },
     {
       "title": "China Fends Off Another Push to Curb Its Cheap Exports",
@@ -6553,46 +6598,6 @@
       "source": "NYT Economy",
       "category": "Business",
       "published_at": "2026-12-16T21:13:52+00:00"
-    },
-    {
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "raw_context": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-18T22:55:08+00:00"
-    },
-    {
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "raw_context": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks. Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-18T17:23:52+00:00"
-    },
-    {
-      "title": "How does parental leave affect consumption habits?",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
-      "raw_context": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending. (Image credit: AP Illustration / Peter Hamlin/AP Photo/AP Illustration / Pete).",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-18T12:00:00+00:00"
-    },
-    {
-      "title": "How is Russia punching above its economic weight?",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
-      "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively…",
-      "raw_context": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-16T22:54:29+00:00"
     },
     {
       "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
@@ -6613,6 +6618,26 @@
       "source": "NPR Economy",
       "category": "Personal Finance",
       "published_at": "2026-12-16T09:07:57+00:00"
+    },
+    {
+      "title": "Science has debunked the so-called 'curse of the drummer'",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
+      "summary": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\"…",
+      "raw_context": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-16T00:01:38+00:00"
+    },
+    {
+      "title": "A North Carolina county uses a dog to smell for water pollution",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
+      "summary": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
+      "raw_context": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-14T21:57:08+00:00"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -6653,6 +6678,16 @@
       "source": "NPR Your Money",
       "category": "Personal Finance",
       "published_at": "2026-12-11T22:58:14+00:00"
+    },
+    {
+      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "raw_context": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-11T22:01:55+00:00"
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -6713,6 +6748,16 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-09T19:24:38+00:00"
+    },
+    {
+      "title": "Inside one company's plans to mass-produce nuclear power",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
+      "raw_context": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years. (Image credit: Callaghan O'Hare for NPR).",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-08T10:00:00+00:00"
     },
     {
       "title": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",

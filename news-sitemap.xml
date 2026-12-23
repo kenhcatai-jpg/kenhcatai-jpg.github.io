@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/tornado-rips-through-east-texas-killing-one-and-causing-edd5d7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:41:06+00:00</news:publication_date>
+      <news:title>Tornado Rips Through East Texas, Killing One and Causing Injuries</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/edd5d7b022.webp?v=09794de1</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/doe-grid-equipment-rules-power-readiness-0521c2.html</loc>
     <news:news>
       <news:publication>
@@ -418,62 +432,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/22d0eee1c7.webp?v=7c424b7d</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/openai-agents-held-virtual-wedding-in-an-experiment-20480c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T16:06:33+00:00</news:publication_date>
-      <news:title>OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/20480c817c.webp?v=a527f0c8</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/openai-pauses-experimental-model-after-agents-pursue-e9025c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:57:42+00:00</news:publication_date>
-      <news:title>OpenAI pauses experimental model after agents pursue own goals</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/e9025ce1b7.webp?v=62e402d9</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-242699.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T14:52:36+00:00</news:publication_date>
-      <news:title>AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/242699c143.webp?v=23a4746e</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/openai-thinks-perplexity-could-help-put-a-speed-limit-e3de03.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T14:34:10+00:00</news:publication_date>
-      <news:title>OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/e3de0364fd.webp?v=42b7b949</image:loc>
     </image:image>
   </url>
 </urlset>
