@@ -840,6 +840,8 @@ def main():
                 elif gen_status.get("reason") != "quota_exhausted":
                     api_errors += 1
             if rep:
+                rep["article_origin"] = "wire_auto"
+                rep["seo_indexable"] = False
                 rep["paragraphs"], inserted_links = inject_contextual_internal_links(
                     item,
                     rep.get("paragraphs") or [],

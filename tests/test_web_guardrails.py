@@ -676,6 +676,139 @@ def parse_it(raw: str) -> dict:
         self.assertIn('"@type": "Person"', sample_art)
         self.assertIn("../about.html#", sample_art)
 
+    def test_wire_noindex_classifier_and_build_article_html_robots(self):
+        wl = {"/articles/gsc-active-sample-123456.html"}
+
+        # Evergreen / Niche / Readiness / Local-Anti -> indexable
+        self.assertEqual(
+            eg.classify_article_indexability(
+                {"url": "https://mwnwire.live/articles/local.html", "category": "Personal Finance"},
+                {"evergreen_seo": {"keyword": "electric bill"}, "schema_type": "Article"},
+                "articles/local.html",
+                whitelist_paths=wl,
+            ),
+            (True, "evergreen_seo"),
+        )
+        self.assertEqual(
+            eg.classify_article_indexability(
+                {"url": "https://mwnwire.live/articles/niche.html", "category": "Readiness"},
+                {"niche_seo": {"cluster": "blackout_72h"}},
+                "articles/niche.html",
+                whitelist_paths=wl,
+            ),
+            (True, "niche_seo"),
+        )
+        self.assertEqual(
+            eg.classify_article_indexability(
+                {"url": "https://example.com/wire-gsc", "category": "Business"},
+                {"article_origin": "wire_auto", "seo_indexable": False},
+                "articles/gsc-active-sample-123456.html",
+                whitelist_paths=wl,
+            ),
+            (True, "gsc_whitelist"),
+        )
+
+        # Legacy pruned noindex always wins even if in whitelist
+        self.assertEqual(
+            eg.classify_article_indexability(
+                {"url": "https://example.com/old", "category": "World"},
+                {"noindex": True},
+                "articles/gsc-active-sample-123456.html",
+                whitelist_paths=wl,
+            ),
+            (False, "legacy_noindex"),
+        )
+
+        # Routine automated wire article -> noindex, follow
+        self.assertEqual(
+            eg.classify_article_indexability(
+                {"url": "https://www.nytimes.com/2026/12/23/business/fed.html", "category": "Business"},
+                {"article_origin": "wire_auto", "seo_indexable": False, "paragraphs": ["Fed report."]},
+                "articles/fed-wire-summary-abcdef.html",
+                whitelist_paths=wl,
+            ),
+            (False, "wire_summary_noindex"),
+        )
+
+        sample_art = {
+            "title": "Fed Holds Rates Steady Amid Inflation Data",
+            "summary": "Federal Reserve officials held interest rates steady while monitoring inflation.",
+            "url": "https://example.com/fed-wire",
+            "source": "NPR Economy",
+            "category": "Business",
+            "published_at": "2026-12-23T12:00:00+00:00",
+        }
+        sample_rep = {
+            "paragraphs": [
+                "Federal Reserve officials left benchmark interest rates unchanged on Wednesday, according to NPR Economy.",
+                "## What Happened",
+                "Policymakers cited steady labor markets and persistent shelter inflation.",
+            ],
+        }
+        html_noindex = bs.build_article_html(sample_art, "fed-wire-abcdef", sample_rep, [], indexable=False)
+        self.assertIn('<meta name="robots" content="noindex, follow" />', html_noindex)
+        html_index = bs.build_article_html(sample_art, "fed-wire-abcdef", sample_rep, [], indexable=True)
+        self.assertIn(
+            '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />',
+            html_index,
+        )
+
+    def test_sitemap_pruned_to_core_pillars_and_gsc_whitelist(self):
+        sm_txt = (REPO_ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        sm_urls = set(re.findall(r"<loc>(https://mwnwire\.live[^<]*)</loc>", sm_txt))
+        nsm_txt = (REPO_ROOT / "news-sitemap.xml").read_text(encoding="utf-8")
+        nsm_urls = set(re.findall(r"<loc>(https://mwnwire\.live[^<]*)</loc>", nsm_txt))
+
+        # Sitemap should be cleanly pruned well below the old 475-URL bloat
+        self.assertLessEqual(len(sm_urls), 180)
+        self.assertGreaterEqual(len(sm_urls), 100)
+
+        # Core pages & pillars retained
+        for core_url in (
+            "https://mwnwire.live/",
+            "https://mwnwire.live/readiness.html",
+            "https://mwnwire.live/alerts.html",
+            "https://mwnwire.live/about.html",
+            "https://mwnwire.live/alerts/texas.html",
+            "https://mwnwire.live/guides/best-72-hour-blackout-power-outage-kit.html",
+            "https://mwnwire.live/articles/doe-grid-equipment-rules-power-readiness-0521c2.html",
+            "https://mwnwire.live/articles/louisiana-meta-data-center-gas-plants-grid-readiness-a59e15.html",
+            "https://mwnwire.live/articles/how-to-make-baby-formula-in-a-power-cut-e71ff7.html",
+            "https://mwnwire.live/articles/how-to-lower-winter-electric-bill-during-cold-snap-551c89.html",
+        ):
+            self.assertIn(core_url, sm_urls, f"Core/pillar URL missing from sitemap.xml: {core_url}")
+
+        wl_paths = eg.load_seo_index_whitelist(REPO_ROOT / "data" / "seo_index_whitelist.json")
+        self.assertGreaterEqual(len(wl_paths), 35)
+
+        arts = json.loads((REPO_ROOT / "data" / "articles.json").read_text(encoding="utf-8"))
+        news_obj = json.loads((REPO_ROOT / "data" / "news.json").read_text(encoding="utf-8"))
+        slugs = json.loads((REPO_ROOT / "data" / "slugs.json").read_text(encoding="utf-8"))
+        news_urls = {a.get("url"): a for a in news_obj.get("articles") or [] if isinstance(a, dict) and a.get("url")}
+
+        wire_checked = 0
+        for u, rep in arts.items():
+            if not isinstance(rep, dict) or rep.get("noindex"):
+                continue
+            rel = slugs.get(u, "")
+            if not rel or u not in news_urls:
+                continue
+            full_u = f"https://mwnwire.live/{rel.lstrip('/')}"
+            is_idx, _ = eg.classify_article_indexability(
+                news_urls[u], rep, rel, whitelist_paths=wl_paths
+            )
+            html_file = REPO_ROOT / rel
+            self.assertTrue(html_file.exists(), f"Missing live HTML file: {rel}")
+            html_txt = html_file.read_text(encoding="utf-8", errors="ignore")
+            m_rob = re.search(r'<meta\s+name="robots"\s+content="([^"]+)"', html_txt, re.I)
+            self.assertIsNotNone(m_rob, f"Missing robots meta in {rel}")
+            if not is_idx:
+                wire_checked += 1
+                self.assertEqual(m_rob.group(1), "noindex, follow", f"Wire article not noindex: {rel}")
+                self.assertNotIn(full_u, sm_urls, f"Wire article leaked into sitemap.xml: {full_u}")
+                self.assertNotIn(full_u, nsm_urls, f"Wire article leaked into news-sitemap.xml: {full_u}")
+        self.assertGreaterEqual(wire_checked, 200)
+
 
 if __name__ == "__main__":
     unittest.main()

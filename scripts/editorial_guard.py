@@ -6,6 +6,7 @@ import time
 import urllib.error
 import urllib.request
 from datetime import datetime
+from pathlib import Path
 
 BANNED_AI_PHRASES = (
     "delve", "delves", "delving", "tapestry", "testament", "pivotal",
@@ -1346,3 +1347,84 @@ def mark_article_noindex(
     rep["noindex"] = True
     rep["noindex_reason"] = str(reason or "pruned")
     return True
+
+
+DEFAULT_SEO_INDEX_WHITELIST_PATH = Path("data/seo_index_whitelist.json")
+_LOCAL_ANTI_ORIGINS = frozenset({"local_anti", "evergreen_seo", "niche_seo", "pillar"})
+
+
+def normalize_article_path(path_or_url: str) -> str:
+    """Normalize a local or absolute article URL/path to '/articles/<slug>.html'."""
+    raw = str(path_or_url or "").strip()
+    if not raw:
+        return ""
+    if "://" in raw:
+        after_scheme = raw.split("://", 1)[1]
+        raw = "/" + after_scheme.split("/", 1)[1] if "/" in after_scheme else "/"
+    raw = raw.split("?", 1)[0].split("#", 1)[0].strip()
+    if not raw:
+        return ""
+    return "/" + raw.lstrip("/")
+
+
+def load_seo_index_whitelist(path: Path | None = None) -> set[str]:
+    """Load static GSC-active /articles/*.html whitelist paths without cross-repo or API calls."""
+    target = path or DEFAULT_SEO_INDEX_WHITELIST_PATH
+    if not target.exists():
+        return set()
+    try:
+        data = json.loads(target.read_text(encoding="utf-8-sig"))
+    except Exception:
+        return set()
+    raw_items = data.get("paths") if isinstance(data, dict) else data
+    if not isinstance(raw_items, list):
+        return set()
+    out: set[str] = set()
+    for item in raw_items:
+        norm = normalize_article_path(str(item or ""))
+        if norm.startswith("/articles/") and norm.endswith(".html"):
+            out.add(norm)
+    return out
+
+
+def is_pillar_or_evergreen_article(article: dict | None, rep: dict | None = None) -> tuple[bool, str]:
+    """Return (True, reason) for Evergreen/Niche/Readiness/local-Anti pillar articles."""
+    art = article if isinstance(article, dict) else {}
+    rep_obj = rep if isinstance(rep, dict) else {}
+    if rep_obj.get("evergreen_seo"):
+        return True, "evergreen_seo"
+    if rep_obj.get("niche_seo"):
+        return True, "niche_seo"
+    if str(rep_obj.get("schema_type") or "").strip() == "Article":
+        return True, "schema_article"
+    cat = str(art.get("category") or rep_obj.get("category") or "").strip().lower()
+    if cat == "readiness":
+        return True, "readiness_pillar"
+    art_url = str(art.get("url") or "").strip().lower()
+    if art_url.startswith("https://mwnwire.live/") or art_url.startswith("http://mwnwire.live/"):
+        return True, "local_anti_seo"
+    origin = str(rep_obj.get("article_origin") or "").strip().lower()
+    if origin in _LOCAL_ANTI_ORIGINS:
+        return True, "local_anti_origin"
+    return False, ""
+
+
+def classify_article_indexability(
+    article: dict | None,
+    rep: dict | None,
+    rel_path: str = "",
+    whitelist_paths: set[str] | None = None,
+) -> tuple[bool, str]:
+    """Classify whether an article gets 'index, follow' + sitemap inclusion or 'noindex, follow'."""
+    rep_obj = rep if isinstance(rep, dict) else {}
+    if rep_obj.get("noindex"):
+        return False, "legacy_noindex"
+    is_pillar, reason = is_pillar_or_evergreen_article(article, rep_obj)
+    if is_pillar:
+        return True, reason
+    norm_path = normalize_article_path(rel_path)
+    if whitelist_paths and norm_path and norm_path in whitelist_paths:
+        return True, "gsc_whitelist"
+    if rep_obj.get("seo_indexable") is True:
+        return True, "explicit_indexable"
+    return False, "wire_summary_noindex"

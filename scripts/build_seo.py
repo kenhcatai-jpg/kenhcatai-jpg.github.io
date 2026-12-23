@@ -692,6 +692,8 @@ def build_article_html(
     rep: dict | None,
     related: list[tuple[dict, str]],
     cluster_siblings: list[tuple[dict, str]] | None = None,
+    *,
+    indexable: bool = True,
 ) -> str:
     url = f"{BASE_URL}/articles/{slug}.html"
     raw_byline = rep.get("byline", "MWN News Desk") if rep else "MWN News Desk"
@@ -1098,12 +1100,17 @@ def build_article_html(
         else ""
     )
 
+    robots_content = (
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        if indexable
+        else "noindex, follow"
+    )
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="robots" content="{robots_content}" />
   <title>{esc(doc_title)}</title>
   <meta name="description" content="{esc(meta_desc)}" />
   <link rel="canonical" href="{esc(url)}" />
@@ -1797,16 +1804,47 @@ def main():
     for c_idx, (ca, _) in enumerate(selected):
         by_cat.setdefault(ca.get("category", ""), []).append(c_idx)
 
+    whitelist_paths = eg.load_seo_index_whitelist()
+    indexed_selected: list[tuple[dict, str]] = []
+    indexed_pos_by_slug: dict[str, int] = {}
+    for a, slug in selected:
+        is_idx, _ = eg.classify_article_indexability(
+            a,
+            reports.get(a["url"]),
+            f"articles/{slug}.html",
+            whitelist_paths=whitelist_paths,
+        )
+        if is_idx:
+            indexed_pos_by_slug[slug] = len(indexed_selected)
+            indexed_selected.append((a, slug))
+
+    indexed_by_cat: dict[str, list[int]] = {}
+    for ic_idx, (ca, _) in enumerate(indexed_selected):
+        indexed_by_cat.setdefault(ca.get("category", ""), []).append(ic_idx)
+
     written_html = 0
     for idx, (a, slug) in enumerate(selected):
-        related = select_related_articles(selected, idx, by_cat, count=4)
+        is_idx = slug in indexed_pos_by_slug
+        if is_idx:
+            related = select_related_articles(
+                indexed_selected, indexed_pos_by_slug[slug], indexed_by_cat, count=4
+            )
+        else:
+            related = select_related_articles(selected, idx, by_cat, count=4)
         cluster_sibs: list[tuple[dict, str]] = []
         if (a.get("category") or "").strip().lower() == "readiness":
             cid = infer_readiness_cluster(a.get("title", ""), a.get("summary", ""), reports.get(a["url"]))
             cluster_sibs = [(ra, rs) for ra, rs in readiness_by_cluster.get(cid, []) if rs != slug]
         if _write_if_changed(
             out_dir / f"{slug}.html",
-            build_article_html(a, slug, reports.get(a["url"]), related, cluster_siblings=cluster_sibs),
+            build_article_html(
+                a,
+                slug,
+                reports.get(a["url"]),
+                related,
+                cluster_siblings=cluster_sibs,
+                indexable=is_idx,
+            ),
         ):
             written_html += 1
 
@@ -1870,7 +1908,7 @@ def main():
             f"  <url><loc>{BASE_URL}/alerts/{esc(state_file.name)}</loc><lastmod>{esc(lm)}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>"
         )
     news_urls_xml = []
-    for a, slug in selected:
+    for a, slug in indexed_selected:
         lastmod = a.get("published_at") or now_iso
         rep_obj = reports.get(a["url"]) or {}
         schema_type = str(rep_obj.get("schema_type") or "NewsArticle").strip()
@@ -1881,7 +1919,8 @@ def main():
             age_hours = (now_dt - pub_dt).total_seconds() / 3600.0
         except Exception:
             age_hours = 9999.0
-        if schema_type != "Article" and age_hours <= 48.0 and len(news_urls_xml) < 1000:
+        is_pillar, _ = eg.is_pillar_or_evergreen_article(a, rep_obj)
+        if is_pillar and schema_type != "Article" and age_hours <= 48.0 and len(news_urls_xml) < 1000:
             img_loc = a.get("image") or ""
             img_xml = (
                 f"    <image:image>\n"
@@ -1958,7 +1997,10 @@ def main():
     _write_if_changed(Path("feed.xml"), feed_xml)
     _write_if_changed(Path("llms.txt"), build_llms_txt(selected))
     ssr_count = inject_index_ssr(selected, reports)
-    print(f"Built {len(selected)} static SEO HTML pages ({written_html} changed), data/home_feed.json ({len(home_feed['articles'])} items), sitemap.xml, news-sitemap.xml ({len(news_urls_xml)} URLs), robots.txt, feed.xml, llms.txt, and {ssr_count} SSR links in index.html.")
+    print(
+        f"Built {len(selected)} static SEO HTML pages ({written_html} changed, {len(indexed_selected)} indexable in sitemap.xml / {len(urls_xml)} total URLs), "
+        f"data/home_feed.json ({len(home_feed['articles'])} items), news-sitemap.xml ({len(news_urls_xml)} URLs), robots.txt, feed.xml, llms.txt, and {ssr_count} SSR links in index.html."
+    )
 
 
 def inject_index_ssr(selected: list[tuple[dict, str]], reports: dict) -> int:
