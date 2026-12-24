@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-23T22:05:33.592524+00:00",
-  "total": 529,
+  "updated_at": "2026-12-24T00:05:47.519160+00:00",
+  "total": 530,
   "articles": [
+    {
+      "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+      "summary": "The Federal Reserve is expected to respond by raising interest rates again next month.",
+      "raw_context": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
+      "image": "https://mwnwire.live/assets/images/54fbe2a8bf.webp?v=5559e5f7",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-23T23:27:39+00:00",
+      "image_credit": "Photo: geralt / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/dollars-currency-money-us-dollars-499481/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "The Federal Reserve is expected to respond by raising interest rates again next month."
+    },
     {
       "title": "Democrats question legality of Social Security email to retirees",
       "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
@@ -26,11 +41,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-23T20:34:12+00:00",
+      "card_summary": "U.S. consumer prices rose 3.8 percent in November from a year earlier, keeping financial pressure on American households, according to NYT Business.",
       "image_credit": "Photo: ElasticComputeFarm / Pixabay",
       "image_source_url": "https://pixabay.com/photos/supermarket-stalls-coolers-market-949913/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "U.S. consumer prices rose 3.8 percent in November from a year earlier, keeping financial pressure on American households, according to NYT Business."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Tornado Rips Through East Texas, Killing One and Causing Injuries",
@@ -80,11 +95,23 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-23T16:01:45+00:00",
+      "card_summary": "Utility company PPL and grid software provider Camus Energy have partnered to deploy flexible interconnection for data centers, according to Utility Dive.",
       "image_credit": "Photo: Jihara19 / Openverse (CC BY-SA)",
       "image_source_url": "https://commons.wikimedia.org/w/index.php?curid=124292102",
       "image_license_name": "CC BY-SA",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "card_summary": "Utility company PPL and grid software provider Camus Energy have partnered to deploy flexible interconnection for data centers, according to Utility Dive."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
+      "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
+      "summary": "The shift highlights how quickly defensive software can become an offensive weapon.",
+      "raw_context": "A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.",
+      "image": "https://mwnwire.live/assets/images/bddfb2fb09.webp?v=68b1b610",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T15:26:46+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@flyd2069?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">FlyD</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "The shift highlights how quickly defensive software can become an offensive weapon."
     },
     {
       "title": "A New Orleans backyard staple, almost erased by Hurricane Katrina, stages a comeback",
@@ -5827,6 +5854,166 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Aron Kay Has Died. He Took Aim at the Powerful — With Pies.",
+      "url": "https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html",
+      "summary": "He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.",
+      "raw_context": "He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T00:03:22+00:00"
+    },
+    {
+      "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+      "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+      "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by…",
+      "raw_context": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T00:00:11+00:00"
+    },
+    {
+      "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+      "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+      "summary": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
+      "raw_context": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T23:42:10+00:00"
+    },
+    {
+      "title": "Volunteers in Georgia help parents with gifts to give",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6077490/volunteers-in-georgia-help-parents-with-gifts-to-give",
+      "summary": "To help ease the stress of Christmas shopping, dozens of volunteers with one organization in Atlanta get together, every year, to create a version of…",
+      "raw_context": "To help ease the stress of Christmas shopping, dozens of volunteers with one organization in Atlanta get together, every year, to create a version of Santa's Workshop for local families.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T23:35:52+00:00"
+    },
+    {
+      "title": "The pros and cons of using AI for personal finances",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6085472/the-pros-and-cons-of-using-ai-for-personal-finances",
+      "summary": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
+      "raw_context": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-23T23:04:13+00:00"
+    },
+    {
+      "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+      "summary": "To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at…",
+      "raw_context": "To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T23:02:46+00:00"
+    },
+    {
+      "title": "MLB defends push for salary caps in letter to Congress",
+      "url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/",
+      "summary": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight…",
+      "raw_context": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight with players.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T22:56:40+00:00"
+    },
+    {
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian…",
+      "raw_context": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-23T22:46:32+00:00"
+    },
+    {
+      "title": "U.S. and China Extend Trade Truce to July",
+      "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+      "summary": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on…",
+      "raw_context": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T22:40:21+00:00"
+    },
+    {
+      "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
+      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and…",
+      "raw_context": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T22:24:00+00:00"
+    },
+    {
+      "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
+      "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
+      "summary": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date…",
+      "raw_context": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T22:22:33+00:00"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "raw_context": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-23T22:19:38+00:00"
+    },
+    {
+      "title": "Another Prosecution of ICE Protesters Collapses, This Time in Spokane",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html",
+      "summary": "A federal judge tossed out the convictions of two demonstrators in Washington and ordered a new trial for a third, agreeing the prosecutions had violated…",
+      "raw_context": "A federal judge tossed out the convictions of two demonstrators in Washington and ordered a new trial for a third, agreeing the prosecutions had violated the First Amendment.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T22:11:50+00:00"
+    },
+    {
+      "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
+      "url": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
+      "summary": "A season of downtime might make you nostalgic for predigital holiday activities.",
+      "raw_context": "A season of downtime might make you nostalgic for predigital holiday activities.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-23T22:11:46+00:00"
+    },
+    {
+      "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
+      "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
+      "summary": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been…",
+      "raw_context": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T22:09:07+00:00"
+    },
+    {
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "summary": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy…",
+      "raw_context": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-23T22:02:22+00:00"
+    },
+    {
       "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
       "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
       "summary": "Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco…",
@@ -5847,26 +6034,6 @@
       "published_at": "2026-12-23T21:56:20+00:00"
     },
     {
-      "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
-      "url": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
-      "summary": "A season of downtime might make you nostalgic for predigital holiday activities.",
-      "raw_context": "A season of downtime might make you nostalgic for predigital holiday activities.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-23T21:52:32+00:00"
-    },
-    {
-      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-      "summary": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy…",
-      "raw_context": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T21:51:25+00:00"
-    },
-    {
       "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
       "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
       "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded. Millions of Californians are bracing for a major…",
@@ -5877,26 +6044,6 @@
       "published_at": "2026-12-23T21:46:48+00:00"
     },
     {
-      "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
-      "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
-      "summary": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date…",
-      "raw_context": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T21:45:30+00:00"
-    },
-    {
-      "title": "MLB defends push for salary caps in letter to Congress",
-      "url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/",
-      "summary": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight…",
-      "raw_context": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight with players.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T21:28:00+00:00"
-    },
-    {
       "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
       "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
       "summary": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress…",
@@ -5905,16 +6052,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-23T21:07:45+00:00"
-    },
-    {
-      "title": "Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-      "summary": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive…",
-      "raw_context": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T20:57:06+00:00"
     },
     {
       "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
@@ -5935,16 +6072,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-23T20:11:55+00:00"
-    },
-    {
-      "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
-      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and…",
-      "raw_context": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T19:59:00+00:00"
     },
     {
       "title": "UAE investors pull stake in Trump family crypto company",
@@ -5977,16 +6104,6 @@
       "published_at": "2026-12-23T19:14:27+00:00"
     },
     {
-      "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
-      "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
-      "summary": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
-      "raw_context": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T19:00:42+00:00"
-    },
-    {
       "title": "EPA sensors likely missed Iowa lead azide plume, scientists say",
       "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
       "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the…",
@@ -6005,16 +6122,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-23T18:51:10+00:00"
-    },
-    {
-      "title": "Woman and her dogs rescued after 2 days stuck in car in snow",
-      "url": "https://www.cbsnews.com/news/washington-woman-dogs-rescued-snow-car/",
-      "summary": "A woman and her dogs were rescued in Washington state this week, two days after they became stranded in the woman's car, which was trapped in heavy snow.",
-      "raw_context": "A woman and her dogs were rescued in Washington state this week, two days after they became stranded in the woman's car, which was trapped in heavy snow.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T18:40:00+00:00"
     },
     {
       "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
@@ -6037,36 +6144,6 @@
       "published_at": "2026-12-23T16:43:29+00:00"
     },
     {
-      "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
-      "summary": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s…",
-      "raw_context": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T16:24:24+00:00"
-    },
-    {
-      "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-      "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-      "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by…",
-      "raw_context": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T15:59:18+00:00"
-    },
-    {
-      "title": "Ways to keep heating costs down this winter",
-      "url": "https://www.cbsnews.com/video/ways-to-keep-heating-costs-down-this-winter/",
-      "summary": "While oil costs have dropped in recent weeks, winter weather has arrived with higher heating bills not far behind. Ash-har Quraishi reports on ways to…",
-      "raw_context": "While oil costs have dropped in recent weeks, winter weather has arrived with higher heating bills not far behind. Ash-har Quraishi reports on ways to keep costs down this season.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T15:54:53+00:00"
-    },
-    {
       "title": "Season’s Greetings! With an Assist From A.I.",
       "url": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
       "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
@@ -6087,16 +6164,6 @@
       "published_at": "2026-12-23T15:37:13+00:00"
     },
     {
-      "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
-      "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
-      "summary": "A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.",
-      "raw_context": "A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T15:26:46+00:00"
-    },
-    {
       "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
       "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations…",
@@ -6115,26 +6182,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-23T15:09:16+00:00"
-    },
-    {
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian…",
-      "raw_context": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually powerful El Niño. In Bolivia, thirty-six workers are believed to have been trapped, and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital La Paz.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-23T14:57:51+00:00"
-    },
-    {
-      "title": "Police Use of Force on Students Surges in Houston School District",
-      "url": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
-      "summary": "The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.",
-      "raw_context": "The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T14:22:06+00:00"
     },
     {
       "title": "Robert Eisenman, Who Helped Unlock the Dead Sea Scrolls, Dies at 89",
@@ -6192,8 +6239,8 @@
       "summary": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
       "raw_context": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-23T10:02:41+00:00"
     },
     {
@@ -6425,16 +6472,6 @@
       "source": "NPR Science",
       "category": "Earth",
       "published_at": "2026-12-21T22:18:54+00:00"
-    },
-    {
-      "title": "2026: The images that stayed with us",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-      "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the…",
-      "raw_context": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them. (Image credit: Ashlee Rezin).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-21T20:36:21+00:00"
     },
     {
       "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
@@ -6757,16 +6794,6 @@
       "published_at": "2026-12-11T12:00:00+00:00"
     },
     {
-      "title": "Can the lessons of 1929 help us avert another economic crisis?",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
-      "summary": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty.…",
-      "raw_context": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-11T10:00:00+00:00"
-    },
-    {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
@@ -6855,16 +6882,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-11-30T23:29:26+00:00"
-    },
-    {
-      "title": "How to stay safe against deceptive marketing, according to an expert",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058083/how-to-stay-safe-against-deceptive-marketing-according-to-an-expert",
-      "summary": "NPR's Sacha Pfeiffer speaks with Bonnie Patten, executive director of Truth in Advertising, on one of the biggest online shopping days of the year.",
-      "raw_context": "NPR's Sacha Pfeiffer speaks with Bonnie Patten, executive director of Truth in Advertising, on one of the biggest online shopping days of the year.",
-      "image": "",
-      "source": "NPR Your Money",
-      "category": "Personal Finance",
-      "published_at": "2026-11-30T23:03:36+00:00"
     },
     {
       "title": "Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans",
