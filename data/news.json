@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:05:37.345023+00:00",
+  "updated_at": "2026-12-24T04:05:43.163040+00:00",
   "total": 530,
   "articles": [
     {
@@ -11,11 +11,11 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-24T00:22:59+00:00",
+      "card_summary": "A massive winter storm is disrupting holiday travel for millions of Americans across the country, according to CBS News.",
       "image_credit": "Photo: JerzyGórecki / Pixabay",
       "image_source_url": "https://pixabay.com/photos/weather-ice-blizzard-plow-way-3920570/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "A massive winter storm is disrupting holiday travel for millions of Americans across the country, according to CBS News."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
@@ -33,6 +33,21 @@
       "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "Sam Altman is calling on Washington to create a new federal agency dedicated to artificial intelligence oversight, according to TechCrunch AI.",
+      "raw_context": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "image": "https://mwnwire.live/assets/images/624ad9a827.webp?v=5df73a69",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-23T22:19:38+00:00",
+      "image_credit": "Photo: 首相官邸ホームページ / Office of the Prime Minister / Wikimedia Commons (CC BY 4.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg",
+      "image_license_name": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "card_summary": "Sam Altman is calling on Washington to create a new federal agency dedicated to artificial intelligence oversight, according to TechCrunch AI."
+    },
+    {
       "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
       "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
       "summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
@@ -41,11 +56,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-23T22:02:22+00:00",
+      "card_summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
       "image_credit": "Photo: jurvetson / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/44124348109@N01/33486317334",
       "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "card_summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains."
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
       "title": "Democrats question legality of Social Security email to retirees",
@@ -70,12 +85,24 @@
       "image": "https://mwnwire.live/assets/images/c5b09ad97d.webp?v=80e224e0",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-23T20:34:12+00:00",
+      "published_at": "2026-12-23T20:34:13+00:00",
       "card_summary": "U.S. consumer prices rose 3.8 percent in November from a year earlier, keeping financial pressure on American households, according to NYT Business.",
       "image_credit": "Photo: ElasticComputeFarm / Pixabay",
       "image_source_url": "https://pixabay.com/photos/supermarket-stalls-coolers-market-949913/",
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
+      "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
+      "summary": "The release highlights five practical tasks designed to speed up how everyday users navigate Google’s core services.",
+      "raw_context": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
+      "image": "https://mwnwire.live/assets/images/9b376b9b4b.webp?v=87f025ad",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-23T20:11:55+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@growtika?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Growtika</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "The release highlights five practical tasks designed to speed up how everyday users navigate Google’s core services."
     },
     {
       "title": "Tornado Rips Through East Texas, Killing One and Causing Injuries",
@@ -5884,6 +5911,26 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
+      "summary": "A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments…",
+      "raw_context": "A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were “based in speculation.”",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T03:27:29+00:00"
+    },
+    {
+      "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
+      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and…",
+      "raw_context": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T02:23:51+00:00"
+    },
+    {
       "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
       "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
       "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by…",
@@ -5922,16 +5969,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-24T01:20:20+00:00"
-    },
-    {
-      "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
-      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and…",
-      "raw_context": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T01:19:39+00:00"
     },
     {
       "title": "Boy organizes toy donations for other children at his former adoption agency",
@@ -6004,16 +6041,6 @@
       "published_at": "2026-12-23T23:04:13+00:00"
     },
     {
-      "title": "MLB defends push for salary caps in letter to Congress",
-      "url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/",
-      "summary": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight…",
-      "raw_context": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight with players.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T22:56:40+00:00"
-    },
-    {
       "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
       "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
       "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian…",
@@ -6042,16 +6069,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-23T22:22:33+00:00"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "raw_context": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-23T22:19:38+00:00"
     },
     {
       "title": "Another Prosecution of ICE Protesters Collapses, This Time in Spokane",
@@ -6114,16 +6131,6 @@
       "published_at": "2026-12-23T21:07:45+00:00"
     },
     {
-      "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.",
-      "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html",
-      "summary": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
-      "raw_context": "Google’s new Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-23T20:11:55+00:00"
-    },
-    {
       "title": "Trump’s Hunt for Immigrant Voter Fraud Slows After Election",
       "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html",
       "summary": "The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks…",
@@ -6142,6 +6149,16 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-23T18:51:10+00:00"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "raw_context": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-23T18:12:10+00:00"
     },
     {
       "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
@@ -6194,16 +6211,6 @@
       "published_at": "2026-12-23T15:15:40+00:00"
     },
     {
-      "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
-      "summary": "With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in…",
-      "raw_context": "With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T15:09:16+00:00"
-    },
-    {
       "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
       "url": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html",
       "summary": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
@@ -6211,7 +6218,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-23T13:38:12+00:00"
+      "published_at": "2026-12-23T13:38:13+00:00"
     },
     {
       "title": "Mistletoe claims world record for largest genome ever assembled",
