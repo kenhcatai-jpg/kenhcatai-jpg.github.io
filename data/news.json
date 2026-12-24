@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-24T08:05:35.538426+00:00",
-  "total": 530,
+  "updated_at": "2026-12-24T10:05:35.627549+00:00",
+  "total": 533,
   "articles": [
+    {
+      "title": "Have You Found These Features in Your Phone’s Web Browser?",
+      "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/have-you-found-these-features-in-your-phones-web-browser.html",
+      "summary": "Accessing these tools requires knowing where the tech giants placed them inside mobile menus.",
+      "raw_context": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+      "image": "https://mwnwire.live/assets/images/95f6d95a32.webp?v=de7553ea",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-24T10:02:21+00:00",
+      "image_credit": "Photo: Pexels / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/electronics-mobile-phone-screen-1868708/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Accessing these tools requires knowing where the tech giants placed them inside mobile menus."
+    },
+    {
+      "title": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
+      "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+      "summary": "The New York Times examined 15 years of civil court filings brought against fraternities and higher education institutions nationwide.",
+      "raw_context": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
+      "image": "https://mwnwire.live/assets/images/ef85805722.webp?v=25327c2a",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T10:00:53+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@kemingt?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Keming Tan</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "The New York Times examined 15 years of civil court filings brought against fraternities and higher education institutions nationwide."
+    },
+    {
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
+      "raw_context": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+      "image": "https://mwnwire.live/assets/images/4804dfdce6.webp?v=3dd0d002",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-24T09:30:50+00:00",
+      "card_summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
+      "image_credit": "Photo: jurvetson / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/44124348109@N01/33486317334",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
     {
       "title": "Winter storm barrels across U.S. ahead of the holidays: Damage, travel impact and forecast",
       "url": "https://www.cbsnews.com/video/winter-storm-barrels-across-us-ahead-holidays-damage-travel-impact-forecast/",
@@ -46,21 +88,6 @@
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg",
       "image_license_name": "CC BY 4.0",
       "image_license_url": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
-      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-      "summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
-      "raw_context": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
-      "image": "https://mwnwire.live/assets/images/4804dfdce6.webp?v=3dd0d002",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T22:02:22+00:00",
-      "card_summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
-      "image_credit": "Photo: jurvetson / Openverse (CC BY)",
-      "image_source_url": "https://www.flickr.com/photos/44124348109@N01/33486317334",
-      "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
       "title": "Democrats question legality of Social Security email to retirees",
@@ -191,11 +218,11 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-23T15:34:13+00:00",
+      "card_summary": "Vistra and Amazon are exploring a 960-MW X-energy small modular reactor deployment in Pennsylvania, according to Utility Dive.",
       "image_credit": "Photo: JL Johnson // User47.com / Openverse (CC BY-SA)",
       "image_source_url": "https://www.flickr.com/photos/37569637@N07/7145287481",
       "image_license_name": "CC BY-SA",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "card_summary": "Vistra and Amazon are exploring a 960-MW X-energy small modular reactor deployment in Pennsylvania, according to Utility Dive."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
     },
     {
       "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
@@ -233,8 +260,8 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-23T12:50:43+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@janilson_oficial?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">janilson furtado</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "PJM Interconnection had previously signaled that standard grid reliability targets might not be met during its latest procurement process."
+      "card_summary": "PJM Interconnection had previously signaled that standard grid reliability targets might not be met during its latest procurement process.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@janilson_oficial?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">janilson furtado</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "New DOE Grid Equipment Rules Could Slow U.S. Power Buildout and Raise Outage Risks",
@@ -5962,6 +5989,106 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese…",
+      "raw_context": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-24T10:01:13+00:00"
+    },
+    {
+      "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+      "summary": "Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.",
+      "raw_context": "Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T10:00:58+00:00"
+    },
+    {
+      "title": "In 2027, Record Your Customer Service Calls to Avoid Travel Hiccups",
+      "url": "https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html",
+      "summary": "This year, readers complained about conversations with cruise lines, hotels, airlines and more, but had no proof of what anyone said. Let’s try something…",
+      "raw_context": "This year, readers complained about conversations with cruise lines, hotels, airlines and more, but had no proof of what anyone said. Let’s try something new.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-24T10:00:14+00:00"
+    },
+    {
+      "title": "What's open and closed on Christmas Eve 2026?",
+      "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
+      "summary": "Most grocery stores and retailers are open on Christmas Eve, although some businesses may have reduced hours. Here's what to know.",
+      "raw_context": "Most grocery stores and retailers are open on Christmas Eve, although some businesses may have reduced hours. Here's what to know.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T10:00:09+00:00"
+    },
+    {
+      "title": "A deaf Santa helps deaf children feel like part of their families' Christmas traditions",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+      "summary": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make…",
+      "raw_context": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T09:47:37+00:00"
+    },
+    {
+      "title": "How this year's spending compares to previous years and predictions for the future",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+      "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+      "raw_context": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-24T09:46:52+00:00"
+    },
+    {
+      "title": "Economist discusses the record spending expected this holiday season",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+      "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer…",
+      "raw_context": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-24T09:46:41+00:00"
+    },
+    {
+      "title": "Psychologist discusses the science behind nostalgia",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6080234/psychologist-discusses-the-science-behind-nostalgia",
+      "summary": "NPR's Leila Fadel speaks with existential psychologist Clay Routledge about nostalgia and the holidays.",
+      "raw_context": "NPR's Leila Fadel speaks with existential psychologist Clay Routledge about nostalgia and the holidays.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T09:45:52+00:00"
+    },
+    {
+      "title": "Diesel falls below $5 a gallon for the first time in months",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+      "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
+      "raw_context": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now? (Image credit: Joe Raedle).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T08:43:50+00:00"
+    },
+    {
+      "title": "Curb chemicals linked to infertility, cancer and brain damage, UN urges",
+      "url": "https://www.theguardian.com/business/2026/dec/24/endocrine-disrupting-chemicals-infertility-cancer-brain-damage-children-un-report",
+      "summary": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chief. The UN environment chief has called for urgent…",
+      "raw_context": "Endocrine-disrupting chemicals are having disastrous impact on human health, says UN environment chief. The UN environment chief has called for urgent action to curb the production of chemicals that are harming fertility, causing cancer and damaging children’s brains by disrupting the balance of our hormones. Inger Andersen, the director of the UN Environment Programme (Unep), said there was clear evidence that such chemicals, which have been manufactured on a massive scale, were having disastrous effects on human and environmental health.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-24T08:00:55+00:00"
+    },
+    {
       "title": "U.S. and China Extend Trade Truce to July",
       "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
       "summary": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
@@ -5999,7 +6126,7 @@
       "image": "",
       "source": "NYT Tech",
       "category": "Innovation",
-      "published_at": "2026-12-24T04:48:43+00:00"
+      "published_at": "2026-12-24T04:48:44+00:00"
     },
     {
       "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
@@ -6102,16 +6229,6 @@
       "published_at": "2026-12-24T00:12:48+00:00"
     },
     {
-      "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-      "summary": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal…",
-      "raw_context": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T00:05:57+00:00"
-    },
-    {
       "title": "Volunteers in Georgia help parents with gifts to give",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6077490/volunteers-in-georgia-help-parents-with-gifts-to-give",
       "summary": "To help ease the stress of Christmas shopping, dozens of volunteers with one organization in Atlanta get together, every year, to create a version of…",
@@ -6130,16 +6247,6 @@
       "source": "NPR Your Money",
       "category": "Personal Finance",
       "published_at": "2026-12-23T23:04:13+00:00"
-    },
-    {
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian…",
-      "raw_context": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced. Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-23T22:46:32+00:00"
     },
     {
       "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
@@ -6239,7 +6346,7 @@
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-23T17:22:47+00:00"
+      "published_at": "2026-12-23T17:22:48+00:00"
     },
     {
       "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
@@ -6250,36 +6357,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-23T15:15:40+00:00"
-    },
-    {
-      "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
-      "url": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html",
-      "summary": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
-      "raw_context": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T13:38:13+00:00"
-    },
-    {
-      "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
-      "url": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
-      "summary": "What led Paul Weiss, a law firm that once prided itself on left-leaning pro bono work, to capitulate under the Trump administration’s retribution campaign?",
-      "raw_context": "What led Paul Weiss, a law firm that once prided itself on left-leaning pro bono work, to capitulate under the Trump administration’s retribution campaign?",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T11:00:25+00:00"
-    },
-    {
-      "title": "5 Warm Weather Hotels Where You Can Escape the Cold",
-      "url": "https://www.nytimes.com/2026/12/23/travel/hotels-winter-escape-warm-climate.html",
-      "summary": "From Florida to Bali, these new or newly expanded retreats offer beaches, adventure and much more.",
-      "raw_context": "From Florida to Bali, these new or newly expanded retreats offer beaches, adventure and much more.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-23T10:03:25+00:00"
     },
     {
       "title": "Inside Elon Musk’s Relationship With Jensen Huang",
@@ -6422,16 +6499,6 @@
       "published_at": "2026-12-22T16:41:50+00:00"
     },
     {
-      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-      "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
-      "raw_context": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it. (Image credit: Mandel Ngan).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T15:48:40+00:00"
-    },
-    {
       "title": "Are we in the middle of the next crypto war?",
       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
       "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in…",
@@ -6480,26 +6547,6 @@
       "source": "NPR Economy",
       "category": "Personal Finance",
       "published_at": "2026-12-22T11:00:00+00:00"
-    },
-    {
-      "title": "2028's presidential swing states could be larger after Democrats won big this year",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
-      "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties…",
-      "raw_context": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map. (Image credit: Ronaldo Schemidt).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T10:00:00+00:00"
-    },
-    {
-      "title": "Farmers express relief after passage of farm bill",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6087852/farmer-express-relief-after-passage-of-farm-bill",
-      "summary": "Farmers are welcoming the certainty of Congress passing a new farm bill, after years of ad hoc patches to farm policy.",
-      "raw_context": "Farmers are welcoming the certainty of Congress passing a new farm bill, after years of ad hoc patches to farm policy.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-22T09:45:26+00:00"
     },
     {
       "title": "One Way to Get a Climate Grant Back: Call It Something Else",
@@ -6810,16 +6857,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-11T21:21:37+00:00"
-    },
-    {
-      "title": "Will this law lower your electricity bill?",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-      "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you…",
-      "raw_context": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money? (Image credit: Ted Shaffrey/AP).",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-11T12:00:00+00:00"
     },
     {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
