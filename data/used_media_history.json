@@ -1,41 +1,5 @@
 [
   {
-    "url": "antigravity://7058b70e45",
-    "key": "7058b70e45",
-    "sha256": "54998f5f343c25fb1448662549813eef663afa2257868419c9fcec1302886cd7",
-    "out_sha256": "",
-    "dhash": 15477408248061851708,
-    "ts": 1797503612,
-    "article_id": "7058b70e45"
-  },
-  {
-    "url": "https://pixabay.com/photos/mumbai-india-the-central-bank-4660039/",
-    "key": "pixabay.com/photos/mumbai-india-the-central-bank-4660039",
-    "sha256": "7535859e62a63e0149268a4df1412d89b0ae6253dcd62c725f41f67aa93a0ad1",
-    "out_sha256": "bacf888ce6836d57f0d170e91f0d8b1e93917a317ac0e08d2cc5a70a8abf841c",
-    "dhash": 9954123849568995824,
-    "ts": 1797509252,
-    "article_id": "28e69c6fc4"
-  },
-  {
-    "url": "https://pixabay.com/get/g178720403f52d5ef7443e879e812e6ffd6953c87de36fed44a6b4ad463ac3e28c4948825bb5a764457294c8814927a53571de57320cc0424808097f93d62ad5d_1280.jpg",
-    "key": "pixabay.com/get/g178720403f52d5ef7443e879e812e6ffd6953c87de36fed44a6b4ad463ac3e28c4948825bb5a764457294c8814927a53571de57320cc0424808097f93d62ad5d_1280.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1797509252,
-    "article_id": ""
-  },
-  {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1280px-Howard_Lutnick_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "key": "thumb.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg",
-    "sha256": "fc3f1553ee3a4e9eee108a8233d8f90bfe7c3fe8744b0acf35a49e4061cf847b",
-    "out_sha256": "b8854e237db5aa75830dd6ece7cb255ed729d2a9b118c8dc88b54612eb076a30",
-    "dhash": 16341466227277886195,
-    "ts": 1797509270,
-    "article_id": "97bc5f2a36"
-  },
-  {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "key": "thumb.wikimedia.org/wikipedia/commons/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
     "sha256": "296a6f60b82a96591cd4c71ee1fa7b65475649bfee39a9ee3c5af0c628bac2aa",
@@ -1833,6 +1797,24 @@
     "out_sha256": "",
     "dhash": null,
     "ts": 1798106936,
+    "article_id": ""
+  },
+  {
+    "url": "https://unsplash.com/photos/observatory-domes-under-the-milky-way-at-night-Xsva3kxJ6mw",
+    "key": "unsplash.com/photos/observatory-domes-under-the-milky-way-at-night-Xsva3kxJ6mw",
+    "sha256": "0ba1323360ce6f9c19d743a1224bd5c4429739bde1f7f4171ec8ac0f315ea762",
+    "out_sha256": "cac6d894d2210cc334bbe0048b4f0c1621ea520af2f5cce5f581561f6a93577f",
+    "dhash": 14539960427224824056,
+    "ts": 1798114203,
+    "article_id": "b40d1382e1"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1759772082797-6c5fef25a39c?ixid=M3wxMTU1OTcyfDB8MXxzZWFyY2h8MXx8YXN0cm9ub215JTIwdGVsZXNjb3BlJTIwb2JzZXJ2YXRvcnl8ZW58MXwwfHx8MTc5ODExNDE4MHww&ixlib=rb-4.1.0&w=1400&fit=max&q=85&fm=jpg",
+    "key": "images.unsplash.com/photo-1759772082797-6c5fef25a39c",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1798114203,
     "article_id": ""
   }
 ]

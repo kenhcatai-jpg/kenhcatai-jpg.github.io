@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-24T10:05:35.627549+00:00",
-  "total": 533,
+  "updated_at": "2026-12-24T12:05:43.597140+00:00",
+  "total": 535,
   "articles": [
+    {
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
+      "raw_context": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+      "image": "https://mwnwire.live/assets/images/4804dfdce6.webp?v=3dd0d002",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-24T11:09:16+00:00",
+      "card_summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
+      "image_credit": "Photo: jurvetson / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/44124348109@N01/33486317334",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
     {
       "title": "Have You Found These Features in Your Phone’s Web Browser?",
       "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/have-you-found-these-features-in-your-phones-web-browser.html",
@@ -18,6 +33,18 @@
       "card_summary": "Accessing these tools requires knowing where the tech giants placed them inside mobile menus."
     },
     {
+      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "summary": "The night sky over American communities could change dramatically if SpaceX launches 1 million AI data centers into orbit, according to NPR Science.",
+      "raw_context": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse. (Image credit: Borlaff, Marcum, Howell).",
+      "image": "https://mwnwire.live/assets/images/b40d1382e1.webp?v=ea4d281d",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-24T10:01:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@evgenit?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Evgeni Tcherkasski</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "The night sky over American communities could change dramatically if SpaceX launches 1 million AI data centers into orbit, according to NPR Science."
+    },
+    {
       "title": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
       "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
       "summary": "The New York Times examined 15 years of civil court filings brought against fraternities and higher education institutions nationwide.",
@@ -26,23 +53,8 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-24T10:00:53+00:00",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@kemingt?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Keming Tan</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
-      "card_summary": "The New York Times examined 15 years of civil court filings brought against fraternities and higher education institutions nationwide."
-    },
-    {
-      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-      "summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
-      "raw_context": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
-      "image": "https://mwnwire.live/assets/images/4804dfdce6.webp?v=3dd0d002",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-24T09:30:50+00:00",
-      "card_summary": "The decision highlights how private tech infrastructure shapes geopolitical conflicts and defense supply chains.",
-      "image_credit": "Photo: jurvetson / Openverse (CC BY)",
-      "image_source_url": "https://www.flickr.com/photos/44124348109@N01/33486317334",
-      "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+      "card_summary": "The New York Times examined 15 years of civil court filings brought against fraternities and higher education institutions nationwide.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@kemingt?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Keming Tan</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
     },
     {
       "title": "Winter storm barrels across U.S. ahead of the holidays: Damage, travel impact and forecast",
@@ -110,7 +122,7 @@
       "summary": "U.S. consumer prices rose 3.8 percent in November from a year earlier, keeping financial pressure on American households, according to NYT Business.",
       "raw_context": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
       "image": "https://mwnwire.live/assets/images/c5b09ad97d.webp?v=80e224e0",
-      "source": "NYT Business",
+      "source": "NYT Economy",
       "category": "Business",
       "published_at": "2026-12-23T20:34:13+00:00",
       "card_summary": "U.S. consumer prices rose 3.8 percent in November from a year earlier, keeping financial pressure on American households, according to NYT Business.",
@@ -5989,6 +6001,66 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "NORAD tracks Santa on his trip around the globe",
+      "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
+      "summary": "NORAD's map is tracking Santa's location on this year's journey from the North Pole to deliver gifts to children around the world.",
+      "raw_context": "NORAD's map is tracking Santa's location on this year's journey from the North Pole to deliver gifts to children around the world.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T11:49:14+00:00"
+    },
+    {
+      "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+      "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+      "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse. Lemmings are…",
+      "raw_context": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse. Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour: large numbers of lemmings suddenly emerging from their sheltered tunnels in the Arctic snow, exposing themselves to freezing temperatures, hungry predators and possible starvation. Prof Rolf Anker Ims at the Arctic University of Norway in Tromsø said: “Nobody has been able to estimate the actual number of lemmings, or the proportion of the population that are involved in this behaviour.” But its association with population crashes suggests that a substantial proportion may be involved.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-24T11:45:47+00:00"
+    },
+    {
+      "title": "Trump signs sweeping 5-year farm bill",
+      "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+      "summary": "The 1,370-page legislation is projected to cost roughly $1.4 trillion over the next decade. It's the first farm bill Congress has passed since 2018.",
+      "raw_context": "The 1,370-page legislation is projected to cost roughly $1.4 trillion over the next decade. It's the first farm bill Congress has passed since 2018.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T11:42:57+00:00"
+    },
+    {
+      "title": "Singapore to Bring Criminal Charges Against Megaspeed",
+      "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+      "summary": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
+      "raw_context": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-24T11:17:28+00:00"
+    },
+    {
+      "title": "A Pilot’s Mystifying Path: From Promising Engineer to Fugitive in Russia",
+      "url": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
+      "summary": "Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return.…",
+      "raw_context": "Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T10:03:13+00:00"
+    },
+    {
+      "title": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
+      "summary": "Groups with names like Draft Beshear and Run Ro! are urging potential Democratic presidential candidates to enter the race. Why anyone needs this is up…",
+      "raw_context": "Groups with names like Draft Beshear and Run Ro! are urging potential Democratic presidential candidates to enter the race. Why anyone needs this is up for debate.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T10:01:36+00:00"
+    },
+    {
       "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
       "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
       "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese…",
@@ -6027,6 +6099,16 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-24T10:00:09+00:00"
+    },
+    {
+      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+      "raw_context": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say. (Image credit: Michael Sohn).",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-24T10:00:00+00:00"
     },
     {
       "title": "A deaf Santa helps deaf children feel like part of their families' Christmas traditions",
@@ -6099,26 +6181,6 @@
       "published_at": "2026-12-24T06:37:53+00:00"
     },
     {
-      "title": "How curious Y-shaped dolosse protect coastlines around the world",
-      "url": "https://www.theguardian.com/news/2026/dec/24/how-curious-y-shaped-dolosse-protect-coastlines-around-the-world",
-      "summary": "Invented in South Africa the 1960s, the blocks pile together and interlock, protecting coastal areas better than traditional sea walls. A jumble of giant…",
-      "raw_context": "Invented in South Africa the 1960s, the blocks pile together and interlock, protecting coastal areas better than traditional sea walls. A jumble of giant Y-shaped concrete blocks looks more like an artwork from Tate Modern than a sea wall. But this curious construction is a more efficient way to protect coastlines from storm waves than traditional coastal defences. A wave hitting a flat wall is reflected, creating turbulence which scours the seabed at the base of the wall, steadily undermining it. This can be prevented by using a wall made of irregular boulders, or rectangular concrete blocks arranged at random angles. These form a porous barrier that disperses the force of the waves. However, extreme storms can roll boulders, or shift blocks out of place, weakening the barrier.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-24T06:00:56+00:00"
-    },
-    {
-      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-      "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt. The pursuit of the world’s “most…",
-      "raw_context": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt. The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions , said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-24T06:00:54+00:00"
-    },
-    {
       "title": "Season’s Greetings! With an Assist From A.I.",
       "url": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
       "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
@@ -6141,12 +6203,12 @@
     {
       "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
       "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and…",
-      "raw_context": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+      "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+      "raw_context": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-24T02:23:51+00:00"
+      "published_at": "2026-12-24T02:23:00+00:00"
     },
     {
       "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
@@ -6177,16 +6239,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-24T01:33:20+00:00"
-    },
-    {
-      "title": "Trump signs sweeping farm bill",
-      "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
-      "summary": "It's the first farm bill to be signed into law since 2018.",
-      "raw_context": "It's the first farm bill to be signed into law since 2018.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T01:20:20+00:00"
     },
     {
       "title": "Boy organizes toy donations for other children at his former adoption agency",
@@ -6279,16 +6331,6 @@
       "published_at": "2026-12-23T22:11:46+00:00"
     },
     {
-      "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
-      "summary": "Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco…",
-      "raw_context": "Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco Rubio anew to run for president.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T21:56:41+00:00"
-    },
-    {
       "title": "Administration Sends Money Meant For Blue-State Water Projects to Florida",
       "url": "https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html",
       "summary": "Democratic lawmakers blasted the shift of hundreds of millions to an Everglades restoration project just after Congress adjourned for the year.",
@@ -6317,16 +6359,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-23T21:07:46+00:00"
-    },
-    {
-      "title": "Trump’s Hunt for Immigrant Voter Fraud Slows After Election",
-      "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html",
-      "summary": "The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks…",
-      "raw_context": "The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks leading up to the midterm elections.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T19:16:08+00:00"
     },
     {
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -6377,16 +6409,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2026-12-23T10:02:16+00:00"
-    },
-    {
-      "title": "Have We Reached the End of Normal?",
-      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-      "raw_context": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-23T10:01:49+00:00"
     },
     {
       "title": "Women are becoming grandmothers later. What that means for families",
@@ -6569,16 +6591,6 @@
       "published_at": "2026-12-21T22:18:54+00:00"
     },
     {
-      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
-      "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in…",
-      "raw_context": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-21T18:47:32+00:00"
-    },
-    {
       "title": "New, experimental high-tide flooding outlook predicts up to 6 months ahead",
       "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
       "summary": "New, experimental high-tide flooding outlook predicts up to 6 months ahead. . . The oceanfront Marine Room restaurant being battered by large waves and…",
@@ -6617,6 +6629,16 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-21T15:42:09+00:00"
+    },
+    {
+      "title": "States will decide if Americans benefit from BAAJA’s clean energy promise",
+      "url": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267/",
+      "summary": ". The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution…",
+      "raw_context": ". The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-21T15:05:16+00:00"
     },
     {
       "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
@@ -6667,6 +6689,16 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-18T17:23:52+00:00"
+    },
+    {
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+      "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
+      "summary": ". The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies…",
+      "raw_context": ". The lawsuit, over a 2.8 GW project, is the fourth New York State has filed contesting the legality of the administration’s deals with energy companies to cancel such projects.",
+      "image": "",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-18T16:12:41+00:00"
     },
     {
       "title": "How does parental leave affect consumption habits?",
@@ -6887,16 +6919,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-09T19:24:38+00:00"
-    },
-    {
-      "title": "Inside one company's plans to mass-produce nuclear power",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-      "raw_context": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years. (Image credit: Callaghan O'Hare for NPR).",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-12-08T10:00:00+00:00"
     },
     {
       "title": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",
