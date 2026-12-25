@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T02:05:35.913521+00:00",
-  "total": 537,
+  "updated_at": "2026-12-25T04:05:28.960786+00:00",
+  "total": 536,
   "articles": [
     {
       "title": "Food banks struggling to keep up with spiking demand",
@@ -11,11 +11,11 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-25T01:09:56+00:00",
+      "card_summary": "Food banks across the United States are struggling to keep pace with a sharp rise in families seeking groceries, according to CBS News.",
       "image_credit": "Photo: Eric Kowal / U.S. DoD / DVIDS",
       "image_source_url": "https://www.dvidshub.net/image/10144779/army-navy-volunteers-package-meals-new-jersey-families-during-army-navy-week",
       "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright",
-      "card_summary": "Food banks across the United States are struggling to keep pace with a sharp rise in families seeking groceries, according to CBS News."
+      "image_license_url": "https://www.dvidshub.net/about/copyright"
     },
     {
       "title": "The effort to revamp the monitoring system for landslide-generated tsunamis in Alaska",
@@ -128,11 +128,26 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-24T14:52:44+00:00",
+      "card_summary": "Industry attorneys, equipment manufacturers, and investor-owned utilities are now weighing how the unfinished framework could affect power-system planning.",
       "image_credit": "Photo: Western Area Power Admin / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/86561000@N05/16323792466",
       "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "card_summary": "Industry attorneys, equipment manufacturers, and investor-owned utilities are now weighing how the unfinished framework could affect power-system planning."
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "summary": "Super Micro long operated as a close partner to Nvidia, packaging advanced processors into commercial servers for buyers around the world.",
+      "raw_context": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "image": "https://mwnwire.live/assets/images/6ce994a017.webp?v=7e1059ba",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-24T12:27:24+00:00",
+      "image_credit": "Photo: heladodementa / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/technology-servers-server-1587673/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Super Micro long operated as a close partner to Nvidia, packaging advanced processors into commercial servers for buyers around the world."
     },
     {
       "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
@@ -727,6 +742,21 @@
       "published_at": "2026-12-21T19:30:00+00:00",
       "card_summary": "Anthropic has released new Sonnet and Opus artificial intelligence models built with enhanced 3D skills, according to TechCrunch AI.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@jakubzerdzicki?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Jakub Żerdzicki</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "A.I. Is Slowing the Hiring of Young Workers",
+      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+      "summary": "Artificial intelligence is slowing the hiring of young workers across the United States, according to NYT Economy.",
+      "raw_context": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+      "image": "https://mwnwire.live/assets/images/0bc62ff87c.webp?v=6b3c9c91",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-21T18:19:04+00:00",
+      "image_credit": "Photo: sasint / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/students-computers-laptops-smiling-1807505/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "Artificial intelligence is slowing the hiring of young workers across the United States, according to NYT Economy."
     },
     {
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -6106,6 +6136,26 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+      "summary": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+      "raw_context": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T02:22:00+00:00"
+    },
+    {
+      "title": "Trump says he will sign export controls bill into law",
+      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+      "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
+      "raw_context": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T02:09:17+00:00"
+    },
+    {
       "title": "Urgent Christmas Eve spacewalk begins space station repair",
       "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
       "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
@@ -6146,16 +6196,6 @@
       "published_at": "2026-12-25T00:59:17+00:00"
     },
     {
-      "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
-      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/",
-      "summary": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations…",
-      "raw_context": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations about the bill because he said it would provoke a large-scale trade war with China. Jonah Kaplan reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-25T00:56:06+00:00"
-    },
-    {
       "title": "Major cross-country Christmas storm snarling holiday travel plans for millions",
       "url": "https://www.cbsnews.com/video/major-cross-country-christmas-storm-snarling-holiday-travel-plans-for-millions/",
       "summary": "A massive cross-country storm has paralyzed holiday travel this Christmas Eve. Lilia Luciano, Ash-har Quraishi and Andrew Kozak have more.",
@@ -6166,16 +6206,6 @@
       "published_at": "2026-12-25T00:55:31+00:00"
     },
     {
-      "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
-      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-      "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
-      "raw_context": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-25T00:47:02+00:00"
-    },
-    {
       "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
       "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
       "summary": "Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.",
@@ -6184,16 +6214,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-24T23:17:53+00:00"
-    },
-    {
-      "title": "U.S. military to provide planes to support Trump's deportation efforts",
-      "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
-      "summary": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
-      "raw_context": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T23:13:00+00:00"
     },
     {
       "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
@@ -6354,16 +6374,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-24T13:00:25+00:00"
-    },
-    {
-      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese…",
-      "raw_context": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-24T12:27:24+00:00"
     },
     {
       "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
@@ -6694,16 +6704,6 @@
       "source": "NOAA News",
       "category": "Earth",
       "published_at": "2026-12-21T18:36:45+00:00"
-    },
-    {
-      "title": "A.I. Is Slowing the Hiring of Young Workers",
-      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-      "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "raw_context": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-21T18:19:04+00:00"
     },
     {
       "title": "Washington State passes heat pump-forward commercial energy code",
