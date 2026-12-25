@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-25T16:05:49.127398+00:00",
-  "total": 547,
+  "updated_at": "2026-12-25T18:05:33.791108+00:00",
+  "total": 548,
   "articles": [
+    {
+      "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+      "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+      "summary": "The storm system moved across the U.S. during a peak holiday travel window, snarling schedules for commuters and families heading to their destinations.",
+      "raw_context": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+      "image": "https://mwnwire.live/assets/images/e5a1966f36.webp?v=20cfa6fc",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T17:07:04+00:00",
+      "card_summary": "The storm system moved across the U.S. during a peak holiday travel window, snarling schedules for commuters and families heading to their destinations.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@aamitg?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Amit Godase</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
     {
       "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
       "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
@@ -11,23 +23,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-25T15:24:11+00:00",
+      "card_summary": "Across the country, financial pressures are reshaping how relatives share roof and board.",
       "image_credit": "Photo: u_c48rf6ybx8 / Pixabay",
       "image_source_url": "https://pixabay.com/photos/happy-family-love-mother-baby-10186546/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Across the country, financial pressures are reshaping how relatives share roof and board."
-    },
-    {
-      "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-      "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-      "summary": "The storm system moved across the U.S. during a peak holiday travel window, snarling schedules for commuters and families heading to their destinations.",
-      "raw_context": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-      "image": "https://mwnwire.live/assets/images/e5a1966f36.webp?v=20cfa6fc",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-25T14:17:36+00:00",
-      "card_summary": "The storm system moved across the U.S. during a peak holiday travel window, snarling schedules for commuters and families heading to their destinations.",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@aamitg?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Amit Godase</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Winter storm hinders travel with snow, rain, flooding",
@@ -38,11 +38,11 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-25T14:08:00+00:00",
+      "card_summary": "The holiday travel push faced immediate disruption as severe weather swept through multiple regions.",
       "image_credit": "Photo: Loco Steve / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/36989019@N08/4351349271",
       "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "card_summary": "The holiday travel push faced immediate disruption as severe weather swept through multiple regions."
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
       "title": "How AI companies can avoid paying their fair share",
@@ -6264,6 +6264,16 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "raw_context": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-11T22:01:55+00:00"
+    },
+    {
       "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
       "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
       "summary": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New…",
@@ -6274,14 +6284,34 @@
       "published_at": "2026-12-25T15:49:03+00:00"
     },
     {
-      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
-      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-      "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of…",
-      "raw_context": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+      "raw_context": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
       "image": "",
-      "source": "NYT Business",
+      "source": "NYT Economy",
       "category": "Business",
-      "published_at": "2026-12-25T15:34:32+00:00"
+      "published_at": "2026-12-18T02:34:47+00:00"
+    },
+    {
+      "title": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
+      "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+      "summary": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and…",
+      "raw_context": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T18:05:03+00:00"
+    },
+    {
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+      "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+      "raw_context": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste. (Image credit: arlutz73/Getty Images).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T17:33:44+00:00"
     },
     {
       "title": "Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore",
@@ -6344,16 +6374,6 @@
       "published_at": "2026-12-25T11:00:51+00:00"
     },
     {
-      "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
-      "url": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
-      "summary": "“You shouldn’t overbeat scrambled eggs.”",
-      "raw_context": "“You shouldn’t overbeat scrambled eggs.”",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-25T11:00:16+00:00"
-    },
-    {
       "title": "Counting Down the Biggest Sports Stories of 2026",
       "url": "https://www.nytimes.com/2026/12/25/us/counting-down-the-biggest-sports-stories-of-2026.html",
       "summary": "Plus, a Charles Barkley preview.",
@@ -6364,16 +6384,6 @@
       "published_at": "2026-12-25T11:00:12+00:00"
     },
     {
-      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-      "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-      "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-      "raw_context": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-25T10:01:22+00:00"
-    },
-    {
       "title": "The NeeDoh-Obsessed Are Swarming Children’s Hospital Gift Shops",
       "url": "https://www.nytimes.com/2026/12/25/us/needoh-squishy-toys-hospital-gift-shops.html",
       "summary": "One shop manager said the hunt for the hugely popular squishy toys on her shelves was “unlike anything I’ve ever experienced.”",
@@ -6382,36 +6392,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-25T10:01:00+00:00"
-    },
-    {
-      "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
-      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
-      "summary": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
-      "raw_context": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-25T10:00:54+00:00"
-    },
-    {
-      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
-      "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
-      "raw_context": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-25T10:00:50+00:00"
-    },
-    {
-      "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
-      "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
-      "summary": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping…",
-      "raw_context": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-25T10:00:48+00:00"
     },
     {
       "title": "Russell Targ, Laser Scientist and Paranormal Sleuth, Has Died",
@@ -6494,6 +6474,16 @@
       "published_at": "2026-12-25T09:46:32+00:00"
     },
     {
+      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of…",
+      "raw_context": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-25T15:34:32+00:00"
+    },
+    {
       "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
       "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
       "summary": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
@@ -6534,6 +6524,56 @@
       "published_at": "2026-12-25T02:09:17+00:00"
     },
     {
+      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+      "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+      "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+      "raw_context": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-25T10:01:22+00:00"
+    },
+    {
+      "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+      "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+      "summary": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+      "raw_context": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-25T10:00:54+00:00"
+    },
+    {
+      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+      "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+      "raw_context": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-25T10:00:50+00:00"
+    },
+    {
+      "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+      "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+      "summary": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping…",
+      "raw_context": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-25T10:00:48+00:00"
+    },
+    {
+      "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+      "url": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
+      "summary": "“You shouldn’t overbeat scrambled eggs.”",
+      "raw_context": "“You shouldn’t overbeat scrambled eggs.”",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-25T11:00:16+00:00"
+    },
+    {
       "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
       "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
       "summary": "Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.",
@@ -6541,7 +6581,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-24T23:17:53+00:00"
+      "published_at": "2026-12-24T23:17:54+00:00"
     },
     {
       "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
@@ -6552,6 +6592,36 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-24T19:39:49+00:00"
+    },
+    {
+      "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+      "summary": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part…",
+      "raw_context": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-24T18:49:25+00:00"
+    },
+    {
+      "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+      "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy. For millions of Americans, the…",
+      "raw_context": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy. For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of snow. Nestled in the eastern foothills of Washington’s Cascade Mountains, Leavenworth has built its entire identity, and its economy, around delivering that exact winter fantasy. Walk down Front Street in December, and the town looks like a holiday movie set come to life. Carolers stroll past half-timbered buildings draped in more than half a million lights. Inside shops like Kris Kringle, the spirit is year-round.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-24T15:00:27+00:00"
+    },
+    {
+      "title": "Trump administration to scrap rules around preventing methane emissions",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+      "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration. The Trump administration is set to eliminate…",
+      "raw_context": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration. The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small number of oil and gas operators. Trump’s Environmental Protection Agency (EPA) has proposed abolishing the methane super emitter program , put in place under Joe Biden’s administration as a way for third parties to identify methane leaks and for oil and gas companies to investigate these leaks within five days.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-24T13:00:25+00:00"
     },
     {
       "title": "U.S. and China Extend Trade Truce to July",
@@ -6574,76 +6644,6 @@
       "published_at": "2026-12-24T19:15:21+00:00"
     },
     {
-      "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
-      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
-      "summary": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part…",
-      "raw_context": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T18:49:25+00:00"
-    },
-    {
-      "title": "$100 Million Lawsuit Filed Against Mother of Bend School Shooter",
-      "url": "https://www.nytimes.com/2026/12/24/us/bend-school-shooting-100-million-lawsuit-mother.html",
-      "summary": "The suit is the first of what are likely to be several by surviving families, some of which are expected to target gun manufacturers and social media…",
-      "raw_context": "The suit is the first of what are likely to be several by surviving families, some of which are expected to target gun manufacturers and social media platforms.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T18:02:56+00:00"
-    },
-    {
-      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
-      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-      "raw_context": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-24T17:40:31+00:00"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "raw_context": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-24T16:01:28+00:00"
-    },
-    {
-      "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
-      "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy. For millions of Americans, the…",
-      "raw_context": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy. For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of snow. Nestled in the eastern foothills of Washington’s Cascade Mountains, Leavenworth has built its entire identity, and its economy, around delivering that exact winter fantasy. Walk down Front Street in December, and the town looks like a holiday movie set come to life. Carolers stroll past half-timbered buildings draped in more than half a million lights. Inside shops like Kris Kringle, the spirit is year-round.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-24T15:00:27+00:00"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "raw_context": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "title": "Trump administration to scrap rules around preventing methane emissions",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
-      "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration. The Trump administration is set to eliminate…",
-      "raw_context": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration. The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small number of oil and gas operators. Trump’s Environmental Protection Agency (EPA) has proposed abolishing the methane super emitter program , put in place under Joe Biden’s administration as a way for third parties to identify methane leaks and for oil and gas companies to investigate these leaks within five days.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-24T13:00:25+00:00"
-    },
-    {
       "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
       "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
@@ -6664,26 +6664,6 @@
       "published_at": "2026-12-24T09:47:37+00:00"
     },
     {
-      "title": "How this year's spending compares to previous years and predictions for the future",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
-      "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
-      "raw_context": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-24T09:46:52+00:00"
-    },
-    {
-      "title": "Economist discusses the record spending expected this holiday season",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
-      "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer…",
-      "raw_context": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-24T09:46:41+00:00"
-    },
-    {
       "title": "Psychologist discusses the science behind nostalgia",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6080234/psychologist-discusses-the-science-behind-nostalgia",
       "summary": "NPR's Leila Fadel speaks with existential psychologist Clay Routledge about nostalgia and the holidays.",
@@ -6692,36 +6672,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-24T09:45:52+00:00"
-    },
-    {
-      "title": "Season’s Greetings! With an Assist From A.I.",
-      "url": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
-      "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
-      "raw_context": "This year, many people turned to chatbots for help with an annual holiday ritual.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-24T04:48:44+00:00"
-    },
-    {
-      "title": "The pros and cons of using AI for personal finances",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6085472/the-pros-and-cons-of-using-ai-for-personal-finances",
-      "summary": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
-      "raw_context": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
-      "image": "",
-      "source": "NPR Your Money",
-      "category": "Personal Finance",
-      "published_at": "2026-12-23T23:04:13+00:00"
-    },
-    {
-      "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
-      "url": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
-      "summary": "A season of downtime might make you nostalgic for predigital holiday activities.",
-      "raw_context": "A season of downtime might make you nostalgic for predigital holiday activities.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-23T22:11:46+00:00"
     },
     {
       "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
@@ -6734,46 +6684,6 @@
       "published_at": "2026-12-23T21:46:48+00:00"
     },
     {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "raw_context": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-23T18:12:10+00:00"
-    },
-    {
-      "title": "Are We Starting to Talk Like Chatbots?",
-      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-      "summary": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
-      "raw_context": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-23T10:02:17+00:00"
-    },
-    {
-      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-      "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel…",
-      "raw_context": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions. (Image credit: Kena Betancur/Getty Images).",
-      "image": "",
-      "source": "NPR Your Money",
-      "category": "Personal Finance",
-      "published_at": "2026-12-23T09:40:59+00:00"
-    },
-    {
-      "title": "Still searching for holiday gifts? Here are some last-minute ideas",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6070854/still-searching-for-holiday-gifts-here-are-some-last-minute-ideas",
-      "summary": "NPR's Michel Martin speaks with Anna Kocharian, senior shopping editor at Consumer Reports, about last-minute holiday gift ideas.",
-      "raw_context": "NPR's Michel Martin speaks with Anna Kocharian, senior shopping editor at Consumer Reports, about last-minute holiday gift ideas.",
-      "image": "",
-      "source": "NPR Your Money",
-      "category": "Personal Finance",
-      "published_at": "2026-12-23T09:40:34+00:00"
-    },
-    {
       "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
       "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
       "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation. Public lands advocates are raising deep…",
@@ -6784,26 +6694,6 @@
       "published_at": "2026-12-22T21:15:51+00:00"
     },
     {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "raw_context": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-22T21:13:30+00:00"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "raw_context": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-22T20:43:51+00:00"
-    },
-    {
       "title": "US could face shortfall of grid equipment by 2030: Johns Hopkins report",
       "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
       "summary": ". Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
@@ -6812,26 +6702,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-22T17:21:21+00:00"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "raw_context": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-22T16:41:50+00:00"
-    },
-    {
-      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon…",
-      "raw_context": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-22T11:00:00+00:00"
     },
     {
       "title": "One Way to Get a Climate Grant Back: Call It Something Else",
@@ -6884,46 +6754,6 @@
       "published_at": "2026-12-19T10:01:03+00:00"
     },
     {
-      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-      "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm…",
-      "raw_context": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
-      "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-18T23:48:01+00:00"
-    },
-    {
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "raw_context": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-18T22:55:08+00:00"
-    },
-    {
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "raw_context": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks. Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to…",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-18T17:23:52+00:00"
-    },
-    {
-      "title": "How does parental leave affect consumption habits?",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
-      "raw_context": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending. (Image credit: AP Illustration / Peter Hamlin/AP Photo/AP Illustration / Pete).",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-18T12:00:00+00:00"
-    },
-    {
       "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
       "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
       "summary": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
@@ -6932,16 +6762,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-18T10:03:13+00:00"
-    },
-    {
-      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "raw_context": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-18T02:34:47+00:00"
     },
     {
       "title": "National Park Passes Will Not Feature Trump’s Face in 2027",
@@ -6984,14 +6804,64 @@
       "published_at": "2026-12-17T14:55:23+00:00"
     },
     {
-      "title": "How is Russia punching above its economic weight?",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
-      "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively…",
-      "raw_context": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
+      "title": "Science has debunked the so-called 'curse of the drummer'",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
+      "summary": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\"…",
+      "raw_context": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
       "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-16T22:54:29+00:00"
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-16T00:01:38+00:00"
+    },
+    {
+      "title": "A North Carolina county uses a dog to smell for water pollution",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
+      "summary": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
+      "raw_context": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-14T21:57:08+00:00"
+    },
+    {
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "raw_context": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-24T17:40:31+00:00"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "raw_context": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-24T16:01:28+00:00"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "raw_context": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+      "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm…",
+      "raw_context": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-18T23:48:01+00:00"
     },
     {
       "title": "China Fends Off Another Push to Curb Its Cheap Exports",
@@ -7002,6 +6872,176 @@
       "source": "NYT Economy",
       "category": "Business",
       "published_at": "2026-12-16T21:13:52+00:00"
+    },
+    {
+      "title": "How this year's spending compares to previous years and predictions for the future",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+      "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+      "raw_context": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-24T09:46:52+00:00"
+    },
+    {
+      "title": "Economist discusses the record spending expected this holiday season",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+      "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer…",
+      "raw_context": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-24T09:46:41+00:00"
+    },
+    {
+      "title": "Season’s Greetings! With an Assist From A.I.",
+      "url": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+      "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+      "raw_context": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-24T04:48:44+00:00"
+    },
+    {
+      "title": "The pros and cons of using AI for personal finances",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6085472/the-pros-and-cons-of-using-ai-for-personal-finances",
+      "summary": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
+      "raw_context": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-23T23:04:13+00:00"
+    },
+    {
+      "title": "Xbox and Other Tech Outages? Maybe It’s Time for an Analog Christmas.",
+      "url": "https://www.nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
+      "summary": "A season of downtime might make you nostalgic for predigital holiday activities.",
+      "raw_context": "A season of downtime might make you nostalgic for predigital holiday activities.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-23T22:11:46+00:00"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "raw_context": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-23T18:12:10+00:00"
+    },
+    {
+      "title": "Are We Starting to Talk Like Chatbots?",
+      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+      "summary": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
+      "raw_context": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-23T10:02:17+00:00"
+    },
+    {
+      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+      "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel…",
+      "raw_context": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions. (Image credit: Kena Betancur/Getty Images).",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-23T09:40:59+00:00"
+    },
+    {
+      "title": "Still searching for holiday gifts? Here are some last-minute ideas",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6070854/still-searching-for-holiday-gifts-here-are-some-last-minute-ideas",
+      "summary": "NPR's Michel Martin speaks with Anna Kocharian, senior shopping editor at Consumer Reports, about last-minute holiday gift ideas.",
+      "raw_context": "NPR's Michel Martin speaks with Anna Kocharian, senior shopping editor at Consumer Reports, about last-minute holiday gift ideas.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-23T09:40:34+00:00"
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "raw_context": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-22T21:13:30+00:00"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "raw_context": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-22T20:43:51+00:00"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "raw_context": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-22T16:41:50+00:00"
+    },
+    {
+      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon…",
+      "raw_context": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "raw_context": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read…",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-18T22:55:08+00:00"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "raw_context": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks. Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to…",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-18T17:23:52+00:00"
+    },
+    {
+      "title": "How does parental leave affect consumption habits?",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+      "raw_context": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending. (Image credit: AP Illustration / Peter Hamlin/AP Photo/AP Illustration / Pete).",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "title": "How is Russia punching above its economic weight?",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+      "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively…",
+      "raw_context": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-16T22:54:29+00:00"
     },
     {
       "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
@@ -7022,26 +7062,6 @@
       "source": "NPR Economy",
       "category": "Personal Finance",
       "published_at": "2026-12-16T09:07:57+00:00"
-    },
-    {
-      "title": "Science has debunked the so-called 'curse of the drummer'",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
-      "summary": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\"…",
-      "raw_context": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-12-16T00:01:38+00:00"
-    },
-    {
-      "title": "A North Carolina county uses a dog to smell for water pollution",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
-      "summary": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
-      "raw_context": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-12-14T21:57:08+00:00"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -7072,16 +7092,6 @@
       "source": "NPR Your Money",
       "category": "Personal Finance",
       "published_at": "2026-12-11T22:58:14+00:00"
-    },
-    {
-      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-      "raw_context": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-      "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-11T22:01:55+00:00"
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
