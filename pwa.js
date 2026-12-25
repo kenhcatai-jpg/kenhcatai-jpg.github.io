@@ -386,7 +386,7 @@
   }
 
   function showGuide(btn, html) {
-    const banner = btn.closest(".mwn-pwa-banner") || document;
+    const banner = btn.closest(".mwn-pwa-banner, .readiness-inline-cta") || document;
     let guide = banner.querySelector("[data-pwa-ios-guide]");
     if (!guide && btn && btn.parentElement) {
       guide = document.createElement("div");

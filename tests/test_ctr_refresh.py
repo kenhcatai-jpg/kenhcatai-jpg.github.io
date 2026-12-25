@@ -378,6 +378,104 @@ class TestCtrRefresh(unittest.TestCase):
             self.assertNotIn("refresh_ctr_from_gsc.py", txt, msg=f"{wf.name} must not run refresh_ctr_from_gsc.py on GH Actions")
             self.assertNotIn("optimize_striking_distance.py", txt, msg=f"{wf.name} must not run optimize_striking_distance.py on GH Actions")
 
+    def test_striking_distance_ctr_overrides_links_and_readiness_early_cta(self):
+        import html as html_mod
+        import re
+        import build_state_pages as bsp
+
+        sm_txt = (REPO_ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        arts_map = json.loads((REPO_ROOT / "data" / "articles.json").read_text(encoding="utf-8"))
+        news_by_url = {
+            str(a.get("url") or ""): a
+            for a in (json.loads((REPO_ROOT / "data" / "news.json").read_text(encoding="utf-8")).get("articles") or [])
+            if isinstance(a, dict)
+        }
+
+        alerts_txt = (REPO_ROOT / "alerts.html").read_text(encoding="utf-8")
+        self.assertIn("Blackout Warning Today", alerts_txt)
+        self.assertIn("/articles/72-hour-winter-blackout-checklist-what-every-u-s-household-needs-bd1efe.html", alerts_txt)
+        self.assertIn("/articles/east-texas-tornado-outage-readiness-a6fbc7.html", alerts_txt)
+        self.assertIn("/articles/massachusetts-emergency-alert-52eaf4.html", alerts_txt)
+
+        # Upgraded CTR titles/descriptions persist in data/articles.json and survive build_article_html()
+        ctr_targets = [
+            (
+                "https://mwnwire.live/guides/72-hour-winter-blackout-checklist-us-households",
+                "72-hour-winter-blackout-checklist-what-every-u-s-household-needs-bd1efe",
+                "72-Hour Winter Blackout Checklist",
+            ),
+            (
+                "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
+                "of-all-the-trains-on-the-northeast-corridor-joe-biden-walked-ont-b94c1b",
+                "Joe Biden",
+            ),
+            (
+                "https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html",
+                "he-invited-neighbors-over-to-pray-now-its-a-supreme-court-case-409a0b",
+                "Supreme Court",
+            ),
+            (
+                "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+                "housing-is-expensive-red-tape-makes-it-worse-could-a-i-help-457112",
+                "AI",
+            ),
+        ]
+        for url, slug, keyword in ctr_targets:
+            rep = arts_map[url]
+            art = news_by_url[url]
+            self.assertTrue(rep.get("seo_title"))
+            self.assertTrue(140 <= len(rep.get("meta_description") or "") <= 155)
+            rebuilt = bs.build_article_html(art, slug, rep, [], indexable=True)
+            m_t = re.search(r"<title>(.*?)</title>", rebuilt, re.S)
+            self.assertIsNotNone(m_t)
+            rendered_title = html_mod.unescape(m_t.group(1).strip())
+            self.assertIn(keyword, rendered_title)
+            self.assertLessEqual(len(rendered_title), 65)
+            self.assertIn(rep["meta_description"], rebuilt)
+
+        # Bidirectional contextual links & indexability for Readiness blackout cluster
+        tx_rel = "articles/east-texas-tornado-outage-readiness-a6fbc7.html"
+        ma_rel = "articles/massachusetts-emergency-alert-52eaf4.html"
+        chk_rel = "articles/72-hour-winter-blackout-checklist-what-every-u-s-household-needs-bd1efe.html"
+        for rel in (tx_rel, ma_rel, chk_rel):
+            self.assertIn(f"https://mwnwire.live/{rel}", sm_txt)
+            txt = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("index, follow", txt)
+            self.assertIn("../alerts.html", txt)
+        for rel in (tx_rel, ma_rel):
+            txt = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn("72-hour-winter-blackout-checklist-what-every-u-s-household-needs-bd1efe.html", txt)
+        chk_txt = (REPO_ROOT / chk_rel).read_text(encoding="utf-8")
+        self.assertIn("east-texas-tornado-outage-readiness-a6fbc7.html", chk_txt)
+        self.assertIn("massachusetts-emergency-alert-52eaf4.html", chk_txt)
+
+        # State alerts template highlights live NWS alerts, utility status, and 72-hour offline checklist
+        for st_slug in ("south-carolina", "arkansas", "idaho", "west-virginia", "michigan"):
+            st_txt = (REPO_ROOT / "alerts" / f"{st_slug}.html").read_text(encoding="utf-8")
+            m_t = re.search(r"<title>(.*?)</title>", st_txt, re.S)
+            self.assertIsNotNone(m_t)
+            self.assertIn("Live NWS Weather Alerts &amp; Outages", m_t.group(1))
+            self.assertLessEqual(len(html_mod.unescape(m_t.group(1))), 60)
+            self.assertIn("offline 72-hour blackout checklist", st_txt)
+            self.assertIn("outage status", st_txt)
+        self.assertTrue(any(r[2] == "south-carolina" for r in bsp.STATES_DATA))
+
+        # Early inline Readiness CTA strictly on Readiness articles, NEVER on non-readiness general news
+        for rel in (tx_rel, ma_rel, chk_rel):
+            txt = (REPO_ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn('class="readiness-inline-cta"', txt)
+            self.assertIn("utm_source=mwnwire&amp;utm_medium=readiness_inline_cta&amp;utm_campaign=blackout_prep", txt)
+            self.assertIn("data-pwa-install-btn", txt)
+
+        for non_readiness_rel in (
+            "articles/of-all-the-trains-on-the-northeast-corridor-joe-biden-walked-ont-b94c1b.html",
+            "articles/he-invited-neighbors-over-to-pray-now-its-a-supreme-court-case-409a0b.html",
+            "articles/housing-is-expensive-red-tape-makes-it-worse-could-a-i-help-457112.html",
+        ):
+            txt = (REPO_ROOT / non_readiness_rel).read_text(encoding="utf-8")
+            self.assertNotIn('class="readiness-inline-cta"', txt)
+            self.assertNotIn("readiness_inline_cta", txt)
+
 
 if __name__ == "__main__":
     unittest.main()

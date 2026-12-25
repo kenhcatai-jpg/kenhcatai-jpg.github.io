@@ -568,6 +568,16 @@ def build_guide_html(g: dict, now_iso: str, deep_content: dict | None = None, sp
 
     {methodology_html}
 
+    <aside class="readiness-inline-cta" aria-label="72-Hour Readiness Action &amp; Offline Alerts">
+      <div class="readiness-inline-cta-kicker">72-HOUR READINESS ACTION</div>
+      <p>Save live NWS storm &amp; blackout alerts offline on your phone, or jump straight to our tested EleSurvivor kit picks below.</p>
+      <div class="readiness-inline-cta-actions">
+        <a class="readiness-inline-cta-btn" href="#recommended-picks">Jump to Recommended 72-Hour Gear ↓</a>
+        <button type="button" class="readiness-inline-cta-pwa" data-pwa-install-btn data-pwa-category="Readiness" data-ga-event="pwa_install_click">Save Offline Alerts</button>
+      </div>
+      <div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>
+    </aside>
+
     <section class="tool-section">
       <h2>Quick Comparison: Essential Kit Specifications</h2>
       <p style="font-size:14.5px;line-height:1.65;color:#1f2937;margin-bottom:14px;">{esc(g["intro"])}</p>

@@ -375,14 +375,12 @@ def build_state_html(
 
     canonical = f"{BASE_URL}/alerts/{slug}.html"
     short_grid = grid_op.split("(")[0].split("/")[0].strip()
-    title = f"{name} ({code}) Alerts & {short_grid} Outage Guide"
-    if len(title) <= 58:
+    title = f"{name} ({code}) Live NWS Weather Alerts & Outages"
+    if len(title) <= 54:
         title = f"{title} — MWN"
-    elif len(title) > 65:
-        title = f"{name} ({code}) Weather Alerts & Outage Guide"
-    desc = f"Live NWS alerts for {name} ({code}), {primary_util} outage contacts, {short_grid} seasonal risks, and a 72-hour readiness checklist."
-    if len(desc) > 160:
-        desc = f"Live NWS alerts for {name} ({code}), {primary_util} outage numbers, and a free offline 72-hour blackout checklist."
+    desc = f"Live {name} ({code}) NWS severe weather alerts, {primary_util} outage status & maps, plus a free offline 72-hour blackout checklist."
+    if len(desc) > 158:
+        desc = f"Live {name} ({code}) NWS weather alerts, {primary_util} outage status & maps, and an offline 72-hour blackout checklist."
 
     gear_items = (gear_catalog.get("scenarios") or {}).get(scenario) or (gear_catalog.get("scenarios") or {}).get("grid_outage") or []
     gear_cards_html = []

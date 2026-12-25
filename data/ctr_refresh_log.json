@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-19T09:55:23.005801+00:00",
+  "updated_at": "2026-12-25T12:40:08.341549+00:00",
   "refreshes": [
     {
       "slug": "for-american-jews-chuck-schumer-leaves-a-proud-and-complex-legac-428b89",
@@ -39,12 +39,12 @@
       "slug": "he-invited-neighbors-over-to-pray-now-its-a-supreme-court-case-409a0b",
       "path": "/articles/he-invited-neighbors-over-to-pray-now-its-a-supreme-court-case-409a0b.html",
       "url": "https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html",
-      "refreshed_at": "2026-12-18T14:45:14.354516+00:00",
-      "source": "manual_step1_audit",
-      "old_seo_title": "",
-      "new_seo_title": "Ohio Home Prayer Case at Supreme Court: Zoning vs. Faith",
-      "old_meta_description": "This case strikes at a growing tension between the sanctity of private property and the power of local governments to regulate community life.",
-      "new_meta_description": "Can local zoning block an Ohio homeowner from hosting a Jewish prayer minyan? See how the Supreme Court RLUIPA case tests private property and faith."
+      "refreshed_at": "2026-12-25T12:40:08.341549+00:00",
+      "source": "gemini_bridge_ctr_audit_20261225",
+      "old_seo_title": "Ohio Home Prayer Case at Supreme Court: Zoning vs. Faith",
+      "new_seo_title": "Can Cities Ban Home Prayer? Supreme Court Weighs Ohio Case",
+      "old_meta_description": "Can local zoning block an Ohio homeowner from hosting a Jewish prayer minyan? See how the Supreme Court RLUIPA case tests private property and faith.",
+      "new_meta_description": "An Ohio homeowner invited 10 neighbors to pray—now the Supreme Court is deciding whether local zoning laws can stop home worship under federal law."
     },
     {
       "slug": "ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadli-b5d378",
@@ -72,12 +72,34 @@
       "slug": "of-all-the-trains-on-the-northeast-corridor-joe-biden-walked-ont-b94c1b",
       "path": "/articles/of-all-the-trains-on-the-northeast-corridor-joe-biden-walked-ont-b94c1b.html",
       "url": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
-      "refreshed_at": "2026-12-19T09:55:23.005801+00:00",
-      "source": "gemini_bridge_ctr_audit_20261219",
-      "old_seo_title": "",
-      "new_seo_title": "Joe Biden Surprises Northeast Corridor Acela Train Riders",
-      "old_meta_description": "The encounter, reported by The New York Times, highlights Biden’s transition back to private life following his exit from the Oval Office.",
-      "new_meta_description": "Former President Joe Biden surprised Northeast Corridor Acela riders by sitting next to a New York Times reporter on his post-White House rail trip."
+      "refreshed_at": "2026-12-25T12:40:08.341549+00:00",
+      "source": "gemini_bridge_ctr_audit_20261225",
+      "old_seo_title": "Joe Biden Surprises Northeast Corridor Acela Train Riders",
+      "new_seo_title": "Joe Biden’s Surprise Acela Trip on the Northeast Corridor",
+      "old_meta_description": "Former President Joe Biden surprised Northeast Corridor Acela riders by sitting next to a New York Times reporter on his post-White House rail trip.",
+      "new_meta_description": "Former President Joe Biden boarded a Northeast Corridor Acela train without fanfare and sat beside a New York Times reporter—see what unfolded onboard."
+    },
+    {
+      "slug": "72-hour-winter-blackout-checklist-what-every-u-s-household-needs-bd1efe",
+      "path": "/articles/72-hour-winter-blackout-checklist-what-every-u-s-household-needs-bd1efe.html",
+      "url": "https://mwnwire.live/guides/72-hour-winter-blackout-checklist-us-households",
+      "refreshed_at": "2026-12-25T12:40:08.341549+00:00",
+      "source": "gemini_bridge_ctr_audit_20261225",
+      "old_seo_title": "Apartment Winter Blackout Plan for U.S. Renters",
+      "new_seo_title": "72-Hour Winter Blackout Checklist & Outage Alerts Today",
+      "old_meta_description": "How U.S. apartment renters prepare for winter power outages without generators: indoor-safe warmth, battery sizing, and landlord pipe rules.",
+      "new_meta_description": "Prepare for a winter blackout today with this 72-hour apartment & home checklist: indoor-safe warmth, battery sizing, water pressure, and outage alerts."
+    },
+    {
+      "slug": "housing-is-expensive-red-tape-makes-it-worse-could-a-i-help-457112",
+      "path": "/articles/housing-is-expensive-red-tape-makes-it-worse-could-a-i-help-457112.html",
+      "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+      "refreshed_at": "2026-12-25T12:40:08.341549+00:00",
+      "source": "gemini_bridge_ctr_audit_20261225",
+      "old_seo_title": "Can AI Speed Up Home Building Permits & Cut Housing Costs?",
+      "new_seo_title": "Can AI Cut Housing Red Tape & Speed Up Building Permits?",
+      "old_meta_description": "Tech firms pitch AI tools to automate U.S. zoning and building permit reviews, aiming to cut costly delays while cities weigh safety and oversight.",
+      "new_meta_description": "Housing delays drive up U.S. home prices. See how cities are testing AI permit reviews to slash zoning red tape—and the safety risks officials weigh."
     }
   ]
 }

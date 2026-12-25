@@ -686,6 +686,41 @@ def _render_table_html(rows: list[str]) -> str:
     )
 
 
+def _insert_early_readiness_cta(chunks: list[str], cta_html: str) -> list[str]:
+    """Insert compact Readiness CTA early (~30% into article chars, right after intro/first section) outside any <ul>."""
+    if not chunks or len(chunks) < 2 or not cta_html:
+        return chunks
+    ul_depth = 0
+    valid_boundaries: list[tuple[int, int]] = []
+    h2_boundaries: list[tuple[int, int]] = []
+    cum_chars = 0
+    total_chars = sum(len(c) for c in chunks)
+    for i, chunk in enumerate(chunks):
+        if i > 0 and ul_depth == 0:
+            valid_boundaries.append((i, cum_chars))
+            if chunk.startswith("<h2"):
+                h2_boundaries.append((i, cum_chars))
+        if chunk.startswith("<ul"):
+            ul_depth += 1
+        elif chunk == "</ul>":
+            ul_depth = max(0, ul_depth - 1)
+        cum_chars += len(chunk)
+    if not valid_boundaries:
+        return chunks + [cta_html]
+    max_early_chars = int(total_chars * 0.42)
+    min_early_chars = int(total_chars * 0.15)
+    insert_at = None
+    if len(h2_boundaries) >= 2 and min_early_chars <= h2_boundaries[1][1] <= max_early_chars:
+        insert_at = h2_boundaries[1][0]
+    elif len(h2_boundaries) >= 1 and min_early_chars <= h2_boundaries[0][1] <= max_early_chars:
+        insert_at = h2_boundaries[0][0]
+    if insert_at is None:
+        target_chars = int(total_chars * 0.30)
+        non_first = [b for b in valid_boundaries if b[0] >= (2 if len(chunks) >= 4 else 1)] or valid_boundaries
+        insert_at = min(non_first, key=lambda b: abs(b[1] - target_chars))[0]
+    return chunks[:insert_at] + [cta_html] + chunks[insert_at:]
+
+
 def build_article_html(
     a: dict,
     slug: str,
@@ -705,6 +740,7 @@ def build_article_html(
         f"This developing story is tracked by the MWN {a['category']} Desk. Full original reporting is available via {a['source']} below, and readers can share analysis in the commentary section.",
     ]
     cat_name = (a.get("category") or "General").strip()
+    is_readiness = cat_name.lower() == "readiness"
     is_readiness_or_earth = cat_name.lower() in ("readiness", "earth")
     mentioned_states = detect_mentioned_states(a.get("title", ""), paragraphs) if is_readiness_or_earth else []
 
@@ -795,6 +831,25 @@ def build_article_html(
             chunks.append(t_html)
     if in_ul:
         chunks.append("</ul>")
+    if is_readiness and len(chunks) >= 3:
+        early_cta_html = (
+            '<aside class="readiness-inline-cta" aria-label="72-Hour Blackout Gear &amp; Offline Alerts">'
+            '<div class="readiness-inline-cta-kicker">72-HOUR READINESS ACTION</div>'
+            '<p>Save live NWS storm &amp; blackout alerts offline on your phone, or inspect tested 72-hour backup power &amp; outage gear.</p>'
+            '<div class="readiness-inline-cta-actions">'
+            '<a class="readiness-inline-cta-btn" '
+            'href="https://elesurvivor.com/?utm_source=mwnwire&amp;utm_medium=readiness_inline_cta&amp;utm_campaign=blackout_prep" '
+            'target="_blank" rel="sponsored noopener noreferrer" '
+            'data-ga-event="elesurvivor_click" data-ga-placement="readiness_inline_cta">'
+            '72-Hour Blackout Gear &amp; Checklist ↗</a>'
+            '<button type="button" class="readiness-inline-cta-pwa" '
+            'data-pwa-install-btn data-pwa-category="Readiness" data-ga-event="pwa_install_click">'
+            'Save Offline Alerts</button>'
+            '</div>'
+            '<div class="mwn-pwa-ios-guide" data-pwa-ios-guide hidden></div>'
+            '</aside>'
+        )
+        chunks = _insert_early_readiness_cta(chunks, early_cta_html)
     body_html = "\n".join(chunks)
     fig_html = ""
     if a.get("image"):
@@ -904,7 +959,6 @@ def build_article_html(
     if src_url.startswith("https://") and "mwnwire.live" not in src_url.lower():
         ld_data["isBasedOn"] = src_url
     ld_json = json.dumps(ld_data, ensure_ascii=False)
-    is_readiness = cat_name.lower() == "readiness"
     level2_name = "Readiness" if is_readiness else a["category"]
     level2_url = f"{BASE_URL}/readiness.html" if is_readiness else f"{BASE_URL}/"
     breadcrumb_json = json.dumps({

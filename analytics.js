@@ -333,6 +333,7 @@
     }
 
     function detectPlacement(link) {
+      if (link.dataset && link.dataset.gaPlacement) return link.dataset.gaPlacement;
       if (link.id === "es-d-cta") return "sticky_sidebar";
       if (link.id === "es-m-cta") return "mobile_in_article";
       if (link.id === "es-ms-cta") return "mobile_bottom_bar";
