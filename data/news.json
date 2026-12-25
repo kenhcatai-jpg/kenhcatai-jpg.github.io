@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T04:05:28.960786+00:00",
-  "total": 536,
+  "updated_at": "2026-12-25T06:05:33.151635+00:00",
+  "total": 535,
   "articles": [
     {
       "title": "Food banks struggling to keep up with spiking demand",
@@ -143,11 +143,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-24T12:27:24+00:00",
+      "card_summary": "Super Micro long operated as a close partner to Nvidia, packaging advanced processors into commercial servers for buyers around the world.",
       "image_credit": "Photo: heladodementa / Pixabay",
       "image_source_url": "https://pixabay.com/photos/technology-servers-server-1587673/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Super Micro long operated as a close partner to Nvidia, packaging advanced processors into commercial servers for buyers around the world."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
@@ -481,6 +481,18 @@
       "card_summary": "NASA astronauts are preparing for an unexpected Christmas Eve spacewalk after an ammonia pump failed, according to CBS News."
     },
     {
+      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "summary": "Investigators recovered Nvidia microchips this year inside Iranian drones that targeted U.S. military forces in the Middle East, according to NYT Tech.",
+      "raw_context": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+      "image": "https://mwnwire.live/assets/images/e8f49ec28f.webp?v=81f54087",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-22T21:00:05+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@umby?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Umberto</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Investigators recovered Nvidia microchips this year inside Iranian drones that targeted U.S. military forces in the Middle East, according to NYT Tech."
+    },
+    {
       "title": "Grammarly and Authors Settle Lawsuit Over A.I. Tool",
       "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
       "summary": "The writers had accused the software company of appropriating their identities through a user-facing service.",
@@ -752,11 +764,11 @@
       "source": "NYT Economy",
       "category": "Business",
       "published_at": "2026-12-21T18:19:04+00:00",
+      "card_summary": "Artificial intelligence is slowing the hiring of young workers across the United States, according to NYT Economy.",
       "image_credit": "Photo: sasint / Pixabay",
       "image_source_url": "https://pixabay.com/photos/students-computers-laptops-smiling-1807505/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Artificial intelligence is slowing the hiring of young workers across the United States, according to NYT Economy."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -6143,7 +6155,27 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-25T02:22:00+00:00"
+      "published_at": "2026-12-25T05:56:53+00:00"
+    },
+    {
+      "title": "California encourages Colorado River states to",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its…",
+      "raw_context": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream? . (Image credit: John Locher).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T05:01:00+00:00"
+    },
+    {
+      "title": "Judge rules ICE agents who arrested man at airport violated his rights",
+      "url": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/",
+      "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last…",
+      "raw_context": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T04:37:02+00:00"
     },
     {
       "title": "Trump says he will sign export controls bill into law",
@@ -6286,16 +6318,6 @@
       "published_at": "2026-12-24T17:40:31+00:00"
     },
     {
-      "title": "The Big Climate Stories You May Have Missed",
-      "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-      "summary": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
-      "raw_context": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-24T17:27:07+00:00"
-    },
-    {
       "title": "Why tech made us feel insane this year",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
@@ -6374,16 +6396,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-24T13:00:25+00:00"
-    },
-    {
-      "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-      "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-      "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse. Lemmings are…",
-      "raw_context": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse. Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour: large numbers of lemmings suddenly emerging from their sheltered tunnels in the Arctic snow, exposing themselves to freezing temperatures, hungry predators and possible starvation. Prof Rolf Anker Ims at the Arctic University of Norway in Tromsø said: “Nobody has been able to estimate the actual number of lemmings, or the proportion of the population that are involved in this behaviour.” But its association with population crashes suggests that a substantial proportion may be involved.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-24T11:45:47+00:00"
     },
     {
       "title": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
@@ -6566,16 +6578,6 @@
       "published_at": "2026-12-23T10:00:00+00:00"
     },
     {
-      "title": "Shopping for toys this holiday season? Here's how to find sustainable options",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options",
-      "summary": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this…",
-      "raw_context": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this holiday season.",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-23T09:41:47+00:00"
-    },
-    {
       "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
       "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel…",
@@ -6614,16 +6616,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-22T21:13:30+00:00"
-    },
-    {
-      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-      "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-      "raw_context": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-22T21:00:05+00:00"
     },
     {
       "title": "AI agents are asking questions about their consciousness",
