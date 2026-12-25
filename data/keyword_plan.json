@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:15:32.292830+00:00",
+  "updated_at": "2026-12-25T02:35:04.201915+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -22,14 +22,14 @@
   },
   "stats": {
     "total": 36,
-    "queued": 26,
-    "published": 10,
+    "queued": 25,
+    "published": 11,
     "update_existing": 0,
     "excluded_commercial": 22,
     "by_cluster": {
       "blackout_72h": {
-        "queued": 7,
-        "published": 2,
+        "queued": 6,
+        "published": 3,
         "update_existing": 0
       },
       "personal_finance": {
@@ -83,10 +83,12 @@
       "photo_query": "massachusetts emergency alert home power outage flashlight emergency preparedness",
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
       "priority_score": 116.1,
-      "status": "queued",
+      "status": "published",
       "gsc_position": 32.0,
       "gsc_impressions": 2,
-      "gsc_action": "write_new_evergreen"
+      "gsc_action": "write_new_evergreen",
+      "published_url": "https://mwnwire.live/articles/massachusetts-emergency-alert-52eaf4.html",
+      "published_at": "2026-12-25T02:35:04.201915+00:00"
     },
     {
       "id": "liheap-utility-bill-assistance-eligibility-by-state",

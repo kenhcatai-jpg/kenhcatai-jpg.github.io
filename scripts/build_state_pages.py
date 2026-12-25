@@ -326,13 +326,15 @@ def _match_state_articles(
         if len(matched) >= limit:
             return matched
     if grid_pat:
+        grid_added = 0
         for title, summary, href, pub in news_idx:
             if href in seen_href:
                 continue
             if grid_pat.search(f"{title} {summary}"):
                 matched.append((title, href, pub))
                 seen_href.add(href)
-            if len(matched) >= limit:
+                grid_added += 1
+            if len(matched) >= limit or grid_added >= 2:
                 break
     return matched
 

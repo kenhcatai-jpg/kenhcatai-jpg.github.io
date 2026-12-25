@@ -288,6 +288,14 @@ class TestStrikingDistanceAndGscGap(unittest.TestCase):
         self.assertEqual(matched[0][1], "/articles/texas-freeze-333.html")
         self.assertEqual(matched[1][1], "/articles/texas-water-444.html")
 
+        grid_only = [
+            ("PJM Alert 1", "PJM grid", "/articles/pjm-1.html", "2026-12-20"),
+            ("PJM Alert 2", "PJM grid", "/articles/pjm-2.html", "2026-12-19"),
+            ("PJM Alert 3", "PJM grid", "/articles/pjm-3.html", "2026-12-18"),
+        ]
+        dc_matched = bsp._match_state_articles("District of Columbia", "PJM / Pepco", grid_only, limit=4, state_slug="district-of-columbia")
+        self.assertEqual(len(dc_matched), 2)
+
     def test_hub_and_spoke_anti_cannibalization_gate_blocks_hub_and_top30(self):
         hubs = [
             {"slug": "best-72-hour-blackout-power-outage-kit", "title": "Best 72-Hour Blackout & Power Outage Kit"},

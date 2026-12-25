@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T06:32:57.336257+00:00",
-  "last_published_at": "2026-12-22T06:32:48.655024+00:00",
+  "updated_at": "2026-12-25T02:35:04.200161+00:00",
+  "last_published_at": "2026-12-25T02:34:53.829455+00:00",
   "used_backlog_ids": [
     "prevent-pipes-freezing-winter-blackout"
   ],
@@ -114,6 +114,31 @@
       "hub_link_count": 3,
       "word_count": 1235,
       "meta_len": 146
+    },
+    {
+      "published_at": "2026-12-25T02:34:53.829455+00:00",
+      "url": "https://mwnwire.live/articles/massachusetts-emergency-alert-52eaf4.html",
+      "headline": "Massachusetts Emergency Alert: How State Alerts Work and What Households Should Do",
+      "keyword": "massachusetts emergency alert",
+      "target_slug": "massachusetts-emergency-alert",
+      "seo_title": "Massachusetts Emergency Alert: U.S. Guide",
+      "secondary_keywords": [
+        "massachusetts emergency alert system",
+        "massachusetts emergency alert today",
+        "mass emergency alert today",
+        "northeast massachusetts emergency alerts",
+        "massachusetts snow emergency alerts today"
+      ],
+      "mode": "hub_and_spoke_evergreen",
+      "cluster": "blackout_72h",
+      "pillar": "blackout_72h",
+      "hub_target": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "alert_hub_target": "/alerts/massachusetts.html",
+      "spoke_intent_angle": "massachusetts-emergency-alert",
+      "anti_cannibalization_checked": true,
+      "hub_link_count": 3,
+      "word_count": 998,
+      "meta_len": 154
     }
   ],
   "last_check": {}
