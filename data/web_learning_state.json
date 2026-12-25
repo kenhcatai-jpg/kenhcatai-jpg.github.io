@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T06:08:58.149676+00:00",
+  "updated_at": "2026-12-25T08:05:31.447249+00:00",
   "source_status": {
     "topic_weights_ok": true,
     "ga4_metrics_ok": true,
     "topic_weights_error": null,
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-25T12:11:42+07:00",
+  "ga4_updated_at": "2026-12-25T14:11:40+07:00",
   "topic_weights_updated_at": "2026-12-25T07:17:43+07:00",
   "total_sessions_7d": 46,
   "threshold_sessions": 200,
@@ -42,9 +42,9 @@
   "top_duration_samples": [],
   "avoid_bounce_samples": [],
   "last_run_summary": {
-    "wrote": 1,
+    "wrote": 0,
     "held": 0,
-    "internal_links_inserted": 1,
-    "candidates": 3
+    "internal_links_inserted": 0,
+    "candidates": 2
   }
 }
