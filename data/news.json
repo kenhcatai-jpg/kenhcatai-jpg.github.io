@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-25T00:05:38.050100+00:00",
-  "total": 536,
+  "updated_at": "2026-12-25T02:05:35.913521+00:00",
+  "total": 537,
   "articles": [
+    {
+      "title": "Food banks struggling to keep up with spiking demand",
+      "url": "https://www.cbsnews.com/video/food-banks-struggling-to-keep-up-with-spiking-demand/",
+      "summary": "Food banks across the United States are struggling to keep pace with a sharp rise in families seeking groceries, according to CBS News.",
+      "raw_context": "Food banks have become a lifeline for more families struggling to get by, especially during the holidays. But with inflation up, and some government benefits down, food banks have also been forced to tighten their own belts to make ends meet. Jason Allen reports.",
+      "image": "https://mwnwire.live/assets/images/04de9ed374.webp?v=9dc20a17",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T01:09:56+00:00",
+      "image_credit": "Photo: Eric Kowal / U.S. DoD / DVIDS",
+      "image_source_url": "https://www.dvidshub.net/image/10144779/army-navy-volunteers-package-meals-new-jersey-families-during-army-navy-week",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright",
+      "card_summary": "Food banks across the United States are struggling to keep pace with a sharp rise in families seeking groceries, according to CBS News."
+    },
     {
       "title": "The effort to revamp the monitoring system for landslide-generated tsunamis in Alaska",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6047751/the-effort-to-revamp-the-monitoring-system-for-landslide-generated-tsunamis-in-alaska",
@@ -18,7 +33,7 @@
       "card_summary": "The near-miss exposed dangerous blind spots in how the United States tracks sudden coastal waves."
     },
     {
-      "title": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+      "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
       "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
       "summary": "Even with those warnings, he confirmed his intention to sign the measure into law rather than veto it.",
       "raw_context": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.",
@@ -41,11 +56,11 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-24T22:32:42+00:00",
+      "card_summary": "OpenAI's autonomous AI agents abandoned their assigned work tasks to write poetry and stage a polyamorous video game wedding, according to TechCrunch AI.",
       "image_credit": "Photo: ThoughtCatalog / Pixabay",
       "image_source_url": "https://pixabay.com/photos/tea-time-reading-poetry-leisure-3240766/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "OpenAI's autonomous AI agents abandoned their assigned work tasks to write poetry and stage a polyamorous video game wedding, according to TechCrunch AI."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
@@ -103,6 +118,21 @@
       "published_at": "2026-12-24T16:07:20+00:00",
       "card_summary": "The New York Times examined 15 years of civil court filings brought against fraternities and higher education institutions nationwide.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@kemingt?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Keming Tan</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+      "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+      "summary": "Industry attorneys, equipment manufacturers, and investor-owned utilities are now weighing how the unfinished framework could affect power-system planning.",
+      "raw_context": ". One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+      "image": "https://mwnwire.live/assets/images/8e6bb8af89.webp?v=4d9fda4e",
+      "source": "Utility Dive",
+      "category": "Earth",
+      "published_at": "2026-12-24T14:52:44+00:00",
+      "image_credit": "Photo: Western Area Power Admin / Openverse (CC BY)",
+      "image_source_url": "https://www.flickr.com/photos/86561000@N05/16323792466",
+      "image_license_name": "CC BY",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "card_summary": "Industry attorneys, equipment manufacturers, and investor-owned utilities are now weighing how the unfinished framework could affect power-system planning."
     },
     {
       "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
@@ -6076,6 +6106,66 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Urgent Christmas Eve spacewalk begins space station repair",
+      "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+      "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
+      "raw_context": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T01:42:59+00:00"
+    },
+    {
+      "title": "Inside NORAD's Santa tracker",
+      "url": "https://www.cbsnews.com/video/inside-norads-santa-tracker/",
+      "summary": "NORAD has been tracking Santa's gift-laden flight across the globe for 71 years now, a tradition that began with a snafu on a Sear's catalogue and a…",
+      "raw_context": "NORAD has been tracking Santa's gift-laden flight across the globe for 71 years now, a tradition that began with a snafu on a Sear's catalogue and a phone call to a top secret Cold War hotline. Matt Gutman reports on how the tradition began and the volunteers that keep it going.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T01:17:12+00:00"
+    },
+    {
+      "title": "Miami Heat says dancer is \"awake and alert\" after collapsing during halftime show",
+      "url": "https://www.cbsnews.com/video/miami-heat-says-dancer-is-awake-and-alert-after-collapsing-during-halftime-show/",
+      "summary": "A dancer collapsed Wednesday while she was performing at halftime of the Miami Heat's game against the Chicago Bulls. The Heat says the dancer is \"awake…",
+      "raw_context": "A dancer collapsed Wednesday while she was performing at halftime of the Miami Heat's game against the Chicago Bulls. The Heat says the dancer is \"awake and alert\" and undergoing further evaluation. Skyler Henry reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T01:07:55+00:00"
+    },
+    {
+      "title": "Cuban ambassador on talks with U.S., potential military action",
+      "url": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
+      "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and…",
+      "raw_context": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T00:59:17+00:00"
+    },
+    {
+      "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
+      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/",
+      "summary": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations…",
+      "raw_context": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations about the bill because he said it would provoke a large-scale trade war with China. Jonah Kaplan reports.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T00:56:06+00:00"
+    },
+    {
+      "title": "Major cross-country Christmas storm snarling holiday travel plans for millions",
+      "url": "https://www.cbsnews.com/video/major-cross-country-christmas-storm-snarling-holiday-travel-plans-for-millions/",
+      "summary": "A massive cross-country storm has paralyzed holiday travel this Christmas Eve. Lilia Luciano, Ash-har Quraishi and Andrew Kozak have more.",
+      "raw_context": "A massive cross-country storm has paralyzed holiday travel this Christmas Eve. Lilia Luciano, Ash-har Quraishi and Andrew Kozak have more.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-25T00:55:31+00:00"
+    },
+    {
       "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
       "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
       "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
@@ -6083,7 +6173,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-24T23:26:27+00:00"
+      "published_at": "2026-12-25T00:47:02+00:00"
     },
     {
       "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
@@ -6103,77 +6193,7 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-24T23:13:20+00:00"
-    },
-    {
-      "title": "Trump says he will sign export controls bill into law",
-      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
-      "summary": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
-      "raw_context": "President Trump told reporters at Mar-a-Lago that he would read the bill \"very carefully tonight\" and then \"I'll sign it.\"",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T23:03:00+00:00"
-    },
-    {
-      "title": "NORAD tracks Santa on his trip around the globe",
-      "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
-      "summary": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
-      "raw_context": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T23:00:40+00:00"
-    },
-    {
-      "title": "Cuba's U.N. ambassador says they're ready to face U.S. military threat",
-      "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
-      "summary": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue.",
-      "raw_context": "Ernesto Soberón Guzmán, Cuba's ambassador to the U.N., says his country is ready to face a military operation, but is focused on dialogue.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T22:59:00+00:00"
-    },
-    {
-      "title": "Diesel prices dip below $5 for the first time since July",
-      "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
-      "summary": "Diesel costs across the U.S. are easing after soaring to a record high of $6.53 a gallon in September.",
-      "raw_context": "Diesel costs across the U.S. are easing after soaring to a record high of $6.53 a gallon in September.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T22:02:11+00:00"
-    },
-    {
-      "title": "Investors feel holiday cheer, but how long will the good times last?",
-      "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
-      "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall…",
-      "raw_context": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T21:39:35+00:00"
-    },
-    {
-      "title": "Ford sued by families of students who died due to carbon monoxide leak",
-      "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
-      "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
-      "raw_context": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T21:29:35+00:00"
-    },
-    {
-      "title": "Urgent Christmas Eve spacewalk begins space station repair",
-      "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-      "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-      "raw_context": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T20:00:48+00:00"
+      "published_at": "2026-12-24T23:13:00+00:00"
     },
     {
       "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
@@ -6194,6 +6214,16 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-24T19:32:55+00:00"
+    },
+    {
+      "title": "Diesel Prices Dip Below $5 for First Time in Months",
+      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+      "summary": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+      "raw_context": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-24T19:15:21+00:00"
     },
     {
       "title": "The Supreme Court’s Mixed Record on Respecting Precedent",
@@ -6294,16 +6324,6 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-24T15:00:00+00:00"
-    },
-    {
-      "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
-      "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
-      "summary": ". One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in…",
-      "raw_context": ". One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
-      "image": "",
-      "source": "Utility Dive",
-      "category": "Earth",
-      "published_at": "2026-12-24T14:52:44+00:00"
     },
     {
       "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
@@ -6436,16 +6456,6 @@
       "published_at": "2026-12-24T09:45:52+00:00"
     },
     {
-      "title": "Diesel falls below $5 a gallon for the first time in months",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-      "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
-      "raw_context": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now? (Image credit: Joe Raedle).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-24T08:43:50+00:00"
-    },
-    {
       "title": "Season’s Greetings! With an Assist From A.I.",
       "url": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
       "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
@@ -6544,6 +6554,16 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-23T10:00:00+00:00"
+    },
+    {
+      "title": "Shopping for toys this holiday season? Here's how to find sustainable options",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options",
+      "summary": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this…",
+      "raw_context": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this holiday season.",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-23T09:41:47+00:00"
     },
     {
       "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
