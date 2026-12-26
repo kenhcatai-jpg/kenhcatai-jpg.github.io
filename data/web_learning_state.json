@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T12:05:30.814574+00:00",
+  "updated_at": "2026-12-26T14:09:36.413767+00:00",
   "source_status": {
-    "topic_weights_ok": true,
+    "topic_weights_ok": false,
     "ga4_metrics_ok": true,
-    "topic_weights_error": null,
+    "topic_weights_error": "HTTP Error 503: Backend.max_conn reached",
     "ga4_metrics_error": null
   },
-  "ga4_updated_at": "2026-12-26T18:12:02+07:00",
-  "topic_weights_updated_at": "2026-12-26T15:17:49+07:00",
+  "ga4_updated_at": "2026-12-26T20:11:59+07:00",
+  "topic_weights_updated_at": "",
   "total_sessions_7d": 59,
   "threshold_sessions": 200,
   "excluded_noindex_pages": 1,
@@ -24,27 +24,18 @@
   },
   "applied_category_weights": {
     "Readiness": 1.2,
-    "Earth": 1.2,
-    "Personal Finance": 1.2,
-    "Economy": 1.0,
-    "Markets": 0.9,
-    "Business": 1.2,
-    "US & Canada": 1.2,
-    "Innovation": 1.2,
-    "World": 0.97,
-    "Culture": 0.8,
-    "Sport": 0.8
+    "Personal Finance": 1.2
   },
   "top_categories": [
     "Readiness",
-    "Earth"
+    "Personal Finance"
   ],
   "top_duration_samples": [],
   "avoid_bounce_samples": [],
   "last_run_summary": {
-    "wrote": 0,
+    "wrote": 1,
     "held": 0,
-    "internal_links_inserted": 0,
-    "candidates": 2
+    "internal_links_inserted": 1,
+    "candidates": 3
   }
 }
