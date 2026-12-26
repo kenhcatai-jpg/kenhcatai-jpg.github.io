@@ -1,14 +1,5 @@
 [
   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/J._Serrano_official_portrait_%28cropped%29.jpg/1280px-J._Serrano_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "key": "thumb.wikimedia.org/wikipedia/commons/3/38/J._Serrano_official_portrait_%28cropped%29.jpg",
-    "sha256": "2678ead4792beb16dcbf5510a2e82ed6a94caa8f8642416e4c6cf2022aa84720",
-    "out_sha256": "3c5cbceebd425c834e75fda65b2528195d40c87971e43d23f11d23a324b53e25",
-    "dhash": 15055660422469947981,
-    "ts": 1797689957,
-    "article_id": "b21c778783"
-  },
-  {
     "url": "https://www.dvidshub.net/image/9535979/lamat-dietitians-connect-nutrition-readiness",
     "key": "www.dvidshub.net/image/9535979/lamat-dietitians-connect-nutrition-readiness",
     "sha256": "064dd728bc639f1a0ab88e489292619e6f2a01247c23e2b0edb7197e2285a1cf",
@@ -1699,5 +1690,14 @@
     "dhash": null,
     "ts": 1798294176,
     "article_id": ""
+  },
+  {
+    "url": "antigravity://82626e19a8",
+    "key": "82626e19a8",
+    "sha256": "9097dc7ebcec35361d8ea6d60e9164218baed63b2866aef57f87ce8766b8510a",
+    "out_sha256": "",
+    "dhash": 11860452579562492723,
+    "ts": 1798295671,
+    "article_id": "82626e19a8"
   }
 ]
