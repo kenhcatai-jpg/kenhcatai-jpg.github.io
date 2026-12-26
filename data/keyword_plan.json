@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:35:04.201915+00:00",
+  "updated_at": "2026-12-26T04:05:41.104363+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -12,9 +12,9 @@
       "min_impressions": 2
     },
     "cluster_rotation_counts": {
-      "blackout_72h": 11,
+      "blackout_72h": 13,
       "winter_freeze": 8,
-      "hurricane_gobag": 10,
+      "hurricane_gobag": 11,
       "water_filtration": 2,
       "solar_power_bank": 2,
       "personal_finance": 1
@@ -25,13 +25,8 @@
     "queued": 25,
     "published": 11,
     "update_existing": 0,
-    "excluded_commercial": 22,
+    "excluded_commercial": 21,
     "by_cluster": {
-      "blackout_72h": {
-        "queued": 6,
-        "published": 3,
-        "update_existing": 0
-      },
       "personal_finance": {
         "queued": 7,
         "published": 1,
@@ -47,6 +42,11 @@
         "published": 2,
         "update_existing": 0
       },
+      "blackout_72h": {
+        "queued": 6,
+        "published": 3,
+        "update_existing": 0
+      },
       "hurricane_gobag": {
         "queued": 3,
         "published": 2,
@@ -60,36 +60,6 @@
     }
   },
   "keywords": [
-    {
-      "id": "massachusetts-emergency-alert",
-      "target_slug": "massachusetts-emergency-alert",
-      "primary_keyword": "massachusetts emergency alert",
-      "secondary_keywords": [
-        "massachusetts emergency alert system",
-        "massachusetts emergency alert today",
-        "mass emergency alert today",
-        "northeast massachusetts emergency alerts",
-        "massachusetts snow emergency alerts today"
-      ],
-      "intent": "state_season_readiness",
-      "source": "gsc_opportunity",
-      "cluster": "blackout_72h",
-      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
-      "target_alert_states": [
-        "massachusetts"
-      ],
-      "suggested_title": "Massachusetts Emergency Alert: Practical U.S. Household Guide",
-      "seo_title": "Massachusetts Emergency Alert: U.S. Guide",
-      "photo_query": "massachusetts emergency alert home power outage flashlight emergency preparedness",
-      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
-      "priority_score": 116.1,
-      "status": "published",
-      "gsc_position": 32.0,
-      "gsc_impressions": 2,
-      "gsc_action": "write_new_evergreen",
-      "published_url": "https://mwnwire.live/articles/massachusetts-emergency-alert-52eaf4.html",
-      "published_at": "2026-12-25T02:35:04.201915+00:00"
-    },
     {
       "id": "liheap-utility-bill-assistance-eligibility-by-state",
       "target_slug": "liheap-utility-bill-assistance-eligibility-by-state",
@@ -625,6 +595,38 @@
       "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
       "priority_score": 56.7,
       "status": "queued"
+    },
+    {
+      "id": "massachusetts-emergency-alert",
+      "target_slug": "massachusetts-emergency-alert",
+      "primary_keyword": "massachusetts emergency alert",
+      "secondary_keywords": [
+        "massachusetts emergency alert system",
+        "massachusetts emergency alert today",
+        "mass emergency alert today",
+        "northeast massachusetts emergency alerts",
+        "massachusetts snow emergency alerts today"
+      ],
+      "intent": "state_season_readiness",
+      "source": "gsc_opportunity",
+      "cluster": "blackout_72h",
+      "pillar_guide": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "target_alert_states": [
+        "massachusetts"
+      ],
+      "suggested_title": "Massachusetts Emergency Alert: Practical U.S. Household Guide",
+      "seo_title": "Massachusetts Emergency Alert: U.S. Guide",
+      "photo_query": "massachusetts emergency alert home power outage flashlight emergency preparedness",
+      "official_refs": "FEMA 72-hour readiness baseline, CDC carbon monoxide 20-foot generator rule, USDA 4-hour fridge rule",
+      "priority_score": 116.1,
+      "status": "published",
+      "gsc_position": 32.0,
+      "gsc_impressions": 2,
+      "gsc_action": "update_existing",
+      "matched_existing_url": "https://mwnwire.live/articles/massachusetts-emergency-alert-52eaf4.html",
+      "matched_existing_title": "Massachusetts Emergency Alert: How State Alerts Work and What Households Should Do",
+      "published_url": "https://mwnwire.live/articles/massachusetts-emergency-alert-52eaf4.html",
+      "published_at": "2026-12-25T02:35:04.201915+00:00"
     },
     {
       "id": "how-to-lower-winter-electric-bill-during-cold-snap",
