@@ -17812,5 +17812,54 @@
     "image_license_name": "Unsplash License",
     "image_license_url": "https://unsplash.com/license",
     "card_summary": "PPL and Camus Energy deploy flexible interconnection for U.S. data centers. See how dynamic grid limits affect Pennsylvania power bills and outages."
+  },
+  "https://www.nytimes.com/2026/12/26/us/fbi-dna-idaho-kohberger.html": {
+    "byline": "Hannah Caldwell · MWN National Policy Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Federal law enforcement agencies are using consumer genealogy databases to track down violent criminal suspects, according to reporting by The New York Times. While investigative genetic genealogy recently helped investigators solve high-profile cases like the murder of four Idaho college students, unresolved privacy concerns remain.",
+      "## What Happened",
+      "The Federal Bureau of Investigation now routinely leverages consumer DNA platforms to build out extended family trees when traditional law enforcement databases yield no direct match. By uploading crime-scene genetic material to consumer or open-source genealogy services, forensic analysts trace distant relatives. This technique allows federal agents to narrow down potential suspects who never directly submitted their own DNA to law enforcement.",
+      "This investigative technique gained national prominence during the probe into the fatal stabbings of four Idaho university students. Federal agents and local law enforcement used consumer genetic records to build family trees, ultimately pointing officers toward a suspect. Despite high-profile successes in solving violent crimes, civil liberties organizations argue that using commercial databases transforms ordinary citizens into unwitting informants for law enforcement without explicit consent or uniform judicial oversight across state lines. For related coverage, read our report on [Winter storm leaves damage, floods and a \"bumpy ride\" for travelers](/articles/winter-storm-leaves-damage-floods-and-a-bumpy-ride-for-e5a196.html).",
+      "## Why It Matters for U.S. Households",
+      "For tens of millions of Americans who purchase direct-to-consumer spit kits to explore their heritage, genetic privacy is no longer a purely individual decision. When one person uploads a profile to a public or searchable database, they share genetic markers that cover their entire extended family network. Relatives who have never taken a commercial DNA test can still be identified through distant familial ties.",
+      "This dynamic forces American households to reevaluate terms of service agreements and data-sharing preferences on popular genealogy websites. Congress and state legislatures face growing pressure to establish clear standards governing police queries of commercial registries. The ongoing legal debate highlights a central tension in modern privacy policy, balancing public safety priorities against the protection of intimate biological data.",
+      "## Key Takeaways & Practical Checklist",
+      "- Check privacy controls on your commercial DNA accounts to opt out of law enforcement database matching.",
+      "- Recognize that sharing your biological data online creates genetic visibility for extended relatives who never consented.",
+      "- Monitor state and federal legal developments regarding warrant requirements for investigative genetic searches.",
+      "State lawmakers and federal judges must decide whether to mandate strict warrant requirements for commercial DNA searches, forcing direct-to-consumer platforms to balance customer privacy policies against law enforcement demands."
+    ],
+    "faqs": [
+      {
+        "q": "How is the FBI using consumer genealogy databases?",
+        "a": "Federal investigators upload crime-scene DNA to consumer genealogy platforms to construct family trees, allowing them to identify suspects through distant biological relatives."
+      },
+      {
+        "q": "Has genetic genealogy been used in major criminal investigations?",
+        "a": "Yes, investigators used consumer genetic databases to help solve high-profile homicide cases, including the killing of four college students in Idaho."
+      }
+    ],
+    "written_at": "2026-12-26T10:08:05.810283+00:00",
+    "article_origin": "wire_auto",
+    "seo_indexable": false,
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/winter-storm-leaves-damage-floods-and-a-bumpy-ride-for-e5a196.html",
+        "anchor": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/winter-storm-leaves-damage-floods-and-a-bumpy-ride-for-e5a196.html",
+      "anchor": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers"
+    },
+    "card_summary": "By uploading crime-scene genetic material to consumer or open-source genealogy services, forensic analysts trace distant relatives.",
+    "image": "https://mwnwire.live/assets/images/46de43843e.webp?v=9540c147",
+    "image_credit": "Photo: File:FBI Headquarters - J. Edgar Hoover Bu / Wikimedia Commons (CC BY 2.0)",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941)_b.jpg",
+    "image_license_name": "CC BY 2.0",
+    "image_license_url": "https://creativecommons.org/licenses/by/2.0"
   }
 }
