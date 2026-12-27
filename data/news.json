@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-27T02:05:41.215185+00:00",
-  "total": 557,
+  "updated_at": "2026-12-27T04:05:36.377091+00:00",
+  "total": 558,
   "articles": [
+    {
+      "title": "U.S. Winter Storm Flooding and Downed Trees: Household Travel and Outage Readiness",
+      "summary": "A U.S. winter storm brought flooded roads, downed trees, and power outages.",
+      "url": "https://mwnwire.live/articles/winter-storm-flooding-travel-outage-readiness-8963db.html",
+      "source": "CBS News",
+      "category": "Readiness",
+      "published_at": "2026-12-27T02:34:12.165502+00:00",
+      "image": "https://mwnwire.live/assets/images/8777c8bc4e.webp?v=c4fd459b",
+      "image_credit": "Photo by <a href=https://unsplash.com/@designecologist?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>DESIGNECOLOGIST</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
+      "seo_slug": "winter-storm-flooding-travel-outage-readiness",
+      "seo_title": "Winter Storm Flooding and Outage Readiness Guide",
+      "image_source_url": "https://unsplash.com/photos/mww59wIKxuk",
+      "image_license_name": "Unsplash License",
+      "image_license_url": "https://unsplash.com/license",
+      "card_summary": "A U.S. winter storm brought flooded roads, downed trees, and power outages."
+    },
     {
       "title": "Nor'easter could disrupt travel as millions head home after Christmas",
       "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
@@ -40,22 +56,6 @@
       "image_source_url": "https://pixabay.com/photos/technology-servers-server-1587673/",
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/"
-    },
-    {
-      "title": "U.S. Winter Storm Flooding and Downed Trees: Household Travel and Outage Readiness",
-      "summary": "A U.S. winter storm brought flooded roads, downed trees, and power outages.",
-      "url": "https://mwnwire.live/articles/winter-storm-flooding-travel-outage-readiness-8963db.html",
-      "source": "CBS News",
-      "category": "Readiness",
-      "published_at": "2026-12-27T02:34:12.165502+00:00",
-      "image": "https://mwnwire.live/assets/images/8777c8bc4e.webp?v=c4fd459b",
-      "image_credit": "Photo by <a href=https://unsplash.com/@designecologist?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>DESIGNECOLOGIST</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
-      "seo_slug": "winter-storm-flooding-travel-outage-readiness",
-      "seo_title": "Winter Storm Flooding and Outage Readiness Guide",
-      "image_source_url": "https://unsplash.com/photos/mww59wIKxuk",
-      "image_license_name": "Unsplash License",
-      "image_license_url": "https://unsplash.com/license",
-      "card_summary": "A U.S. winter storm brought flooded roads, downed trees, and power outages."
     },
     {
       "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
@@ -6400,6 +6400,16 @@
       "published_at": "2026-12-18T02:34:47+00:00"
     },
     {
+      "title": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+      "url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
+      "summary": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case…",
+      "raw_context": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-27T03:58:14+00:00"
+    },
+    {
       "title": "U.S. lawmakers warn Trump against military action in Cuba",
       "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
       "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing…",
@@ -6407,7 +6417,17 @@
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-27T01:59:57+00:00"
+      "published_at": "2026-12-27T03:04:37+00:00"
+    },
+    {
+      "title": "Pending closure of New York City's Plaza Hotel raises questions",
+      "url": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/",
+      "summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs.",
+      "raw_context": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-27T02:50:00+00:00"
     },
     {
       "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
@@ -6418,6 +6438,16 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-27T00:57:38+00:00"
+    },
+    {
+      "title": "12/26: CBS Weekend News",
+      "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+      "summary": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round…",
+      "raw_context": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-26T23:30:00+00:00"
     },
     {
       "title": "New documentary examines meaning of friendship and justice after wrongful conviction",
@@ -6520,16 +6550,6 @@
       "published_at": "2026-12-26T16:07:13+00:00"
     },
     {
-      "title": "Travel disruptions continue amid wet, stormy weather",
-      "url": "https://www.cbsnews.com/video/travel-disruptions-continue-amid-wet-stormy-weather/",
-      "summary": "Weather woes continue for many travelers as some parts of the U.S. deal with storms, snow and flooding. Ash-har Quraishi reports, plus Tony Sadiku has…",
-      "raw_context": "Weather woes continue for many travelers as some parts of the U.S. deal with storms, snow and flooding. Ash-har Quraishi reports, plus Tony Sadiku has the forecast.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-26T15:33:42+00:00"
-    },
-    {
       "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
       "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
       "summary": "Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of…",
@@ -6548,16 +6568,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-26T14:58:09+00:00"
-    },
-    {
-      "title": "12/26: CBS Saturday Morning",
-      "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
-      "summary": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.",
-      "raw_context": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-26T14:00:00+00:00"
     },
     {
       "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
@@ -6648,16 +6658,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-26T15:30:28+00:00"
-    },
-    {
-      "title": "Labour MPs fear ministers running out of time to ban trail hunting",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-      "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election. Labour backbenchers have raised…",
-      "raw_context": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election. Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt. Animal rights groups have claimed that trail hunting is often used as cover for traditional foxhunting with dogs, which was banned by the Labour government in 2005.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-26T05:00:13+00:00"
     },
     {
       "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
