@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:06:09.627808+00:00",
+  "updated_at": "2026-12-27T18:34:20.110403+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -22,14 +22,14 @@
   },
   "stats": {
     "total": 36,
-    "queued": 25,
-    "published": 11,
+    "queued": 24,
+    "published": 12,
     "update_existing": 0,
     "excluded_commercial": 21,
     "by_cluster": {
       "personal_finance": {
-        "queued": 7,
-        "published": 1,
+        "queued": 6,
+        "published": 2,
         "update_existing": 0
       },
       "solar_power_bank": {
@@ -78,7 +78,9 @@
       "photo_query": "liheap utility bill assistance eligibility by state american household utility bill financ",
       "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
       "priority_score": 113.4,
-      "status": "queued"
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/liheap-utility-bill-assistance-eligibility-by-state-ca57da.html",
+      "published_at": "2026-12-27T18:34:20.110403+00:00"
     },
     {
       "id": "financial-checklist-before-hurricane-or-winter-storm-season",

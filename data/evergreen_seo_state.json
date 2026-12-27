@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T02:35:04.200161+00:00",
-  "last_published_at": "2026-12-25T02:34:53.829455+00:00",
+  "updated_at": "2026-12-27T18:34:20.108914+00:00",
+  "last_published_at": "2026-12-27T18:34:09.457333+00:00",
   "used_backlog_ids": [
     "prevent-pipes-freezing-winter-blackout"
   ],
@@ -139,6 +139,30 @@
       "hub_link_count": 3,
       "word_count": 998,
       "meta_len": 154
+    },
+    {
+      "published_at": "2026-12-27T18:34:09.457333+00:00",
+      "url": "https://mwnwire.live/articles/liheap-utility-bill-assistance-eligibility-by-state-ca57da.html",
+      "headline": "LIHEAP Utility Bill Assistance Eligibility by State: Income Limits, Crisis Grants, and Deadlines",
+      "keyword": "liheap utility bill assistance eligibility by state",
+      "target_slug": "liheap-utility-bill-assistance-eligibility-by-state",
+      "seo_title": "LIHEAP Utility Bill Assistance Eligibility by State",
+      "secondary_keywords": [
+        "liheap income limits by state",
+        "how to apply for liheap emergency utility assistance",
+        "liheap crisis grant shutoff notice",
+        "state energy assistance programs for power bills"
+      ],
+      "mode": "hub_and_spoke_evergreen",
+      "cluster": "personal_finance",
+      "pillar": "personal_finance",
+      "hub_target": "/guides/best-72-hour-blackout-power-outage-kit.html",
+      "alert_hub_target": "/alerts/texas.html",
+      "spoke_intent_angle": "liheap-utility-bill-assistance-eligibility-by-state",
+      "anti_cannibalization_checked": true,
+      "hub_link_count": 3,
+      "word_count": 1184,
+      "meta_len": 149
     }
   ],
   "last_check": {}
