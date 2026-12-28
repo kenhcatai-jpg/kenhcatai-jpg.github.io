@@ -1465,5 +1465,32 @@
     "dhash": null,
     "ts": 1798445351,
     "article_id": ""
+  },
+  {
+    "url": "https://pixabay.com/photos/stock-market-gains-investment-6695489/",
+    "key": "pixabay.com/photos/stock-market-gains-investment-6695489",
+    "sha256": "5334188c5a24fd9be87bd4ab44d36cbf8762f48edb4ca73b9610e4aa5384bece",
+    "out_sha256": "636d70d353b1d4be0f6518b80ee4d2873ee36d4aaa3712af940fa3c6fa54abbb",
+    "dhash": 15551945065371753465,
+    "ts": 1798452417,
+    "article_id": "0eab4d665e"
+  },
+  {
+    "url": "https://pixabay.com/get/g5888ac3cba8b7deb2d57c302307fbad699e57fc3891c148ac5d7e9a421f968e163d8a4535bc0312f5d04bf4c8a16d95e487dec38e30d81a252ac6023dd44c6c6_1280.jpg",
+    "key": "pixabay.com/get/g5888ac3cba8b7deb2d57c302307fbad699e57fc3891c148ac5d7e9a421f968e163d8a4535bc0312f5d04bf4c8a16d95e487dec38e30d81a252ac6023dd44c6c6_1280.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1798452417,
+    "article_id": ""
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/ASSA_2026_-_David_Wessel_01_%28cropped%29.jpg/1280px-ASSA_2026_-_David_Wessel_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "key": "thumb.wikimedia.org/wikipedia/commons/d/d0/ASSA_2026_-_David_Wessel_01_%28cropped%29.jpg",
+    "sha256": "a3d422eb777fe8430040238a9a76c75d5eb1b6d0be9a2678a52d539a0466ff91",
+    "out_sha256": "9fd006baadb728c898fd2891d2648b05eb526ca83d898d3a2c0d8205c9a99d5b",
+    "dhash": 16170862069780046384,
+    "ts": 1798452681,
+    "article_id": "75c3c35736"
   }
 ]
