@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://pixabay.com/photos/technology-network-storage-industry-8118382/",
-    "key": "pixabay.com/photos/technology-network-storage-industry-8118382",
-    "sha256": "35a155d23d4c1a1a72ff8d139b0a2c66ba4daf409f72f9918cb5bc355864867d",
-    "out_sha256": "08d543178eb0a2eaf36cae44934cc59e1f2ae53b073f6e5839a5d2a5e1fac8d8",
-    "dhash": 3496175383134914804,
-    "ts": 1797847989,
-    "article_id": "6d8262c390"
-  },
-  {
-    "url": "https://pixabay.com/get/g58380e5219edc410194857868bb65de1ad52105654b4eb45c80f36338a3c9d3f9ae3103cba599868851eb3f5610de42fda39cb590d9e55830caa03846f2bf68f_1280.jpg",
-    "key": "pixabay.com/get/g58380e5219edc410194857868bb65de1ad52105654b4eb45c80f36338a3c9d3f9ae3103cba599868851eb3f5610de42fda39cb590d9e55830caa03846f2bf68f_1280.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1797847989,
-    "article_id": ""
-  },
-  {
-    "url": "https://www.dvidshub.net/image/9918835/daf-accelerates-joint-c2-with-ai-space-force-integration-latest-dash-experiment",
-    "key": "www.dvidshub.net/image/9918835/daf-accelerates-joint-c2-with-ai-space-force-integration-latest-dash-experiment",
-    "sha256": "b86ebcb732befa6ec70ce60a8204b3bdcedbaefb2757b9846aae3820327d77bb",
-    "out_sha256": "4bff5c1c0cfc70866c96a6139ad0c5255a21f6518c55bafa8a13bb1642812c62",
-    "dhash": 4968539442193657964,
-    "ts": 1797854963,
-    "article_id": "e9025ce1b7"
-  },
-  {
-    "url": "https://d34w7g4gy10iej.cloudfront.net/photos/2609/9918835.jpg",
-    "key": "d34w7g4gy10iej.cloudfront.net/photos/2609/9918835.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1797854963,
-    "article_id": ""
-  },
-  {
     "url": "https://unsplash.com/photos/white-and-black-round-portable-speaker-6QWdecFKyYA",
     "key": "unsplash.com/photos/white-and-black-round-portable-speaker-6QWdecFKyYA",
     "sha256": "3012ce487e9fae54b3ea402151c9200271fed9a86e7fb8c295f60c041fd7f0a7",
@@ -1492,5 +1456,32 @@
     "dhash": 16170862069780046384,
     "ts": 1798452681,
     "article_id": "75c3c35736"
+  },
+  {
+    "url": "https://www.dvidshub.net/image/9834863/road-recovery-restoring-power-rota-post-bavi",
+    "key": "www.dvidshub.net/image/9834863/road-recovery-restoring-power-rota-post-bavi",
+    "sha256": "79ba134a85c4bef72336a985d0f73146db88423405d8a83b0410d7bda736f26b",
+    "out_sha256": "1a3b0c75961b2dbb1f0edddfdc4eb59a7a2d27ac9ab4d06ca5bb556a50825df2",
+    "dhash": 14250593233630121180,
+    "ts": 1798459780,
+    "article_id": "e0b764703d"
+  },
+  {
+    "url": "https://d34w7g4gy10iej.cloudfront.net/photos/2607/9834863.jpg",
+    "key": "d34w7g4gy10iej.cloudfront.net/photos/2607/9834863.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1798459780,
+    "article_id": ""
+  },
+  {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dinkytown_minimum_wage_march-Raise_the_minimum_wage_protesters.jpg/1280px-Dinkytown_minimum_wage_march-Raise_the_minimum_wage_protesters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "key": "thumb.wikimedia.org/wikipedia/commons/c/c8/Dinkytown_minimum_wage_march-Raise_the_minimum_wage_protesters.jpg",
+    "sha256": "24937da24131117e0ace85e9aaaeda4764c56a773079ab185448dc5d2de34c18",
+    "out_sha256": "5174cf668d766fb447754d73f4603f26a953c9d36e7989ba7d4fe733b7b417af",
+    "dhash": 3684616654461247522,
+    "ts": 1798460021,
+    "article_id": "2685441506"
   }
 ]
