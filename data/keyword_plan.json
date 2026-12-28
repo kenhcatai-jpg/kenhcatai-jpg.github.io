@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:34:20.110403+00:00",
+  "updated_at": "2026-12-28T20:07:14.140434+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -14,10 +14,10 @@
     "cluster_rotation_counts": {
       "blackout_72h": 13,
       "winter_freeze": 9,
-      "hurricane_gobag": 11,
+      "hurricane_gobag": 12,
       "water_filtration": 2,
       "solar_power_bank": 2,
-      "personal_finance": 1
+      "personal_finance": 2
     }
   },
   "stats": {
@@ -27,14 +27,14 @@
     "update_existing": 0,
     "excluded_commercial": 21,
     "by_cluster": {
-      "personal_finance": {
-        "queued": 6,
-        "published": 2,
-        "update_existing": 0
-      },
       "solar_power_bank": {
         "queued": 4,
         "published": 0,
+        "update_existing": 0
+      },
+      "personal_finance": {
+        "queued": 6,
+        "published": 2,
         "update_existing": 0
       },
       "water_filtration": {
@@ -61,26 +61,24 @@
   },
   "keywords": [
     {
-      "id": "liheap-utility-bill-assistance-eligibility-by-state",
-      "target_slug": "liheap-utility-bill-assistance-eligibility-by-state",
-      "primary_keyword": "liheap utility bill assistance eligibility by state",
+      "id": "ercot-rolling-blackout-tips",
+      "target_slug": "ercot-rolling-blackout-tips",
+      "primary_keyword": "ercot rolling blackout tips",
       "secondary_keywords": [],
       "intent": "state_season_readiness",
       "source": "google_suggest_us",
-      "cluster": "personal_finance",
-      "pillar_guide": "/readiness.html",
+      "cluster": "solar_power_bank",
+      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
       "target_alert_states": [
-        "florida",
+        "california",
         "texas"
       ],
-      "suggested_title": "Liheap Utility Bill Assistance Eligibility By State: Practical U.S. Household Guide",
-      "seo_title": "Liheap Utility Bill Assistance Eligibility By State",
-      "photo_query": "liheap utility bill assistance eligibility by state american household utility bill financ",
-      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
-      "priority_score": 113.4,
-      "status": "published",
-      "published_url": "https://mwnwire.live/articles/liheap-utility-bill-assistance-eligibility-by-state-ca57da.html",
-      "published_at": "2026-12-27T18:34:20.110403+00:00"
+      "suggested_title": "Ercot Rolling Blackout Tips: Practical U.S. Household Guide",
+      "seo_title": "Ercot Rolling Blackout Tips: U.S. Guide",
+      "photo_query": "ercot rolling blackout tips portable solar panel charging power bank outdoor",
+      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 91.8,
+      "status": "queued"
     },
     {
       "id": "financial-checklist-before-hurricane-or-winter-storm-season",
@@ -99,130 +97,6 @@
       "seo_title": "Financial Checklist Before Hurricane Or Winter Storm Season",
       "photo_query": "financial checklist before hurricane or winter storm season american household utility bil",
       "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
-      "priority_score": 113.4,
-      "status": "queued"
-    },
-    {
-      "id": "does-homeowners-insurance-cover-food-spoilage-from-power-outage",
-      "target_slug": "does-homeowners-insurance-cover-food-spoilage-from-power-outage",
-      "primary_keyword": "does homeowners insurance cover food spoilage from power outage",
-      "secondary_keywords": [
-        "does homeowners insurance cover food spoilage due to power outage",
-        "does homeowners insurance cover spoiled food",
-        "does homeowners insurance cover food loss from power outage"
-      ],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "personal_finance",
-      "pillar_guide": "/readiness.html",
-      "target_alert_states": [
-        "florida",
-        "texas"
-      ],
-      "suggested_title": "Does Homeowners Insurance Cover Food Spoilage From Power Outage: Practical U.S. Household Guide",
-      "seo_title": "Does Homeowners Insurance Cover Food Spoilage From Power",
-      "photo_query": "does homeowners insurance cover food spoilage from power outage american household utility",
-      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
-      "priority_score": 110.7,
-      "status": "queued"
-    },
-    {
-      "id": "how-much-emergency-savings-for-storm-insurance-deductible",
-      "target_slug": "how-much-emergency-savings-for-storm-insurance-deductible",
-      "primary_keyword": "how much emergency savings for storm insurance deductible",
-      "secondary_keywords": [],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "personal_finance",
-      "pillar_guide": "/readiness.html",
-      "target_alert_states": [
-        "florida",
-        "texas"
-      ],
-      "suggested_title": "How Much Emergency Savings For Storm Insurance Deductible?",
-      "seo_title": "How Much Emergency Savings For Storm Insurance Deductible?",
-      "photo_query": "how much emergency savings for storm insurance deductible american household utility bill ",
-      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
-      "priority_score": 102.6,
-      "status": "queued"
-    },
-    {
-      "id": "does-homeowners-insurance-cover-frozen-burst-pipes-during-blacko",
-      "target_slug": "does-homeowners-insurance-cover-frozen-burst-pipes-during-blacko",
-      "primary_keyword": "does homeowners insurance cover frozen burst pipes during blackout",
-      "secondary_keywords": [],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "personal_finance",
-      "pillar_guide": "/readiness.html",
-      "target_alert_states": [
-        "florida",
-        "texas"
-      ],
-      "suggested_title": "Does Homeowners Insurance Cover Frozen Burst Pipes During Blackout: Practical U.S. Household Guide",
-      "seo_title": "Does Homeowners Insurance Cover Frozen Burst Pipes During",
-      "photo_query": "does homeowners insurance cover frozen burst pipes during blackout american household util",
-      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
-      "priority_score": 102.6,
-      "status": "queued"
-    },
-    {
-      "id": "how-to-appeal-rising-home-insurance-premiums-in-hurricane-states",
-      "target_slug": "how-to-appeal-rising-home-insurance-premiums-in-hurricane-states",
-      "primary_keyword": "how to appeal rising home insurance premiums in hurricane states",
-      "secondary_keywords": [],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "personal_finance",
-      "pillar_guide": "/readiness.html",
-      "target_alert_states": [
-        "florida",
-        "texas"
-      ],
-      "suggested_title": "How To Appeal Rising Home Insurance Premiums In Hurricane States?",
-      "seo_title": "How To Appeal Rising Home Insurance Premiums In Hurricane",
-      "photo_query": "how to appeal rising home insurance premiums in hurricane states american household utilit",
-      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
-      "priority_score": 102.6,
-      "status": "queued"
-    },
-    {
-      "id": "how-to-plan-emergency-cash-reserves-for-a-72-hour-outage",
-      "target_slug": "how-to-plan-emergency-cash-reserves-for-a-72-hour-outage",
-      "primary_keyword": "how to plan emergency cash reserves for a 72 hour outage",
-      "secondary_keywords": [],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "personal_finance",
-      "pillar_guide": "/readiness.html",
-      "target_alert_states": [
-        "florida",
-        "texas"
-      ],
-      "suggested_title": "How To Plan Emergency Cash Reserves For A 72 Hour Outage?",
-      "seo_title": "How To Plan Emergency Cash Reserves For A 72 Hour Outage?",
-      "photo_query": "how to plan emergency cash reserves for a 72 hour outage american household utility bill f",
-      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
-      "priority_score": 102.6,
-      "status": "queued"
-    },
-    {
-      "id": "ercot-rolling-blackout-tips",
-      "target_slug": "ercot-rolling-blackout-tips",
-      "primary_keyword": "ercot rolling blackout tips",
-      "secondary_keywords": [],
-      "intent": "state_season_readiness",
-      "source": "google_suggest_us",
-      "cluster": "solar_power_bank",
-      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
-      "target_alert_states": [
-        "california",
-        "texas"
-      ],
-      "suggested_title": "Ercot Rolling Blackout Tips: Practical U.S. Household Guide",
-      "seo_title": "Ercot Rolling Blackout Tips: U.S. Guide",
-      "photo_query": "ercot rolling blackout tips portable solar panel charging power bank outdoor",
-      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
       "priority_score": 91.8,
       "status": "queued"
     },
@@ -249,6 +123,30 @@
       "photo_query": "how to run cpap during power outage portable solar panel charging power bank outdoor",
       "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
       "priority_score": 91.12,
+      "status": "queued"
+    },
+    {
+      "id": "does-homeowners-insurance-cover-food-spoilage-from-power-outage",
+      "target_slug": "does-homeowners-insurance-cover-food-spoilage-from-power-outage",
+      "primary_keyword": "does homeowners insurance cover food spoilage from power outage",
+      "secondary_keywords": [
+        "does homeowners insurance cover food spoilage due to power outage",
+        "does homeowners insurance cover spoiled food",
+        "does homeowners insurance cover food loss from power outage"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "personal_finance",
+      "pillar_guide": "/readiness.html",
+      "target_alert_states": [
+        "florida",
+        "texas"
+      ],
+      "suggested_title": "Does Homeowners Insurance Cover Food Spoilage From Power Outage: Practical U.S. Household Guide",
+      "seo_title": "Does Homeowners Insurance Cover Food Spoilage From Power",
+      "photo_query": "does homeowners insurance cover food spoilage from power outage american household utility",
+      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
+      "priority_score": 89.1,
       "status": "queued"
     },
     {
@@ -330,6 +228,86 @@
       "seo_title": "How To Make Cell Phone Battery Last During Power Outage?",
       "photo_query": "how to make cell phone battery last during power outage portable solar panel charging powe",
       "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 81.0,
+      "status": "queued"
+    },
+    {
+      "id": "how-much-emergency-savings-for-storm-insurance-deductible",
+      "target_slug": "how-much-emergency-savings-for-storm-insurance-deductible",
+      "primary_keyword": "how much emergency savings for storm insurance deductible",
+      "secondary_keywords": [],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "personal_finance",
+      "pillar_guide": "/readiness.html",
+      "target_alert_states": [
+        "florida",
+        "texas"
+      ],
+      "suggested_title": "How Much Emergency Savings For Storm Insurance Deductible?",
+      "seo_title": "How Much Emergency Savings For Storm Insurance Deductible?",
+      "photo_query": "how much emergency savings for storm insurance deductible american household utility bill ",
+      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
+      "priority_score": 81.0,
+      "status": "queued"
+    },
+    {
+      "id": "does-homeowners-insurance-cover-frozen-burst-pipes-during-blacko",
+      "target_slug": "does-homeowners-insurance-cover-frozen-burst-pipes-during-blacko",
+      "primary_keyword": "does homeowners insurance cover frozen burst pipes during blackout",
+      "secondary_keywords": [],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "personal_finance",
+      "pillar_guide": "/readiness.html",
+      "target_alert_states": [
+        "florida",
+        "texas"
+      ],
+      "suggested_title": "Does Homeowners Insurance Cover Frozen Burst Pipes During Blackout: Practical U.S. Household Guide",
+      "seo_title": "Does Homeowners Insurance Cover Frozen Burst Pipes During",
+      "photo_query": "does homeowners insurance cover frozen burst pipes during blackout american household util",
+      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
+      "priority_score": 81.0,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-appeal-rising-home-insurance-premiums-in-hurricane-states",
+      "target_slug": "how-to-appeal-rising-home-insurance-premiums-in-hurricane-states",
+      "primary_keyword": "how to appeal rising home insurance premiums in hurricane states",
+      "secondary_keywords": [],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "personal_finance",
+      "pillar_guide": "/readiness.html",
+      "target_alert_states": [
+        "florida",
+        "texas"
+      ],
+      "suggested_title": "How To Appeal Rising Home Insurance Premiums In Hurricane States?",
+      "seo_title": "How To Appeal Rising Home Insurance Premiums In Hurricane",
+      "photo_query": "how to appeal rising home insurance premiums in hurricane states american household utilit",
+      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
+      "priority_score": 81.0,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-plan-emergency-cash-reserves-for-a-72-hour-outage",
+      "target_slug": "how-to-plan-emergency-cash-reserves-for-a-72-hour-outage",
+      "primary_keyword": "how to plan emergency cash reserves for a 72 hour outage",
+      "secondary_keywords": [],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "personal_finance",
+      "pillar_guide": "/readiness.html",
+      "target_alert_states": [
+        "florida",
+        "texas"
+      ],
+      "suggested_title": "How To Plan Emergency Cash Reserves For A 72 Hour Outage?",
+      "seo_title": "How To Plan Emergency Cash Reserves For A 72 Hour Outage?",
+      "photo_query": "how to plan emergency cash reserves for a 72 hour outage american household utility bill f",
+      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
       "priority_score": 81.0,
       "status": "queued"
     },
@@ -631,28 +609,6 @@
       "published_at": "2026-12-25T02:35:04.201915+00:00"
     },
     {
-      "id": "how-to-lower-winter-electric-bill-during-cold-snap",
-      "target_slug": "how-to-lower-winter-electric-bill-during-cold-snap",
-      "primary_keyword": "how to lower winter electric bill during cold snap",
-      "secondary_keywords": [],
-      "intent": "state_season_readiness",
-      "source": "google_suggest_us",
-      "cluster": "personal_finance",
-      "pillar_guide": "/readiness.html",
-      "target_alert_states": [
-        "florida",
-        "texas"
-      ],
-      "suggested_title": "How To Lower Winter Electric Bill During Cold Snap?",
-      "seo_title": "How To Lower Winter Electric Bill During Cold Snap?",
-      "photo_query": "how to lower winter electric bill during cold snap american household utility bill finance",
-      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
-      "priority_score": 113.4,
-      "status": "published",
-      "published_url": "https://mwnwire.live/articles/how-to-lower-winter-electric-bill-during-cold-snap-551c89.html",
-      "published_at": "2026-12-19T22:37:43.430607+00:00"
-    },
-    {
       "id": "how-to-boil-water-during-power-outage",
       "target_slug": "how-to-boil-water-during-power-outage",
       "primary_keyword": "how to boil water during power outage",
@@ -678,6 +634,50 @@
       "priority_score": 99.23,
       "status": "published",
       "published_url": "https://mwnwire.live/articles/how-to-boil-water-during-power-outage-a7bd8a.html"
+    },
+    {
+      "id": "how-to-lower-winter-electric-bill-during-cold-snap",
+      "target_slug": "how-to-lower-winter-electric-bill-during-cold-snap",
+      "primary_keyword": "how to lower winter electric bill during cold snap",
+      "secondary_keywords": [],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "personal_finance",
+      "pillar_guide": "/readiness.html",
+      "target_alert_states": [
+        "florida",
+        "texas"
+      ],
+      "suggested_title": "How To Lower Winter Electric Bill During Cold Snap?",
+      "seo_title": "How To Lower Winter Electric Bill During Cold Snap?",
+      "photo_query": "how to lower winter electric bill during cold snap american household utility bill finance",
+      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
+      "priority_score": 91.8,
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/how-to-lower-winter-electric-bill-during-cold-snap-551c89.html",
+      "published_at": "2026-12-19T22:37:43.430607+00:00"
+    },
+    {
+      "id": "liheap-utility-bill-assistance-eligibility-by-state",
+      "target_slug": "liheap-utility-bill-assistance-eligibility-by-state",
+      "primary_keyword": "liheap utility bill assistance eligibility by state",
+      "secondary_keywords": [],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "personal_finance",
+      "pillar_guide": "/readiness.html",
+      "target_alert_states": [
+        "florida",
+        "texas"
+      ],
+      "suggested_title": "Liheap Utility Bill Assistance Eligibility By State: Practical U.S. Household Guide",
+      "seo_title": "Liheap Utility Bill Assistance Eligibility By State",
+      "photo_query": "liheap utility bill assistance eligibility by state american household utility bill financ",
+      "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
+      "priority_score": 91.8,
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/liheap-utility-bill-assistance-eligibility-by-state-ca57da.html",
+      "published_at": "2026-12-27T18:34:20.110403+00:00"
     },
     {
       "id": "how-to-prepare-for-winter-blackout",

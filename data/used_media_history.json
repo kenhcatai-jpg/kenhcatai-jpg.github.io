@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://pixabay.com/photos/computer-security-padlock-hacker-1591018/",
-    "key": "pixabay.com/photos/computer-security-padlock-hacker-1591018",
-    "sha256": "f76f01878b26b364ea00112d12c5ff9c960089555812c6a823b347cb2bd7a1ec",
-    "out_sha256": "e15bf478ca7e7bb8445c3bc294cc9bf244e3b562af44f4652072dd011d0cf986",
-    "dhash": 11254071193868886266,
-    "ts": 1797876765,
-    "article_id": "31666a4eb4"
-  },
-  {
-    "url": "https://pixabay.com/get/g69db728f12fbacb65e64e2cad97667493cff4aa2199f1ec5a17d3f4291c41b5c183bab0cde5f4f77a7fc942f56788c4ca4226de677dcd9cf131bab2d8e11ac25_1280.jpg",
-    "key": "pixabay.com/get/g69db728f12fbacb65e64e2cad97667493cff4aa2199f1ec5a17d3f4291c41b5c183bab0cde5f4f77a7fc942f56788c4ca4226de677dcd9cf131bab2d8e11ac25_1280.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1797876765,
-    "article_id": ""
-  },
-  {
-    "url": "https://www.dvidshub.net/image/9918839/daf-accelerates-joint-c2-with-ai-space-force-integration-latest-dash-experiment",
-    "key": "www.dvidshub.net/image/9918839/daf-accelerates-joint-c2-with-ai-space-force-integration-latest-dash-experiment",
-    "sha256": "1d08e3f74ed130577be97cb250f695d6c0d6c646c916976bd9ecdc19b198c763",
-    "out_sha256": "8939fed43ab51a1dc1ea818c134c36e60a8e185ef48671197ac9715cdbb27b5f",
-    "dhash": 6038062208926535392,
-    "ts": 1797883618,
-    "article_id": "9c5da6acef"
-  },
-  {
-    "url": "https://d34w7g4gy10iej.cloudfront.net/photos/2609/9918839.jpg",
-    "key": "d34w7g4gy10iej.cloudfront.net/photos/2609/9918839.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1797883618,
-    "article_id": ""
-  },
-  {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jensen_huang_stanford_2026-04-30_008.jpg/1280px-Jensen_huang_stanford_2026-04-30_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "key": "thumb.wikimedia.org/wikipedia/commons/4/4a/Jensen_huang_stanford_2026-04-30_008.jpg",
     "sha256": "2cdf877842fa1b46b9c333d9f03a3258d52b16778101edb5eff5c21bc27ee6e3",
@@ -1537,5 +1501,14 @@
     "dhash": null,
     "ts": 1798481307,
     "article_id": ""
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "key": "upload.wikimedia.org/wikipedia/commons/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg",
+    "sha256": "20aee25e1fe77ee1b5fa524fcd0781e7cc42220503cda7fddcc77a01abd2d274",
+    "out_sha256": "7432154394dfdddfc1038ea14e854715ff97cdd5bbec7220f03e9e844153cbdd",
+    "dhash": 8712398382644310424,
+    "ts": 1798488423,
+    "article_id": "838e3b74fb"
   }
 ]
