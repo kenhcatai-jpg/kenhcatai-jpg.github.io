@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T02:05:34.320661+00:00",
-  "total": 561,
+  "updated_at": "2026-12-28T04:05:34.669783+00:00",
+  "total": 563,
   "articles": [
     {
       "title": "Potential nor'easter could cause another holiday travel headache",
@@ -10,9 +10,25 @@
       "image": "https://mwnwire.live/assets/images/e716d80d9f.webp?v=d4e1b3c7",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-28T00:14:03+00:00",
+      "published_at": "2026-12-28T03:01:26+00:00",
       "card_summary": "As reported by CBS News, these dual weather threats arrive right as seasonal passenger volumes reach annual peaks.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@albdhn?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Albert Dehon</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "New England Heavy Rainstorm Threatens Fresh Flooding: Home and Outage Readiness",
+      "summary": "Heavy rain threatens fresh flooding across saturated New England communities. Review sump pump, power outage, and emergency evacuation readiness.",
+      "url": "https://mwnwire.live/articles/new-england-heavy-rain-flood-readiness-973fc3.html",
+      "source": "The New York Times",
+      "category": "Readiness",
+      "published_at": "2026-12-28T02:36:31.906141+00:00",
+      "image": "https://mwnwire.live/assets/images/0225a34c10.webp?v=3fb3f2be",
+      "image_credit": "Photo by <a href=https://unsplash.com/@sepro?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Richard R</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
+      "seo_slug": "new-england-heavy-rain-flood-readiness",
+      "seo_title": "New England Flood & Outage Readiness Guide",
+      "image_source_url": "https://unsplash.com/photos/street-flooded-with-water-between-houses-wRfCMOcbMTw",
+      "image_license_name": "Unsplash License",
+      "image_license_url": "https://unsplash.com/license",
+      "card_summary": "Heavy rain threatens fresh flooding across saturated New England communities. Review sump pump, power outage, and emergency evacuation readiness."
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -40,22 +56,6 @@
       "published_at": "2026-12-27T19:32:22+00:00",
       "card_summary": "This technological adjustment directly addresses growing concerns over how advanced automated systems handle critical data security protocols.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@flyd2069?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">FlyD</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
-    },
-    {
-      "title": "New England Heavy Rainstorm Threatens Fresh Flooding: Home and Outage Readiness",
-      "summary": "Heavy rain threatens fresh flooding across saturated New England communities. Review sump pump, power outage, and emergency evacuation readiness.",
-      "url": "https://mwnwire.live/articles/new-england-heavy-rain-flood-readiness-973fc3.html",
-      "source": "The New York Times",
-      "category": "Readiness",
-      "published_at": "2026-12-28T02:36:31.906141+00:00",
-      "image": "https://mwnwire.live/assets/images/0225a34c10.webp?v=3fb3f2be",
-      "image_credit": "Photo by <a href=https://unsplash.com/@sepro?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Richard R</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
-      "seo_slug": "new-england-heavy-rain-flood-readiness",
-      "seo_title": "New England Flood & Outage Readiness Guide",
-      "image_source_url": "https://unsplash.com/photos/street-flooded-with-water-between-houses-wRfCMOcbMTw",
-      "image_license_name": "Unsplash License",
-      "image_license_url": "https://unsplash.com/license",
-      "card_summary": "Heavy rain threatens fresh flooding across saturated New England communities. Review sump pump, power outage, and emergency evacuation readiness."
     },
     {
       "title": "LIHEAP Utility Bill Assistance Eligibility by State: Income Limits, Crisis Grants, and Deadlines",
@@ -6504,6 +6504,16 @@
       "published_at": "2026-12-18T02:34:47+00:00"
     },
     {
+      "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+      "summary": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+      "raw_context": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-28T03:34:55+00:00"
+    },
+    {
       "title": "Lawmakers Warn Trump Against Military Action in Cuba",
       "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
       "summary": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
@@ -6531,7 +6541,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-28T00:49:45+00:00"
+      "published_at": "2026-12-28T00:49:46+00:00"
     },
     {
       "title": "Buried treasure at the Basilica of Saint Mary in Minneapolis",
@@ -6542,16 +6552,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-28T00:26:41+00:00"
-    },
-    {
-      "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
-      "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
-      "summary": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
-      "raw_context": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-28T00:26:20+00:00"
     },
     {
       "title": "Astronauts successfully replace failing cooling pumps outside ISS",
@@ -6582,6 +6582,16 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-28T00:08:00+00:00"
+    },
+    {
+      "title": "12/27/2026: Electric Shock; Human Towers",
+      "url": "https://www.cbsnews.com/video/60minutes-2026-12-27/",
+      "summary": "First, inside BYD: The Chinese EV company making cars you can't buy in America. Then, a look at the Catalan tradition of building human towers.",
+      "raw_context": "First, inside BYD: The Chinese EV company making cars you can't buy in America. Then, a look at the Catalan tradition of building human towers.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-28T00:00:00+00:00"
     },
     {
       "title": "How the national culture is being shaped by hip-hop podcasters",
@@ -6681,7 +6691,7 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-27T10:01:48+00:00"
+      "published_at": "2026-12-27T10:01:49+00:00"
     },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
