@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/new-england-heavy-rain-flood-readiness-973fc3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T02:36:31.906141+00:00</news:publication_date>
+      <news:title>New England Heavy Rainstorm Threatens Fresh Flooding: Home and Outage Readiness</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/0225a34c10.webp?v=3fb3f2be</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/winter-storm-flooding-travel-outage-readiness-8963db.html</loc>
     <news:news>
       <news:publication>
@@ -12,20 +26,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/8777c8bc4e.webp?v=c4fd459b</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/ppl-camus-flexible-interconnection-grid-readiness-6e62da.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T02:37:13.918001+00:00</news:publication_date>
-      <news:title>PPL and Camus Energy Launch Flexible Data Center Grid Deal: Household Outage Readiness</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/04758e8739.webp?v=1e49a40c</image:loc>
     </image:image>
   </url>
 </urlset>
