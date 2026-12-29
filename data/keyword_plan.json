@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:07:14.140434+00:00",
+  "updated_at": "2026-12-29T18:34:38.230856+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -22,14 +22,14 @@
   },
   "stats": {
     "total": 36,
-    "queued": 24,
-    "published": 12,
+    "queued": 23,
+    "published": 13,
     "update_existing": 0,
     "excluded_commercial": 21,
     "by_cluster": {
       "solar_power_bank": {
-        "queued": 4,
-        "published": 0,
+        "queued": 3,
+        "published": 1,
         "update_existing": 0
       },
       "personal_finance": {
@@ -78,7 +78,9 @@
       "photo_query": "ercot rolling blackout tips portable solar panel charging power bank outdoor",
       "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
       "priority_score": 91.8,
-      "status": "queued"
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/ercot-rolling-blackout-tips-350f16.html",
+      "published_at": "2026-12-29T18:34:38.230856+00:00"
     },
     {
       "id": "financial-checklist-before-hurricane-or-winter-storm-season",

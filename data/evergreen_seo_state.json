@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T18:34:20.108914+00:00",
-  "last_published_at": "2026-12-27T18:34:09.457333+00:00",
+  "updated_at": "2026-12-29T18:34:38.229888+00:00",
+  "last_published_at": "2026-12-29T18:34:25.854303+00:00",
   "used_backlog_ids": [
     "prevent-pipes-freezing-winter-blackout"
   ],
@@ -163,6 +163,31 @@
       "hub_link_count": 3,
       "word_count": 1184,
       "meta_len": 149
+    },
+    {
+      "published_at": "2026-12-29T18:34:25.854303+00:00",
+      "url": "https://mwnwire.live/articles/ercot-rolling-blackout-tips-350f16.html",
+      "headline": "ERCOT Rolling Blackout Tips: How Texas Households Prepare for Rotating Outages",
+      "keyword": "ercot rolling blackout tips",
+      "target_slug": "ercot-rolling-blackout-tips",
+      "seo_title": "ERCOT Rolling Blackout Tips: Texas Household Plan",
+      "secondary_keywords": [
+        "how to prepare for ercot rolling blackouts",
+        "texas rotating outage checklist",
+        "ercot energy emergency alert levels",
+        "how long do ercot rolling blackouts last",
+        "ercot conservation appeal tips"
+      ],
+      "mode": "hub_and_spoke_evergreen",
+      "cluster": "solar_power_bank",
+      "pillar": "solar_power_bank",
+      "hub_target": "/guides/solar-power-bank-emergency-charging-guide.html",
+      "alert_hub_target": "/alerts/texas.html",
+      "spoke_intent_angle": "ercot-rolling-blackout-tips",
+      "anti_cannibalization_checked": true,
+      "hub_link_count": 3,
+      "word_count": 1028,
+      "meta_len": 152
     }
   ],
   "last_check": {}

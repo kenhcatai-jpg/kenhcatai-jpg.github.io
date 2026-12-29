@@ -36,13 +36,29 @@ class TestStrikingDistanceAndGscGap(unittest.TestCase):
                 existing_slug="texas-power-outage-checklist",
             )
         )
-        # Single-token query should NOT match a 4-token title
+        # Single-token query should NOT match a 4-token title or a 2-token distinct topic
         self.assertFalse(
             bkp._is_same_readiness_topic(
                 "generator",
                 "How To Use Portable Inverter Generator Safely",
                 query_slug="generator",
                 existing_slug="portable-inverter-safety",
+            )
+        )
+        self.assertFalse(
+            bkp._is_same_readiness_topic(
+                "rolling blackout preparation tips",
+                "ercot rolling blackout tips",
+                query_slug="rolling-blackout-preparation-tips",
+                existing_slug="ercot-rolling-blackout-tips",
+            )
+        )
+        self.assertTrue(
+            bkp._is_same_readiness_topic(
+                "rolling blackout preparation tips",
+                "rolling blackout checklist",
+                query_slug="rolling-blackout-preparation-tips",
+                existing_slug="rolling-blackout-checklist",
             )
         )
 

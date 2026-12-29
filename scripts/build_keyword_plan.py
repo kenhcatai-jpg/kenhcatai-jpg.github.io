@@ -328,11 +328,22 @@ def _load_existing_published() -> tuple[set[str], list[tuple[str, float | None]]
         except Exception:
             pass
 
-    def _add_page(url: str, title: str, slug_hint: str = "", ts: float | None = None, is_readiness: bool = False, cluster: str = "") -> None:
+    def _add_page(
+        url: str,
+        title: str,
+        slug_hint: str = "",
+        ts: float | None = None,
+        is_readiness: bool = False,
+        cluster: str = "",
+        aliases: list[str] | None = None,
+    ) -> None:
         if not url or not title:
             return
         if url not in seen_page_urls:
             seen_page_urls.add(url)
+            clean_aliases = [
+                str(a).strip() for a in dict.fromkeys(aliases or []) if str(a).strip() and str(a).strip() != title
+            ]
             existing_pages.append({
                 "url": url,
                 "title": title,
@@ -340,6 +351,7 @@ def _load_existing_published() -> tuple[set[str], list[tuple[str, float | None]]
                 "ts": ts,
                 "is_readiness": is_readiness,
                 "cluster": cluster,
+                "aliases": clean_aliases,
             })
         if is_readiness and url not in seen_cluster_urls:
             seen_cluster_urls.add(url)
@@ -356,7 +368,15 @@ def _load_existing_published() -> tuple[set[str], list[tuple[str, float | None]]
                 headline = str(p.get("headline") or "")
                 kw = str(p.get("keyword") or "")
                 cid = infer_cluster(f"{kw} {headline}", pillar=str(p.get("pillar") or ""))
-                _add_page(url, headline or kw, str(p.get("target_slug") or ""), ts=ts, is_readiness=True, cluster=cid)
+                _add_page(
+                    url,
+                    headline or kw,
+                    str(p.get("target_slug") or ""),
+                    ts=ts,
+                    is_readiness=True,
+                    cluster=cid,
+                    aliases=[kw, str(p.get("target_slug") or "").replace("-", " ")],
+                )
                 for k in (kw, headline, p.get("target_slug", "")):
                     if k:
                         used_slugs.add(keyword_slug(str(k)))
@@ -374,7 +394,15 @@ def _load_existing_published() -> tuple[set[str], list[tuple[str, float | None]]
                     headline = str(entry.get("headline") or "")
                     kw = str(entry.get("primary_keyword") or "")
                     cid = infer_cluster(f"{kw} {headline} {entry.get('event_title', '')}", explicit_cluster=str(entry.get("cluster") or ""))
-                    _add_page(url, headline or kw, str(entry.get("target_slug") or ""), ts=ts, is_readiness=True, cluster=cid)
+                    _add_page(
+                        url,
+                        headline or kw,
+                        str(entry.get("target_slug") or ""),
+                        ts=ts,
+                        is_readiness=True,
+                        cluster=cid,
+                        aliases=[kw, str(entry.get("target_slug") or "").replace("-", " ")],
+                    )
                     for k in (kw, headline, entry.get("target_slug", "")):
                         if k:
                             used_slugs.add(keyword_slug(str(k)))
@@ -468,24 +496,28 @@ def _is_same_readiness_topic(query: str, existing_title: str, query_slug: str = 
     shared = c1 & c2
     if not shared:
         return False
+    if min(len(c1), len(c2)) == 1:
+        return c1 == c2
     jaccard = len(shared) / len(c1 | c2)
     min_ratio = len(shared) / min(len(c1), len(c2))
-    return jaccard >= 0.50 or (len(shared) >= 2 and min_ratio >= 0.65) or (len(c1) == 1 and len(c2) <= 2 and len(shared) == 1 and min_ratio >= 0.50)
+    return jaccard >= 0.50 or (len(shared) >= 2 and min_ratio >= 0.65)
 
 
 def _match_existing_page_for_query(query: str, existing_pages: list[dict], gsc_top_pages: list[dict] | None = None) -> dict | None:
     q_slug = keyword_slug(query)
     best: tuple[float, dict] | None = None
+    c1 = _readiness_core_tokens(query)
     for pg in existing_pages:
         pg_slug = str(pg.get("slug") or "")
         pg_title = str(pg.get("title") or "")
-        if _is_same_readiness_topic(query, pg_title, query_slug=q_slug, existing_slug=pg_slug):
-            c1 = _readiness_core_tokens(query)
-            c2 = _readiness_core_tokens(pg_title)
-            overlap = (len(c1 & c2) / len(c1 | c2)) if (c1 or c2) else 1.0
-            score = overlap + (1.0 if q_slug and q_slug in pg_slug else 0.0) + (0.5 if pg.get("is_readiness") else 0.0)
-            if best is None or score > best[0]:
-                best = (score, pg)
+        cand_titles = [pg_title] + [str(a) for a in (pg.get("aliases") or []) if a]
+        for cand_title in cand_titles:
+            if _is_same_readiness_topic(query, cand_title, query_slug=q_slug, existing_slug=pg_slug):
+                c2 = _readiness_core_tokens(cand_title)
+                overlap = (len(c1 & c2) / len(c1 | c2)) if (c1 or c2) else 1.0
+                score = overlap + (1.0 if q_slug and q_slug in pg_slug else 0.0) + (0.5 if pg.get("is_readiness") else 0.0)
+                if best is None or score > best[0]:
+                    best = (score, pg)
 
     if best:
         return best[1]
