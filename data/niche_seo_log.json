@@ -203,5 +203,15 @@
     "primary_keyword": "new england flood storm outage readiness",
     "target_slug": "new-england-heavy-rain-flood-readiness",
     "cluster": "hurricane_gobag"
+  },
+  {
+    "date": "2026-12-29",
+    "url": "https://mwnwire.live/articles/us-grid-battery-storage-outage-readiness-770892.html",
+    "source_url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
+    "headline": "Falling U.S. Grid Battery Costs Reshape Blackout Readiness Across Peak-Load States",
+    "event_title": "Energy storage up, prices down in Q3: WoodMac/ACP",
+    "primary_keyword": "us grid battery storage outage readiness",
+    "target_slug": "us-grid-battery-storage-outage-readiness",
+    "cluster": "blackout_72h"
   }
 ]
