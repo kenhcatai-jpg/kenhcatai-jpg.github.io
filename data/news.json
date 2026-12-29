@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T02:05:35.775067+00:00",
-  "total": 577,
+  "updated_at": "2026-12-29T04:05:33.417491+00:00",
+  "total": 579,
   "articles": [
     {
       "title": "Maps show where nor'easter could cause holiday travel headache",
@@ -10,9 +10,25 @@
       "image": "https://mwnwire.live/assets/images/e716d80d9f.webp?v=d4e1b3c7",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-29T01:15:33+00:00",
+      "published_at": "2026-12-29T03:09:54+00:00",
       "card_summary": "As reported by CBS News, these dual weather threats arrive right as seasonal passenger volumes reach annual peaks.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@albdhn?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Albert Dehon</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "Falling U.S. Grid Battery Costs Reshape Blackout Readiness Across Peak-Load States",
+      "summary": "U.S. utility-scale energy storage prices fell 9% in Q3 2026, reshaping how peak-load grids in Texas and California buffer blackout risks.",
+      "url": "https://mwnwire.live/articles/us-grid-battery-storage-outage-readiness-770892.html",
+      "source": "Utility Dive",
+      "category": "Readiness",
+      "published_at": "2026-12-29T02:35:16.055922+00:00",
+      "image": "https://mwnwire.live/assets/images/d21d90f73d.webp?v=c7fed897",
+      "image_credit": "Photo: Ashley Bradford / U.S. DoD / DVIDS",
+      "seo_slug": "us-grid-battery-storage-outage-readiness",
+      "seo_title": "U.S. Grid Battery Prices Fall 9%: Outage Readiness",
+      "image_source_url": "https://www.dvidshub.net/image/10040241/energy-action-month-modern-technologies-strengthen-army-reserve-readiness-and-energy-security",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright",
+      "card_summary": "U.S. utility-scale energy storage prices fell 9% in Q3 2026, reshaping how peak-load grids in Texas and California buffer blackout risks."
     },
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -37,22 +53,6 @@
       "published_at": "2026-12-28T19:58:18+00:00",
       "card_summary": "Even when synthetic pictures look trite or dubious, they erode public trust in what a camera shows.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@thomasae?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Thomas AE</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
-    },
-    {
-      "title": "Falling U.S. Grid Battery Costs Reshape Blackout Readiness Across Peak-Load States",
-      "summary": "U.S. utility-scale energy storage prices fell 9% in Q3 2026, reshaping how peak-load grids in Texas and California buffer blackout risks.",
-      "url": "https://mwnwire.live/articles/us-grid-battery-storage-outage-readiness-770892.html",
-      "source": "Utility Dive",
-      "category": "Readiness",
-      "published_at": "2026-12-29T02:35:16.055922+00:00",
-      "image": "https://mwnwire.live/assets/images/d21d90f73d.webp?v=c7fed897",
-      "image_credit": "Photo: Ashley Bradford / U.S. DoD / DVIDS",
-      "seo_slug": "us-grid-battery-storage-outage-readiness",
-      "seo_title": "U.S. Grid Battery Prices Fall 9%: Outage Readiness",
-      "image_source_url": "https://www.dvidshub.net/image/10040241/energy-action-month-modern-technologies-strengthen-army-reserve-readiness-and-energy-security",
-      "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright",
-      "card_summary": "U.S. utility-scale energy storage prices fell 9% in Q3 2026, reshaping how peak-load grids in Texas and California buffer blackout risks."
     },
     {
       "title": "Bill Gates Has Donated at Least $10 Billion to a New Nonprofit",
@@ -6715,6 +6715,16 @@
       "published_at": "2026-12-18T02:34:47+00:00"
     },
     {
+      "title": "Democrats call Cuba strikes \"reckless\" as most Republicans approve",
+      "url": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
+      "summary": "President Trump's decision to order predawn airstrikes on Cuba early Monday drew outrage from Democrats and pushback from a handful of Republicans —…",
+      "raw_context": "President Trump's decision to order predawn airstrikes on Cuba early Monday drew outrage from Democrats and pushback from a handful of Republicans — though GOP leaders backed the operation.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-29T03:40:30+00:00"
+    },
+    {
       "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
       "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
       "summary": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
@@ -6722,7 +6732,37 @@
       "image": "",
       "source": "The New York Times",
       "category": "US & Canada",
-      "published_at": "2026-12-29T01:52:30+00:00"
+      "published_at": "2026-12-29T03:01:02+00:00"
+    },
+    {
+      "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+      "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+      "summary": "The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation.",
+      "raw_context": "The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-29T02:50:05+00:00"
+    },
+    {
+      "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
+      "summary": "The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.",
+      "raw_context": "The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-29T02:42:29+00:00"
+    },
+    {
+      "title": "Newsom Ally Joins California’s Top Court as It Weighs Mass Commutations",
+      "url": "https://www.nytimes.com/2026/12/28/us/darrell-steinberg-california-supreme-court.html",
+      "summary": "Darrell Steinberg, a former lawmaker, was confirmed to the state Supreme Court on Monday. He may be a swing vote as the court considers Gov. Gavin…",
+      "raw_context": "Darrell Steinberg, a former lawmaker, was confirmed to the state Supreme Court on Monday. He may be a swing vote as the court considers Gov. Gavin Newsom’s request to commute all death sentences.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-29T02:35:39+00:00"
     },
     {
       "title": "One Dead in Sikh Temple Shooting as Detained Person Is Released",
@@ -6743,16 +6783,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-29T00:35:43+00:00"
-    },
-    {
-      "title": "U.S. launches strikes against Cuba, Trump announces",
-      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-      "summary": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
-      "raw_context": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-29T00:27:23+00:00"
     },
     {
       "title": "Timeline leading to U.S. strikes on Cuba",
@@ -6815,16 +6845,6 @@
       "published_at": "2026-12-29T00:08:53+00:00"
     },
     {
-      "title": "Democrats call Cuba strikes \"reckless\" as most Republicans approve",
-      "url": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
-      "summary": "President Trump's decision to order predawn airstrikes on Cuba early Monday drew outrage from Democrats and pushback from a handful of Republicans —…",
-      "raw_context": "President Trump's decision to order predawn airstrikes on Cuba early Monday drew outrage from Democrats and pushback from a handful of Republicans — though GOP leaders backed the operation.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-29T00:07:57+00:00"
-    },
-    {
       "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
       "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
       "summary": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.",
@@ -6833,16 +6853,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-29T00:05:54+00:00"
-    },
-    {
-      "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-      "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-      "summary": "The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation.",
-      "raw_context": "The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-28T23:15:30+00:00"
     },
     {
       "title": "How DNA From 1970 Helped Crack a Long-Cold Murder Case",
