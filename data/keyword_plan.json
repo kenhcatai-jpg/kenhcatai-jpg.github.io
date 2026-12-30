@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:34:38.230856+00:00",
+  "updated_at": "2026-12-30T20:17:32.671085+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -12,11 +12,11 @@
       "min_impressions": 2
     },
     "cluster_rotation_counts": {
-      "blackout_72h": 13,
+      "blackout_72h": 14,
       "winter_freeze": 9,
-      "hurricane_gobag": 12,
+      "hurricane_gobag": 13,
       "water_filtration": 2,
-      "solar_power_bank": 2,
+      "solar_power_bank": 3,
       "personal_finance": 2
     }
   },
@@ -27,11 +27,6 @@
     "update_existing": 0,
     "excluded_commercial": 21,
     "by_cluster": {
-      "solar_power_bank": {
-        "queued": 3,
-        "published": 1,
-        "update_existing": 0
-      },
       "personal_finance": {
         "queued": 6,
         "published": 2,
@@ -40,6 +35,11 @@
       "water_filtration": {
         "queued": 2,
         "published": 2,
+        "update_existing": 0
+      },
+      "solar_power_bank": {
+        "queued": 3,
+        "published": 1,
         "update_existing": 0
       },
       "blackout_72h": {
@@ -61,28 +61,6 @@
   },
   "keywords": [
     {
-      "id": "ercot-rolling-blackout-tips",
-      "target_slug": "ercot-rolling-blackout-tips",
-      "primary_keyword": "ercot rolling blackout tips",
-      "secondary_keywords": [],
-      "intent": "state_season_readiness",
-      "source": "google_suggest_us",
-      "cluster": "solar_power_bank",
-      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
-      "target_alert_states": [
-        "california",
-        "texas"
-      ],
-      "suggested_title": "Ercot Rolling Blackout Tips: Practical U.S. Household Guide",
-      "seo_title": "Ercot Rolling Blackout Tips: U.S. Guide",
-      "photo_query": "ercot rolling blackout tips portable solar panel charging power bank outdoor",
-      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
-      "priority_score": 91.8,
-      "status": "published",
-      "published_url": "https://mwnwire.live/articles/ercot-rolling-blackout-tips-350f16.html",
-      "published_at": "2026-12-29T18:34:38.230856+00:00"
-    },
-    {
       "id": "financial-checklist-before-hurricane-or-winter-storm-season",
       "target_slug": "financial-checklist-before-hurricane-or-winter-storm-season",
       "primary_keyword": "financial checklist before hurricane or winter storm season",
@@ -100,31 +78,6 @@
       "photo_query": "financial checklist before hurricane or winter storm season american household utility bil",
       "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
       "priority_score": 91.8,
-      "status": "queued"
-    },
-    {
-      "id": "how-to-run-cpap-during-power-outage",
-      "target_slug": "how-to-run-cpap-during-power-outage",
-      "primary_keyword": "how to run cpap during power outage",
-      "secondary_keywords": [
-        "how to power cpap during power outage",
-        "how to use cpap during power outage",
-        "what to do with cpap when power goes out",
-        "how to use cpap when power is out"
-      ],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "solar_power_bank",
-      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
-      "target_alert_states": [
-        "california",
-        "texas"
-      ],
-      "suggested_title": "How To Run Cpap During Power Outage?",
-      "seo_title": "How To Run Cpap During Power Outage?",
-      "photo_query": "how to run cpap during power outage portable solar panel charging power bank outdoor",
-      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
-      "priority_score": 91.12,
       "status": "queued"
     },
     {
@@ -174,6 +127,31 @@
       "status": "queued"
     },
     {
+      "id": "how-to-run-cpap-during-power-outage",
+      "target_slug": "how-to-run-cpap-during-power-outage",
+      "primary_keyword": "how to run cpap during power outage",
+      "secondary_keywords": [
+        "how to power cpap during power outage",
+        "how to use cpap during power outage",
+        "what to do with cpap when power goes out",
+        "how to use cpap when power is out"
+      ],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "solar_power_bank",
+      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
+      "target_alert_states": [
+        "california",
+        "texas"
+      ],
+      "suggested_title": "How To Run Cpap During Power Outage?",
+      "seo_title": "How To Run Cpap During Power Outage?",
+      "photo_query": "how to run cpap during power outage portable solar panel charging power bank outdoor",
+      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 83.03,
+      "status": "queued"
+    },
+    {
       "id": "how-to-purify-water-in-an-emergency-without-power",
       "target_slug": "how-to-purify-water-in-an-emergency-without-power",
       "primary_keyword": "how to purify water in an emergency without power",
@@ -190,46 +168,6 @@
       "seo_title": "How To Purify Water In An Emergency Without Power?",
       "photo_query": "how to purify water in an emergency without power emergency drinking water storage bottles",
       "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 81.0,
-      "status": "queued"
-    },
-    {
-      "id": "how-many-watts-solar-panel-to-charge-power-bank",
-      "target_slug": "how-many-watts-solar-panel-to-charge-power-bank",
-      "primary_keyword": "how many watts solar panel to charge power bank",
-      "secondary_keywords": [],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "solar_power_bank",
-      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
-      "target_alert_states": [
-        "california",
-        "texas"
-      ],
-      "suggested_title": "How Many Watts Solar Panel To Charge Power Bank?",
-      "seo_title": "How Many Watts Solar Panel To Charge Power Bank?",
-      "photo_query": "how many watts solar panel to charge power bank portable solar panel charging power bank o",
-      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
-      "priority_score": 81.0,
-      "status": "queued"
-    },
-    {
-      "id": "how-to-make-cell-phone-battery-last-during-power-outage",
-      "target_slug": "how-to-make-cell-phone-battery-last-during-power-outage",
-      "primary_keyword": "how to make cell phone battery last during power outage",
-      "secondary_keywords": [],
-      "intent": "informational_problem_aware",
-      "source": "google_suggest_us",
-      "cluster": "solar_power_bank",
-      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
-      "target_alert_states": [
-        "california",
-        "texas"
-      ],
-      "suggested_title": "How To Make Cell Phone Battery Last During Power Outage?",
-      "seo_title": "How To Make Cell Phone Battery Last During Power Outage?",
-      "photo_query": "how to make cell phone battery last during power outage portable solar panel charging powe",
-      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
       "priority_score": 81.0,
       "status": "queued"
     },
@@ -366,11 +304,51 @@
       "status": "queued"
     },
     {
+      "id": "how-many-watts-solar-panel-to-charge-power-bank",
+      "target_slug": "how-many-watts-solar-panel-to-charge-power-bank",
+      "primary_keyword": "how many watts solar panel to charge power bank",
+      "secondary_keywords": [],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "solar_power_bank",
+      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
+      "target_alert_states": [
+        "california",
+        "texas"
+      ],
+      "suggested_title": "How Many Watts Solar Panel To Charge Power Bank?",
+      "seo_title": "How Many Watts Solar Panel To Charge Power Bank?",
+      "photo_query": "how many watts solar panel to charge power bank portable solar panel charging power bank o",
+      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 72.9,
+      "status": "queued"
+    },
+    {
+      "id": "how-to-make-cell-phone-battery-last-during-power-outage",
+      "target_slug": "how-to-make-cell-phone-battery-last-during-power-outage",
+      "primary_keyword": "how to make cell phone battery last during power outage",
+      "secondary_keywords": [],
+      "intent": "informational_problem_aware",
+      "source": "google_suggest_us",
+      "cluster": "solar_power_bank",
+      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
+      "target_alert_states": [
+        "california",
+        "texas"
+      ],
+      "suggested_title": "How To Make Cell Phone Battery Last During Power Outage?",
+      "seo_title": "How To Make Cell Phone Battery Last During Power Outage?",
+      "photo_query": "how to make cell phone battery last during power outage portable solar panel charging powe",
+      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 72.9,
+      "status": "queued"
+    },
+    {
       "id": "how-to-open-electric-garage-door-during-power-outage",
       "target_slug": "how-to-open-electric-garage-door-during-power-outage",
       "primary_keyword": "how to open electric garage door during power outage",
       "secondary_keywords": [
-        "how to open an electric garage door in a power outage",
+        "how to open electric garage door in power outage",
         "how to open automatic garage door during power outage",
         "how to open electric garage door in power cut",
         "how to open electric garage door when power is out from outside",
@@ -585,9 +563,9 @@
       "secondary_keywords": [
         "massachusetts emergency alert system",
         "massachusetts emergency alert today",
-        "mass emergency alert today",
         "northeast massachusetts emergency alerts",
-        "massachusetts snow emergency alerts today"
+        "massachusetts snow emergency alerts today",
+        "mass gov emergency alerts"
       ],
       "intent": "state_season_readiness",
       "source": "gsc_opportunity",
@@ -617,9 +595,9 @@
       "secondary_keywords": [
         "how to heat water during power outage",
         "how to boil water during power cut",
-        "how to boil water in power cut",
         "how to heat water during power cut",
-        "how to heat water in power cut"
+        "how to heat water when power is out",
+        "how to boil water when power is out"
       ],
       "intent": "informational_problem_aware",
       "source": "google_suggest_us",
@@ -633,7 +611,7 @@
       "seo_title": "How To Boil Water During Power Outage?",
       "photo_query": "how to boil water during power outage emergency drinking water storage bottles",
       "official_refs": "FEMA 1 gallon per person per day baseline, CDC 1-minute rolling boil advisory rule",
-      "priority_score": 99.23,
+      "priority_score": 97.2,
       "status": "published",
       "published_url": "https://mwnwire.live/articles/how-to-boil-water-during-power-outage-a7bd8a.html"
     },
@@ -732,6 +710,28 @@
       "status": "published",
       "published_url": "https://mwnwire.live/articles/how-to-make-baby-formula-in-a-power-cut-e71ff7.html",
       "published_at": "2026-12-22T06:32:57.350376+00:00"
+    },
+    {
+      "id": "ercot-rolling-blackout-tips",
+      "target_slug": "ercot-rolling-blackout-tips",
+      "primary_keyword": "ercot rolling blackout tips",
+      "secondary_keywords": [],
+      "intent": "state_season_readiness",
+      "source": "google_suggest_us",
+      "cluster": "solar_power_bank",
+      "pillar_guide": "/guides/solar-power-bank-emergency-charging-guide.html",
+      "target_alert_states": [
+        "california",
+        "texas"
+      ],
+      "suggested_title": "Ercot Rolling Blackout Tips: Practical U.S. Household Guide",
+      "seo_title": "Ercot Rolling Blackout Tips: U.S. Guide",
+      "photo_query": "ercot rolling blackout tips portable solar panel charging power bank outdoor",
+      "official_refs": "Peak sun-hours derating, DC vs AC inverter efficiency, NWS offline alert caching",
+      "priority_score": 83.7,
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/ercot-rolling-blackout-tips-350f16.html",
+      "published_at": "2026-12-29T18:34:38.230856+00:00"
     },
     {
       "id": "how-to-heat-home-during-winter-power-outage",
