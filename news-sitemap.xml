@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/hawaii-kona-brush-fire-evacuation-readiness-2402b1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T02:37:58.548551+00:00</news:publication_date>
+      <news:title>Kona Brush Fire Forces 1,500 to Evacuate on Hawaii&#x27;s Big Island: Wildfire and Outage Readiness</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/b22a3e81bd.webp?v=e67a70d3</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/us-grid-battery-storage-outage-readiness-770892.html</loc>
     <news:news>
       <news:publication>
@@ -12,20 +26,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/d21d90f73d.webp?v=c7fed897</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/new-england-heavy-rain-flood-readiness-973fc3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T02:36:31.906141+00:00</news:publication_date>
-      <news:title>New England Heavy Rainstorm Threatens Fresh Flooding: Home and Outage Readiness</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/0225a34c10.webp?v=3fb3f2be</image:loc>
     </image:image>
   </url>
 </urlset>
