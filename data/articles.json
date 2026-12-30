@@ -20029,5 +20029,105 @@
     "image_license_name": "Unsplash License",
     "image_license_url": "https://unsplash.com/license",
     "card_summary": "About 1,500 residents evacuated Kona on Hawaii's Big Island as a brush fire threatened 2,600 homes. Learn wildfire go-bag and outage steps."
+  },
+  "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html": {
+    "byline": "Marcus Lin · MWN Tech & Security Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "An outsider breached Google systems and stole proprietary code from two Gemini artificial intelligence models, according to NYT Tech. The breach marks the first time a major artificial intelligence developer confirmed that an external attacker managed to siphon away its core model code.",
+      "## What Happened",
+      "Google confirmed that an unauthorized third party successfully accessed and exfiltrated code belonging to two distinct Gemini AI models. Security teams detected the intrusion after the attacker targeted internal repositories housing the firm's central machine learning assets. As reported by NYT Tech, this incident represents an unprecedented admission by an industry leader regarding corporate espionage directed at proprietary AI architecture.",
+      "Major tech firms typically guard model algorithms behind multiple layers of encryption and strict network access controls. The stolen code contains the underlying blueprints that direct how these specific Gemini systems operate, process requests, and fine-tune response parameters. Google has not publicly named the specific threat actor behind the intrusion, but the breach reveals severe vulnerabilities in securing corporate software pipelines. For related coverage, read our report on [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](/articles/google-says-its-adding-guardrails-to-prevent-gemini-9cf319.html).",
+      "## Why It Matters for U.S. Households",
+      "For everyday consumers and working households, corporate software breaches directly threaten the integrity of digital tools used daily. Tens of millions of Americans rely on modern AI features integrated into email platforms, smart home assistants, search engines, and work productivity applications. When core software code falls into malicious hands, foreign adversaries or cybercriminals can analyze the logic to uncover hidden security flaws, leading to targeted zero-day exploits against personal devices.",
+      "This breach also highlights growing risks surrounding consumer privacy and national security infrastructure. Stolen model architecture enables unauthorized actors to clone proprietary capabilities or build evasive malware designed to bypass standard defense filters. As tech giants deploy advanced digital assistants deeper into financial services, healthcare tools, and connected home networks, compromised software code exposes American households to wider digital risks.",
+      "## Key Takeaways & Practical Checklist",
+      "- Audit account access controls and mandate multi-factor authentication across all work and personal cloud services.",
+      "- Keep computer operating systems, web browsers, and AI-enabled software updated to apply security patches immediately.",
+      "- Limit sensitive personal data shared directly within commercial artificial intelligence prompts and consumer chat applications.",
+      "- Monitor financial accounts and personal identity credentials for unexpected sign-in attempts or unauthorized automated activity.",
+      "Federal cyber defense agencies and enterprise security teams now face urgent demands to harden internal software pipelines against sophisticated corporate theft. Google must decide whether to disclose additional technical details to help industry partners shore up shared defensive boundaries without giving attackers further insight into model design."
+    ],
+    "faqs": [
+      {
+        "q": "Did an attacker steal proprietary code from Google Gemini AI models?",
+        "a": "Yes, Google confirmed that an outside attacker breached its systems and stole proprietary source code from two Gemini artificial intelligence models."
+      },
+      {
+        "q": "Has a major AI developer disclosed code theft like this before?",
+        "a": "No, according to NYT Tech, this incident marks the first time a major artificial intelligence developer has confirmed that an outsider stole its proprietary code."
+      }
+    ],
+    "written_at": "2026-12-30T04:07:54.891323+00:00",
+    "article_origin": "wire_auto",
+    "seo_indexable": false,
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/google-says-its-adding-guardrails-to-prevent-gemini-9cf319.html",
+        "anchor": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/google-says-its-adding-guardrails-to-prevent-gemini-9cf319.html",
+      "anchor": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+    },
+    "card_summary": "An outsider breached Google systems and stole proprietary code from two Gemini artificial intelligence models, according to NYT Tech.",
+    "image": "https://mwnwire.live/assets/images/13656dae76.webp?v=c592af00",
+    "image_credit": "Photo: jarmoluk / Pixabay",
+    "image_source_url": "https://pixabay.com/photos/grade-room-lecture-hall-school-2784891/",
+    "image_license_name": "Pixabay Content License",
+    "image_license_url": "https://pixabay.com/service/license-summary/"
+  },
+  "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html": {
+    "byline": "Claire Vance · MWN Personal Finance & Economy Desk",
+    "read_time": "3 min read",
+    "paragraphs": [
+      "Wall Street strategists are recalibrating their financial outlooks for 2027 after major market forecasts largely failed to anticipate the volatile trading conditions of 2026, as reported by NYT Business. Institutional analysts are now weighing conflicting signals for the year ahead.",
+      "## What Happened",
+      "The misstep highlights how unpredictable macroeconomic shifts disrupted traditional modeling across investment banks. Last year, consensus calls from top equities analysts fell short as wild swings caught institutional trading desks and retail accounts off guard. As reported by NYT Business, strategists are taking a more cautious stance while examining key catalysts that could either sustain a broad rally or drive another turbulent cycle in 2027.",
+      "Investment teams are currently debating whether underlying economic fundamentals will support corporate earnings or yield to persistent pressure. The divergence in current market commentary reflects deep uncertainty among institutional forecasters. Analysts emphasize that managing portfolios in the year ahead requires looking past broad annual targets and focusing on structural risks that triggered sudden shifts over the previous twelve months. For related coverage, read our report on [Big Deals Dominated 2026. Can 2027 Repeat That Success](/articles/big-deals-dominated-2026-can-2027-repeat-that-success-de47d9.html).",
+      "## Why It Matters for U.S. Households",
+      "For everyday American families, unpredictable equity markets directly hit retirement accounts, pension funds, and household savings balance sheets. When Wall Street models miss the mark, individual investors who rebalance portfolios based on big-bank forecasts often absorb the financial shock of unexpected downturns. Maintaining target asset allocations becomes significantly harder when major stock indexes swing dramatically without clear guidance.",
+      "Market swings also ripple through broader borrowing costs and employment decisions across corporate America. When corporate boards face ongoing financial volatility, executive teams frequently pause capital expenditures, slow hiring plans, or tighten consumer credit standards. Protecting household wealth during unpredictable cycles demands a disciplined approach focused on long-term risk management rather than attempting to time sudden market movements.",
+      "## Key Takeaways & Practical Checklist",
+      "- Review baseline asset allocations to ensure retirement portfolios match personal risk tolerance during market swings.",
+      "- Build liquid cash buffers in high-yield accounts to cover short-term expenses without liquidating depressed assets.",
+      "- Avoid adjusting long-term investment strategies based solely on annual Wall Street consensus targets.",
+      "- Monitor quarterly corporate earnings reports and debt maturities to gauge real macroeconomic stability.",
+      "Corporate earnings statements arriving in early fiscal quarters will serve as the first major reality check for baseline investment assumptions. Institutional fund managers and everyday investors face a clear trade-off between chasing short-term market momentum and preserving capital against unexpected downside shocks."
+    ],
+    "faqs": [
+      {
+        "q": "Why are Wall Street strategists re-evaluating their forecasts for 2027?",
+        "a": "Strategists are re-evaluating their outlooks because major institutional forecasts failed to anticipate the sharp market volatility experienced throughout 2026."
+      },
+      {
+        "q": "How can retail investors manage portfolio risks after missed market forecasts?",
+        "a": "Investors can focus on disciplined long-term asset allocation and maintaining adequate cash buffers rather than making sudden shifts based on broad annual targets."
+      }
+    ],
+    "written_at": "2026-12-30T04:11:51.578571+00:00",
+    "article_origin": "wire_auto",
+    "seo_indexable": false,
+    "internal_links": [
+      {
+        "kind": "related_article",
+        "href": "/articles/big-deals-dominated-2026-can-2027-repeat-that-success-de47d9.html",
+        "anchor": "Big Deals Dominated 2026. Can 2027 Repeat That Success"
+      }
+    ],
+    "internal_link": {
+      "kind": "related_article",
+      "href": "/articles/big-deals-dominated-2026-can-2027-repeat-that-success-de47d9.html",
+      "anchor": "Big Deals Dominated 2026. Can 2027 Repeat That Success"
+    },
+    "card_summary": "The misstep highlights how unpredictable macroeconomic shifts disrupted traditional modeling across investment banks.",
+    "image": "https://mwnwire.live/assets/images/86f269b228.webp?v=2f50b618",
+    "image_credit": "Photo: Tobias Deml / Wikimedia Commons (CC BY-SA 4.0)",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Gaming-Wall-Street_BTS_Prodigium-266.jpg",
+    "image_license_name": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
   }
 }
