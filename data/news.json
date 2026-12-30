@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-29T22:05:30.730171+00:00",
-  "total": 589,
+  "updated_at": "2026-12-30T00:05:30.821972+00:00",
+  "total": 590,
   "articles": [
+    {
+      "title": "Paid early access to Trump posts likely unconstitutional, judge says",
+      "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+      "summary": "The paid arrangement delivers market-moving messages to select firms before the public sees them.",
+      "raw_context": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
+      "image": "https://mwnwire.live/assets/images/15aca20316.webp?v=c700b1cc",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-29T23:32:00+00:00",
+      "image_credit": "Photo: bobosh_t / Openverse (CC BY-SA)",
+      "image_source_url": "https://www.flickr.com/photos/31801622@N07/10334358484",
+      "image_license_name": "CC BY-SA",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "card_summary": "The paid arrangement delivers market-moving messages to select firms before the public sees them."
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "The compilation spotlights the reporting that pushed past corporate spin to expose industry shifts.",
+      "raw_context": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "image": "https://mwnwire.live/assets/images/4e4637d235.webp?v=f47e3ddf",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-29T23:23:56+00:00",
+      "image_credit": "Photo: StockSnap / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/laptop-mac-computer-browser-2557572/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/",
+      "card_summary": "The compilation spotlights the reporting that pushed past corporate spin to expose industry shifts."
+    },
+    {
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "summary": "The blunt remarks expose how some Silicon Valley leaders view the workforce behind their platforms.",
+      "raw_context": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
+      "image": "https://mwnwire.live/assets/images/e9a0f5deae.webp?v=c8da2b88",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-29T22:24:29+00:00",
+      "card_summary": "The blunt remarks expose how some Silicon Valley leaders view the workforce behind their platforms.",
+      "image_credit": "Photo: Florian Hirzinger - www.fh-ap.com / Wikimedia Commons (CC BY-SA 3.0)",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
+      "image_license_name": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
     {
       "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
       "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
@@ -23,26 +68,11 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-29T21:20:31+00:00",
+      "card_summary": "Emergency officials ordered evacuations on Hawaii’s Big Island as the brush fire in Kona expanded.",
       "image_credit": "Photo: Starr Environmental / Openverse (CC BY)",
       "image_source_url": "https://www.flickr.com/photos/97499887@N06/24672689980",
       "image_license_name": "CC BY",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "card_summary": "Emergency officials ordered evacuations on Hawaii’s Big Island as the brush fire in Kona expanded."
-    },
-    {
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-      "summary": "The blunt remarks expose how some Silicon Valley leaders view the workforce behind their platforms.",
-      "raw_context": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
-      "image": "https://mwnwire.live/assets/images/e9a0f5deae.webp?v=c8da2b88",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-29T21:17:10+00:00",
-      "image_credit": "Photo: Florian Hirzinger - www.fh-ap.com / Wikimedia Commons (CC BY-SA 3.0)",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
-      "image_license_name": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "card_summary": "The blunt remarks expose how some Silicon Valley leaders view the workforce behind their platforms."
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
       "title": "How high could the Federal Reserve push interest rates in 2027?",
@@ -6819,6 +6849,56 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "raw_context": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-30T00:02:26+00:00"
+    },
+    {
+      "title": "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
+      "url": "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/",
+      "summary": "A district judge did not make any rulings during a Tuesday status conference on Theranos founder Elizabeth Holmes' attempt to vacate her conviction.",
+      "raw_context": "A district judge did not make any rulings during a Tuesday status conference on Theranos founder Elizabeth Holmes' attempt to vacate her conviction.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-29T23:43:04+00:00"
+    },
+    {
+      "title": "A Houseboat Floated into Logan Airport in Boston",
+      "url": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
+      "summary": "The boat is lodged near the runways after floating in on high waters during an intense storm this week, but has not affected operations at the airport.",
+      "raw_context": "The boat is lodged near the runways after floating in on high waters during an intense storm this week, but has not affected operations at the airport.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-29T23:12:59+00:00"
+    },
+    {
+      "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+      "summary": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the…",
+      "raw_context": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-29T22:49:36+00:00"
+    },
+    {
+      "title": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
+      "url": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
+      "summary": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.",
+      "raw_context": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-29T22:04:05+00:00"
+    },
+    {
       "title": "Billy Evans says judge \"is taking this seriously\" as Elizabeth Holmes fights conviction",
       "url": "https://www.cbsnews.com/video/billy-evans-judge-elizabeth-holmes-seeks-overturn-conviction/",
       "summary": "Billy Evans, Elizabeth Holmes' partner, told CBS News that he's optimistic after her new legal team appeared in federal court Tuesday in a bid to…",
@@ -6889,16 +6969,6 @@
       "published_at": "2026-12-29T21:08:17+00:00"
     },
     {
-      "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
-      "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
-      "summary": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the…",
-      "raw_context": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-29T20:57:15+00:00"
-    },
-    {
       "title": "Spacewalk to replace faulty pump on ISS successful",
       "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
       "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on…",
@@ -6941,8 +7011,8 @@
     {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive…",
-      "raw_context": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive…",
+      "raw_context": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "image": "",
       "source": "TechCrunch AI",
       "category": "Innovation",
@@ -7139,16 +7209,6 @@
       "published_at": "2026-12-29T10:01:50+00:00"
     },
     {
-      "title": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
-      "url": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html",
-      "summary": "From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.",
-      "raw_context": "From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-29T10:00:28+00:00"
-    },
-    {
       "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
       "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
       "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats…",
@@ -7177,16 +7237,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-29T06:16:19+00:00"
-    },
-    {
-      "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
-      "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
-      "summary": "The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.",
-      "raw_context": "The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-29T02:42:29+00:00"
     },
     {
       "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
@@ -7319,16 +7369,6 @@
       "published_at": "2026-12-27T22:01:19+00:00"
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s…",
-      "raw_context": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-27T17:00:00+00:00"
-    },
-    {
       "title": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
       "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
       "summary": "Extreme weather, unpredictable oceans and the return of an ephemeral lake are just a few of the facets of a reshaped landscape. A super El Niño has…",
@@ -7357,26 +7397,6 @@
       "source": "Guardian US Environment",
       "category": "Earth",
       "published_at": "2026-12-27T13:00:51+00:00"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the…",
-      "raw_context": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-26T21:30:32+00:00"
-    },
-    {
-      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-      "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking. One of the strongest El Niño…",
-      "raw_context": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking. One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread across the rest of the US in 2027, which could help reignite the country’s dormant political interest in the mounting climate crisis, experts say. California has already borne the brunt of the peaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremities around the globe. The current “Godzilla” El Niño is set to be the strongest ever recorded and may surpass any such event of the past 1,000 years.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-26T11:00:21+00:00"
     },
     {
       "title": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
