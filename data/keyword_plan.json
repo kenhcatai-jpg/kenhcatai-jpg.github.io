@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:17:32.671085+00:00",
+  "updated_at": "2026-12-31T22:07:51.828807+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -13,7 +13,7 @@
     },
     "cluster_rotation_counts": {
       "blackout_72h": 14,
-      "winter_freeze": 9,
+      "winter_freeze": 10,
       "hurricane_gobag": 13,
       "water_filtration": 2,
       "solar_power_bank": 3,

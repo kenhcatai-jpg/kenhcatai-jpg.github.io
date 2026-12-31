@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-31T20:05:31.888302+00:00",
+  "updated_at": "2026-12-31T22:05:30.477341+00:00",
   "total": 607,
   "articles": [
+    {
+      "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+      "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+      "summary": "The benchmark index avoided what looked like an outright annual loss just two weeks ago.",
+      "raw_context": "The S&P 500 closed the year up 6.1 percent after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
+      "image": "https://mwnwire.live/assets/images/c5662815cb.webp?v=ad01a248",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-31T21:08:20+00:00",
+      "card_summary": "The benchmark index avoided what looked like an outright annual loss just two weeks ago.",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@davidvives?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">David Vives</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+      "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+      "summary": "As reported by CBS News, malicious actors are leveraging artificial intelligence tools to launch digital attacks at unprecedented machine speed.",
+      "raw_context": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+      "image": "https://mwnwire.live/assets/images/cce475a369.webp?v=eb584b7a",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T20:37:35+00:00",
+      "card_summary": "As reported by CBS News, malicious actors are leveraging artificial intelligence tools to launch digital attacks at unprecedented machine speed.",
+      "image_credit": "Photo: SMSgt Christopher Schepers / U.S. DoD / DVIDS",
+      "image_source_url": "https://www.dvidshub.net/image/10121500/maryland-national-guard-and-estonian-defense-force-participate-baltic-blitz-26",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright"
+    },
     {
       "title": "Trump's 50% tariffs on Canadian cars, steel to take effect Jan. 1",
       "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
@@ -11,23 +38,26 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-31T19:49:12+00:00",
+      "card_summary": "The scheduled import duties stem from broad trade measures first announced by President Trump in August.",
       "image_credit": "Photo: Elizabeth Fraser / U.S. DoD / DVIDS",
       "image_source_url": "https://www.dvidshub.net/image/10088913/73rd-national-veterans-day-observance-arlington-national-cemetery",
       "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright",
-      "card_summary": "The scheduled import duties stem from broad trade measures first announced by President Trump in August."
+      "image_license_url": "https://www.dvidshub.net/about/copyright"
     },
     {
-      "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-      "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-      "summary": "The benchmark index avoided what looked like an outright annual loss just two weeks ago.",
-      "raw_context": "Entering the final trading day, the S&P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
-      "image": "https://mwnwire.live/assets/images/c5662815cb.webp?v=ad01a248",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-31T19:08:32+00:00",
-      "card_summary": "The benchmark index avoided what looked like an outright annual loss just two weeks ago.",
-      "image_credit": "Photo by <a href=\"https://unsplash.com/@davidvives?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">David Vives</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+      "title": "Virginia is 5th state to declare emergency over cyberattacks",
+      "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+      "summary": "Virginia has become the fifth U.S. state to declare a state of emergency over cyberattacks, according to CBS News.",
+      "raw_context": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
+      "image": "https://mwnwire.live/assets/images/fdc1f0c8ba.webp?v=cbba112a",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T19:36:00+00:00",
+      "image_credit": "Photo: Gerard Sekerak / U.S. DoD / DVIDS",
+      "image_source_url": "https://www.dvidshub.net/image/5070643/ssc-atlantic-gains-technical-knowledge-cloud-computing-industry-leader",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright",
+      "card_summary": "Virginia has become the fifth U.S. state to declare a state of emergency over cyberattacks, according to CBS News."
     },
     {
       "title": "California Fines State Farm $2.5 Million Over 2025 Wildfires",
@@ -38,11 +68,26 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-31T18:48:59+00:00",
+      "card_summary": "The penalty addresses systemic slowdowns in processing valid claims for residents who lost homes and property.",
       "image_credit": "Photo: WikiImages / Pixabay",
       "image_source_url": "https://pixabay.com/photos/fire-fire-damage-domestic-heating-62874/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "The penalty addresses systemic slowdowns in processing valid claims for residents who lost homes and property."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy super app launch, major tech bets are stumbling.",
+      "raw_context": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "image": "https://mwnwire.live/assets/images/cc29d2aa4a.webp?v=5d7c4e20",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "image_credit": "Photo: dt10111 / Openverse (CC BY-SA)",
+      "image_source_url": "https://www.flickr.com/photos/85407668@N00/2902642486",
+      "image_license_name": "CC BY-SA",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "card_summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy super app launch, major tech bets are stumbling."
     },
     {
       "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
@@ -2282,21 +2327,6 @@
       "image_source_url": "https://pixabay.com/photos/code-coding-computer-data-1839406/",
       "image_license_name": "Pixabay Content License",
       "image_license_url": "https://pixabay.com/service/license-summary/"
-    },
-    {
-      "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
-      "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
-      "summary": "As reported by CBS News, malicious actors are leveraging artificial intelligence tools to launch digital attacks at unprecedented machine speed.",
-      "raw_context": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
-      "image": "https://mwnwire.live/assets/images/cce475a369.webp?v=eb584b7a",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-18T20:27:21+00:00",
-      "image_credit": "Photo: SMSgt Christopher Schepers / U.S. DoD / DVIDS",
-      "image_source_url": "https://www.dvidshub.net/image/10121500/maryland-national-guard-and-estonian-defense-force-participate-baltic-blitz-26",
-      "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright",
-      "card_summary": "As reported by CBS News, malicious actors are leveraging artificial intelligence tools to launch digital attacks at unprecedented machine speed."
     },
     {
       "title": "Jobless benefits came \"like clockwork\" until cyberattacks hit",
@@ -7210,6 +7240,46 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
+      "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+      "summary": "The move fulfills a threat the president issued in August, and came as Democrats prepare to try to undo his duties.",
+      "raw_context": "The move fulfills a threat the president issued in August, and came as Democrats prepare to try to undo his duties.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-31T21:58:22+00:00"
+    },
+    {
+      "title": "Rose Parade Will Proceed Saturday, One Day Late",
+      "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
+      "summary": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as…",
+      "raw_context": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T21:46:51+00:00"
+    },
+    {
+      "title": "D.H.S. Extends T.P.S. for Over 100,000 Ukrainians",
+      "url": "https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html",
+      "summary": "The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.",
+      "raw_context": "The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T21:43:09+00:00"
+    },
+    {
+      "title": "Millions of iPhones may be vulnerable to hackers. Here's what to know.",
+      "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/",
+      "summary": "Security experts said they've recorded hackers quickly changing tactics to exploit security vulnerabilities in some iPhones.",
+      "raw_context": "Security experts said they've recorded hackers quickly changing tactics to exploit security vulnerabilities in some iPhones.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T21:41:00+00:00"
+    },
+    {
       "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
       "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
       "summary": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
@@ -7217,27 +7287,47 @@
       "image": "",
       "source": "NYT Climate",
       "category": "Earth",
-      "published_at": "2026-12-31T19:46:31+00:00"
+      "published_at": "2026-12-31T21:26:23+00:00"
     },
     {
-      "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
-      "url": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
-      "summary": "It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.",
-      "raw_context": "It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T19:42:02+00:00"
-    },
-    {
-      "title": "Virginia becomes 5th state to declare emergency due to cyberattacks",
-      "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
-      "summary": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
-      "raw_context": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
+      "title": "Postponed Rose Parade will take place Saturday, officials say",
+      "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/",
+      "summary": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses…",
+      "raw_context": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said.",
       "image": "",
       "source": "CBS News",
       "category": "US & Canada",
-      "published_at": "2026-12-31T19:36:55+00:00"
+      "published_at": "2026-12-31T21:07:00+00:00"
+    },
+    {
+      "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+      "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+      "raw_context": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-31T21:06:10+00:00"
+    },
+    {
+      "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
+      "summary": "The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills",
+      "raw_context": "The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T20:33:34+00:00"
+    },
+    {
+      "title": "In a Washington Suburb, an End to a War Over Décor",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+      "summary": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
+      "raw_context": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T20:21:55+00:00"
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -7270,26 +7360,6 @@
       "published_at": "2026-12-31T18:51:15+00:00"
     },
     {
-      "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-      "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-      "raw_context": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-31T18:41:12+00:00"
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "raw_context": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-31T18:30:00+00:00"
-    },
-    {
       "title": "Trump bans U.S. money transfers to Somalia with executive order",
       "url": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
       "summary": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week.",
@@ -7298,16 +7368,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-31T18:29:32+00:00"
-    },
-    {
-      "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
-      "summary": "The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills",
-      "raw_context": "The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T17:10:42+00:00"
     },
     {
       "title": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
@@ -7360,36 +7420,6 @@
       "published_at": "2026-12-31T15:15:17+00:00"
     },
     {
-      "title": "What's in the chip bill that Trump says he won't sign?",
-      "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
-      "summary": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals.",
-      "raw_context": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T14:59:55+00:00"
-    },
-    {
-      "title": "Judge rules Lindsay Clancy won't face another psychiatric evaluation ahead of retrial",
-      "url": "https://www.cbsnews.com/video/judge-rules-lindsay-clancy-wont-face-another-psychiatric-evaluation-ahead-of-retrial/",
-      "summary": "A Massachusetts judge ruled Lindsay Clancy will not undergo another psychiatric evaluation ahead of her retrial. Meg Oliver reports.",
-      "raw_context": "A Massachusetts judge ruled Lindsay Clancy will not undergo another psychiatric evaluation ahead of her retrial. Meg Oliver reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T14:25:14+00:00"
-    },
-    {
-      "title": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
-      "url": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/",
-      "summary": "The CIA assessed Cuba's drone capabilities and determined they were not a threat to the U.S., two officials told CBS News, disputing President Trump's…",
-      "raw_context": "The CIA assessed Cuba's drone capabilities and determined they were not a threat to the U.S., two officials told CBS News, disputing President Trump's claim that they were a direct threat. Ed O'Keefe reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T14:15:06+00:00"
-    },
-    {
       "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
       "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
       "summary": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
@@ -7430,16 +7460,6 @@
       "published_at": "2026-12-31T10:00:40+00:00"
     },
     {
-      "title": "In a Washington Suburb, an End to a War Over Décor",
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
-      "summary": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-      "raw_context": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T10:00:10+00:00"
-    },
-    {
       "title": "Georgia's Ocmulgee Mounds is the country's newest national park",
       "url": "https://www.npr.org/2026/12/31/nx-s1-6076860/georgias-ocmulgee-mounds-is-the-countrys-newest-national-park",
       "summary": "The Ocmulgee Mounds in central Georgia is the state's first National Park.",
@@ -7478,16 +7498,6 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-31T04:53:33+00:00"
-    },
-    {
-      "title": "Trump Weighs New Round of Major Strikes Against Iran",
-      "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-      "summary": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the…",
-      "raw_context": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T03:13:00+00:00"
     },
     {
       "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
@@ -7535,8 +7545,8 @@
       "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
       "raw_context": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
       "image": "",
-      "source": "NYT Business",
-      "category": "Business",
+      "source": "NYT Tech",
+      "category": "Innovation",
       "published_at": "2026-12-30T19:02:34+00:00"
     },
     {

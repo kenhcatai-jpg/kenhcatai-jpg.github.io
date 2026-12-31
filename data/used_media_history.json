@@ -1465,5 +1465,41 @@
     "dhash": null,
     "ts": 1798747898,
     "article_id": ""
+  },
+  {
+    "url": "https://www.dvidshub.net/image/5070643/ssc-atlantic-gains-technical-knowledge-cloud-computing-industry-leader",
+    "key": "www.dvidshub.net/image/5070643/ssc-atlantic-gains-technical-knowledge-cloud-computing-industry-leader",
+    "sha256": "8c17fb19cb39dc7afa751caec4fe42abc37c830638ba9d59eafda663c6c3f03c",
+    "out_sha256": "b9652022432b5d757cdeddd81082dcc10ee144ddaff8daccc83099e643c91ce2",
+    "dhash": 7269056541903841408,
+    "ts": 1798754826,
+    "article_id": "fdc1f0c8ba"
+  },
+  {
+    "url": "https://d34w7g4gy10iej.cloudfront.net/photos/1901/5070643.jpg",
+    "key": "d34w7g4gy10iej.cloudfront.net/photos/1901/5070643.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1798754826,
+    "article_id": ""
+  },
+  {
+    "url": "https://www.flickr.com/photos/85407668@N00/2902642486",
+    "key": "www.flickr.com/photos/85407668@N00/2902642486",
+    "sha256": "165ba34345f031d568a6abacc4fc24bc8e101445f10d043bd07ce504a9bb96f3",
+    "out_sha256": "bdb076fb681eef1ad0a556b2f22af13d456176962e5a261e3dde5e33952f9e92",
+    "dhash": 13892703578617598104,
+    "ts": 1798754863,
+    "article_id": "cc29d2aa4a"
+  },
+  {
+    "url": "https://live.staticflickr.com/3217/2902642486_dc5070f521_b.jpg",
+    "key": "live.staticflickr.com/3217/2902642486_dc5070f521_b.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1798754863,
+    "article_id": ""
   }
 ]
