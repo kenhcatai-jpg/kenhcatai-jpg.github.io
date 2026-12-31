@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:05:34.079414+00:00",
+  "updated_at": "2026-12-31T08:05:36.188049+00:00",
   "total": 600,
   "articles": [
     {
@@ -11,11 +11,11 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-31T05:47:21+00:00",
+      "card_summary": "Airlines argue that their multi-million-dollar fleet purchases were finalized years in advance under standard international trading rules.",
       "image_credit": "Photo: 穿着拖鞋一路小跑 / Pixabay",
       "image_source_url": "https://pixabay.com/photos/airplane-wait-apron-aviation-7359232/",
       "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/",
-      "card_summary": "Airlines argue that their multi-million-dollar fleet purchases were finalized years in advance under standard international trading rules."
+      "image_license_url": "https://pixabay.com/service/license-summary/"
     },
     {
       "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
@@ -38,11 +38,11 @@
       "source": "NYT Business",
       "category": "Business",
       "published_at": "2026-12-31T02:43:03+00:00",
+      "card_summary": "The sudden fallout highlights an aggressive shift in how government agencies oversee corporate governance inside critical tech sectors.",
       "image_credit": "Photo: Anders Eidesvik / Wikimedia Commons (CC BY 4.0)",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_009.jpg",
       "image_license_name": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "card_summary": "The sudden fallout highlights an aggressive shift in how government agencies oversee corporate governance inside critical tech sectors."
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     {
       "title": "Historic California Rain and Mountain Snow: Flood and Outage Readiness",
@@ -164,6 +164,18 @@
       "published_at": "2026-12-30T16:07:41+00:00",
       "card_summary": "For the upcoming cycle, calendar timing dictates exactly when updated checks hit bank accounts.",
       "image_credit": "Photo by <a href=\"https://unsplash.com/@lunarts?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Volodymyr Hryshchenko</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "Instead of waiting for users to seek out generative tools, the interface pushes floating icons and suggestions directly into the digital workspace.",
+      "raw_context": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "image": "https://mwnwire.live/assets/images/524361ee29.webp?v=7a65f3f7",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "image_credit": "Photo by <a href=\"https://unsplash.com/@emilep?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Emile Perron</a> on <a href=\"https://unsplash.com/?utm_source=mwn_news&utm_medium=referral\" target=\"_blank\" rel=\"noopener\">Unsplash</a>",
+      "card_summary": "Instead of waiting for users to seek out generative tools, the interface pushes floating icons and suggestions directly into the digital workspace."
     },
     {
       "title": "Monster storm brings torrential rain, blizzard to West Coast",
@@ -7129,6 +7141,36 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
+      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+      "summary": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
+      "raw_context": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T07:25:54+00:00"
+    },
+    {
+      "title": "Wildcats breed in English countryside for first time in more than a century",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+      "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild. Wildcats have bred freely in the…",
+      "raw_context": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild. Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago. The wildcats, which were quietly released by a group of landowners near Bruton in Somerset from the end of 2025, produced kittens this summer and appear to be thriving in woods within the ancient hunting Forest of Selwood, with images captured on trailcams.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-31T07:00:45+00:00"
+    },
+    {
+      "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
+      "url": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
+      "summary": "Several field trials are under way to explore potential of enhanced rock weathering for carbon storage. Enhanced rock weathering is a CO 2 storage…",
+      "raw_context": "Several field trials are under way to explore potential of enhanced rock weathering for carbon storage. Enhanced rock weathering is a CO 2 storage technique that has been talked about for many years. Rock is ground into fine particles, increasing the surface area, and it is then spread over land. Rainwater falls on the rock dust and the chemicals produced by the ensuing reaction are released into the soil. Over time, these dissolved particles may be taken up by plants, remain in the soil or be transported to a sink, such as the ocean. There, they may react to form a solid carbonate mineral over thousands of years, which is then stable in the ocean for 10,000 years.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-31T06:00:44+00:00"
+    },
+    {
       "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
       "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
       "summary": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.",
@@ -7279,16 +7321,6 @@
       "published_at": "2026-12-31T00:01:35+00:00"
     },
     {
-      "title": "Judge Orders Release of Nurse Ann Lawani From ICE Detention",
-      "url": "https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html",
-      "summary": "After more than three months in detention, Ann Lawani is returning home and will resume training more than 200 nurses at a California university.",
-      "raw_context": "After more than three months in detention, Ann Lawani is returning home and will resume training more than 200 nurses at a California university.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-30T23:15:11+00:00"
-    },
-    {
       "title": "Water Bottles and Disposable Razors Help Solve a 1993 Murder, Officials Say",
       "url": "https://www.nytimes.com/2026/12/30/us/julie-barnyock-murder-arrest-pennsylvania-dna.html",
       "summary": "Using DNA evidence from household trash, investigators in Pennsylvania made an arrest in the killing of Julie Barnyock, 18, near Philadelphia.",
@@ -7369,16 +7401,6 @@
       "published_at": "2026-12-30T19:02:34+00:00"
     },
     {
-      "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
-      "url": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
-      "summary": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and…",
-      "raw_context": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-30T18:51:08+00:00"
-    },
-    {
       "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
       "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
       "summary": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
@@ -7409,16 +7431,6 @@
       "published_at": "2026-12-30T17:31:40+00:00"
     },
     {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "raw_context": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-30T15:27:00+00:00"
-    },
-    {
       "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
       "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
       "summary": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's…",
@@ -7437,16 +7449,6 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-30T09:42:55+00:00"
-    },
-    {
-      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday. Get our Change by Degrees email , free app…",
-      "raw_context": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday. Get our Change by Degrees email , free app or daily news podcast . Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid air that is providing “ample energy needed for thunderstorms”. The alert came as a southerly change moved up the coast and inland, bringing potentially severe thunderstorms.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-30T07:41:27+00:00"
     },
     {
       "title": "Texas landowners push back against the Trump administration's border wall plans",
