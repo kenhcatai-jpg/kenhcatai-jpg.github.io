@@ -1,14 +1,5 @@
 [
   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg/1280px-Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "key": "thumb.wikimedia.org/wikipedia/commons/c/c8/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg",
-    "sha256": "af227d5a63571db04a81d836321acdfdd5e3a75ae3096e466237dcff90ed441e",
-    "out_sha256": "9dff073bd8611a238f1ea1d604fede7bd51fb11f40517e3e3a60369638e4c896",
-    "dhash": 8419509325937218446,
-    "ts": 1798200574,
-    "article_id": "2e1951da44"
-  },
-  {
     "url": "https://unsplash.com/photos/snow-covered-road-between-trees-during-daytime-U79jSiu5V6k",
     "key": "unsplash.com/photos/snow-covered-road-between-trees-during-daytime-U79jSiu5V6k",
     "sha256": "98b1e76e1def2169a1543704713ec5c485e14c16c5ffe95fc6251b736ee60e96",
@@ -1357,5 +1348,23 @@
     "dhash": 2061571366411589712,
     "ts": 1798799636,
     "article_id": "ef5686c5de"
+  },
+  {
+    "url": "https://www.dvidshub.net/image/10157186/space-day-2026",
+    "key": "www.dvidshub.net/image/10157186/space-day-2026",
+    "sha256": "84ef0805327479bb6d4ef51c61801c524e54c2befbfcabbfe344e43b1ae39069",
+    "out_sha256": "31ecad62d1ed5fcfb274cde62d91378778cb39ef29a3ffe64a5719304cb0bdc6",
+    "dhash": 3564999792987621012,
+    "ts": 1798805448,
+    "article_id": "615fa3272b"
+  },
+  {
+    "url": "https://d34w7g4gy10iej.cloudfront.net/photos/2612/10157186.jpg",
+    "key": "d34w7g4gy10iej.cloudfront.net/photos/2612/10157186.jpg",
+    "sha256": "",
+    "out_sha256": "",
+    "dhash": null,
+    "ts": 1798805448,
+    "article_id": ""
   }
 ]
