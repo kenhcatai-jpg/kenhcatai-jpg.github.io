@@ -54,24 +54,6 @@
     "article_id": ""
   },
   {
-    "url": "https://www.flickr.com/photos/38511994@N07/8138919297",
-    "key": "www.flickr.com/photos/38511994@N07/8138919297",
-    "sha256": "c89bc9500641eb476958b8ca319cd8429cb65006d07b7b949c1b2d5952fb1233",
-    "out_sha256": "252d379414e173d41124cedda6b0457942e4eb4a6309e7a0c4af210f66980068",
-    "dhash": 14466633794180663008,
-    "ts": 1798166093,
-    "article_id": "9f1473bbfb"
-  },
-  {
-    "url": "https://www.flickr.com/photos/53301297@N00/32430929690",
-    "key": "www.flickr.com/photos/53301297@N00/32430929690",
-    "sha256": "9376c91c70ccfae3223b1384441071b2519b3a25a2025feff84f2ceea582c61e",
-    "out_sha256": "5e82e85e097ab73d7e05aa06d3165d90550de8e88ff1e65c7544f64a09343715",
-    "dhash": 4092874446393509635,
-    "ts": 1798166104,
-    "article_id": "8166d57da7"
-  },
-  {
     "url": "https://unsplash.com/photos/woman-shops-for-produce-at-a-supermarket-eJM7swj-D4g",
     "key": "unsplash.com/photos/woman-shops-for-produce-at-a-supermarket-eJM7swj-D4g",
     "sha256": "891868e18f53f57ed4fe415a74180e6aaa02335e2fa1330a501f1dd59767f1ef",
@@ -1420,5 +1402,14 @@
     "dhash": null,
     "ts": 1798769353,
     "article_id": ""
+  },
+  {
+    "url": "https://unsplash.com/photos/a-flooded-street-with-a-building-and-a-dog-lying-on-the-ground-gngYVSjG7P4",
+    "key": "unsplash.com/photos/a-flooded-street-with-a-building-and-a-dog-lying-on-the-ground-gngYVSjG7P4",
+    "sha256": "a792f7061c0a00f69adecf0e95534cb08816d2f00ad1a47bc4eb8ceb9026ccb1",
+    "out_sha256": "d60246450e5dec809aef569e7294b55556ba9a7ef1917e9083ce229bfc762897",
+    "dhash": 18121284085366879079,
+    "ts": 1798770954,
+    "article_id": "15976fc1d4"
   }
 ]
