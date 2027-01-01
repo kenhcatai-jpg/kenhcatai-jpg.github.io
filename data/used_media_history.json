@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://unsplash.com/photos/woman-shops-for-produce-at-a-supermarket-eJM7swj-D4g",
-    "key": "unsplash.com/photos/woman-shops-for-produce-at-a-supermarket-eJM7swj-D4g",
-    "sha256": "891868e18f53f57ed4fe415a74180e6aaa02335e2fa1330a501f1dd59767f1ef",
-    "out_sha256": "210e2af200aa72883af4a141a964023906919e909c3b594298bd007161f86688",
-    "dhash": 3106318208814281185,
-    "ts": 1798193232,
-    "article_id": "fa52095dad"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1753354868656-53671f69602a?ixid=M3wxMTU1OTcyfDB8MXxzZWFyY2h8MXx8c3VwZXJtYXJrZXQlMjBzaG9wcGluZyUyMGNhcnQlMjBmb29kfGVufDF8MHx8fDE3OTgxOTMxOTl8MA&ixlib=rb-4.1.0&w=1400&fit=max&q=85&fm=jpg",
-    "key": "images.unsplash.com/photo-1753354868656-53671f69602a",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1798193232,
-    "article_id": ""
-  },
-  {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg/1280px-Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "key": "thumb.wikimedia.org/wikipedia/commons/c/c8/Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_%28cropped%29_%28cropped%29.jpg",
     "sha256": "af227d5a63571db04a81d836321acdfdd5e3a75ae3096e466237dcff90ed441e",
@@ -1366,5 +1348,14 @@
     "dhash": 17380008792553787020,
     "ts": 1798798022,
     "article_id": "1c2574fb6f"
+  },
+  {
+    "url": "https://unsplash.com/photos/couple-looking-stressed-over-bills-at-kitchen-table-uwinmIQD8nU",
+    "key": "unsplash.com/photos/couple-looking-stressed-over-bills-at-kitchen-table-uwinmIQD8nU",
+    "sha256": "9332f70e3d0998416606ec751921036e9f4f36936a2f25ebc8f0518d1efc0f6d",
+    "out_sha256": "e025813d0e425a8c2f4e9c75f157bc69583e77efb5b4d6641d7e4d6caedf5697",
+    "dhash": 2061571366411589712,
+    "ts": 1798799636,
+    "article_id": "ef5686c5de"
   }
 ]

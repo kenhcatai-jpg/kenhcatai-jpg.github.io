@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:07:51.828807+00:00",
+  "updated_at": "2027-01-01T10:33:56.415976+00:00",
   "policy": {
     "mwn_intent": [
       "informational_problem_aware",
@@ -22,14 +22,14 @@
   },
   "stats": {
     "total": 36,
-    "queued": 23,
-    "published": 13,
+    "queued": 22,
+    "published": 14,
     "update_existing": 0,
     "excluded_commercial": 21,
     "by_cluster": {
       "personal_finance": {
-        "queued": 6,
-        "published": 2,
+        "queued": 5,
+        "published": 3,
         "update_existing": 0
       },
       "water_filtration": {
@@ -78,7 +78,9 @@
       "photo_query": "financial checklist before hurricane or winter storm season american household utility bil",
       "official_refs": "CFPB household emergency savings guidance, EIA average U.S. residential electricity rates, FEMA NFIP flood insurance rules, NAIC homeowners insurance guidelines",
       "priority_score": 91.8,
-      "status": "queued"
+      "status": "published",
+      "published_url": "https://mwnwire.live/articles/financial-checklist-before-hurricane-or-winter-storm-5a14f7.html",
+      "published_at": "2027-01-01T10:33:56.415976+00:00"
     },
     {
       "id": "does-homeowners-insurance-cover-food-spoilage-from-power-outage",
