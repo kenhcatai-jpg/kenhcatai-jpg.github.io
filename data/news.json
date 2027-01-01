@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-31T22:05:30.477341+00:00",
+  "updated_at": "2027-01-01T00:05:28.683920+00:00",
   "total": 607,
   "articles": [
+    {
+      "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+      "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+      "summary": "The scheduled import duties stem from broad trade measures first announced by President Trump in August.",
+      "raw_context": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
+      "image": "https://mwnwire.live/assets/images/cd3ea3bade.webp?v=206dec48",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T23:29:39+00:00",
+      "card_summary": "The scheduled import duties stem from broad trade measures first announced by President Trump in August.",
+      "image_credit": "Photo: Elizabeth Fraser / U.S. DoD / DVIDS",
+      "image_source_url": "https://www.dvidshub.net/image/10088913/73rd-national-veterans-day-observance-arlington-national-cemetery",
+      "image_license_name": "Public Domain (U.S. DoD)",
+      "image_license_url": "https://www.dvidshub.net/about/copyright"
+    },
+    {
+      "title": "California Fines State Farm $2.5 Million Over 2025 Wildfires",
+      "url": "https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html",
+      "summary": "The penalty addresses systemic slowdowns in processing valid claims for residents who lost homes and property.",
+      "raw_context": "Policyholders also will get a second chance to recover on claims after accusing State Farm of repeated delays and denials. But the penalty has been derided as a slap on the wrist.",
+      "image": "https://mwnwire.live/assets/images/8c47ef2b03.webp?v=4861c723",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T22:54:09+00:00",
+      "card_summary": "The penalty addresses systemic slowdowns in processing valid claims for residents who lost homes and property.",
+      "image_credit": "Photo: WikiImages / Pixabay",
+      "image_source_url": "https://pixabay.com/photos/fire-fire-damage-domestic-heating-62874/",
+      "image_license_name": "Pixabay Content License",
+      "image_license_url": "https://pixabay.com/service/license-summary/"
+    },
     {
       "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
       "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
@@ -30,21 +60,6 @@
       "image_license_url": "https://www.dvidshub.net/about/copyright"
     },
     {
-      "title": "Trump's 50% tariffs on Canadian cars, steel to take effect Jan. 1",
-      "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-      "summary": "The scheduled import duties stem from broad trade measures first announced by President Trump in August.",
-      "raw_context": "The new tariffs, announced by President Trump in August, will double U.S. import duties on Canadian autos and car parts.",
-      "image": "https://mwnwire.live/assets/images/cd3ea3bade.webp?v=206dec48",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T19:49:12+00:00",
-      "card_summary": "The scheduled import duties stem from broad trade measures first announced by President Trump in August.",
-      "image_credit": "Photo: Elizabeth Fraser / U.S. DoD / DVIDS",
-      "image_source_url": "https://www.dvidshub.net/image/10088913/73rd-national-veterans-day-observance-arlington-national-cemetery",
-      "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright"
-    },
-    {
       "title": "Virginia is 5th state to declare emergency over cyberattacks",
       "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
       "summary": "Virginia has become the fifth U.S. state to declare a state of emergency over cyberattacks, according to CBS News.",
@@ -53,26 +68,11 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2026-12-31T19:36:00+00:00",
+      "card_summary": "Virginia has become the fifth U.S. state to declare a state of emergency over cyberattacks, according to CBS News.",
       "image_credit": "Photo: Gerard Sekerak / U.S. DoD / DVIDS",
       "image_source_url": "https://www.dvidshub.net/image/5070643/ssc-atlantic-gains-technical-knowledge-cloud-computing-industry-leader",
       "image_license_name": "Public Domain (U.S. DoD)",
-      "image_license_url": "https://www.dvidshub.net/about/copyright",
-      "card_summary": "Virginia has become the fifth U.S. state to declare a state of emergency over cyberattacks, according to CBS News."
-    },
-    {
-      "title": "California Fines State Farm $2.5 Million Over 2025 Wildfires",
-      "url": "https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html",
-      "summary": "The penalty addresses systemic slowdowns in processing valid claims for residents who lost homes and property.",
-      "raw_context": "Policyholders also will get a second chance to recover on claims after accusing State Farm of repeated delays and denials. But the penalty has been derided as a slap on the wrist.",
-      "image": "https://mwnwire.live/assets/images/8c47ef2b03.webp?v=4861c723",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T18:48:59+00:00",
-      "card_summary": "The penalty addresses systemic slowdowns in processing valid claims for residents who lost homes and property.",
-      "image_credit": "Photo: WikiImages / Pixabay",
-      "image_source_url": "https://pixabay.com/photos/fire-fire-damage-domestic-heating-62874/",
-      "image_license_name": "Pixabay Content License",
-      "image_license_url": "https://pixabay.com/service/license-summary/"
+      "image_license_url": "https://www.dvidshub.net/about/copyright"
     },
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
@@ -83,11 +83,11 @@
       "source": "TechCrunch AI",
       "category": "Innovation",
       "published_at": "2026-12-31T18:30:00+00:00",
+      "card_summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy super app launch, major tech bets are stumbling.",
       "image_credit": "Photo: dt10111 / Openverse (CC BY-SA)",
       "image_source_url": "https://www.flickr.com/photos/85407668@N00/2902642486",
       "image_license_name": "CC BY-SA",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "card_summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy super app launch, major tech bets are stumbling."
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
     },
     {
       "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
@@ -134,8 +134,8 @@
       "summary": "Airlines argue that their multi-million-dollar fleet purchases were finalized years in advance under standard international trading rules.",
       "raw_context": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
       "image": "https://mwnwire.live/assets/images/4f885e0af7.webp?v=606c94bb",
-      "source": "The New York Times",
-      "category": "US & Canada",
+      "source": "NYT Business",
+      "category": "Business",
       "published_at": "2026-12-31T12:00:50+00:00",
       "card_summary": "Airlines argue that their multi-million-dollar fleet purchases were finalized years in advance under standard international trading rules.",
       "image_credit": "Photo: 穿着拖鞋一路小跑 / Pixabay",
@@ -7240,17 +7240,107 @@
       "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
     },
     {
-      "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
+      "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
       "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-      "summary": "The move fulfills a threat the president issued in August, and came as Democrats prepare to try to undo his duties.",
-      "raw_context": "The move fulfills a threat the president issued in August, and came as Democrats prepare to try to undo his duties.",
+      "summary": "The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.",
+      "raw_context": "The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-31T21:58:22+00:00"
+      "published_at": "2026-12-31T22:58:52+00:00"
     },
     {
-      "title": "Rose Parade Will Proceed Saturday, One Day Late",
+      "title": "Brushfire on Hawaii’s Big Island threatens homes and forces evacuations",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+      "summary": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences. A fast-moving brushfire on Hawaii’s Big Island consumed…",
+      "raw_context": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences. A fast-moving brushfire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to mandatory evacuation orders. The fire began at about 2pm local time on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authorities said. Local residents posted on social media early Tuesday that the flames were within several hundred feet of houses and apartment complexes, while emergency crews used bulldozers to dig protective trenches near the homes.",
+      "image": "",
+      "source": "Guardian US Environment",
+      "category": "Earth",
+      "published_at": "2026-12-29T15:40:13+00:00"
+    },
+    {
+      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+      "raw_context": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-18T02:34:47+00:00"
+    },
+    {
+      "title": "Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86",
+      "url": "https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html",
+      "summary": "John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.",
+      "raw_context": "John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T23:38:00+00:00"
+    },
+    {
+      "title": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+      "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+      "summary": "Lee Zeldin, like Mike Waltz, is an Army veteran, lawyer and former congressman who is known for his snappy defenses of President Trump.",
+      "raw_context": "Lee Zeldin, like Mike Waltz, is an Army veteran, lawyer and former congressman who is known for his snappy defenses of President Trump.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T23:36:45+00:00"
+    },
+    {
+      "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+      "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+      "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
+      "raw_context": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
+      "image": "",
+      "source": "CBS News",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T23:23:00+00:00"
+    },
+    {
+      "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+      "summary": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
+      "raw_context": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T23:09:09+00:00"
+    },
+    {
+      "title": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
+      "summary": "“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in…",
+      "raw_context": "“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T23:03:12+00:00"
+    },
+    {
+      "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+      "summary": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
+      "raw_context": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T22:59:52+00:00"
+    },
+    {
+      "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+      "summary": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s…",
+      "raw_context": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T22:49:27+00:00"
+    },
+    {
+      "title": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
       "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
       "summary": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as…",
       "raw_context": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.",
@@ -7300,16 +7390,6 @@
       "published_at": "2026-12-31T21:07:00+00:00"
     },
     {
-      "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-      "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-      "raw_context": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-31T21:06:10+00:00"
-    },
-    {
       "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
       "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
       "summary": "The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills",
@@ -7318,36 +7398,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2026-12-31T20:33:34+00:00"
-    },
-    {
-      "title": "In a Washington Suburb, an End to a War Over Décor",
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
-      "summary": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-      "raw_context": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T20:21:55+00:00"
-    },
-    {
-      "title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "raw_context": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-31T19:27:58+00:00"
-    },
-    {
-      "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-      "summary": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of…",
-      "raw_context": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T19:02:46+00:00"
     },
     {
       "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
@@ -7380,54 +7430,24 @@
       "published_at": "2026-12-31T16:37:36+00:00"
     },
     {
-      "title": "Man found dead in canal after alligator attack caught on camera",
-      "url": "https://www.cbsnews.com/news/louisiana-alligator-attack-camera-derrick-randle-cause-of-death/",
-      "summary": "Derrick Randle was reported missing two days after footage showed him walking along a Louisiana canal.",
-      "raw_context": "Derrick Randle was reported missing two days after footage showed him walking along a Louisiana canal.",
+      "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+      "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+      "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+      "raw_context": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
       "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T16:28:56+00:00"
-    },
-    {
-      "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
-      "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-      "summary": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-      "raw_context": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-      "image": "",
-      "source": "NYT Economy",
+      "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-31T16:06:22+00:00"
+      "published_at": "2026-12-31T21:06:10+00:00"
     },
     {
-      "title": "American Airlines resumes flights over most of Cuban airspace",
-      "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
-      "summary": "Although American Airlines is again flying over Cuba after U.S. military strikes in Havana, flights to and from the island nation remain suspended until…",
-      "raw_context": "Although American Airlines is again flying over Cuba after U.S. military strikes in Havana, flights to and from the island nation remain suspended until Jan. 2, 2027.",
+      "title": "Stocks had a volatile ride in 2026. Will things change in the new year?",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
+      "summary": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal…",
+      "raw_context": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store for 2027?",
       "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T15:31:41+00:00"
-    },
-    {
-      "title": "NYPD steps up security for Times Square New Year's Eve ball drop",
-      "url": "https://www.cbsnews.com/video/nypd-steps-up-security-for-times-square-new-years-eve-ball-drop/",
-      "summary": "The NYPD has bolstered its security measures ahead of New Year's Eve celebrations in Times Square. Sam Vinograd reports.",
-      "raw_context": "The NYPD has bolstered its security measures ahead of New Year's Eve celebrations in Times Square. Sam Vinograd reports.",
-      "image": "",
-      "source": "CBS News",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T15:15:17+00:00"
-    },
-    {
-      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-      "summary": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
-      "raw_context": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T10:33:41+00:00"
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-31T22:17:39+00:00"
     },
     {
       "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
@@ -7440,26 +7460,6 @@
       "published_at": "2026-12-31T10:01:45+00:00"
     },
     {
-      "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
-      "url": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html",
-      "summary": "Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).",
-      "raw_context": "Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).",
-      "image": "",
-      "source": "NYT Business",
-      "category": "Business",
-      "published_at": "2026-12-31T10:00:54+00:00"
-    },
-    {
-      "title": "California Apples Made Martinelli’s Fizz. Now the Market Has Gone Flat.",
-      "url": "https://www.nytimes.com/2026/12/31/us/california-apples-made-martinellis-fizz-now-the-market-has-gone-flat.html",
-      "summary": "Newtown Pippins and other apples grown in California’s Pajaro Valley helped Martinelli’s establish its signature juice flavor. But growers are struggling…",
-      "raw_context": "Newtown Pippins and other apples grown in California’s Pajaro Valley helped Martinelli’s establish its signature juice flavor. But growers are struggling to keep up with better orchards out of state.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2026-12-31T10:00:40+00:00"
-    },
-    {
       "title": "Georgia's Ocmulgee Mounds is the country's newest national park",
       "url": "https://www.npr.org/2026/12/31/nx-s1-6076860/georgias-ocmulgee-mounds-is-the-countrys-newest-national-park",
       "summary": "The Ocmulgee Mounds in central Georgia is the state's first National Park.",
@@ -7468,6 +7468,26 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-31T09:47:26+00:00"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "raw_context": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+      "summary": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+      "raw_context": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-31T16:06:22+00:00"
     },
     {
       "title": "Wildcats breed in English countryside for first time in more than a century",
@@ -7480,34 +7500,24 @@
       "published_at": "2026-12-31T07:00:45+00:00"
     },
     {
-      "title": "Brian Johnson Sworn in as CFPB Director",
-      "url": "https://www.consumerfinance.gov/about-us/newsroom/brian-johnson-sworn-in-as-cfpb-director/",
-      "summary": "Today, Brian Johnson was sworn in as the Director of the Consumer Financial Protection Bureau (CFPB). Mr. Johnson was appointed to head the CFPB by…",
-      "raw_context": "Today, Brian Johnson was sworn in as the Director of the Consumer Financial Protection Bureau (CFPB). Mr. Johnson was appointed to head the CFPB by President Donald Trump. He previously served as the CFPB Deputy Director during President Trump’s first administration.",
-      "image": "",
-      "source": "CFPB Newsroom",
-      "category": "Personal Finance",
-      "published_at": "2026-12-31T05:00:00+00:00"
-    },
-    {
-      "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
-      "url": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
-      "summary": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
-      "raw_context": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
+      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+      "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+      "summary": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
+      "raw_context": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-31T04:53:33+00:00"
+      "published_at": "2026-12-31T10:33:41+00:00"
     },
     {
-      "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-      "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-      "summary": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
-      "raw_context": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
+      "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
+      "url": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html",
+      "summary": "Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).",
+      "raw_context": "Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).",
       "image": "",
       "source": "NYT Business",
       "category": "Business",
-      "published_at": "2026-12-31T01:42:44+00:00"
+      "published_at": "2026-12-31T10:00:54+00:00"
     },
     {
       "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
@@ -7540,14 +7550,14 @@
       "published_at": "2026-12-30T20:33:21+00:00"
     },
     {
-      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-      "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
-      "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
-      "raw_context": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+      "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
+      "url": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
+      "summary": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
+      "raw_context": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
       "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-30T19:02:34+00:00"
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-31T04:53:33+00:00"
     },
     {
       "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
@@ -7560,6 +7570,16 @@
       "published_at": "2026-12-30T17:59:14+00:00"
     },
     {
+      "title": "Brian Johnson Sworn in as CFPB Director",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/brian-johnson-sworn-in-as-cfpb-director/",
+      "summary": "Today, Brian Johnson was sworn in as the Director of the Consumer Financial Protection Bureau (CFPB). Mr. Johnson was appointed to head the CFPB by…",
+      "raw_context": "Today, Brian Johnson was sworn in as the Director of the Consumer Financial Protection Bureau (CFPB). Mr. Johnson was appointed to head the CFPB by President Donald Trump. He previously served as the CFPB Deputy Director during President Trump’s first administration.",
+      "image": "",
+      "source": "CFPB Newsroom",
+      "category": "Personal Finance",
+      "published_at": "2026-12-31T05:00:00+00:00"
+    },
+    {
       "title": "Greetings from Iraq's central marshes, where water is returning after drought",
       "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
       "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish…",
@@ -7568,6 +7588,16 @@
       "source": "NPR National",
       "category": "US & Canada",
       "published_at": "2026-12-30T17:31:40+00:00"
+    },
+    {
+      "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+      "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+      "summary": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
+      "raw_context": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
+      "image": "",
+      "source": "NYT Business",
+      "category": "Business",
+      "published_at": "2026-12-31T01:42:44+00:00"
     },
     {
       "title": "A Trump-friendly planning panel is voting on his D.C. projects. It could take days",
@@ -7590,26 +7620,6 @@
       "published_at": "2026-12-30T09:42:55+00:00"
     },
     {
-      "title": "Texas landowners push back against the Trump administration's border wall plans",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-      "summary": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
-      "raw_context": "The Trump administration wants to build border wall through these landowners' property in south Texas. (Image credit: Reynaldo Leaños Jr. for NPR).",
-      "image": "",
-      "source": "NPR National",
-      "category": "US & Canada",
-      "published_at": "2026-12-29T21:46:38+00:00"
-    },
-    {
-      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-      "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their…",
-      "raw_context": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-29T21:31:26+00:00"
-    },
-    {
       "title": "Spacewalk to replace faulty pump on ISS successful",
       "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
       "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on…",
@@ -7620,26 +7630,6 @@
       "published_at": "2026-12-29T20:40:14+00:00"
     },
     {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive…",
-      "raw_context": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-29T20:15:00+00:00"
-    },
-    {
-      "title": "Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence",
-      "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
-      "summary": "In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud…",
-      "raw_context": "In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud trial.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-29T19:40:21+00:00"
-    },
-    {
       "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
       "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
       "summary": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few…",
@@ -7648,26 +7638,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-29T19:06:43+00:00"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how…",
-      "raw_context": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-29T15:45:00+00:00"
-    },
-    {
-      "title": "Brushfire on Hawaii’s Big Island threatens homes and forces evacuations",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-      "summary": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences. A fast-moving brushfire on Hawaii’s Big Island consumed…",
-      "raw_context": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences. A fast-moving brushfire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to mandatory evacuation orders. The fire began at about 2pm local time on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authorities said. Local residents posted on social media early Tuesday that the flames were within several hundred feet of houses and apartment complexes, while emergency crews used bulldozers to dig protective trenches near the homes.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-29T15:40:13+00:00"
     },
     {
       "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
@@ -7700,36 +7670,6 @@
       "published_at": "2026-12-29T11:00:51+00:00"
     },
     {
-      "title": "What to Know About Elizabeth Holmes’s New Legal Fight",
-      "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
-      "summary": "The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.",
-      "raw_context": "The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.",
-      "image": "",
-      "source": "NYT Tech",
-      "category": "Innovation",
-      "published_at": "2026-12-29T10:01:50+00:00"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people…",
-      "raw_context": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-28T22:30:28+00:00"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "raw_context": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-28T21:27:00+00:00"
-    },
-    {
       "title": "The Trump E.P.A.’s Most Significant Rollbacks in 2026",
       "url": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
       "summary": "Under President Trump, the Environmental Protection Agency has weakened scores of rules designed to protect the air, water, climate and public health.",
@@ -7738,26 +7678,6 @@
       "source": "NYT Climate",
       "category": "Earth",
       "published_at": "2026-12-28T13:19:15+00:00"
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "raw_context": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity. Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent . Read full article . Comments .",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "Innovation",
-      "published_at": "2026-12-28T13:00:38+00:00"
-    },
-    {
-      "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
-      "summary": "Researchers and activists have secured important victories despite a president set on removing protections. Despite a year of political turmoil in the…",
-      "raw_context": "Researchers and activists have secured important victories despite a president set on removing protections. Despite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels. While the Trump administration has continued to roll back a range of environmental protections – including removing safeguards for national forests and opening wildlife habitats, logging and mining , repealing the government’s authority to limit climate-heating pollution – conservationists, lawmakers and researchers have also made significant progress in protecting ecosystems in 2026, on land and at sea.",
-      "image": "",
-      "source": "Guardian US Environment",
-      "category": "Earth",
-      "published_at": "2026-12-28T13:00:22+00:00"
     },
     {
       "title": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
@@ -7790,16 +7710,6 @@
       "published_at": "2026-12-25T17:33:44+00:00"
     },
     {
-      "title": "U.S. and China Extend Trade Truce to July",
-      "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-      "summary": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
-      "raw_context": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
-      "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-24T19:32:55+00:00"
-    },
-    {
       "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
       "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
@@ -7810,66 +7720,6 @@
       "published_at": "2026-12-24T10:00:00+00:00"
     },
     {
-      "title": "How this year's spending compares to previous years and predictions for the future",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
-      "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
-      "raw_context": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-24T09:46:52+00:00"
-    },
-    {
-      "title": "Economist discusses the record spending expected this holiday season",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
-      "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer…",
-      "raw_context": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-24T09:46:41+00:00"
-    },
-    {
-      "title": "The pros and cons of using AI for personal finances",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6085472/the-pros-and-cons-of-using-ai-for-personal-finances",
-      "summary": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
-      "raw_context": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
-      "image": "",
-      "source": "NPR Your Money",
-      "category": "Personal Finance",
-      "published_at": "2026-12-23T23:04:13+00:00"
-    },
-    {
-      "title": "Administration Sends Money Meant For Blue-State Water Projects to Florida",
-      "url": "https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html",
-      "summary": "Democratic lawmakers blasted the shift of hundreds of millions to an Everglades restoration project just after Congress adjourned for the year.",
-      "raw_context": "Democratic lawmakers blasted the shift of hundreds of millions to an Everglades restoration project just after Congress adjourned for the year.",
-      "image": "",
-      "source": "NYT Climate",
-      "category": "Earth",
-      "published_at": "2026-12-23T21:56:21+00:00"
-    },
-    {
-      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-      "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel…",
-      "raw_context": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions. (Image credit: Kena Betancur/Getty Images).",
-      "image": "",
-      "source": "NPR Your Money",
-      "category": "Personal Finance",
-      "published_at": "2026-12-23T09:40:59+00:00"
-    },
-    {
-      "title": "Still searching for holiday gifts? Here are some last-minute ideas",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6070854/still-searching-for-holiday-gifts-here-are-some-last-minute-ideas",
-      "summary": "NPR's Michel Martin speaks with Anna Kocharian, senior shopping editor at Consumer Reports, about last-minute holiday gift ideas.",
-      "raw_context": "NPR's Michel Martin speaks with Anna Kocharian, senior shopping editor at Consumer Reports, about last-minute holiday gift ideas.",
-      "image": "",
-      "source": "NPR Your Money",
-      "category": "Personal Finance",
-      "published_at": "2026-12-23T09:40:34+00:00"
-    },
-    {
       "title": "US could face shortfall of grid equipment by 2030: Johns Hopkins report",
       "url": "https://www.utilitydive.com/news/us-could-face-shortfall-of-critical-grid-equipment-by-2030-johns-hopkins-r/886594/",
       "summary": ". Under a high-growth scenario, the country would be short on transformers by nearly 15% and grid-supporting equipment by almost 30%.",
@@ -7878,16 +7728,6 @@
       "source": "Utility Dive",
       "category": "Earth",
       "published_at": "2026-12-22T17:21:21+00:00"
-    },
-    {
-      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon…",
-      "raw_context": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
-      "image": "",
-      "source": "NPR Economy",
-      "category": "Personal Finance",
-      "published_at": "2026-12-22T11:00:00+00:00"
     },
     {
       "title": "Social ranking may shape these monkeys' immune response, new study suggests",
@@ -7920,6 +7760,36 @@
       "published_at": "2026-12-21T17:23:47+00:00"
     },
     {
+      "title": "Science has debunked the so-called 'curse of the drummer'",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
+      "summary": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\"…",
+      "raw_context": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
+      "image": "",
+      "source": "NPR Science",
+      "category": "Earth",
+      "published_at": "2026-12-16T00:01:38+00:00"
+    },
+    {
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+      "raw_context": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-30T19:02:34+00:00"
+    },
+    {
+      "title": "U.S. and China Extend Trade Truce to July",
+      "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+      "summary": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+      "raw_context": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+      "image": "",
+      "source": "NYT Economy",
+      "category": "Business",
+      "published_at": "2026-12-24T19:32:55+00:00"
+    },
+    {
       "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
       "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
       "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm…",
@@ -7928,6 +7798,146 @@
       "source": "NYT Economy",
       "category": "Business",
       "published_at": "2026-12-18T23:48:01+00:00"
+    },
+    {
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their…",
+      "raw_context": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-29T21:31:26+00:00"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive…",
+      "raw_context": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "title": "Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence",
+      "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
+      "summary": "In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud…",
+      "raw_context": "In a brief federal court hearing in San Jose, Calif., Ms. Holmes’s lawyers argued that prosecutors withheld key evidence in the Theranos founder’s fraud trial.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-29T19:40:21+00:00"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how…",
+      "raw_context": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-29T15:45:00+00:00"
+    },
+    {
+      "title": "What to Know About Elizabeth Holmes’s New Legal Fight",
+      "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
+      "summary": "The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.",
+      "raw_context": "The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.",
+      "image": "",
+      "source": "NYT Tech",
+      "category": "Innovation",
+      "published_at": "2026-12-29T10:01:50+00:00"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people…",
+      "raw_context": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-28T22:30:28+00:00"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "raw_context": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-28T21:27:00+00:00"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "raw_context": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity. Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent . Read full article . Comments .",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "Innovation",
+      "published_at": "2026-12-28T13:00:38+00:00"
+    },
+    {
+      "title": "How this year's spending compares to previous years and predictions for the future",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+      "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+      "raw_context": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-24T09:46:52+00:00"
+    },
+    {
+      "title": "Economist discusses the record spending expected this holiday season",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+      "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer…",
+      "raw_context": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-24T09:46:41+00:00"
+    },
+    {
+      "title": "The pros and cons of using AI for personal finances",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6085472/the-pros-and-cons-of-using-ai-for-personal-finances",
+      "summary": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
+      "raw_context": "NPR's Juana Summers talks with Michelle Singletary of The Washington Post about the pros and cons of using AI chatbots for financial advice.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-23T23:04:13+00:00"
+    },
+    {
+      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+      "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel…",
+      "raw_context": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions. (Image credit: Kena Betancur/Getty Images).",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-23T09:40:59+00:00"
+    },
+    {
+      "title": "Still searching for holiday gifts? Here are some last-minute ideas",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6070854/still-searching-for-holiday-gifts-here-are-some-last-minute-ideas",
+      "summary": "NPR's Michel Martin speaks with Anna Kocharian, senior shopping editor at Consumer Reports, about last-minute holiday gift ideas.",
+      "raw_context": "NPR's Michel Martin speaks with Anna Kocharian, senior shopping editor at Consumer Reports, about last-minute holiday gift ideas.",
+      "image": "",
+      "source": "NPR Your Money",
+      "category": "Personal Finance",
+      "published_at": "2026-12-23T09:40:34+00:00"
+    },
+    {
+      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon…",
+      "raw_context": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
+      "image": "",
+      "source": "NPR Economy",
+      "category": "Personal Finance",
+      "published_at": "2026-12-22T11:00:00+00:00"
     },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -7948,26 +7958,6 @@
       "source": "Ars Technica",
       "category": "Innovation",
       "published_at": "2026-12-18T17:23:52+00:00"
-    },
-    {
-      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-      "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "raw_context": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "image": "",
-      "source": "NYT Economy",
-      "category": "Business",
-      "published_at": "2026-12-18T02:34:47+00:00"
-    },
-    {
-      "title": "Science has debunked the so-called 'curse of the drummer'",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
-      "summary": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\"…",
-      "raw_context": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
-      "image": "",
-      "source": "NPR Science",
-      "category": "Earth",
-      "published_at": "2026-12-16T00:01:38+00:00"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -8138,6 +8128,16 @@
       "source": "CFPB Newsroom",
       "category": "Personal Finance",
       "published_at": "2026-07-27T04:00:00+00:00"
+    },
+    {
+      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked…",
+      "raw_context": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge. (Image credit: Chip Somodevilla).",
+      "image": "",
+      "source": "NPR National",
+      "category": "US & Canada",
+      "published_at": "2026-12-31T23:16:36+00:00"
     }
   ]
 }
