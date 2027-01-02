@@ -1,7 +1,23 @@
 {
-  "updated_at": "2027-01-02T02:05:32.413211+00:00",
-  "total": 621,
+  "updated_at": "2027-01-02T04:05:30.905651+00:00",
+  "total": 622,
   "articles": [
+    {
+      "title": "Virginia Declares Cyberattack State of Emergency: Household Outage and Service Readiness",
+      "summary": "Virginia declared a cyberattack emergency alongside four states. Keep offline records, cash, and power backups ready before portals go dark.",
+      "url": "https://mwnwire.live/articles/virginia-cyberattack-emergency-household-readiness-72644b.html",
+      "source": "CBS News",
+      "category": "Readiness",
+      "published_at": "2027-01-02T02:36:20.101396+00:00",
+      "image": "https://mwnwire.live/assets/images/a91d329db4.webp?v=364917dc",
+      "image_credit": "Photo by <a href=https://unsplash.com/@goddesstravels?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Kellie Shannon</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
+      "seo_slug": "virginia-cyberattack-emergency-household-readiness",
+      "seo_title": "Virginia Cyber Emergency: Household Outage Readiness",
+      "image_source_url": "https://unsplash.com/photos/a-fountain-in-a-park-with-purple-flowers-in-the-foreground-CtknYD1I5co",
+      "image_license_name": "Unsplash License",
+      "image_license_url": "https://unsplash.com/license",
+      "card_summary": "Virginia declared a cyberattack emergency alongside four states. Keep offline records, cash, and power backups ready before portals go dark."
+    },
     {
       "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
       "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
@@ -46,22 +62,6 @@
       "image_source_url": "https://www.dvidshub.net/image/10157186/space-day-2026",
       "image_license_name": "Public Domain (U.S. DoD)",
       "image_license_url": "https://www.dvidshub.net/about/copyright"
-    },
-    {
-      "title": "Virginia Declares Cyberattack State of Emergency: Household Outage and Service Readiness",
-      "summary": "Virginia declared a cyberattack emergency alongside four states. Keep offline records, cash, and power backups ready before portals go dark.",
-      "url": "https://mwnwire.live/articles/virginia-cyberattack-emergency-household-readiness-72644b.html",
-      "source": "CBS News",
-      "category": "Readiness",
-      "published_at": "2027-01-02T02:36:20.101396+00:00",
-      "image": "https://mwnwire.live/assets/images/a91d329db4.webp?v=364917dc",
-      "image_credit": "Photo by <a href=https://unsplash.com/@goddesstravels?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Kellie Shannon</a> on <a href=https://unsplash.com/?utm_source=mwn_news&utm_medium=referral target=_blank rel=noopener>Unsplash</a>",
-      "seo_slug": "virginia-cyberattack-emergency-household-readiness",
-      "seo_title": "Virginia Cyber Emergency: Household Outage Readiness",
-      "image_source_url": "https://unsplash.com/photos/a-fountain-in-a-park-with-purple-flowers-in-the-foreground-CtknYD1I5co",
-      "image_license_name": "Unsplash License",
-      "image_license_url": "https://unsplash.com/license",
-      "card_summary": "Virginia declared a cyberattack emergency alongside four states. Keep offline records, cash, and power backups ready before portals go dark."
     },
     {
       "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
@@ -7420,6 +7420,46 @@
       "published_at": "2027-01-01T02:39:54+00:00"
     },
     {
+      "title": "Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "summary": "A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was…",
+      "raw_context": "A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet. He was 88.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2027-01-02T03:38:48+00:00"
+    },
+    {
+      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "summary": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort…",
+      "raw_context": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2027-01-02T03:13:26+00:00"
+    },
+    {
+      "title": "Trump Declassifies Sensitive Intelligence on Iran",
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+      "summary": "The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
+      "raw_context": "The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2027-01-02T02:44:00+00:00"
+    },
+    {
+      "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+      "summary": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is…",
+      "raw_context": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
+      "image": "",
+      "source": "The New York Times",
+      "category": "US & Canada",
+      "published_at": "2027-01-02T02:39:09+00:00"
+    },
+    {
       "title": "Man charged in NYC truck explosion that injured 8, sources say",
       "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
       "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
@@ -7438,16 +7478,6 @@
       "source": "CBS News",
       "category": "US & Canada",
       "published_at": "2027-01-02T01:52:00+00:00"
-    },
-    {
-      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-      "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-      "summary": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort…",
-      "raw_context": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2027-01-02T01:40:57+00:00"
     },
     {
       "title": "Storms continue to hammer California on New Year's Day amid life-threatening rainfall",
@@ -7560,16 +7590,6 @@
       "published_at": "2027-01-01T19:42:03+00:00"
     },
     {
-      "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
-      "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
-      "summary": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
-      "raw_context": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2027-01-01T18:46:27+00:00"
-    },
-    {
       "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
       "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
       "summary": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
@@ -7578,16 +7598,6 @@
       "source": "The New York Times",
       "category": "US & Canada",
       "published_at": "2027-01-01T18:18:52+00:00"
-    },
-    {
-      "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
-      "url": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
-      "summary": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against…",
-      "raw_context": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2027-01-01T18:15:10+00:00"
     },
     {
       "title": "U.S. intel officials reveal details about Cuba drone program",
@@ -7628,16 +7638,6 @@
       "source": "NYT Tech",
       "category": "Innovation",
       "published_at": "2027-01-01T22:47:56+00:00"
-    },
-    {
-      "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-      "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
-      "summary": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
-      "raw_context": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
-      "image": "",
-      "source": "The New York Times",
-      "category": "US & Canada",
-      "published_at": "2027-01-01T10:01:33+00:00"
     },
     {
       "title": "Applying for Disaster Aid Will Be Easier in 2027",
@@ -7980,16 +7980,6 @@
       "published_at": "2026-12-31T22:17:39+00:00"
     },
     {
-      "title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "raw_context": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "image": "",
-      "source": "TechCrunch AI",
-      "category": "Innovation",
-      "published_at": "2026-12-31T19:27:58+00:00"
-    },
-    {
       "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
       "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
       "summary": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
@@ -8028,6 +8018,16 @@
       "source": "NYT Economy",
       "category": "Business",
       "published_at": "2026-12-18T23:48:01+00:00"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "raw_context": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "image": "",
+      "source": "TechCrunch AI",
+      "category": "Innovation",
+      "published_at": "2026-12-31T19:27:58+00:00"
     },
     {
       "title": "Brian Johnson Sworn in as CFPB Director",
