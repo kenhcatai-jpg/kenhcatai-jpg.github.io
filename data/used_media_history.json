@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://pixabay.com/photos/ai-robot-artificial-intelligence-7977960/",
-    "key": "pixabay.com/photos/ai-robot-artificial-intelligence-7977960",
-    "sha256": "d6a607d310fbdc086c7716842e23b8297251a0b49ab6178c3db306a685740b16",
-    "out_sha256": "e6fb9cd9b59cf09533ba18bbcb70f7d3fe53e6bad827f67d4b9d4e7be586a768",
-    "dhash": 7847776221393117424,
-    "ts": 1798243755,
-    "article_id": "fe850abd67"
-  },
-  {
-    "url": "https://pixabay.com/get/g9d81d483325465686686bc4e7b47f42a38ae7e2db63fb052420bac5eccc789cd69d8a4e6361411dd172e809eae03c3fda75916138421786cf33e12e2159a5477_1280.jpg",
-    "key": "pixabay.com/get/g9d81d483325465686686bc4e7b47f42a38ae7e2db63fb052420bac5eccc789cd69d8a4e6361411dd172e809eae03c3fda75916138421786cf33e12e2159a5477_1280.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1798243755,
-    "article_id": ""
-  },
-  {
-    "url": "https://www.dvidshub.net/image/6244086/naval-base-kitsap-power-station-restored",
-    "key": "www.dvidshub.net/image/6244086/naval-base-kitsap-power-station-restored",
-    "sha256": "b9785b79949bacfd34cba29b0cef98c5efd86b64781c00628ca55847d0d356e8",
-    "out_sha256": "f6ab0d0e64c0b2286a0022b8aefbebc8ea7fef06b627bd4fddbf6f8d9d424680",
-    "dhash": 14757251051482028736,
-    "ts": 1798252331,
-    "article_id": "niche_photo"
-  },
-  {
-    "url": "https://d34w7g4gy10iej.cloudfront.net/photos/2006/6244086.jpg",
-    "key": "d34w7g4gy10iej.cloudfront.net/photos/2006/6244086.jpg",
-    "sha256": "",
-    "out_sha256": "",
-    "dhash": null,
-    "ts": 1798252331,
-    "article_id": ""
-  },
-  {
     "url": "https://unsplash.com/photos/black-electric-pylon-under-orange-clouds-during-daytime-Z_dnvde5wxc",
     "key": "unsplash.com/photos/black-electric-pylon-under-orange-clouds-during-daytime-Z_dnvde5wxc",
     "sha256": "be28025741d16e80dd9e5606d51a3900e6689fdf5d2e8aade66b7d9ef5a4dfa2",
@@ -1357,5 +1321,14 @@
     "dhash": null,
     "ts": 1798842832,
     "article_id": ""
+  },
+  {
+    "url": "https://unsplash.com/photos/a-fountain-in-a-park-with-purple-flowers-in-the-foreground-CtknYD1I5co",
+    "key": "unsplash.com/photos/a-fountain-in-a-park-with-purple-flowers-in-the-foreground-CtknYD1I5co",
+    "sha256": "07fe078a9be5b84c870c31c167afde3c854183c35bd1d9ace5384b168c3265d9",
+    "out_sha256": "2111b60ad088b2368520c185f6cbdab83704061b176902080c1b0ea411c3f8a0",
+    "dhash": 14303028210452948855,
+    "ts": 1798857380,
+    "article_id": "a91d329db4"
   }
 ]

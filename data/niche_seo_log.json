@@ -243,5 +243,15 @@
     "primary_keyword": "east coast noreaster flood outage readiness",
     "target_slug": "east-coast-noreaster-flood-outage-readiness",
     "cluster": "hurricane_gobag"
+  },
+  {
+    "date": "2027-01-02",
+    "url": "https://mwnwire.live/articles/virginia-cyberattack-emergency-household-readiness-72644b.html",
+    "source_url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+    "headline": "Virginia Declares Cyberattack State of Emergency: Household Outage and Service Readiness",
+    "event_title": "Virginia is 5th state to declare emergency over cyberattacks",
+    "primary_keyword": "virginia cyberattack emergency household readiness",
+    "target_slug": "virginia-cyberattack-emergency-household-readiness",
+    "cluster": "blackout_72h"
   }
 ]

@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://mwnwire.live/articles/virginia-cyberattack-emergency-household-readiness-72644b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian World News (MWN)</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T02:36:20.101396+00:00</news:publication_date>
+      <news:title>Virginia Declares Cyberattack State of Emergency: Household Outage and Service Readiness</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://mwnwire.live/assets/images/a91d329db4.webp?v=364917dc</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mwnwire.live/articles/east-coast-noreaster-flood-outage-readiness-73896f.html</loc>
     <news:news>
       <news:publication>
@@ -12,20 +26,6 @@
     </news:news>
     <image:image>
       <image:loc>https://mwnwire.live/assets/images/15976fc1d4.webp?v=592aec37</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://mwnwire.live/articles/california-atmospheric-river-flooding-snow-readiness-73aa84.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Meridian World News (MWN)</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:33:37.837191+00:00</news:publication_date>
-      <news:title>Historic California Rain and Mountain Snow: Flood and Outage Readiness</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://mwnwire.live/assets/images/1648ad159d.webp?v=b76b3748</image:loc>
     </image:image>
   </url>
 </urlset>
